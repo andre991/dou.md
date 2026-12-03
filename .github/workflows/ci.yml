@@ -31,6 +31,7 @@ jobs:
           for Q in "" "?ano=2026&mes=Agosto" "?ano=2026&mes=08" "?ano=2026&mes=8" "?ano=2026"; do
             echo "== $B$Q"
             curl -sSL -A "dou.md/0.1" -w "HTTP %{http_code}, %{size_download} bytes\n" "$B$Q" -o pagina.html || true
+            head -c 600 pagina.html; echo
             grep -oiE '.{0,160}\.zip.{0,60}' pagina.html | head -5 || true
             grep -oiE '<select[^>]*>|<option[^>]*>[^<]{0,20}' pagina.html | head -15 || true
           done
