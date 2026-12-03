@@ -67,7 +67,11 @@ def listar_mes(ano, mes):
     if status != 200:
         # Um 404 aqui é a página da Base de Dados fora do ar ou com outro endereço, e não "mês vazio".
         raise RuntimeError(f"listagem indisponível (HTTP {status}): {url}")
-    itens = extrair_zips(corpo.decode("utf-8", "replace"), url)
+    html = corpo.decode("utf-8", "replace")
+    if "Request Rejected" in html[:500]:
+        # Firewall da Imprensa Nacional recusou a requisição. Não tentamos contornar: paramos e avisamos.
+        raise RuntimeError(f"requisição recusada pelo firewall do in.gov.br: {url}")
+    itens = extrair_zips(html, url)
     for it in itens:
         try:
             st, cab, _ = _get(it["url"], metodo="HEAD", tentativas=2, timeout=60)
