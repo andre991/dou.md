@@ -16,11 +16,15 @@ O andamento da migração está em **[PROGRESS.md](PROGRESS.md)**.
 
 | O quê | Onde |
 |---|---|
-| Mês atual | Pasta [`dados/`](dados/), em `AAAA/MM/DD/<seção>/<idMateria>-<título>.md` |
+| Mês atual | Pasta [`dados/`](dados/), em `AAAA/MM/DD/<seção>/<idMateria>-<título>.md` (matérias longas divididas em partes ganham o `id` de cada parte no fim do nome) |
 | Histórico completo | [Releases](../../releases): uma release por mês (`dou-AAAA-MM`), com um `.zip` de Markdown por dia e seção |
 | Inventário (o que existe na fonte e o que já foi migrado) | [`estado/inventario.csv`](estado/inventario.csv) |
 
-O histórico inteiro tem centenas de GB, por isso não cabe no git: os meses antigos ficam nas Releases.
+Um mês convertido tem cerca de 340 MB e 73 mil arquivos, e o histórico inteiro tem centenas de GB. Por isso só o
+mês atual fica no git, e os meses anteriores ficam nas Releases.
+
+**Período disponível:** o INLABS guarda só os últimos ~4 meses (em dez/2026, desde 11/08/2026). Os meses
+anteriores dependem da volta da Base de Dados; quando ela voltar, o mapeamento os encontra sozinho.
 
 ## Formato de cada matéria
 
@@ -49,24 +53,27 @@ Texto da matéria, com negrito e tabelas em Markdown.
 ```
 
 Seções: `secao-1` (atos normativos), `secao-2` (atos de pessoal), `secao-3` (contratos, editais e avisos) e
-as edições extras (`secao-1-extra` etc.).
+as edições extras (`secao-1-extra` etc.). Suplementos que vêm só com páginas escaneadas (ex.: DO1A, em `.jpg`)
+não têm texto e são registrados como processados, com zero matérias.
 
 ## Como funciona
 
 | Workflow | Quando | O que faz |
 |---|---|---|
-| **Mapear DOU** | manual | Percorre a fonte de 2002 até hoje e registra cada `.zip` (dia × seção no INLABS, mês × seção na Base de Dados) em `estado/inventario.csv` |
+| **Mapear DOU** | manual | Percorre os meses pedidos (padrão: de 2002 até hoje; meses fora do período da fonte são pulados) e registra cada `.zip` (dia × seção no INLABS, mês × seção na Base de Dados) em `estado/inventario.csv` |
 | **Migrar histórico do DOU** | a cada 3 horas | Pega um lote de arquivos pendentes (do mais recente para o mais antigo), converte e publica nas Releases |
 | **Bot diário do DOU** | todo dia, 13h de Brasília | Remapeia o mês atual e o anterior, converte o que mudou, atualiza `dados/` e o `PROGRESS.md` |
 
-A Imprensa Nacional regrava o `.zip` do mês corrente todos os dias; quando o tamanho muda, o arquivo volta a
-ficar pendente e é convertido de novo.
+Na Base de Dados, a Imprensa Nacional regrava o `.zip` do mês corrente todos os dias; quando o tamanho muda, o
+arquivo volta a ficar pendente e é convertido de novo. O INLABS aceita uma sessão por conta, então os workflows
+que o usam não rodam ao mesmo tempo.
 
 ### Rodando localmente
 
 ```bash
-python -m dou_md mapear --de 2026-08 --ate 2026-08   # mapeia um mês
-python -m dou_md migrar --mes 2026-08                # baixa e converte
+export INLABS_EMAIL=... INLABS_SENHA=...             # conta gratuita do INLABS
+python -m dou_md mapear --de 2026-09 --ate 2026-09   # mapeia um mês
+python -m dou_md migrar --mes 2026-09 --janela 999   # baixa e converte (sem tirar de dados/)
 python -m dou_md progresso                           # regera o PROGRESS.md
 python -m dou_md converter arquivo.zip saida/        # converte um .zip local
 python -m pytest -q                                  # testes

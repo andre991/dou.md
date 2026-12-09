@@ -7,5 +7,6 @@
 - Histórico completo: GitHub Releases "dou-AAAA-MM", um .zip de Markdown por dia e seção (INLABS) ou por seção (Base de Dados)
 - Seções: secao-1 (atos normativos), secao-2 (pessoal), secao-3 (contratos e editais), *-extra (edições extras)
 - Inventário e status da migração: estado/inventario.csv e PROGRESS.md
-- Fonte: https://www.in.gov.br/acesso-a-informacao/dados-abertos/base-de-dados (Imprensa Nacional)
+- Fonte: XML oficial da Imprensa Nacional, via INLABS (https://inlabs.in.gov.br, últimos ~4 meses) e Base de Dados de Publicações do DOU (histórico, fora do ar em dez/2026)
+- Período coberto: veja PROGRESS.md
 - O texto oficial e válido é o publicado em https://www.in.gov.br
