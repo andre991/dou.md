@@ -89,7 +89,7 @@ jobs:
           if [ -z "$INLABS_EMAIL" ] || [ -z "$INLABS_SENHA" ]; then
             echo "Secrets INLABS_EMAIL/INLABS_SENHA ainda não cadastrados: pulando."; exit 0
           fi
-          python scripts/sonda_inlabs.py 2026-12-08 2026-07-01 || true
+          PYTHONPATH=. python scripts/sonda_inlabs.py 2026-12-08 2026-07-01 || true
           python -m dou_md mapear --de 2026-07 --ate 2026-07
           echo "Arquivos mapeados: $(($(wc -l < estado/inventario.csv) - 1))"
           python -m dou_md migrar --mes 2026-07 --janela 999
