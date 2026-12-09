@@ -99,11 +99,14 @@ def migrar_item(linha, publicar, janela):
     ano, mes, secao = int(linha["ano"]), int(linha["mes"]), linha["secao"]
     with tempfile.TemporaryDirectory() as tmp:
         zip_path = Path(tmp, "fonte.zip")
-        _baixar(linha["url"], zip_path)
+        linha["bytes"] = _baixar(linha["url"], zip_path)
         saida = Path(tmp, "md")
         ok, falhas, _ = converter.converter_origem(zip_path, saida)
         if ok == 0:
-            raise RuntimeError(f"nenhuma matéria convertida ({falhas} falhas)")
+            with zipfile.ZipFile(zip_path) as z:
+                nomes = z.namelist()
+            raise RuntimeError(f"nenhuma matéria convertida ({falhas} falhas); o .zip tem "
+                               f"{len(nomes)} arquivo(s): {', '.join(nomes[:8])}")
         if publicar:
             linha["release"] = _publicar_release(ano, mes, secao, saida, linha.get("arquivo", ""))
         if _na_janela(ano, mes, janela):

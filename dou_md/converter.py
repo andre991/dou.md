@@ -90,25 +90,41 @@ def iter_xml(origem):
     p = Path(origem)
     if p.suffix == ".zip":
         with zipfile.ZipFile(p) as z:
-            for n in z.namelist():
+            for n in sorted(z.namelist()):
                 if n.lower().endswith(".xml"): yield n, z.read(n)
     elif p.is_dir():
         for f in sorted(p.rglob("*.xml")): yield str(f), f.read_bytes()
     else: yield str(p), p.read_bytes()
 
+
+RE_ID = re.compile(r'^id: "([^"]*)"', re.M)
+
+
 def converter_origem(origem, saida):
-    """Converte todos os XMLs de um .zip, pasta ou arquivo. Devolve (convertidas, falhas, datas)."""
-    ok = falhas = 0
-    datas = set()
+    """Converte todos os XMLs de um .zip, pasta ou arquivo. Devolve (convertidas, falhas, datas).
+
+    Matérias longas vêm em vários XMLs com o mesmo idMateria (e o mesmo título). Para não
+    sobrescrever uma parte com a outra, quando o nome se repete cada arquivo ganha o "id" do XML.
+    """
+    falhas = 0
+    por_destino = {}
     for nome, dados in iter_xml(origem):
         try:
             rel, md = converter_article(dados)
-            destino = Path(saida, rel)
+            por_destino.setdefault(rel, []).append(md)
+        except Exception as e:  # noqa: BLE001 - registramos e seguimos
+            falhas += 1
+            print(f"falha em {nome}: {e}", file=sys.stderr)
+    ok, datas = 0, set()
+    for rel, mds in por_destino.items():
+        for md in mds:
+            alvo = rel
+            if len(mds) > 1:
+                m = RE_ID.search(md)
+                alvo = rel.with_name(f"{rel.stem}-{m.group(1) if m else mds.index(md) + 1}{rel.suffix}")
+            destino = Path(saida, alvo)
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(md, encoding="utf-8")
             datas.add("-".join(rel.parts[:3]))
             ok += 1
-        except Exception as e:  # noqa: BLE001 - registramos e seguimos
-            falhas += 1
-            print(f"falha em {nome}: {e}", file=sys.stderr)
     return ok, falhas, sorted(datas)

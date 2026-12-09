@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 
 from dou_md import converter, fonte, inventario, progresso
@@ -79,3 +80,13 @@ def test_inventario_guarda_um_arquivo_por_dia(tmp_path):
     assert "DO1 (3)" in (tmp_path / "P.md").read_text(encoding="utf-8")
     assert cli._nome_asset(2026, 7, "DO1", "2026-07-02-DO1.zip") == "dou-2026-07-02-DO1.zip"
     assert cli._nome_asset(2026, 7, "S01", "S01072026.zip") == "dou-2026-07-S01.zip"
+
+
+def test_partes_com_mesmo_id_materia_nao_se_sobrescrevem(tmp_path):
+    xml = (Path(__file__).parent / "fixtures" / "exemplo.xml").read_bytes()
+    pasta = tmp_path / "xml"; pasta.mkdir()
+    (pasta / "a.xml").write_bytes(xml)
+    (pasta / "b.xml").write_bytes(re.sub(rb'\bid="[^"]+"', b'id="999"', xml, count=1))
+    ok, falhas, _ = converter.converter_origem(pasta, tmp_path / "md")
+    assert (ok, falhas) == (2, 0)
+    assert len(list((tmp_path / "md").rglob("*.md"))) == 2
