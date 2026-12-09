@@ -7,7 +7,7 @@ on:
     inputs:
       lote:
         description: "Quantos arquivos pendentes migrar"
-        default: "4"
+        default: "60"
 
 concurrency:
   group: dou-dados
@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
       - name: Migrar lote
         env:
-          LOTE: ${{ inputs.lote || '4' }}
+          LOTE: ${{ inputs.lote || '60' }}
         run: python -m dou_md migrar --pendentes "$LOTE" --publicar
       - name: Podar meses fora da janela
         run: python -m dou_md podar
