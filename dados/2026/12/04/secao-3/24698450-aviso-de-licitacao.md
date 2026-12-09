@@ -1,0 +1,36 @@
+---
+id: "52489928"
+id_materia: "24698450"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "17"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=17"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 04/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Aeronáutica › Comando-Geral de Apoio › Centro Logístico
+
+## AVISO DE LICITAÇÃO
+
+## Pregão Nº 418/2026
+
+Objeto: Aquisição de Produtos Especiais para projeto PE
+
+Total de itens licitados: 1
+
+Edital: 04/12/2026 em horário comercial.
+
+Endereço: BRAZILIAN AERONAUTICAL COMMISSION - 1701, 22ND STREET NW
+
+ABERTURA: 16/12/2026
+
+O edital estará disponível em https://www.fab.mil.br/CABW
+
+FABIO FERREIRA SILVA
+
+Ordenador de Despesas

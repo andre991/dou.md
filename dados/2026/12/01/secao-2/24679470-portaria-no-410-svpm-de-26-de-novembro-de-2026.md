@@ -1,0 +1,30 @@
+---
+id: "52413613"
+id_materia: "24679470"
+titulo: "PORTARIA Nº 410/SVPM, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "15"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Serviço de Veteranos e Pensionista da Marinha"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Diretoria-Geral do Pessoal da Marinha › Diretoria do Pessoal da Marinha › Serviço de Veteranos e Pensionista da Marinha
+
+## PORTARIA Nº 410/SVPM, DE 26 DE NOVEMBRO DE 2026
+
+O DIRETOR DO SERVIÇO DE VETERANOS E PENSIONISTAS DA MARINHA,
+
+no uso da subdelegação de competência que lhe confere o contido no art. 1º da Portaria nº 176/2025, da Diretoria do Pessoal da Marinha, resolve:
+
+Art. 1º Cancelar, a partir de 1º de janeiro de 2023, a pensão temporária concedida a VANDIRCE COUTINHO DE SOUZA, Matrícula SIAPE nº 02100541, filha maior solteira do ex- servidor, Artífice de Mecânica, Matrícula SIAPE nº 1025311, JOÃO CANDIDO DE SOUZA, do Quadro de Pessoal do Comando da Marinha, em razão de irregularidade apontada pelo Tribunal de Contas da União (TCU), cuja apuração foi conduzida e constatada pela Diretoria do Pessoal da Marinha (DPM-BSB).
+
+Art. 2º Deverão ser ressarcidos ao erário os valores recebidos indevidamente.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+CMG (IM) ROBSON APARECIDO CAMPOS DE LIMA

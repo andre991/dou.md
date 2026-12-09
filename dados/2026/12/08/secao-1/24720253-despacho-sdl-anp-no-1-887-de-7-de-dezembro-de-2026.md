@@ -1,0 +1,22 @@
+---
+id: "52538845"
+id_materia: "24720253"
+titulo: "DESPACHO SDL-ANP Nº 1.887, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "137"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=137"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 08/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional do Petróleo, Gás Natural e Biocombustíveis › Superintendência de Distribuição e Logística
+
+## DESPACHO SDL-ANP Nº 1.887, DE 7 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE ADJUNTO DE DISTRIBUIÇÃO E LOGÍSTICA da AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP, no uso das atribuições que lhe foram conferidas pela Portaria ANP nº 265, de 10 de setembro de 2020, tendo em vista o disposto na Lei nº 9.478, de 6 de agosto de 1997, considerando as disposições da Resolução ANP nº 938, de 5 de outubro de 2023, e o que consta do processo nº 48610.200720/2026-69, torna público o restabelecimento da Autorização nº 869, de 3 de dezembro de 2013 e da Autorização nº 868, de 3 de dezembro de 2013, ambas outorgadas à sociedade VILA DO RIACHO PRODUTOS DE PETRÓLEO LTDA, CNPJ nº 11.546.980/0001-49, para o exercício da atividade de transportador-revendedor-retalhista (TRR), na data da publicação deste despacho no DOU.
+
+RÔMULO PREJIONI HANSEN

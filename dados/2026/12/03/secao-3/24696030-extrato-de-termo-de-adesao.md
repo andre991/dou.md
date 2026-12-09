@@ -1,0 +1,20 @@
+---
+id: "52472550"
+id_materia: "24696030"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+tipo: "Extrato de Adesão"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "142"
+orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=142"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Adesão — DOU 03/12/2026
+
+> **Órgão:** Ministério da Igualdade Racial › Gabinete da Ministra
+
+## EXTRATO DE TERMO DE ADESÃO
+
+Processo SEI/MIR Nº 21290.004140/2026-56. Espécie: Termo de Adesão e Compromisso. Partícipes: a União, por intermédio do Ministério da Igualdade Racial, e o Município de Pilões/RN. Objeto: Adesão do Município de Pilões/RN, ao Sistema Nacional de Promoção da Igualdade Racial - SINAPIR, na modalidade de Gestão Básica e adesão à Política Nacional para Povos e Comunidades Tradicionais de Terreiro e de Matriz Africana - PNPTMA e a definição de obrigações e responsabilidades, com a finalidade de implementar as políticas de enfrentamento ao racismo e promoção da igualdade racial em todo país. Data de Assinatura: 23 de novembro de 2026. Vigência: O presente Termo de Adesão e Compromisso terá vigência ilimitada, observado o que dispõe a cláusula nona do Termo de Adesão. Signatários: Rachel Barros de Oliveira, Ministra de Estado da Igualdade Racial, Clédisson Geraldo dos Santos Júnior, Secretário Nacional de Gestão do Sistema Nacional de Promoção da Igualdade Racial, Maria Madalena de Souza, Prefeita do Município de Pilões/RN, Isadora Lais Oliveira Sousa, Diretora-Geral de Promoção da Igualdade Racial do Município de Pilões/RN.

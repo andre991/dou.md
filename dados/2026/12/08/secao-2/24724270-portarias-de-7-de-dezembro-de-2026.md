@@ -1,0 +1,26 @@
+---
+id: "52546392"
+id_materia: "24724270"
+titulo: "PORTARIAS DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "45"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gabinete do Diretor-Presidente"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › Gabinete do Diretor-Presidente
+
+## PORTARIAS DE 7 DE DEZEMBRO DE 2026
+
+A CHEFE DE GABINETE DO DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso da competência que lhe foi delegada pelo art. 18 da Portaria n° 874, de 10 de agosto de 2023, publicada no DOU de 14 de agosto de 2023, resolve:
+
+Nº 1.344 - Designar, no período de 14/12/2026 a 18/12/2026, a servidora ALESSANDRA PESSOA, matrícula SIAPE nº 1542870, para exercer o encargo de substituta de Gerente-Geral, código CGE-II, da Gerência-Geral de Inspeção e Fiscalização Sanitária.
+
+Nº 1.345 - Designar, no período de 31/12/2026 a 14/01/2027, a servidora LEIDY ANNE ALVES TEIXEIRA, matrícula SIAPE nº 1767455, para exercer o encargo de substituta de Gerente-Geral, código CGE-II, da Gerência-Geral de Inspeção e Fiscalização Sanitária.
+
+KARINA PIRES NOGUEIRA

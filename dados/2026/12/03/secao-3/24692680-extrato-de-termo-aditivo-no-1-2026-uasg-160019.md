@@ -1,0 +1,26 @@
+---
+id: "52481370"
+id_materia: "24692680"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160019"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "25"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/12ª Região Militar/Hospital de Guarnição de Tabatinga"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 03/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar da Amazônia › 12ª Região Militar › Hospital de Guarnição de Tabatinga
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160019
+
+Número do Contrato: 4/2024.
+
+Nº Processo: 64597.005601/2023-23.
+
+Pregão. Nº 11/2023. Contratante: HOSPITAL DE GUARNICAO DE TABATINGA. Contratado: 21.860.768/0001-05 - W SANTOS CHAVES. Objeto: Prorrogar o prazo da vigência do contrato nº 04/2024, por 12 (doze) meses, contemplando-se, nesta ocasião, o período de 30/01/2027 a 29/01/2028, nos termos do art. 57, (ii ou iv), da lei n.º 8.666, de 1993.; e acrescer 5 % ao valor R$ 173.901,31 (cento e setenta e três mil, novecentos e um reais e trinta e um centavos) referente ao contrato inicial, atualizado no terceiro termo aditivo, ficando o valor total atualizado em R$ 182.596,44 (cento e oitenta e dois mil, quinhentos e noventa e seis reais e quarenta e quatro centavos), tudo justificado pelo previsão do INCC (índice nacional de custo da construção) nos moldes do art. 65, inciso i, alínea "b", §§ 1º e 2º, da lei n.º8.666/1993. Data de Assinatura: 16/11/2026.
+
+(COMPRASNET 4.0 - 16/11/2026).

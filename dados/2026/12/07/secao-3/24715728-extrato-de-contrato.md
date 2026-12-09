@@ -1,0 +1,20 @@
+---
+id: "52520469"
+id_materia: "24715728"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "239"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Campo Alegre do Fidalgo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=239"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 07/12/2026
+
+> **Órgão:** Prefeituras › Estado do Piauí › Prefeitura Municipal de Campo Alegre do Fidalgo
+
+## EXTRATO DE CONTRATO
+
+Instrumento: Contrato nº 073/2026. Objeto: Fornecimento de materiais e equipamentos esportivos em geral, por meio do Convênio nº 982102 Convênio nº 981586. Contratante: o Município de Campo Alegre do Fidalgo-PI. Contratada: Maria Vera Lucia da Silva Lima Ltda-EPP, inscrita no CNPJ nº 02.641.030/0001-02, com sede na Rua Elizeu Martins, nº 1198-A, bairro Centro, CEP 64.000-120, município de Teresina-PI. Vinculação: Procedimento Administrativo nº 1067/2026, Procedimento Licitatório Pregão Eletrônico nº 028/2026/PMCAF. Fundamentação legal: Modalidade Pregão, Art. 28, I, da Lei 14.133/2021. Vigência: 12 (doze) meses. Valor do contrato: R$ 330.191,00. Fonte de recursos: Grupo I - Conv. nº 982102 e Grupo II - Conv. nº 981586, Secretaria Municipal de Esporte, Promoção de Atividades de Esporte e Lazer, elemento de despesa 3.3.90.30 - Material de Consumo, 700 (convênio - União) e 500 (contrapartida). Data da assinatura: 02 de dezembro de 2026.

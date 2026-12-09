@@ -1,0 +1,26 @@
+---
+id: "52426044"
+id_materia: "24683502"
+titulo: "DELIBERAÇÃO PAS Nº 24/GREFL/SFC, DE 14 DE OUTUBRO DE 2026"
+tipo: "Deliberação"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "196"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Florianópolis"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Deliberação — DOU 01/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Agência Nacional de Transportes Aquaviários › Superintendência de Fiscalização e Coordenação das Unidades Regionais › Gerência Regional de Florianópolis
+
+## DELIBERAÇÃO PAS Nº 24/GREFL/SFC, DE 14 DE OUTUBRO DE 2026
+
+O Gerente Regional Sul - Florianópolis - da Agência Nacional de Transportes Aquaviários - ANTAQ, no uso das atribuições que lhe são conferidas pelo Regimento Interno da Agência e considerando a análise dos fatos apurados, consignados no Processo de Fiscalização nº 50300.011112/2024-65, decide:
+
+I - pela subsistência do Auto de Infração nº 007058-0 (SEI nº 2583582), lavrado em face de SUPERFÍCIE ENGENHARIA LTDA, inscrita no CNPJ sob o nº 03.597.039/0001-26;
+
+II - pela aplicação de PENALIDADE DE ADVERTÊNCIA, por deixar de manter em operação comercial, na navegação de apoio portuário, no mínimo uma embarcação, paralisando a prestação do serviço autorizado por período superior a 180 dias contínuos, sem apresentação de justificativa devidamente comprovada e aceita pela ANTAQ, o que tipifica a infração capitulada no art. 32, inciso I, da Resolução nº 62/2021-ANTAQ.
+
+MAURÍCIO MEDEIROS DE SOUZA

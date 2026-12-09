@@ -1,0 +1,26 @@
+---
+id: "52458387"
+id_materia: "24684977"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 373073"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "52"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Mato Grosso"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=52"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento Agrário e Agricultura Familiar › Instituto Nacional de Colonização e Reforma Agrária › Superintendência Regional em Mato Grosso
+
+## EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 373073
+
+Número do Contrato: 1177/2021.
+
+Nº Processo: 54000.081836/2020-88.
+
+Pregão. Nº 1/2021. Contratante: SUPERINTEND. REGIONAL DE MAT0 GROSSO - SR(MT). Contratado: 37.180.632/0001-94 - ASTER ENERGIA E TECNOLOGIA LTDA. Objeto: Prorrogar, excepcionalmente, o prazo da vigência do contrato nº 1177/2021, por 12 (doze) meses, contemplando-se, nesta ocasião, o período de 30/11/2026 à 30/11/2027, nos termos do § 4º do art. 57 da lei nº 8.666, de 1993. Vigência: 30/11/2026 a 30/11/2027. Valor Total Atualizado do Contrato: R$ 54.300,00. Data de Assinatura: 24/11/2026.
+
+(COMPRASNET 4.0 - 24/11/2026).

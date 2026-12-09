@@ -1,0 +1,24 @@
+---
+id: "52510330"
+id_materia: "24700366"
+titulo: "DESPACHO De 2 de dezembro de 2026"
+tipo: "Despacho"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "16"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Banco Nacional de Desenvolvimento Econômico e Social"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=16"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 07/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento, Indústria, Comércio e Serviços › Banco Nacional de Desenvolvimento Econômico e Social
+
+## DESPACHO De 2 de dezembro de 2026
+
+Afastamento do país autorizado pelo presidente do BNDES, em 2/12/2026, na forma do disposto no Decreto nº 1.387, de 7 de fevereiro de 1995, e de acordo com a subdelegação de competência prevista na portaria SEF/ME nº 20.835, de 15 de setembro de 2020:
+
+FELIPE SILVEIRA MARQUES, Gerente, participação como palestrante no Painel 3 (Scaling up and reducing costs: The development bank ecosystem) na International Debt Management Conference, 15th session, organizada pela UNCTAD/ONU, em GENEBRA/SUIÇA, no período de 5/12/2026 a 10/12/2026, inclusive trânsito, com ônus (Processo de Viagem ao Exterior nº 140838).
+
+ALOIZIO MERCADANTE OLIVA

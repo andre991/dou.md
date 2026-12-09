@@ -1,0 +1,24 @@
+---
+id: "52417599"
+id_materia: "24680146"
+titulo: "PORTARIA Nº 3.062, DE 24 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "29"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=29"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal Fluminense
+
+## PORTARIA Nº 3.062, DE 24 DE NOVEMBRO DE 2026
+
+O REITOR DA UNIVERSIDADE FEDERAL FLUMINENSE, no uso de suas atribuições, e tendo em vista o que consta do Processo UFF n.º 23069.150317/2026-44, resolve:
+
+Conceder aposentadoria voluntária a VALERIA UBALDO ARAUJO VIDAL, matrícula SIAPE nº 1090054, ocupante do cargo de Médico - PCCTAE, código 647001, Nível de Classificação E, Padrão de Vencimentos 19, do Quadro de Pessoal Permanente desta Universidade, código de vaga 240355, com fundamento no artigo 20, § 2º, Inciso I da Emenda Constitucional nº 103/19, com proventos integrais, cumulativamente com o adicional por tempo de serviço no percentual de 4% (quatro por cento).
+
+ROBERTO DE SOUZA SALLES

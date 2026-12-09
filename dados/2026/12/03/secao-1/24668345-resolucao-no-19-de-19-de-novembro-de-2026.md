@@ -1,0 +1,39 @@
+---
+id: "52462787"
+id_materia: "24668345"
+titulo: "Resolução Nº 19, DE 19 DE novembro DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "326"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Psicologia"
+ementa: "Aprova a 1ª Reformulação Orçamentária do Conselho Regional de Psicologia da 13ª Região (CRP-13/PB) para o exercício de 2026."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=326"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 03/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Federal de Psicologia
+
+## Resolução Nº 19, DE 19 DE novembro DE 2026
+
+Aprova a 1ª Reformulação Orçamentária do Conselho Regional de Psicologia da 13ª Região (CRP-13/PB) para o exercício de 2026.
+
+A PRESIDENTA DO CONSELHO FEDERAL DE PSICOLOGIA, no uso das atribuições que lhe confere o art. 6º, alínea "p", da Lei nº 5.766, de 20 de dezembro de 1971, resolve:
+
+Art. 1º Fica aprovada a 1ª Reformulação Orçamentária do Conselho Regional de Psicologia da 13ª Região (CRP-13/PB) para o exercício de 2026, conforme disposto nesta Resolução.
+
+Art. 2º Altera-se o quadro constante do inciso XII do art. 1º da Resolução CFP nº 53, de 8 de dezembro de 2025, o qual passa a vigorar com a seguinte redação Receita corrente :
+
+| **"** |  |  |  |
+|---|---|---|---|
+| Receita Corrente | R$ 4.363.712,33 | Despesa Corrente | R$ 3.998.712,33 |
+| Receita Capital | R$ 240.000,00 | Despesa de Capital | R$ 605.000,00 |
+| Total das Receitas | R$ 4.603.712,33 | Total das Despesas | R$ 4.603.712,33 |
+| Orçamento Bruto | R$ 4.603.712,33 |  |  |
+|  | " (NR). |  |  |
+
+Art. 3º Esta Resolução entra em vigor na data de sua publicação.
+
+Ivani Francisco de Oliveira

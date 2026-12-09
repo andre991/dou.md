@@ -1,0 +1,26 @@
+---
+id: "52456707"
+id_materia: "24687195"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160069"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "35"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico/Centro de Obtenções do Exército"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=35"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Logístico › Centro de Obtenções do Exército
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160069
+
+Número do Contrato: 80/2025.
+
+Nº Processo: 65492.003181/2025-43.
+
+Pregão. Nº 18/2023. Contratante: CENTRO DE OBTENCOES DO EXERCITO. Contratado: 03.366.550/0001-17 - GMG INDUSTRIA DO VESTUARIO LTDA. Objeto: Prorrogação do prazo de vigência contratual. Vigência: 21/12/2026 a 30/06/2027. Valor Total Atualizado do Contrato: R$ 378.000,00. Data de Assinatura: 30/11/2026.
+
+(COMPRASNET 4.0 - 30/11/2026).

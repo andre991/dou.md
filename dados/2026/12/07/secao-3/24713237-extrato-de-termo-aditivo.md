@@ -1,0 +1,20 @@
+---
+id: "52513079"
+id_materia: "24713237"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "30"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=30"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 07/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO ADITIVO
+
+ESPÉCIE: Termo Aditivo ao Termo de Fomento nº 963705/2024 Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME - CNPJ nº 05.526.783/0001-65. Convenente: ASSOCIAÇÃO ÂNCORA MORADA DE AMPARO E RESTAURAÇÃO. CNPJ/MF nº 20.333.651/0001-00. Objeto: Termo Aditivo tem pôr fim a prorrogação da vigência do Termo de Fomento nº 963705/2024. Vigência: 06/12/2024 a 06/11/2027. Data de Assinatura: 03/12/2026. Signatários: Concedente - SÂMIO FALCÃO MENDES - DIRETOR DO DEPARTAMENTO DE ENTIDADES DE APOIO E ACOLHIMENTO ATUANTES EM ÁLCOOL E DROGAS - DEPAD. Convenente: MARIA EDUARDA DE SOUSA DANTAS. Processo: 71000.022640/20024-02.

@@ -1,0 +1,26 @@
+---
+id: "52416124"
+id_materia: "24679670"
+titulo: "PORTARIA Nº 4.935/SRDA/GAB/RTR, DE 27 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "22"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=22"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso › Reitoria
+
+## PORTARIA Nº 4.935/SRDA/GAB/RTR, DE 27 DE NOVEMBRO DE 2026
+
+O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSSO, no uso de suas atribuições legais, conferidas pelo Decreto Presidencial de 17/04/2025, publicado no D.O.U de nº 74-A, de 17/04/2025, seção 2, Extra A - página 1, considerando o que consta no Processo nº 23747.001332.2026-21, resolve:
+
+Art. 1º Declarar Vago o cargo de Professor de Ensino Básico Técnico e Tecnológico, Classe/Nível B001, Código de Vaga nº 0951634, do quadro de pessoal desta Instituição, anteriormente ocupado pelo servidor FABRICIO PIRES FORTES, SIAPE nº 1864031, em decorrência de posse em outro cargo inacumulável, de acordo o art. 33, inciso VIII, da Lei nº 8.112, de 11 de dezembro de 1990, a partir de 1º de dezembro de 2026.
+
+Art. 2º Considerando que o servidor adquiriu a estabilidade prevista no art. 21 da Lei nº 8.112/1990, a presente declaração de vacância gera direito à recondução estabelecida no art. 29 da mesma Lei.
+
+JULIO CESAR DOS SANTOS

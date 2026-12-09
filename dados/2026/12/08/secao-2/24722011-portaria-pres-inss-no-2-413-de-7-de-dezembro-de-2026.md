@@ -1,0 +1,24 @@
+---
+id: "52542317"
+id_materia: "24722011"
+titulo: "PORTARIA PRES/INSS Nº 2.413, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "43"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=43"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério da Previdência Social › Instituto Nacional do Seguro Social › Presidência
+
+## PORTARIA PRES/INSS Nº 2.413, DE 7 DE DEZEMBRO DE 2026
+
+A PRESIDENTE DO INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, no uso das atribuições que lhe confere o Decreto nº 13.145, de 29 de outubro de 2026, e considerando a subdelegação de competência de que trata a Portaria MPS nº 1.109, de 6 de maio de 2025, bem como o contido no Processo Administrativo nº 35014.393521/2026-72, resolve:
+
+Dispensar, a contar de 24 de novembro de 2026, SUZICLEIDE BOMFIM DE SOUZA, matrícula nº 1.708.549, CPF nº ***.163.354-**, do encargo de substituta eventual da Função Comissionada Executiva de Coordenador de Gestão Correcional, código FCE 1.11, da Corregedoria-Geral.
+
+ANA CRISTINA VIANA SILVEIRA

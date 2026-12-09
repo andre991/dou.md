@@ -1,0 +1,26 @@
+---
+id: "52545285"
+id_materia: "24723620"
+titulo: "PORTARIA AGU Nº 415, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "2"
+orgao: "Presidência da República/Advocacia-Geral da União"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=2"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Presidência da República › Advocacia-Geral da União
+
+## PORTARIA AGU Nº 415, DE 7 DE DEZEMBRO DE 2026
+
+O ADVOGADO-GERAL DA UNIÃO, no uso das atribuições que lhe confere o art. 4º, da Lei Complementar nº 73, de 10 de fevereiro de 1993, tendo em vista o art. 38 da Lei nº 8.112, de 11 de dezembro de 1990, e considerando o que consta no Processo Administrativo nº 00405.163015/2026-72, resolve:
+
+DISPENSAR
+
+CLAUDIO JOSE SILVA, matrícula Siape nº 1172112, Advogado da União, do encargo de substituto eventual de Subprocurador-Geral da União, código FCE 1.16 (21015292), da Subprocuradoria-Geral da União, da Procuradoria-Geral da União.
+
+JORGE RODRIGO ARAÚJO MESSIAS

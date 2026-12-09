@@ -1,0 +1,26 @@
+---
+id: "52438778"
+id_materia: "24685963"
+titulo: "PORTARIA DE PESSOAL Nº 355, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "60"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Gabinete do Diretor-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=60"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 02/12/2026
+
+> **Órgão:** Ministério dos Transportes › Agência Nacional de Transportes Terrestres › Gabinete do Diretor-Geral
+
+## PORTARIA DE PESSOAL Nº 355, DE 30 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT, no uso das atribuições que lhe confere o art. 12 do Regimento Interno, e tendo em vista o disposto no inciso II do art. 35 da Lei nº 8.112, de 11 de dezembro de 1990, e no que consta do processo nº 50500.234996/2023-97, resolve:
+
+Art. 1º Exonerar, a pedido, a partir de 23 de novembro de 2026, a servidora Ana Caroline Pires Bezerra de Carvalho, SIAPE nº 1903620, da Função Comissionada Executiva de Subprocurador, código FCE 1.13, da Subprocuradoria de Matéria Extrajudicial - Suext, subordinada à Procuradoria Federal Especializada junto à ANTT-PFE-ANTT desta Agência.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+GUILHERME THEO SAMPAIO

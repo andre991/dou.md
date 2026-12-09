@@ -1,0 +1,32 @@
+---
+id: "52420969"
+id_materia: "24681409"
+titulo: "DELIBERAÇÃO-SOG Nº 232, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Deliberação"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "196"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Deliberação — DOU 01/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Agência Nacional de Transportes Aquaviários › Superintendência de Outorgas
+
+## DELIBERAÇÃO-SOG Nº 232, DE 26 DE NOVEMBRO DE 2026
+
+O SUPERINTENDENTE DE OUTORGAS DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS, no uso da competência delegada que lhe é conferida por meio da Portaria nº 530-DG/ANTAQ, de 7 de novembro de 2024, e considerando o art. 4º, inciso VII, do Regimento Interno e os autos do Processo nº 50300.024653/2025-34, resolve:
+
+Art. 1º Expedir o Termo de Autorização nº 2.527-ANTAQ, em favor da empresa POSIDONIA SHIPPING & TRADING LTDA., inscrita no CNPJ sob o nº 12.303.730/0001-40, para operar como Empresa Brasileira de Navegação (EBN), na navegação de apoio portuário, com fulcro na Resolução ANTAQ nº 133, de 10 de dezembro de 2025.
+
+Art. 2º A utilização da embarcação POSIDONIA ORION deverá observar as condições e restrições estabelecidas no Certificado de Segurança da Navegação, SEI 3080353, inclusive quanto à vedação da atividade de reboque até o saneamento da exigência consignada no referido certificado.
+
+Parágrafo único. A autorizada deverá apresentar à ANTAQ o Certificado de Segurança da Navegação definitivo ou sua atualização válida até o vencimento do certificado vigente, em 23 de janeiro de 2027.
+
+Art. 3º A íntegra do Termo de Autorização encontra-se disponível no sítio eletrônico desta Agência: https://gov.br/antaq.
+
+Art. 4º Esta Deliberação-SOG entra em vigor na data de sua publicação no Diário Oficial da União - DOU.
+
+RENILDO BARROS

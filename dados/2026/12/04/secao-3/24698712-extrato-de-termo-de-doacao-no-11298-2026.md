@@ -1,0 +1,30 @@
+---
+id: "52490618"
+id_materia: "24698712"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 11298/2026"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "137"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=137"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 04/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Primária à Saúde
+
+## EXTRATO DE TERMO DE DOAÇÃO Nº 11298/2026
+
+Doador: MINISTÉRIO DA SAÚDE - MS, CNPJ sob nº 00.394.544/0108-14.
+
+Donatário: MUNICÍPIO DE NOVO HAMBURGO/RS, CNPJ sob nº 11.416.036/0001-77
+
+Objeto: Doação de 01 veículo tipo furgão adaptado para utilização como Unidade Móvel de Rua - UMR e equipamentos, com encargos no valor de R$ 359.990,00 (trezentos e cinquenta e nove mil, novecentos e noventa reais), tendo por finalidade a implantação do Componente Móvel da Atenção à Saúde da População em Situação de Rua - Unidade Móvel de Rua - UMR, sendo vedada a sua destinação para quaisquer outros fins.
+
+Número Único de Protocolo - NUP 25000.175019/2026-87 e Pregão Eletrônico nº 90032/2026, sob NUP 25000.143058/2023-72.
+
+Signatários: SRA. BETINA ESPINDULA, pelo MUNICÍPIO DE NOVO HAMBURGO/RS e ANA LUIZA FERREIRA RODRIGUES CALDAS, pela SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE DO MINISTÉRIO DA SAÚDE - Saps/MS.
+
+Data de Assinatura do Termo de Doação: 23/11/2026.

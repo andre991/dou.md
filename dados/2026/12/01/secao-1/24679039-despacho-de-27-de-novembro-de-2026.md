@@ -1,0 +1,30 @@
+---
+id: "52412827"
+id_materia: "24679039"
+titulo: "DESPACHO DE 27 DE NOVEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "137"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=137"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 01/12/2026
+
+> **Órgão:** Ministério da Fazenda › Gabinete do Ministro
+
+## DESPACHO DE 27 DE NOVEMBRO DE 2026
+
+Processo nº 17944.000744/97-28
+
+Interessado: Estado de Rondônia.
+
+Assunto: Décimo Primeiro Termo Aditivo de Rerratificação ao Contrato de Confissão, Promessa de Assunção e Promessa de Refinanciamento de Dívidas nº 003/98 STN/COAFI, a ser celebrado entre a União e o Estado de Rondônia destinado à conversão do Programa de Reestruturação e de Ajuste Fiscal em Programa de Acompanhamento e Transparência Fiscal, com amparo nos arts. 1º e 17 da Lei Complementar nº 178, de 13 de janeiro de 2021.
+
+Tendo em vista as manifestações da Secretaria do Tesouro Nacional e da Procuradoria-Geral da Fazenda Nacional quanto ao cumprimento dos requisitos legais aplicáveis, com fundamento no art. 17, inciso II, da Lei Complementar nº 178, de 2021, AUTORIZO a celebração do aditivo contratual, observadas as normas legais e regulamentares pertinentes.
+
+DARIO CARNEVALLI DURIGAN
+
+Ministro

@@ -1,0 +1,28 @@
+---
+id: "52458399"
+id_materia: "24685597"
+titulo: "EXTRATO DE CONTRATO Nº 35/2026 - UASG 158293"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "71"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Codó"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=71"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia do Maranhão › Campus Codó
+
+## EXTRATO DE CONTRATO Nº 35/2026 - UASG 158293
+
+Nº Processo: 23249.046185/2026-39.
+
+Pregão Nº 90001/2026. Contratante: INST.FED.DO MARANHAO/CAMPUS CODO.
+
+Contratado: 24.471.473/0001-35 - W & G ALIMENTOS LTDA.. Objeto: O objeto do presente instrumento é a contratação de gêneros alimentícios para atender a necessidade demanutenção das atividades do refeitório e da agroindústria do ifma/campus-codó, nas condições estabelecidas no termo de referência..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 28 - Inciso: I. Vigência: 26/10/2026 a 26/10/2027. Valor Total: R$ 57.717,24. Data de Assinatura: 26/10/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

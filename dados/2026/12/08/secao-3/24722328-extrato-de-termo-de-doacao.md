@@ -1,0 +1,20 @@
+---
+id: "52543043"
+id_materia: "24722328"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "107"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/14ª Superintendência Regional - Fortaleza/CE"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=107"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 08/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba › 14ª Superintendência Regional - Fortaleza › CE
+
+## EXTRATO DE TERMO DE DOAÇÃO
+
+ESPÉCIE: Termo de Doação de Bens Móveis nº 14.0206.00/2026 que faz a Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF em favor do Município de Jucás/CE. Processo administrativo nº 59511.000623/2026-11. OBJETO: - 1 (um) trator agrícola, com potência do motor de 90 CV, tração 4x4, e o seguinte tombamento: 451.231-4. Valor total do bem doado R$ 118.902,50 (cento e dezoito mil e novecentos e dois reais e cinquenta centavos). Autorizado conforme a Resolução Regional nº 299 do Comitê de Gestão Executiva da 14ª Superintendência Regional da CODEVASF, datada em 02 de dezembro de 2026. DATA DE ASSINATURA: 03 de dezembro de 2026. ASSINAM: Francisco Girolando Cavalcante Neto, Superintendente da 14ª Superintendência Regional da CODEVASF e Jose Edsonriva Souza Cunha, Prefeito.

@@ -1,0 +1,26 @@
+---
+id: "52535437"
+id_materia: "24719060"
+titulo: "PORTARIA Nº 446-GAB/RIOSUL (11.01.05.01.01), de 4 de dezembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "14"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Campus Rio do Sul"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=14"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia Catarinense › Campus Rio do Sul
+
+## PORTARIA Nº 446-GAB/RIOSUL (11.01.05.01.01), de 4 de dezembro de 2026
+
+A DIRETORA-GERAL DO INSTITUTO FEDERAL CATARINENSE - CAMPUS RIO DO SUL, no uso da competência que lhe foi subdelegada pela PORTARIA Nº 168, de 26 de janeiro 2024, publicada no Diário Oficial da União nº 20, Seção 2, Página 17, de 29 de janeiro de 2024, resolve:
+
+Art. 1º EXONERAR a servidora TAMIRIS POSSAMAI, Assistente em Administração, matrícula SIAPE nº 714, da função de substituta da DIRETORA-GERAL, código CD-02, do Instituto Federal Catarinense - Campus Rio do Sul.
+
+Art. 2º Esta portaria entra em vigor na data de sua publicação.
+
+PAULA ANDREA GRAWIESKI CIVIERO

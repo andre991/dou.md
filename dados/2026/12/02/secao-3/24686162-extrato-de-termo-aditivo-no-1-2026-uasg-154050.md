@@ -1,0 +1,26 @@
+---
+id: "52454109"
+id_materia: "24686162"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154050"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "126"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=126"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Fundação Universidade Federal de Sergipe
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154050
+
+Número do Contrato: 9/2026.
+
+Nº Processo: 23113.047739/2025-70.
+
+Dispensa. Nº 204/2025. Contratante: FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE. Contratado: 97.500.037/0001-10 - FAPESE FUNDACAO DE APOIO A PESQUISA E EXTENSAO DE SE. Objeto: Promover o remanejamento financeiro sem alteração no valor final do contrato 09/2026. Vigência do Termo Aditivo: 24/11/2026 a 31/12/2026. Valor Total Atualizado do Contrato: R$ 100.000,00. Data de Assinatura: 24/11/2026.
+
+(COMPRASNET 4.0 - 24/11/2026).

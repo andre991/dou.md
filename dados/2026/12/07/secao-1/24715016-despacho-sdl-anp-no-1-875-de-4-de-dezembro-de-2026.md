@@ -1,0 +1,22 @@
+---
+id: "52517059"
+id_materia: "24715016"
+titulo: "DESPACHO SDL-ANP Nº 1.875, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "136"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=136"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 07/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional do Petróleo, Gás Natural e Biocombustíveis › Superintendência de Distribuição e Logística
+
+## DESPACHO SDL-ANP Nº 1.875, DE 4 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE DE DISTRIBUIÇÃO E LOGÍSTICA da AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP, no uso das atribuições que lhe foram conferidas pela Portaria ANP nº 265, de 10 de setembro de 2020, tendo em vista o disposto na Lei nº 9.478, de 6 de agosto de 1997, considerando as disposições do inciso I do art. 17 da Resolução ANP nº 960, de 5 de outubro de 2023, e considerando o que consta no Processo nº 48610.231198/2023-14, resolve: alterar o endereço de Via Principal, s/nº , Bairro DIF III, Município de Maracanaú/CE - CEP: 61931-050, para Rua Adalberto Benevides Magalhães 100, Distrito Industrial III, Maracanaú/CE, 61931-050, na Autorização SDL-ANP nº 637, de 25 de setembro de 2017, publicada no D.O.U. em 26/09/2017.
+
+DIOGO VALERIO

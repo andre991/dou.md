@@ -1,0 +1,2517 @@
+---
+id: "52525818"
+id_materia: "24718734"
+titulo: "PORTARIA SGTES/MS Nº 418, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "176"
+orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+ementa: "Divulga a HOMOLOGAÇÃO DO RESULTADO DA 2ª CHAMADA dos Programas de Residência Médica que concorreram às bolsas do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas, nos termos do Edital SGTES/MS nº 4, de 3 de fevereiro de 2026."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=176"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Gestão do Trabalho e da Educação na Saúde
+
+## PORTARIA SGTES/MS Nº 418, DE 4 DE DEZEMBRO DE 2026
+
+Divulga a HOMOLOGAÇÃO DO RESULTADO DA 2ª CHAMADA dos Programas de Residência Médica que concorreram às bolsas do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas, nos termos do Edital SGTES/MS nº 4, de 3 de fevereiro de 2026.
+
+O Secretário de Gestão do Trabalho e da Educação na Saúde, no uso das atribuições que lhe confere o Ato de Nomeação nº 318 da Portaria de 17 de março de 2025, da Casa Civil da Presidência da República, publicado no Diário Oficial da União nº 52, de 18 de março de 2025, Seção 2, e nos termos do Edital SGTES/MS nº 4, de 3 de fevereiro de 2026, resolve:
+
+Art. 1º Divulgar, no Anexo I desta Portaria, a HOMOLOGAÇÃO DO RESULTADO DA 2ª CHAMADA referente aos Programas de Residência Médica - PRMs com adesões homologadas e respectivo número de bolsas financiadas pelo Ministério da Saúde, no âmbito do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas - Pró-Residência.
+
+Art. 2º Aos Programas de Residência Médica homologados para concessão de bolsas financiadas pelo Ministério da Saúde será disponibilizado o Termo de Compromisso no SIG-RESIDÊNCIAS - https://sigresidencias.saude.gov.br, que deverá ser preenchido e assinado pelo(a) Coordenador(a) da Comissão de Residência Médica - COREME e pelo(a) Coordenador(a) do Programa de Residência Médica.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+FELIPE PROENÇO DE OLIVEIRA
+
+ANEXO I
+
+PROGRAMAS DE RESIDÊNCIA LOCALIZADOS NOS ESTADOS DO AC, AP, AM, PA, RO, RR, TO, AL, BA, CE, MA, PB, PE, PI, RN, SE, GO, MT e MS
+
+UF
+
+MUNICÍPIO
+
+CNPJ
+
+RAZÃO SOCIAL
+
+CÓDIGO MS
+
+ESPECIALIDADE/ÁREA DE ATUAÇÃO/ANO ADICIONAL
+
+NOME DO PROGRAMA
+
+TOTAL DE BOLSAS CONCEDIDAS
+
+AL
+
+ARAPIRACA
+
+12200259000408
+
+SECRETARIA DE ESTADO DA SAUDE - UNIDADE DE EMERGENCIA DR DANIEL HOULY
+
+20585
+
+Especialidade
+
+Anestesiologia
+
+1
+
+AM
+
+MANAUS
+
+04803904000106
+
+CENTRO DE ENSINO SUPERIOR NILTON LINS
+
+21477
+
+Área de atuação
+
+Psicogeriatria
+
+2
+
+AM
+
+MANAUS
+
+04803904000106
+
+CENTRO DE ENSINO SUPERIOR NILTON LINS
+
+21476
+
+Área de atuação
+
+Psiquiatria Forense
+
+2
+
+AM
+
+MANAUS
+
+63678320000115
+
+FUNDACAO HOSPITALAR DE HEMATOLOGIA E HEMOTERAPIA DO AMAZONAS
+
+21676
+
+Especialidade
+
+Hematologia e Hemoterapia
+
+2
+
+AM
+
+MANAUS
+
+00697295000105
+
+SECRETARIA DE ESTADO DA SAUDE - SUSAM
+
+20911
+
+Especialidade
+
+Medicina de Emergência
+
+3
+
+AM
+
+MANAUS
+
+00697295000105
+
+SECRETARIA DE ESTADO DA SAUDE - SUSAM
+
+20912
+
+Especialidade
+
+Pediatria
+
+3
+
+AM
+
+MANAUS
+
+04280196000176
+
+UNIVERSIDADE DO ESTADO DO AMAZONAS
+
+21363
+
+Área de atuação
+
+Cardiointensivismo
+
+2
+
+AM
+
+PARINTINS
+
+45503533000124
+
+ASSOCIACAO HOSPITAL PADRE COLOMBO
+
+21191
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+5
+
+AM
+
+PARINTINS
+
+11429713000191
+
+FUNDO MUNICIPAL DE SAUDE DE PARINTINS
+
+21413
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+5
+
+AP
+
+MACAPA
+
+34868257000181
+
+FUNDACAO UNIVERSIDADE FEDERAL DO AMAPA
+
+21803
+
+Especialidade
+
+Medicina Intensiva
+
+2
+
+BA
+
+FEIRA DE SANTANA
+
+13227038000143
+
+SANTA CASA DE MISERICORDIA
+
+21921
+
+Ano adicional
+
+Administração em saúde
+
+3
+
+BA
+
+FEIRA DE SANTANA
+
+13227038000143
+
+SANTA CASA DE MISERICORDIA
+
+2192
+
+Especialidade
+
+Clínica Médica
+
+1
+
+BA
+
+FEIRA DE SANTANA
+
+13227038000143
+
+SANTA CASA DE MISERICORDIA
+
+21922
+
+Especialidade
+
+Ortopedia e Traumatologia
+
+3
+
+BA
+
+GUANAMBI
+
+13937131006778
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL GERAL DE GUANAMBI
+
+20870
+
+Especialidade
+
+Clínica Médica
+
+1
+
+BA
+
+GUANAMBI
+
+13937131006778
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL GERAL DE GUANAMBI
+
+21276
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+2
+
+BA
+
+ITABUNA
+
+02762633000162
+
+FASI FUNDACAO DE ATENCAO A SAUDE DE ITABUNA
+
+2194
+
+Especialidade
+
+Cirurgia Geral
+
+2
+
+BA
+
+LAURO DE FREITAS
+
+15093966000350
+
+SANTA CASA DE MISERICORDIA DE RUY BARBOSA
+
+20456
+
+Especialidade
+
+Clínica Médica
+
+4
+
+BA
+
+SALVADOR
+
+15178551000117
+
+ASSOCIACAO OBRAS SOCIAIS IRMA DULCE
+
+21035
+
+Ano adicional
+
+Cirurgia do Joelho
+
+2
+
+BA
+
+SALVADOR
+
+15178551000117
+
+ASSOCIACAO OBRAS SOCIAIS IRMA DULCE
+
+21038
+
+Ano adicional
+
+Oftalmologia - 1 ano
+
+2
+
+BA
+
+SALVADOR
+
+15178551000117
+
+ASSOCIACAO OBRAS SOCIAIS IRMA DULCE
+
+21037
+
+Ano adicional
+
+Ortopedia e traumatologia - 1 ano
+
+2
+
+BA
+
+SALVADOR
+
+13937131001890
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO
+
+21193
+
+Área de atuação
+
+Neonatologia
+
+3
+
+BA
+
+SALVADOR
+
+13937131005372
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL CENTRAL ROBERTO SANTOS
+
+20749
+
+Área de atuação
+
+Angiorradiologia e Cirurgia Endovascular
+
+3
+
+BA
+
+SALVADOR
+
+13937131005372
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL CENTRAL ROBERTO SANTOS
+
+20747
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+8
+
+BA
+
+SALVADOR
+
+13927934000115
+
+FUNDACAO BAHIANA PARA DESENVOLVIMENTO DAS CIENCIAS
+
+20826
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+2
+
+BA
+
+SALVADOR
+
+15153745000249
+
+SANTA CASA DE MISERICORDIA DA BAHIA
+
+20352
+
+Área de atuação
+
+Ecocardiografia
+
+2
+
+BA
+
+SALVADOR
+
+15153745000249
+
+SANTA CASA DE MISERICORDIA DA BAHIA
+
+20347
+
+Especialidade
+
+Medicina Intensiva
+
+3
+
+BA
+
+SALVADOR
+
+02466144000163
+
+SECRETARIA DA SAUDE DO ESTADO DA BAHIA SESAB
+
+21875
+
+Área de atuação
+
+Ecocardiografia
+
+5
+
+BA
+
+TEIXEIRA DE FREITAS
+
+18560547000107
+
+UNIVERSIDADE FEDERAL DO SUL DA BAHIA
+
+21678
+
+Especialidade
+
+Psiquiatria
+
+3
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21003
+
+Especialidade
+
+Anestesiologia
+
+3
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21004
+
+Especialidade
+
+Clínica Médica
+
+2
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21006
+
+Especialidade
+
+Gastroenterologia
+
+1
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21041
+
+Área de atuação
+
+Medicina Intensiva Pediátrica
+
+1
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21040
+
+Especialidade
+
+Ortopedia e Traumatologia
+
+2
+
+BA
+
+VITORIA DA CONQUISTA
+
+13937131006263
+
+BAHIA SECRETARIA DE SAUDE DO ESTADO - HOSPITAL REGIONAL DE VITORIA DA CONQUISTA
+
+21036
+
+Especialidade
+
+Radioterapia
+
+1
+
+CE
+
+BARBALHA
+
+41343187000375
+
+FUNDACAO OTILIA CORREIA SARAIVA - HOSPITAL DO CORACAO DO CARIRI - HCC
+
+21798
+
+Especialidade
+
+Cardiologia
+
+2
+
+CE
+
+BARBALHA
+
+18621825000199
+
+UNIVERSIDADE FEDERAL DO CARIRI-UFCA
+
+20904
+
+Área de atuação
+
+Neonatologia
+
+1
+
+CE
+
+CRATO
+
+60975737005463
+
+SOCIEDADE BENEFICENTE SAO CAMILO - HOSPITAL E MATERNIDADE SAO FRANCISCO DE ASSIS
+
+21189
+
+Especialidade
+
+Cirurgia Geral
+
+2
+
+CE
+
+FORTALEZA
+
+00340991000151
+
+FUNDACAO DE CIENCIA E PESQ M IONE XEREZ VASCONCELOS
+
+21812
+
+Especialidade
+
+Oftalmologia
+
+4
+
+CE
+
+FORTALEZA
+
+31924394000106
+
+ICO - INSTITUTO CEARENSE DE OFTALMOLOGIA
+
+20969
+
+Especialidade
+
+Oftalmologia
+
+3
+
+CE
+
+FORTALEZA
+
+05268526000847
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL GERAL DR WALDEMAR ALCANTARA
+
+20834
+
+Área de atuação
+
+Medicina Intensiva Pediátrica
+
+1
+
+CE
+
+FORTALEZA
+
+05268526000847
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL GERAL DR WALDEMAR ALCANTARA
+
+20835
+
+Área de atuação
+
+Neonatologia
+
+1
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20874
+
+Especialidade
+
+Cirurgia do Aparelho Digestivo
+
+2
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20873
+
+Especialidade
+
+Coloproctologia
+
+3
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20875
+
+Ano adicional
+
+Endoscopia ginecológica
+
+2
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20876
+
+Ano adicional
+
+Medicina fetal
+
+2
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20924
+
+Especialidade
+
+Pneumologia
+
+2
+
+CE
+
+FORTALEZA
+
+05268526002467
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL UNIVERSITARIO DO CEARA
+
+20925
+
+Especialidade
+
+Reumatologia
+
+2
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20877
+
+Especialidade
+
+Cardiologia
+
+7
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20879
+
+Especialidade
+
+Cirurgia Cardiovascular
+
+1
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20881
+
+Área de atuação
+
+Ecocardiografia
+
+1
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20882
+
+Área de atuação
+
+Endoscopia Respiratória
+
+2
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20878
+
+Área de atuação
+
+Hemodinâmica e Cardiologia Intervencionista
+
+1
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20880
+
+Especialidade
+
+Medicina Intensiva
+
+1
+
+CE
+
+FORTALEZA
+
+07954571002239
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL DR CARLOS ALBERTO STUDART GOMES
+
+20883
+
+Especialidade
+
+Pneumologia
+
+3
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20838
+
+Especialidade
+
+Anestesiologia
+
+8
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20837
+
+Especialidade
+
+Cirurgia Geral
+
+2
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20842
+
+Especialidade
+
+Clínica Médica
+
+6
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20836
+
+Ano adicional
+
+Clínica médica - 1 ano
+
+2
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20844
+
+Especialidade
+
+Endocrinologia e Metabologia
+
+2
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20845
+
+Especialidade
+
+Gastroenterologia
+
+1
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20843
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+1
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20846
+
+Especialidade
+
+Nefrologia
+
+3
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20847
+
+Área de atuação
+
+Neonatologia
+
+1
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20840
+
+Especialidade
+
+Pediatria
+
+3
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20848
+
+Especialidade
+
+Radiologia e Diagnóstico por Imagem
+
+4
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20839
+
+Especialidade
+
+Reumatologia
+
+3
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20849
+
+Área de atuação
+
+Reumatologia Pediátrica
+
+1
+
+CE
+
+FORTALEZA
+
+07954571001429
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL GERAL DE FORTALEZA
+
+20850
+
+Ano adicional
+
+Transplante De Córnea / Oftalmologia
+
+1
+
+CE
+
+FORTALEZA
+
+07954571003804
+
+SECRETARIA DA SAUDE DO ESTADO DO CEARA - HOSPITAL INFANTIL DR ALBERT SABIN
+
+20869
+
+Área de atuação
+
+Reumatologia Pediátrica
+
+1
+
+CE
+
+FORTALEZA
+
+07272636000212
+
+UNIVERSIDADE FEDERAL DO CEARA - HOSPITAL UNIVERSITARIO WALTER CANTIDIO
+
+21335
+
+Especialidade
+
+Hematologia e Hemoterapia
+
+2
+
+CE
+
+FORTALEZA
+
+07272636000212
+
+UNIVERSIDADE FEDERAL DO CEARA - HOSPITAL UNIVERSITARIO WALTER CANTIDIO
+
+21393
+
+Especialidade
+
+Psiquiatria
+
+2
+
+CE
+
+QUIXERAMOBIM
+
+05268526001657
+
+INSTITUTO DE SAUDE E GESTAO HOSPITALAR - HOSPITAL REGIONAL DO SERTAO CENTRAL
+
+20913
+
+Especialidade
+
+Clínica Médica
+
+2
+
+GO
+
+APARECIDA DE GOIANIA
+
+02529964001048
+
+SECRETARIA DE ESTADO DA SAUDE
+
+21917
+
+Especialidade
+
+Medicina Intensiva
+
+1
+
+GO
+
+APARECIDA DE GOIANIA
+
+02529964001048
+
+SECRETARIA DE ESTADO DA SAUDE
+
+21834
+
+Especialidade
+
+Ortopedia e Traumatologia
+
+1
+
+GO
+
+GOIANIA
+
+02529964000823
+
+SECRETARIA DE ESTADO DA SAUDE
+
+21833
+
+Especialidade
+
+Cirurgia Geral
+
+2
+
+GO
+
+GOIANIA
+
+02529964000742
+
+SECRETARIA DE ESTADO DA SAUDE
+
+21912
+
+Especialidade
+
+Coloproctologia
+
+2
+
+GO
+
+GOIANIA
+
+01567601000224
+
+UNIVERSIDADE FEDERAL DE GOIAS
+
+21818
+
+Especialidade
+
+Endocrinologia e Metabologia
+
+1
+
+GO
+
+GOIANIA
+
+01567601000224
+
+UNIVERSIDADE FEDERAL DE GOIAS
+
+21822
+
+Área de atuação
+
+Endoscopia Ginecológica
+
+1
+
+GO
+
+GOIANIA
+
+01567601000224
+
+UNIVERSIDADE FEDERAL DE GOIAS
+
+21820
+
+Área de atuação
+
+Medicina Paliativa
+
+2
+
+GO
+
+GOIANIA
+
+01567601000224
+
+UNIVERSIDADE FEDERAL DE GOIAS
+
+21819
+
+Especialidade
+
+Oncologia Clínica
+
+1
+
+GO
+
+GOIANIA
+
+01567601000224
+
+UNIVERSIDADE FEDERAL DE GOIAS
+
+21821
+
+Área de atuação
+
+Ultrassonografia em Ginecologia e Obstetrícia
+
+2
+
+GO
+
+URUACU
+
+19324171000870
+
+IMED - INSTITUTO DE MEDICINA, ESTUDOS E DESENVOLVIMENTO
+
+21743
+
+Especialidade
+
+Oncologia Clínica
+
+2
+
+GO
+
+URUACU
+
+19324171000870
+
+IMED - INSTITUTO DE MEDICINA, ESTUDOS E DESENVOLVIMENTO
+
+21847
+
+Especialidade
+
+Pediatria
+
+2
+
+MA
+
+IMPERATRIZ
+
+02973240005086
+
+ESTADO DO MARANHAO - SECRETARIA DE ESTADO DA SAUDE - HOSPITAL M. DE IMPERATRIZ DRA. RUTH DE AQUINO NOLETO
+
+20757
+
+Especialidade
+
+Cardiologia
+
+2
+
+MA
+
+IMPERATRIZ
+
+02973240005086
+
+ESTADO DO MARANHAO - SECRETARIA DE ESTADO DA SAUDE - HOSPITAL M. DE IMPERATRIZ DRA. RUTH DE AQUINO NOLETO
+
+20752
+
+Especialidade
+
+Clínica Médica
+
+3
+
+MA
+
+SAO LUIS
+
+02973240000106
+
+ESTADO DO MARANHAO - SECRETARIA DE ESTADO DA SAUDE
+
+20966
+
+Especialidade
+
+Dermatologia
+
+1
+
+MA
+
+SAO LUIS
+
+02973240000106
+
+ESTADO DO MARANHAO - SECRETARIA DE ESTADO DA SAUDE
+
+20765
+
+Especialidade
+
+Pediatria
+
+3
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21365
+
+Especialidade
+
+Cardiologia
+
+2
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21366
+
+Especialidade
+
+Cirurgia Geral
+
+1
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21369
+
+Área de atuação
+
+Ecografia Vascular com Doppler
+
+1
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21360
+
+Área de atuação
+
+Endoscopia Ginecológica
+
+1
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21368
+
+Especialidade
+
+Gastroenterologia
+
+1
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21361
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+2
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21367
+
+Especialidade
+
+Otorrinolaringologia
+
+1
+
+MA
+
+SAO LUIS
+
+06279103000208
+
+FUNDACAO UNIVERSIDADE FEDERAL DO MARANHAO
+
+21362
+
+Especialidade
+
+Pediatria
+
+2
+
+MS
+
+DOURADOS
+
+13896863000130
+
+FUNDO MUNICIPAL DE SAUDE DE DOURADOS
+
+21939
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+1
+
+MT
+
+CACERES
+
+04441389000242
+
+FUNDO ESTADUAL DE SAUDE - HOSPITAL REGIONAL - DR ANTONIO FONTES
+
+21496
+
+Especialidade
+
+Clínica Médica
+
+2
+
+MT
+
+CUIABA
+
+03468485000130
+
+ASSOCIACAO DE PROTECAO A MATERNIDADE E A INFANCIA DE CUIABA
+
+21013
+
+Especialidade
+
+Pediatria
+
+2
+
+MT
+
+LUCAS DO RIO VERDE
+
+11386056000142
+
+FUNDO MUNICIPAL DE SAUDE DE LUCAS DO RIO VERDE
+
+20655
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+2
+
+MT
+
+RONDONOPOLIS
+
+03099157000104
+
+STA CASA DE MISERICORDIA E MATERNIDADE DE RONDONOPOLIS
+
+21916
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+2
+
+MT
+
+RONDONOPOLIS
+
+35854176000195
+
+UNIVERSIDADE FEDERAL DE RONDONOPOLIS
+
+21486
+
+Especialidade
+
+Pediatria
+
+9
+
+MT
+
+SINOP
+
+22582759000162
+
+INSTITUTO DOIS PINHEIROS
+
+21488
+
+Especialidade
+
+Oftalmologia
+
+2
+
+PA
+
+BELEM
+
+04928479000181
+
+BENEMERITA SOCIEDADE PORTUGUESA BENEFICENTE DO PARA
+
+21331
+
+Especialidade
+
+Anestesiologia
+
+3
+
+PA
+
+BELEM
+
+04928479000181
+
+BENEMERITA SOCIEDADE PORTUGUESA BENEFICENTE DO PARA
+
+21333
+
+Especialidade
+
+Cirurgia Geral
+
+3
+
+PA
+
+BELEM
+
+04928479000181
+
+BENEMERITA SOCIEDADE PORTUGUESA BENEFICENTE DO PARA
+
+21332
+
+Especialidade
+
+Clínica Médica
+
+10
+
+PA
+
+BELEM
+
+22980973000177
+
+FUNDACAO PUBLICA ESTADUAL HOSPITAL DE CLNICAS GASPAR VIANNA - FHCGV
+
+21504
+
+Especialidade
+
+Psiquiatria
+
+1
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20771
+
+Especialidade
+
+Cirurgia Geral
+
+4
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20772
+
+Especialidade
+
+Clínica Médica
+
+4
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20777
+
+Especialidade
+
+Endoscopia
+
+4
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20778
+
+Especialidade
+
+Medicina de Emergência
+
+4
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20779
+
+Especialidade
+
+Medicina Intensiva
+
+4
+
+PA
+
+BELEM
+
+40307987000106
+
+INSTITUTO DE ENSINO E PESQUISA DO PARA - IEPPA
+
+20780
+
+Especialidade
+
+Patologia
+
+2
+
+PA
+
+BELÉM
+
+04955142000163
+
+INSTITUTO OFIR LOIOLA
+
+21783
+
+Especialidade
+
+Radioterapia
+
+1
+
+PB
+
+JOAO PESSOA
+
+08778268003771
+
+SECRETARIA DE ESTADO DA SAUDE - HOSPITAL DE EMERGÊNCIA E TRAUMA SENADOR HUMBERTO LUCENA
+
+21768
+
+Especialidade
+
+Medicina de Emergência
+
+2
+
+PB
+
+JOAO PESSOA
+
+08778268000160
+
+SECRETARIA DE ESTADO DA SAUDE - SES
+
+21898
+
+Especialidade
+
+Cirurgia Pediátrica
+
+2
+
+PB
+
+JOAO PESSOA
+
+08778268000160
+
+SECRETARIA DE ESTADO DA SAUDE - SES PARAÍBA
+
+21770
+
+Especialidade
+
+Geriatria
+
+2
+
+PB
+
+JOAO PESSOA
+
+08778268000160
+
+SECRETARIA DE ESTADO DA SAUDE - SES PARAÍBA
+
+21771
+
+Especialidade
+
+Psiquiatria
+
+2
+
+PB
+
+JOAO PESSOA
+
+24098477000110
+
+UNIVERSIDADE FEDERAL DA PARAIBA
+
+20885
+
+Especialidade
+
+Pneumologia
+
+2
+
+PB
+
+PIANCO
+
+04827493000199
+
+FUNDO MUNICIPAL DE SAUDE PIANCÓ
+
+20076
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+5
+
+PE
+
+RECIFE
+
+41090291000133
+
+FUNDO MUNICIPAL DE SAUDE DA CIDADE DO RECIFE
+
+21027
+
+Especialidade
+
+Geriatria
+
+3
+
+PE
+
+RECIFE
+
+41090291000133
+
+FUNDO MUNICIPAL DE SAUDE DA CIDADE DO RECIFE
+
+21025
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+1
+
+PE
+
+RECIFE
+
+41090291000133
+
+FUNDO MUNICIPAL DE SAUDE DA CIDADE DO RECIFE
+
+21029
+
+Ano adicional
+
+Medicina de família e comunidade - Saúde Mental
+
+2
+
+PE
+
+RECIFE
+
+41090291000133
+
+FUNDO MUNICIPAL DE SAUDE DA CIDADE DO RECIFE
+
+21028
+
+Área de atuação
+
+Medicina Paliativa
+
+2
+
+PE
+
+RECIFE
+
+41090291000133
+
+FUNDO MUNICIPAL DE SAUDE DA CIDADE DO RECIFE
+
+21026
+
+Especialidade
+
+Pediatria
+
+6
+
+PE
+
+RECIFE
+
+10892164000124
+
+REAL HOSPITAL PORTUGUES DE BENEFICENCIA EM PERNAMBUCO
+
+21677
+
+Área de atuação
+
+Cardiointensivismo
+
+2
+
+PE
+
+RECIFE
+
+10892164000124
+
+REAL HOSPITAL PORTUGUES DE BENEFICENCIA EM PERNAMBUCO
+
+21919
+
+Área de atuação
+
+Cardiointensivismo
+
+2
+
+PE
+
+RECIFE
+
+24134488000299
+
+UNIVERSIDADE FEDERAL DE PERNAMBUCO
+
+21278
+
+Especialidade
+
+Oftalmologia
+
+1
+
+PI
+
+TERESINA
+
+06870026000177
+
+ASSOCIACAO PIAUIENSE DE COMBATE AO CANCER ALCENOR ALMEIDA
+
+21277
+
+Especialidade
+
+Medicina Intensiva
+
+1
+
+PI
+
+TERESINA
+
+06870026000177
+
+ASSOCIACAO PIAUIENSE DE COMBATE AO CANCER ALCENOR ALMEIDA
+
+21268
+
+Especialidade
+
+Oncologia Clínica
+
+2
+
+RN
+
+NATAL
+
+08428765000139
+
+LIGA NORTE RIOGRANDENSE CONTRA O CANCER
+
+21698
+
+Especialidade
+
+Hematologia e Hemoterapia
+
+1
+
+RN
+
+NATAL
+
+24365710001317
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE
+
+20867
+
+Especialidade
+
+Clínica Médica
+
+4
+
+RN
+
+NATAL
+
+24365710001317
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE
+
+20895
+
+Ano adicional
+
+Neurologia - 1 ano
+
+2
+
+RN
+
+NATAL
+
+24365710001317
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE
+
+20353
+
+Especialidade
+
+Patologia
+
+1
+
+RO
+
+JI-PARANA
+
+11130180000142
+
+SOCIEDADE BENEFICENTE LATINO AMERICANO DA AMAZONIA - SBLAA
+
+21049
+
+Especialidade
+
+Ginecologia e Obstetrícia
+
+1
+
+RO
+
+JI-PARANA
+
+11130180000142
+
+SOCIEDADE BENEFICENTE LATINO AMERICANO DA AMAZONIA - SBLAA
+
+21047
+
+Especialidade
+
+Oftalmologia
+
+3
+
+RO
+
+PORTO VELHO
+
+49150352001607
+
+FUNDACAO PIO XII
+
+21811
+
+Área de atuação
+
+Medicina Intensiva Pediátrica
+
+1
+
+RO
+
+PORTO VELHO
+
+49150352001607
+
+FUNDACAO PIO XII
+
+2181
+
+Área de atuação
+
+Medicina Paliativa
+
+2
+
+RO
+
+PORTO VELHO
+
+49150352001607
+
+FUNDACAO PIO XII
+
+21809
+
+Área de atuação
+
+Oncologia Pediátrica
+
+1
+
+RO
+
+PORTO VELHO
+
+49150352001607
+
+FUNDACAO PIO XII
+
+21808
+
+Especialidade
+
+Radioterapia
+
+1
+
+RR
+
+BOA VISTA
+
+34792077000163
+
+UNIVERSIDADE FEDERAL DE RORAIMA
+
+21553
+
+Especialidade
+
+Cardiologia
+
+3
+
+TO
+
+PALMAS
+
+05149726000104
+
+FUNDACAO UNIVERSIDADE FEDERAL DO TOCANTINS
+
+21402
+
+Especialidade
+
+Reumatologia
+
+1
+
+PROGRAMAS DE RESIDÊNCIA MÉDICA DE ESPECIALIDADES E ÁREAS DE ATUAÇÃO ESTRATÉGICAS PARA O SUS DE PRIORIDADE NACIONAL
+
+UF
+
+MUNICÍPIO
+
+CNPJ
+
+RAZÃO SOCIAL
+
+CÓDIGO MS
+
+ESPECIALIDADE/ÁREA DE ATUAÇÃO/ANO ADICIONAL
+
+NOME DO PROGRAMA
+
+TOTAL DE BOLSAS CONCEDIDAS
+
+ES
+
+CARIACICA
+
+13917136000102
+
+FUNDO MUNICIPAL DE SAUDE DE CARIACICA
+
+21941
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+3
+
+ES
+
+VITORIA
+
+28137925000106
+
+ASSOCIACAO FEMININA DE EDUCACAO E COMBATE AO CANCER
+
+20593
+
+Especialidade
+
+Cirurgia Oncológica
+
+4
+
+ES
+
+VITORIA
+
+28137925000106
+
+ASSOCIACAO FEMININA DE EDUCACAO E COMBATE AO CANCER
+
+20592
+
+Especialidade
+
+Oncologia Clínica
+
+1
+
+ES
+
+VITORIA
+
+28137925000106
+
+ASSOCIACAO FEMININA DE EDUCACAO E COMBATE AO CANCER
+
+20949
+
+Especialidade
+
+Psiquiatria
+
+2
+
+MG
+
+ALFENAS
+
+16650756000116
+
+CASA DE CARIDADE DE ALFENAS N S P SOCORRO
+
+21084
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+2
+
+MG
+
+BARBACENA
+
+19557487000136
+
+CENTRO BARBACENENSE DE ASSISTENCIA MEDICA E SOCIAL
+
+20892
+
+Especialidade
+
+Oncologia Clínica
+
+2
+
+MG
+
+BELO HORIZONTE
+
+17214743000167
+
+ASSOCIACAO EVANGELICA BENEFICENTE DE MINAS GERAIS
+
+20804
+
+Especialidade
+
+Anestesiologia
+
+3
+
+MG
+
+BELO HORIZONTE
+
+17178203000175
+
+FUNDACAO EDUCACIONAL LUCAS MACHADO FELUMA
+
+21130
+
+Especialidade
+
+Cirurgia Oncológica
+
+2
+
+MG
+
+BELO HORIZONTE
+
+17178203000175
+
+FUNDACAO EDUCACIONAL LUCAS MACHADO FELUMA
+
+21134
+
+Especialidade
+
+Medicina de Família e Comunidade
+
+3
+
+MG
+
+BELO HORIZONTE
+
+17178203000175
+
+FUNDACAO EDUCACIONAL LUCAS MACHADO FELUMA
+
+21135
+
+Ano adicional
+
+Medicina de família e comunidade - Gestão e Preceptoria
+
+2
+
+MG
+
+BELO HORIZONTE
+
+17178203000175
+
+FUNDACAO EDUCACIONAL LUCAS MACHADO FELUMA
+
+21136
+
+Especialidade
+
+Patologia
+
+2
+
+MG
+
+BELO HORIZONTE
+
+17178203000175
+
+FUNDACAO EDUCACIONAL LUCAS MACHADO FELUMA
+
+21138
+
+Especialidade
+
+Radioterapia
+
+1

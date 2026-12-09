@@ -1,0 +1,26 @@
+---
+id: "52524145"
+id_materia: "24718171"
+titulo: "PORTARIA COGP - SRSE-III/INSS Nº 28, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "60"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sudeste III/Coordenação de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=60"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Previdência Social › Instituto Nacional do Seguro Social › Superintendência Regional Sudeste III › Coordenação de Gestão de Pessoas
+
+## PORTARIA COGP - SRSE-III/INSS Nº 28, DE 4 DE DEZEMBRO DE 2026
+
+O COORDENADOR DE GESTÃO DE PESSOAS DA SUPERINTENDÊNCIA REGIONAL SUDESTE III, no uso das atribuições que lhe confere o Decreto nº 13.145, de 29 de outubro de 2026, bem como Portaria PRES/INSS nº 1.678 de 29 de abril de 2024, e considerando a subdelegação de competência de que trata o art. 6º da Portaria PRES/INSS nº 1.654, de 2 de janeiro de 2024, além do contido no Processo SEI nº 35014.385136/2026-51, resolve:
+
+Art. 1º Declarar, a contar de 16/11/2026, a vacância do cargo efetivo de Técnico do Seguro Social, exercido pelo servidor PETERSON DOUGLAS JERONIMO DE PAULA, matrícula SIAPE 3.351.314, CPF nº XXX.188.427-XX, Classe "B", Padrão II, ocupante da vaga nº 513091, do Quadro de Pessoal Permanente deste Instituto, em decorrência de posse em outro cargo inacumulável, com fundamento no inciso VIII, do art. nº 33, da Lei nº 8.112, de 11 de dezembro de 1990.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+FABIANO RAPOZO DE CARVALHO

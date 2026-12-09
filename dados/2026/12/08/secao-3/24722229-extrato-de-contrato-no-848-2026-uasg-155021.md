@@ -1,0 +1,28 @@
+---
+id: "52549591"
+id_materia: "24722229"
+titulo: "EXTRATO DE CONTRATO Nº 848/2026 - UASG 155021"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "80"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital das Clínicas da UFMG"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=80"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 08/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital das Clínicas da UFMG
+
+## EXTRATO DE CONTRATO Nº 848/2026 - UASG 155021
+
+Nº Processo: 23537.015696/2026-63.
+
+Pregão Nº 135/2026. Contratante: HOSPITAL DAS CLINICAS DA UFMG.
+
+Contratado: 35.598.105/0001-79 - TARGET MEDICINA DE PRECISAO LTDA. Objeto: O objeto do presente instrumento é a contratação para a prestação de serviços contínuos em análises clínicas com execução de testes especiais e confirmatórios em amostras biológicas humanas, constantes nos grupos 01 a 07 de acordo com a demanda estimada pela unidade de laboratório de análises clínicas do hc-ufmg/hu brasil, a serem executados sem regime de dedicação exclusiva de mão de obra, nas condições estabelecidas no termo de referência..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 28 - Inciso: I. Vigência: 08/12/2026 a 08/12/2029. Valor Total: R$ 210.954,98. Data de Assinatura: 04/12/2026.
+
+(COMPRASNET 4.0 - 07/12/2026).

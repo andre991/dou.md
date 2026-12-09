@@ -1,0 +1,36 @@
+---
+id: "52540207"
+id_materia: "24720859"
+titulo: "EDITAL Nº 1221/2026-TCU/SEPROC, DE 5 DE DEZEMBRO DE 2026"
+tipo: "Edital"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "163"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=163"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 08/12/2026
+
+> **Órgão:** Tribunal de Contas da União › Secretaria-Geral de Controle Externo › Secretaria de Controle Externo da Função Jurisdicional › Secretaria de Apoio à  Gestão de Processos
+
+## EDITAL Nº 1221/2026-TCU/SEPROC, DE 5 DE DEZEMBRO DE 2026
+
+TC 011.205/2022-9
+
+Em razão do disposto no art. 22, III, da Lei 8.443/1992, fica NOTIFICADO Edson Neves da Silva, CPF: 025.466.205-68, do Acórdão 733/2026-TCU-Segunda Câmara, Rel. Ministro Aroldo Cedraz, Sessão de 24/2/2026, proferido no processo TC 011.205/2022-9, por meio do qual o Tribunal julgou irregulares suas contas, condenando-o a recolher aos cofres do Fundo Nacional de Assistência Social valores históricos atualizados monetariamente desde as respectivas datas de ocorrência, acrescidos dos juros de mora devidos, até o efetivo recolhimento, abatendo-se montante eventualmente ressarcido, na forma da legislação em vigor. Valor total atualizado monetariamente e acrescido dos juros de mora até 5/12/2026: R$ 4.063,91. O ressarcimento deverá ser comprovado junto ao Tribunal no prazo de quinze dias a contar da data desta publicação.
+
+O não atendimento desta notificação poderá ensejar a inclusão do nome do responsável no cadastro informativo de créditos não quitados do setor público federal - Cadin e a execução judicial perante o competente Juízo da Justiça Federal (arts. 19, 23, III, "b", 24 e 28, II, da Lei 8.443/1992, c/c os arts. 216 e 219, II e III, do Regimento Interno do TCU).
+
+Caso o cofre credor do débito seja o Tesouro Nacional, o pagamento pode ser feito pelo PagTesouro (usando Pix ou cartão de crédito) ou por Guia de Recolhimento da União (GRU). Outras instruções de pagamento e demais informações estão disponíveis na Plataforma de Dívidas do TCU, no endereço eletrônico https://divida.apps.tcu.gov.br/pagtesouro.
+
+O acesso ao processo indicado nesta comunicação pode ser realizado por meio da plataforma de serviços digitais Conecta-TCU, disponível no Portal TCU (www.tcu.gov.br). A visualização de processos e documentos sigilosos depende de solicitação formal e posterior autorização do relator. Informações detalhadas sobre o uso da plataforma, inclusive para fins de cadastro e credenciamento, podem ser consultadas ao acionar o ícone "Conecta-TCU" do Portal TCU.
+
+Os prazos processuais podem ser suspensos durante o recesso do TCU (art. 39, § 3º, Resolução-TCU nº 360/2023). Verifique se essa regra se aplica ao prazo desta comunicação em: https://comunicacoesprocessuais.tcu.gov.br/prazos.
+
+Informações detalhadas acerca do processo, do(s) valor(es) histórico(s) do débito com a(s) respectiva(s) data(s) de ocorrência e do(s) cofre(s) credor(es) podem ser obtidas junto à Central de Atendimento ao Cidadão: Portal TCU > Fale Conosco > Dúvidas Processuais (https://portal.tcu.gov.br/duvidas-processuais) ou 0800-644-2300, opção 2 - atendimento de segunda a sexta-feira, das 10h às 18h.
+
+ANDRÉA RIBEIRO SIMÕES
+
+Chefe de Serviço

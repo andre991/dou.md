@@ -1,0 +1,28 @@
+---
+id: "52526681"
+id_materia: "24712755"
+titulo: "EXTRATO DE CONTRATO Nº 86/2026 - UASG 742050"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "28"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Desenvolvimento Nuclear e Tecnológico da Marinha/Centro Tecnológico da Marinha em São Paulo/Centro de Intendência Tecnológico da Marinha em São Paulo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=28"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 07/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Diretoria-Geral de Desenvolvimento Nuclear e Tecnológico da Marinha › Centro Tecnológico da Marinha em São Paulo › Centro de Intendência Tecnológico da Marinha em São Paulo
+
+## EXTRATO DE CONTRATO Nº 86/2026 - UASG 742050
+
+Nº Processo: 63279.001032/2026-20.
+
+Pregão Nº 90043/2025. Contratante: CENTRO DE INTENDENCIA TECNOLOGICO DA MARINHA.
+
+Contratado: 61.260.758/0001-53 - CDR TRANSPORTES E LOGISTICA INTEGRADA LTDA. Objeto: Contratação de serviço de transporte de bagagem por via rodoviária.
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 02/12/2026 a 02/12/2027. Valor Total: R$ 11.512,00. Data de Assinatura: 02/12/2026.
+
+(COMPRASNET 4.0 - 04/12/2026).

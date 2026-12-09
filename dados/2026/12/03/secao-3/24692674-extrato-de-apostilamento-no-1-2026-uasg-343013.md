@@ -1,0 +1,26 @@
+---
+id: "52482656"
+id_materia: "24692674"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 343013"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "20"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Minas Gerais"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=20"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 03/12/2026
+
+> **Órgão:** Ministério da Cultura › Instituto do Patrimônio Histórico e Artístico Nacional › Superintendência em Minas Gerais
+
+## EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 343013
+
+Número do Contrato: 7/2025.
+
+Nº Processo: 01514.002410/2024-43.
+
+Contratante: SUPERINTENDENCIA DO IPHAN M. GERAIS, IPHAN-MG. Contratado: 00.201.182/0001-69 - DISTRIBUIDORA DE AGUAS MINERAIS BH LTDA. Objeto: Reajuste dos preços, conforme previsto na cláusula sétima - do reajuste do contrato nº 7/2025.. Vigência: 02/07/2025 a 02/01/2027. Valor Total Atualizado do Contrato: R$ 4.898,40. Data de Assinatura: 18/11/2026.
+
+(COMPRASNET 4.0 - 18/11/2026).

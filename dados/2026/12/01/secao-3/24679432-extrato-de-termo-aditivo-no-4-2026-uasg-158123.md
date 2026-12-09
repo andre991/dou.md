@@ -1,0 +1,26 @@
+---
+id: "52430009"
+id_materia: "24679432"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158123"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "43"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Pró-Reitoria de Administração"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=43"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 01/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais › Pró-Reitoria de Administração
+
+## EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158123
+
+Número do Contrato: 29/2022.
+
+Nº Processo: 23225.001249/2022-17.
+
+Pregão. Nº 3/2022. Contratante: INSTITUTO FED CIENCIA TECNOL SUDESTE MG. Contratado: 05.329.654/0001-87 - SERVE SUL VIGILANCIA E ESCOLTA ARMADA LTDA. Objeto: Prorrogação da vigência por mais 12 meses: 15/07/2026 a 15/07/2027; e repactuação cct2026 no valor de r$ 13.202,48. Novos valores contratuais : mensal de r$ 35.896,10 e anual de r$ 430.753,20.. Vigência: 15/07/2026 a 15/07/2027. Valor Total Atualizado do Contrato: R$ 430.753,20. Data de Assinatura: 13/07/2026.
+
+(COMPRASNET 4.0 - 13/07/2026).

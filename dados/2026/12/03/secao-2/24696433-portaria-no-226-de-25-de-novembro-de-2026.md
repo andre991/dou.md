@@ -1,0 +1,24 @@
+---
+id: "52473549"
+id_materia: "24696433"
+titulo: "PORTARIA Nº 226, DE 25 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "53"
+orgao: "Poder Judiciário/Supremo Tribunal Federal/Presidência"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=53"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 03/12/2026
+
+> **Órgão:** Poder Judiciário › Supremo Tribunal Federal › Presidência
+
+## PORTARIA Nº 226, DE 25 DE NOVEMBRO DE 2026
+
+O PRESIDENTE DO SUPREMO TRIBUNAL FEDERAL, no uso de suas atribuições regimentais, e tendo em vista o que consta dos Processos Administrativos Eletrônicos n.º 001358/2018, n.º 004784/2026 e n.º 010802/2026, resolve:
+
+Alterar a Portaria n.º 162, de 6 de agosto de 2026, publicada no Diário Oficial da União, Seção 2, de 13 de agosto de 2026, mediante a qual foi alterada a pensão vitalícia concedida a DORA ALICE DE SOUSA, ex-cônjuge supérstite do servidor aposentado José Silva Leão, para excluir da fundamentação legal desse ato o art. 23, § 2º, I e II, da Emenda Constitucional n.º 103, de 12 de novembro de 2019, e incluir os arts. 217, IV, "c", 222, III, e 223, todos da Lei n.º 8.112/1990, com redação dada pela Lei n.º 13.135/2015, em razão da habilitação, como pensionista, da filha maior Maria Júlia Ferreira dos Santos Leão, a contar de 6 de abril de 2026.
+
+Min. EDSON FACHIN

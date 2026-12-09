@@ -1,0 +1,24 @@
+---
+id: "52473945"
+id_materia: "24696554"
+titulo: "PORTARIA Nº 1.298, de 1º de dezembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "20"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Pesquisa e Pós-Graduação/Diretoria de Pós-Graduação"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Espírito Santo › Pró-Reitoria de Pesquisa e Pós-Graduação › Diretoria de Pós-Graduação
+
+## PORTARIA Nº 1.298, de 1º de dezembro de 2026
+
+O REITOR DA UNIVERSIDADE FEDERAL DO ESPÍRITO SANTO, no uso de suas atribuições conferidas pelas Portarias nº 404-MEC de 23/04/2009 e nº 928-MEC de 05/12/2022, resolve autorizar o afastamento do(a) seguinte servidor(a):
+
+ANDRE GEORGHTON CARDOSO PACHECO, Professor da Universidade Federal do Espírito Santo, no período 08/12/2026 a 15/12/2026, com ônus/CNPq, para participar do evento The Fortieth Annual Conference on Neural Information Processing Systems (Neurips 2026), em Atlanta- EUA. Processo digital n° 23068.063104/2026-93.
+
+EUSTÁQUIO VINICIUS RIBEIRO DE CASTRO

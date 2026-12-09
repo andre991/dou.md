@@ -1,0 +1,22 @@
+---
+id: "52424882"
+id_materia: "24682981"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "36"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=36"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 01/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso › Reitoria
+
+## EXTRATO DE TERMO ADITIVO
+
+TERMO ADITIVO Nº 1 AO CONTRATO Nº 141/2026
+
+ALTERAÇÃO DA CARGA HORÁRIA DO CONTRATO Nº 141/2026, POR TEMPO DETERMINADO DE PROFESSOR SUBSTITUTO, NOS TERMOS DO INCISO IV DO ART. 2º E ART. 4º DA LEI Nº 8.745/93. Contratante: Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso. Contratado(a): PROFESSOR(A) SUBSTITUTO(A): LETÍCIA PEREIRA. Cláusula Segunda - Sobre as atividades de Professor do Ensino Básico, Técnico e Tecnológico - EBTT, na qualidade de professor substituto, a carga horária referente ao regime de trabalho, fica alterada para 40h semanais a partir de 30.11.2026. Data da assinatura: 30.11.2026. Signatário: Julio César dos Santos, Reitor, pelo contratante; Letícia Pereira, pelo(a) contratado(a).

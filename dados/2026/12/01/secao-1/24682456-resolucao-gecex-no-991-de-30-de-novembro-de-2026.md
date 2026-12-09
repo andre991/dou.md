@@ -1,0 +1,64 @@
+---
+id: "52423409"
+id_materia: "24682456"
+titulo: "RESOLUÇÃO GECEX Nº 991, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "14"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+ementa: "Altera o Anexo Único da Resolução Gecex nº 781, de 28 de agosto de 2025, para fins de concessão e revogação de Ex-tarifários de Bens de Informática e Telecomunicações."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=14"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 01/12/2026
+
+> **Órgão:** Presidência da República › Câmara de Comércio Exterior › Comitê-Executivo de Gestão
+
+## RESOLUÇÃO GECEX Nº 991, DE 30 DE NOVEMBRO DE 2026
+
+Altera o Anexo Único da Resolução Gecex nº 781, de 28 de agosto de 2025, para fins de concessão e revogação de Ex-tarifários de Bens de Informática e Telecomunicações.
+
+**O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR**, no uso da atribuição que lhe confere o art. 6º,_caput,_inciso IV, do Decreto nº 11.428, de 2 de março de 2023; com fundamento na Decisão nº 08/21 do Conselho do Mercado Comum do Mercosul, na Resolução Gecex nº 289, de 21 de dezembro de 2021, e na Resolução Gecex nº 512, de 16 de agosto de 2023; e tendo em vista a deliberação de sua 243ª Reunião Ordinária, ocorrida em 26 de novembro de 2026, resolve:
+
+Art. 1º Ficam incluídos no Anexo Único da Resolução Gecex nº 781, de 28 de agosto de 2025, os Ex-tarifários listados no Anexo I desta Resolução.
+
+Art. 2º Fica excluído do Anexo Único da Resolução Gecex nº 781, de 28 de agosto de 2025, o Ex-tarifário listado no Anexo II desta Resolução.
+
+Art. 3º Esta Resolução entra em vigor:
+
+I - sete dias após a data de sua publicação, em relação ao art. 1º; e
+
+II - sessenta dias após a data de sua publicação, em relação ao art. 2º.
+
+MÁRCIO FERNANDO ELIAS ROSA
+
+Presidente do Comitê
+
+Anexo I
+
+|  |  |  |  |
+|---|---|---|---|
+| NCM | Nº Ex | Descrição | Fim da vigência |
+| 8443.99.22 | 001 | Cabeças de impressão industrial a jato de tinta, dotadas de 1.024 bicos de impressão dispostos em 2 linhas de 512 bicos, resolução de até 360dpi, largura de impressão de 72mm, frequência máxima de impressão de até 30kHz, tamanho de gota de 6, 14 ou 42pl e 8 níveis de escala de cinza. | 30/11/2028 |
+| 8443.99.22 | 002 | Cabeças de impressão industriais a jato de tinta, dotadas de 1.024 bicos de impressão dispostos em 4 linhas de 256 bicos, resolução de 360npi, largura de impressão de 72mm, frequência máxima de impressão de até 56kHz, tamanho de gota de 6, 13 ou 30pl e 8 níveis de escala de cinza. | 30/11/2028 |
+| 8471.50.10 | 045 | Módulos eletrônico de processamento de inteligência artificial para computação em borda, de grau industrial ou de desenvolvimento embarcado, dotados de processador de sinais digitais com unidade de processamento neural (NPU) dedicada com desempenho mínimo de 15 TOPS (trilhões de operações por segundo), unidade aceleradora de inferência de redes neurais profundas com suporte a operações de ponto fixo de 8 bits (INT8), processador de imagens integrado (ISP) compatível com entradas de câmeras em formato MIPI CSI, unidade de processamento gráfico (GPU) integrada, memória RAM de no mínimo 8GB tipo LPDDR, armazenamento interno de no mínimo 128GB, interfaces de comunicação industrial incluindo USB 3.0 e Ethernet Gigabit, operando sob sistema operacional Linux, sem câmeras embarcadas, destinadas ao processamento local de visão computacional em tempo real. | 30/11/2028 |
+| 8471.50.90 | 036 | Módulos de computação embarcada com CPU de arquitetura 64 bits, 6 núcleos, operando a 1,5GHz, e unidade de processamento gráfico com 1.024 núcleos de processamento paralelo e 32 núcleos dedicados a aceleração de inteligência artificial, entregando desempenho de até 40 TOPS, possui memória LPDDR5 de 8 GB, múltiplas interfaces de comunicação (PCIe Gen4, USB 3.2, UART, I2C, SPI) e suporte a múltiplas câmeras via interface MIPI CSI, para aplicações de inteligência artificial embarcada, com consumo de 7 a 15W e dimensões compactas de 69,6 ´ 45mm. | 30/11/2028 |
+| 8471.90.90 | 017 | Computadores móveis portáteis de mão, equipados com processador octa-core 1.8GHz e sistema operacional Android 12, com tela "touch" de 4 polegadas e teclado físico, destinado à leitura de códigos 1D/2D com alcances de 5,6cm a mais de 12,2m, coleta de dados e execução de tarefas operacionais em ambientes industriais, logísticos, varejistas e de campo, oferecendo conectividade avançada 4G, "Wi-Fi" "dual band", "bluetooth" e NFC, câmeras frontal e traseira com flash, bateria de 4.500mAh, proteção industrial IP67, resistência a quedas de 1,5m. | 30/11/2028 |
+| 8471.90.90 | 018 | Computadores móveis portáteis de mão, destinados à leitura de códigos e à coleta de dados em operações industriais, logísticas, varejistas e de campo, equipados com processador Octa-core 2.2GHz, sistema Android 12 ou 14, tela "touch" capacitiva de 5,5 polegadas multitoque, leitor óptico profissional 1D/2D, bateria removível de 5.000mAh, conectividade 4G/"Wi-Fi" "dual-band"/ "bluetooth" 5.0, câmeras frontal e traseira, proteção industrial IP67 e resistência a quedas de 1,5m. | 30/11/2028 |
+| 8471.90.90 | 019 | Computadores móveis de mão, destinados à leitura de códigos e à coleta de dados em operações industriais, logísticas, varejistas e de campo, equipados com processador Octa-core 2.2GHz, sistema Android 12, leitor óptico 1D/2D de alta precisão, tela "touch" de 4 polegadas, bateria removível de 5000mAh, conectividade 4G/"Wi-Fi" "dual-band"/"bluetooth" 5.0, proteção IP67, resistência a quedas de 1,5m e teclado físico ergonômico com teclas direcionais, função e botões dedicados de escaneamento. | 30/11/2028 |
+| 8471.90.90 | 020 | Computadores móveis portáteis de mão, equipados com processador octa-core 2.4GHz e sistema operacional Android 16, com tela "touch' de 5,7 polegadas, destinado à leitura de códigos 1D/2D com alcances de 6cm a 10m, coleta de dados e execução de tarefas operacionais em ambientes industriais, logísticos, varejistas e de campo, oferecendo conectividade avançada 4G, "Wi-Fi" 6E, "bluetooth" 5.3, câmeras frontal e traseira com flash, bateria removível de 5.000mAh, proteção industrial IP67, resistência a quedas de 1,5m e operação confiável mesmo com luvas ou dedos molhados. | 30/11/2028 |
+| 8471.90.90 | 021 | Computadores móveis portátil de mão, equipados com processador octa core 2.45GHz e sistema operacional, com tela touch de 4 polegadas e teclado físico industrial, destinado à leitura de códigos 1D/2D, com scanner de código de barras integrado, disponível em versões com alcance padrão, de até 3m, ou de longo alcance, de até 15m, coleta de dados e execução de tarefas operacionais em ambientes industriais, logísticos, varejistas, de campo e de cadeia fria, oferecendo conectividade avançada 4G, Wi Fi 6 com MU MIMO, Bluetooth 5.0, câmera traseira com flash, bateria removível de 5.200mAh com hot swap, proteção IP68, resistência a quedas de 1,8m, opção de uso com ou sem pistola, versão específica para operação em temperaturas de até -30 graus Celsius . | 30/11/2028 |
+| 8524.99.00 | 003 | Módulos LED para monitor profissional grau médico policromático com resolução UHD 4K de 3.840 x 2.160 pixels compostos de: 1 tela LED policromática com pixels de 184,5μm x 184,5μm, contraste de 5.000:1 e ângulo de visão de 178 graus; 1 placa de circuito eletrônico A/D de processamento de imagem com frequência vertical de 60Hz e 2 placas de circuito eletrônico driver de LED backlight 12VDC. | 30/11/2028 |
+| 8524.99.00 | 004 | Módulos LED para monitor profissional grau médico policromático com resolução FULLHD de 1.920 x 1.080 pixels compostos de: 1 tela LED policromática com pixels de 0.3114mm x 0.3114mm, contraste de 1400:1 e ângulo de visão de 178 graus; 1 placa de circuito eletrônico A/D de processamento de imagem com frequência vertical de 77Hz e 1 placa de circuito eletrônico driver de LED backlight 12VDC. | 30/11/2028 |
+| 8534.00.20 | 007 | Antenas gravadas em alumínio por processo de ataque químico, suportadas em substrato de poliéster (PET), operando em ultra-alta frequência (UHF), apresentadas em rolos contínuos, concebidas com geometria customizada e orientação de desbobinamento específica, com área de inserção do chip avançada ou recuada, para alimentação automática em máquinas de inserção de chips, contendo vão de fixação do circuito integrado "bonding gap" com tolerância máxima de ±0,05mm, trilhas condutoras e espaçamentos entre trilhas com dimensão mínima de 0,18mm e tolerância máxima de ±0,05mm, e controle de passo longitudinal (MD pitch) com tolerância máxima de ±0,2%. | 30/11/2028 |
+| 8543.70.99 | 437 | Unidades de rack de áudio digital profissional (stage rack), com 48 entradas de microfone, até 24 saídas de áudio (analógicas e/ou digitais AES), interfaces MADI por conectores BNC para transmissão multicanal de áudio digital, processamento e oscilador interno, display TFT LCD, porta USB 2.0, fontes redundantes e montagem em rack 6U. | 30/11/2028 |
+| 9032.89.89 | 113 | Dispositivos de controle eletroeletrônico para regulação e controle da viscosidade de tintas líquidas em impressoras rotogravura, com faixa de controle correspondente a viscosidades de 10 a 30s em copo de 4mm, resolução de 0,1s e tolerância de controle de mais ou menos 1s, dotados de 9 placas eletrônicas dedicadas, computador industrial, interface homem-máquina com tela sensível ao toque e software dedicado, próprios para receber e processar sinais de medição de viscosidade, comparar os valores medidos com valores pré-estabelecidos e comandar automaticamente válvulas solenoides para dosagem de solvente e correção da viscosidade em tempo real. | 30/11/2028 |
+
+Anexo II
+
+|  |  |  |  |
+|---|---|---|---|
+| NCM | Nº Ex | Descrição | Ato de Inclusão |
+| 8534.00.51 | 007 | Placas de circuito impresso rígida, constituídas por no mínimo 8 camadas, podendo chegar a 22 camadas, sem componentes elétricos/eletrônicos montados, construídas com material epóxi e reforçado com fibra de vidro, produto "RoHs" e livre de halogênio, com uso exclusivo de compostos EM-370D ou TU-862HF; superfície protegida com ouro por processo de imersão em níquel sem eletricidade (ENIG), com pelo menos um furo metalizado de diâmetro que varia entre 0.1 e 0.3mm, com trilha (pista) com espessura igual ou inferior a 0.07mm, para uso exclusivo em equipamentos de rádio transmissão e controle de estações rádio base para infraestrutura de telecomunicações em telefonia celular de tecnologias 4G e 5G. | Resolução Gecex nº 824, de 4 de dezembro de 2025 |

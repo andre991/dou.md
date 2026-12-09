@@ -1,0 +1,30 @@
+---
+id: "52539865"
+id_materia: "24720121"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "244"
+orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Carira"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=244"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 08/12/2026
+
+> **Órgão:** Prefeituras › Estado de Sergipe › Prefeitura Municipal de Carira
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO SRP Nº 17/2026
+
+A Comissão de Pregão da Prefeitura Municipal de Carira-SE, torna público, para conhecimento de todos, a realização de licitação, na modalidade acima especificada, e mediante informações a seguir: OBJETO: AQUISIÇÃO DE MEDICAMENTOS E MATERIAIS VETERINÁRIOS PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, SOB A FORMA DE REGISTRO DE PREÇOS. O certame será realizado através do site www.licitanet.com.br, nas datas e horários indicados a seguir: Envio eletrônico das propostas: a partir do dia 07/12/2026; Abertura das propostas: às 08h59 do dia 23/12/2026; Início da sessão de disputa de preços: às 09h00 do dia 23/12/2026 (vinte e três de dezembro de dois mil e vinte e seis) TIPO: MENOR PREÇO ITEM. BASE LEGAL: Lei nº 14.133, de 1º de abril de 2021, à Lei Complementar nº 123, de 14 de dezembro de 2006, à Lei nº 11.488, de 15 de junho de 2007, bem como aos Decreto Municipais nº 13, 14, e 15, todos de 29 de fevereiro de 2024, e às Instruções Normativas Conjunta PROGEM/CONGEM/SEMGES nº 001 e 002, ambas de 04 de março de 2024, e suas correspondentes alterações. O Edital encontra-se à disposição dos interessados na Sala de Licitações, situada na Praça Olímpio Rabelo de Morais, nº 56, Bairro Centro, Carira/SE, no horário das 08h00min (oito) às 13h00min (treze horas) nos dias úteis ou através do e-mail: licitacao.carira2025@gmail.com ou no portal da transparência : www.carira.se.gov.br
+
+Comunicação/Contatos e-mail: licitacao.carira2025@gmail.com
+
+Carira - SE, 7 de dezembro de 2026.
+
+Adel dos Santos Ferreira
+
+Pregoeiro

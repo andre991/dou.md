@@ -1,0 +1,26 @@
+---
+id: "52480547"
+id_materia: "24694893"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153032"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "94"
+orgao: "Ministério da Educação/Universidade Federal de Lavras"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=94"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal de Lavras
+
+## EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153032
+
+Número do Contrato: 42/2023.
+
+Nº Processo: 23090.017472/2023-30.
+
+Contratante: UNIVERSIDADE FEDERAL DE LAVRAS. Contratado: 19.383.668/0001-93 - MEGA COZINHA LTDA. Objeto: Reajuste dos valores contratuais, tanto dos produtos comercializados pela contratada, quanto do valor pago pela concessão.. Vigência: 19/07/2023 a 19/07/2027. Valor Total Atualizado do Contrato: R$ 17.632,92. Data de Assinatura: 27/11/2026.
+
+(COMPRASNET 4.0 - 27/11/2026).

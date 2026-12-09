@@ -1,0 +1,28 @@
+---
+id: "52539571"
+id_materia: "24720538"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "199"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Tanhaçu"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=199"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 08/12/2026
+
+> **Órgão:** Prefeituras › Estado da Bahia › Prefeitura Municipal de Tanhaçu
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 51/2026
+
+PREFEITURA MUNICIPAL DE TANHAÇU MUNICÍPIO DE TANHAÇU, ESTADO DA BAHIA, torna público que realizará pregão eletrônico n. º 051/2026, em conformidade com o processo administrativo n.º 257/2026. Objeto: Registro de preços para eventual e futura contratação de empresa para fornecimento de utensílios domésticos. Abertura: às 09h:00m do dia 18/12/2026, no BNC. O texto integral do edital (contendo todas as informações sobre o certame) estará disponível na Comissão de Licitações no endereço: Praça Luiz Eduardo Magalhães, Centro, S/N, Tanhaçu/BA, CEP 46.600-000, de segunda a sexta-feira das 08:00 às 12h:00 e das 14h:00 às18h:00, bem como no site: bnc.gov.br, pelo e-mail: licitacaotanhacu1@gmail.com, pelo Portal: https://sai.io.org.br/ba/tanhacu/site ou no PNCP.
+
+Tanhaçu/BA, 7 de dezembro de 2026.
+
+Aleomar Gomes Brito
+
+Pregoeiro

@@ -1,0 +1,30 @@
+---
+id: "52487807"
+id_materia: "24695369"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Concorrência"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "235"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Marialva"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Concorrência — DOU 04/12/2026
+
+> **Órgão:** Prefeituras › Estado do Paraná › Prefeitura Municipal de Marialva
+
+## AVISO DE LICITAÇÃO
+
+## CONCORRÊNCIA ELETRÔNICA Nº 17/2026
+
+PROCESSO ADMINISTRATIVO Nº 7245/2026COM INERSÃO DE FASES
+
+Objeto: Contratação de empresa especializada para reforma e ampliação do Ginásio de Esportes do Distrito de Aquidaban, no Município de Marialva - PR, pelo Menor Preço Global. Obtenção do Edital: Através da Internet pelos endereços eletrônicos: www.bll.org.br e www.marialva.pr.gov.br. Recebimento das Propostas: até o dia 25 de janeiro de 2027 até às 08h30min. Abertura das Propostas: 25 de janeiro de 2027 às 09h00min. Informações: (44) 3232-8372 (voz) ou compras@marialva.pr.gov.br
+
+Marialva-PR, 2 de dezembro de 2026.
+
+FLAVIA CHERONI DA SILVA BRITA
+
+Prefeita

@@ -1,0 +1,20 @@
+---
+id: "52545219"
+id_materia: "24723397"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "160"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Infraestrutura e Gestão Patrimonial"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=160"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 08/12/2026
+
+> **Órgão:** Banco Central do Brasil › Área de Administração › Departamento de Infraestrutura e Gestão Patrimonial
+
+## EXTRATO DE TERMO ADITIVO
+
+Processo: 190553. Aditivo Bacen/Adrec nº 50.460-5/2022. Objeto: prorrogação do prazo de vigência por mais 12 meses, inclusão do benefício reembolso-creche, repactuação e reajuste dos preços. Contratada: MED MAIS SOLUÇÕES EM SERVIÇOS ESPECIAIS LTDA. CNPJ: 09.557.452/0001-43. Publicação do contrato original: DOU de 06.10.2022, seção 3, pág. 145. Valor do aditivo: R$269.756,19. Vigência: 05.12.2026 a 05.12.2027. Assinatura: 03.12.2026.

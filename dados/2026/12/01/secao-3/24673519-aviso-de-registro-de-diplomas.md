@@ -1,0 +1,26 @@
+---
+id: "52412653"
+id_materia: "24673519"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+tipo: "Aviso de Registro de Diplomas"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "152"
+orgao: "Ineditoriais/CENTRO UNIVERSITÁRIO DE JALES"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Registro de Diplomas — DOU 01/12/2026
+
+> **Órgão:** Ineditoriais › CENTRO UNIVERSITÁRIO DE JALES
+
+## AVISO DE REGISTRO DE DIPLOMAS
+
+Mantenedora: Associação Educacional de Jales, sob CNPJ. 50.575.976/0001-60, Mantida: Centro Universitário de Jales. Para fins do disposto no Art. 21 da Portaria MEC nº 1.095 25 de novembro de 2018, esta Instituição de Educação Superior informa que foram registrados 37 (trinta e sete) diplomas, no Livro 23 - Registro de número 2254 a 2290 (período 2026). A relação dos diplomas registrados poderá ser consultada no endereço https://apps.unijales.edu.br/validador, dentro do prazo estabelecido pela Portaria.
+
+Jales, 27 de novembro de 2026.
+
+Oswaldo Soler Júnior
+
+Reitor

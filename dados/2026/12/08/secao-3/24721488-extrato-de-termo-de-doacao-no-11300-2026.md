@@ -1,0 +1,30 @@
+---
+id: "52541536"
+id_materia: "24721488"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 11300/2026"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "147"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=147"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 08/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Primária à Saúde
+
+## EXTRATO DE TERMO DE DOAÇÃO Nº 11300/2026
+
+Doador: MINISTÉRIO DA SAÚDE - MS, CNPJ sob nº 00.394.544/0108-14.
+
+Donatário: MUNICÍPIO DE SANTARÉM - PA, CNPJ sob nº 05.182.233-001-76
+
+Objeto: Doação de 01 veículo tipo furgão adaptado para utilização como Unidade Móvel de Rua - UMR e equipamentos, com encargos no valor de R$ 359.990,00 (trezentos e cinquenta e nove mil, novecentos e noventa reais), tendo por finalidade a implantação do Componente Móvel da Atenção à Saúde da População em Situação de Rua - Unidade Móvel de Rua - UMR, sendo vedada a sua destinação para quaisquer outros fins.
+
+Número Único de Protocolo - NUP 25000.175236/2026-77 e Pregão Eletrônico nº 90032/2026, sob NUP 25000.143058/2023-72.
+
+Signatários: SR. JOSÉ MARIA TAPAJOS, pelo MUNICÍPIO DE SANTARÉM/PA e ANA LUIZA FERREIRA RODRIGUES CALDAS, pela SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE DO MINISTÉRIO DA SAÚDE - Saps/MS.
+
+Data de Assinatura do Termo de Doação: 01/12/2026.

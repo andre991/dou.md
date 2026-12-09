@@ -1,0 +1,24 @@
+---
+id: "52496642"
+id_materia: "24701530"
+titulo: "RESOLUÇÃO AUTORIZATIVA Nº 16.865, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "75"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 04/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Diretoria Colegiada
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.865, DE 1º DE DEZEMBRO DE 2026
+
+A DIRETORA-GERAL SUBSTITUTA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.028787/2026-15. Interessado: Transmissora Aliança de Energia Elétrica S.A. - TAESA, CNPJ sob nº 07.859.971/0001-30, Ananaí Transmissora de Energia Elétrica S.A., CNPJ sob nº 42.215.683/0001-44; São João Transmissora de Energia S.A., CNPJ sob nº 18.314.074/0001-68; Juruá Transmissora de Energia Elétrica S.A., CNPJ sob nº 42.215.810/0001-05; Pitiguari Transmissora de Energia Elétrica S.A., CNPJ sob nº 45.661.917/0001-75; TAESA Jatobá Transmissora de Energia S.A., CNPJ sob nº 28.092.478/0001-08; TAESA Macaúba Transmissora de Energia S.A., CNPJ sob nº 34.025.976/0001-30. Objeto: Autoriza a transferência das concessões regidas pelos Contratos de Concessão nºs 01/2022, 08/2013, 20/2024, 15/2022, 24/2017 e 14/2021- ANEEL, para a Transmissora Aliança de Energia Elétrica S.A. - TAESA. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+AGNES MARIA DE ARAGÃO DA COSTA

@@ -1,0 +1,24 @@
+---
+id: "52521255"
+id_materia: "24716881"
+titulo: "PORTARIA Nº 128.286, DE 25 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "65"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=65"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Banco Central do Brasil › Área de Administração › Departamento de Gestão de Pessoas, Educação, Saúde e Organização
+
+## PORTARIA Nº 128.286, DE 25 DE NOVEMBRO DE 2026
+
+O Chefe do DEPARTAMENTO DE GESTÃO DE PESSOAS, EDUCAÇÃO, SAÚDE E ORGANIZAÇÃO DO BANCO CENTRAL DO BRASIL, no uso da competência que lhe confere o art. 62, inciso I, do Regimento Interno, divulgado pela Resolução BCB nº 340, de 21 de setembro de 2023, publicada no DOU de 25 de setembro de 2023, resolve:
+
+Conceder aposentadoria a MAUD EICKHOFF, matrícula nº 7.026.861-4, ocupante do cargo de Auditor, Classe Especial, Padrão V, do Quadro de Pessoal do Banco Central do Brasil, com fundamento no art. 4°, § 6º, I, § 7º, I, da Emenda Constitucional nº 103, de 12 de novembro de 2019, tendo em vista o que consta do Processo 318285.
+
+Marcelo Foresti de Matheus Cota

@@ -1,0 +1,24 @@
+---
+id: "52422572"
+id_materia: "24682174"
+titulo: "PORTARIA N° 293, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "73"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Distrito Federal"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=73"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério Público da União › Ministério Público Federal › Procuradoria da República no Distrito Federal
+
+## PORTARIA N° 293, DE 30 DE NOVEMBRO DE 2026
+
+A PROCURADORA-CHEFE DA PROCURADORIA DA REPÚBLICA NO DISTRITO FEDERAL, no exercício de suas atribuições, instituídas pelo art. 50, II, da Lei Complementar nº 75/93 e pelo art. 56, VI, da Portaria PGR nº 357/2015, resolve:
+
+Exonerar a servidora PAMELLA LOPES MELLO, matrícula nº 28820, ocupante do cargo de Analista do MPU/Direito, da função de Assessora-Chefe Nível IV do GABPR17-PPP, Código CC-4, da Procuradoria da República no Distrito Federal. Em consequência, nomear a servidora LORENA REZENDE MARTINELLO VENTURA, matrícula nº 31631, ocupante do cargo de Analista do MPU/Direito, para exercer a referida função.
+
+ANNA CAROLINA RESENDE MAIA GARCIA

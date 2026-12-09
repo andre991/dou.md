@@ -1,0 +1,34 @@
+---
+id: "52535512"
+id_materia: "24719209"
+titulo: "EDITAL Nº 39, DE 5 DE DEZEMBRO DE 2026"
+tipo: "Edital"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "87"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto/Pró-Reitoria de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=87"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 08/12/2026
+
+> **Órgão:** Ministério da Educação › Fundação Universidade Federal de Ouro Preto › Pró-Reitoria de Gestão de Pessoas
+
+## EDITAL Nº 39, DE 5 DE DEZEMBRO DE 2026
+
+## PROCESSO SELETIVO SIMPLIFICADO PARA PROFESSOR SUBSTITUTO
+
+A Universidade Federal de Ouro Preto - UFOP torna público o presente edital que norteará a realização de processo seletivo simplificado para contratação de PROFESSOR SUBSTITUTO, visando o preenchimento de 01 (uma) vaga, na Área: Química Analítica / Química Geral, com regime de trabalho de 40 horas semanais e período de contratação de até 06 (seis) meses, com possibilidade de prorrogação, a critério da Administração Superior, em obediência à legislação pertinente, podendo ter duração máxima de 02 (dois) anos.
+
+São atividades do cargo descrito no presente edital a docência de nível superior na área do concurso e a participação em atividades de pesquisa, extensão e gestão institucional no âmbito da UFOP.
+
+A Remuneração será de acordo com a titulação exigida, conforme tabela de remuneração aplicável ao Magistério Superior, acrescida dos benefícios legais.
+
+A inscrição terá o valor de R$85,00 e deverá ser realizada de 07/12/2026 até 10/12/2026, exclusivamente pelo e-mail dequi@ufop.edu.br .
+
+Outras informações poderão ser obtidas pelo e-mail substituto@ufop.edu.br . O edital na íntegra encontra-se disponível no endereço eletrônico www.concurso.ufop.br .
+
+HAMILTON TONIDANDEL JUNIOR
+
+Coordenador de Provimento e Movimentação de Pessoal Em exercício

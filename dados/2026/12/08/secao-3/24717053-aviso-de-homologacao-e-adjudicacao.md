@@ -1,0 +1,30 @@
+---
+id: "52540132"
+id_materia: "24717053"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+tipo: "Aviso de Homologação e Adjudicação"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "214"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Homologação e Adjudicação — DOU 08/12/2026
+
+> **Órgão:** Prefeituras › Estado de Minas Gerais › Prefeitura Municipal de Coronel Fabriciano
+
+## AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO
+
+## Pregão Eletrônico nº 37/2025
+
+Registro de Preços n.° 017/2025 - Processo de Compra n.° 172/2025 - Processo Licitatório n.° 111/2025.
+
+O Prefeito Municipal no uso de suas atribuições legais e, com fundamento no inciso IV, do art. 71, da Lei 14.133/21 e alterações, em conformidade com o que consta no PROCESSO LICITATÓRIO Nº 111/2025, cujo objeto é a futura e eventual aquisição de blocos de concreto de encaixe, para realização de diversas obras de contenção e infraestrutura na cidade de Coronel Fabriciano/MG, tendo como fonte de receita, Recursos não Vinculados de Impostos, HOMOLOGA a Licitação na modalidade PREGÃO ELETRÔNICO Nº 37/2025 e ADJUDICA as empresas BCL BOMBEAMENTO DE CONCRETO LTDA, ao valor global de R$ 640.000,00 e CONCRETO VALE LTDA ao valor global de R$ 720.000,00
+
+Coronel Fabriciano, 4 de dezembro de 2026.
+
+SADI LUCCA.
+
+Prefeito

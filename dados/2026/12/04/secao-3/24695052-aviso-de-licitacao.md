@@ -1,0 +1,40 @@
+---
+id: "52496990"
+id_materia: "24695052"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "211"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Inocência"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=211"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 04/12/2026
+
+> **Órgão:** Prefeituras › Estado do Mato Grosso do Sul › Prefeitura Municipal de Inocência
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 138/2026
+
+PROCESSO ADMINISTRATIVO N° 291/2026
+
+EDITAL Nº 188/2026
+
+O MUNICÍPIO DE INOCÊNCIA/MS, estado de Mato Grosso do Sul, através da Secretaria Municipal de Finanças, por intermédio da comissão e equipe de apoio designados através da Portaria 680/2025, torna público aos interessados, que promoverá licitação na modalidade "PREGÃO ELETRÔNICO", do tipo "MENOR PREÇO ITEM".
+
+OBJETO: Aquisição de 15 (quinze) tapetes capachos personalizados, antiderrapantes e de alta resistência, destinados às unidades básicas de saúde e demais setores da atenção primária à saúde do MUNICÍPIO DE INOCÊNCIA/MS, conforme Edital e anexos.
+
+RECEBIMENTO DAS PROPOSTAS: Até às 09h00min do dia 22 de dezembro de 2026.
+
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS: 09h30min do dia 22 de dezembro de 2026.
+
+ENDEREÇO ELETRÔNICO: https://licitar.digital/
+
+EDITAL NA ÍNTEGRA: Está à disposição dos interessados no Departamento de Licitação, na Prefeitura Municipal de Inocência, sito a Rua João Batista Parreira, 522 centro, no horário das 07:00 às 11:00 horas e das 13:00 as 17:00 horas, informações através do Telefone (067) 3574-1350, 3574-1040 E 3574-1041, na forma eletrônica, por meio digital através do sítio eletrônico e-mail licita@inocencia.ms.gov.br e http://www.inocencia.ms.gov.br (diário oficial) ou LOCAL: Na plataforma eletrônica no site: https://licitar.digital/ todas as referências de tempo será observado o horário oficial de Brasília (DF)
+
+SUSSINALDA ALVES DE CASTRO
+
+Secretária Municipal de Saúde

@@ -1,0 +1,20 @@
+---
+id: "52468501"
+id_materia: "24693928"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Nota de Empenho"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "208"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral/Secretaria Administrativa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=208"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Nota de Empenho — DOU 03/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 14ª Região › Tribunal Pleno › Presidência › Diretoria-Geral › Secretaria Administrativa
+
+## EXTRATO DE CONTRATO
+
+PROAD Nº 379/2026. Nota de Empenho nº 2026NE000826, emitida em 20/10/2026. Contratante: TRT 14ª REGIÃO. Contratada: HIDROENERGY INDUSTRIA E COMERCIO LTDA, CNPJ 51.744.788/0001-81. Objeto: Aquisição de materiais elétricos, destinados a atender as necessidades de manutenção preventiva e corretiva nas instalações elétricas dos imóveis deste Tribunal. Fundamento Legal: Artigo 28, I, da Lei 14.133/2021. Dotação Orçamentária: Programa de Trabalho 168137 - Apreciação de Causas na Justiça do Trabalho - Despesas Diversas. Natureza da Despesa 3.3.90.30 - Material de Consumo. Valor Total: R$3.808,30

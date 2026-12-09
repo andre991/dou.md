@@ -1,0 +1,20 @@
+---
+id: "52473966"
+id_materia: "24696559"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "40"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=40"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 03/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Gabinete do Ministro
+
+## EXTRATO DE TERMO ADITIVO
+
+PROCESSO: 71000.031155/2025-01. ESPÉCIE: Protocolo de Intenções - MDS Nº 55/2025. PARTÍCIPES: Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), a SALTO LTDA., a ASSOCIAÇÃO IMPACT HUB BRASIL e a COMPANHIA DE IMPACTO S/A, neste ato representados, respectivamente, pelo Ministro de Estado JOSÉ WELLINGTON BARROSO DE ARAÚJO DIAS, o Diretor Sr. HENRIQUE CONCA BUSSACOS, a Presidente Sra. LICIA MESQUITA RAMOS e a Diretora Sra. GABRIELA WERNER. OBJETO: O presente Termo Aditivo tem por objeto prorrogar o prazo de vigência do Protocolo de Intenções MDS nº 55/2025, mediante alteração da Cláusula Sexta - Do Prazo e Vigência. Fundamentação Legal: Lei nº 14.133, de 1º de abril de 2021. Vigência: 48 (quarenta e oito) meses, com início em 1º de janeiro de 2027, encerrando-se em 31 de dezembro de 2030. Data de Assinatura: 01/12/2026. Assinaturas: José Wellington Barroso de Araújo Dias, pelo MDS; Henrique Conca Bussacos, pela Salto Ltda.; Licia Mesquita Ramos, pela Associação Impact Hub Brasil; Gabriela Werner, pela Companhia de Impacto S/A.

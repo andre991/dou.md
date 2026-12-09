@@ -1,0 +1,26 @@
+---
+id: "52482242"
+id_materia: "24693569"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158138"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "77"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia da Paraíba › Reitoria
+
+## EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158138
+
+Número do Contrato: 14/2022.
+
+Nº Processo: 23381.003916/2022-01.
+
+Pregão. Nº 9/2022. Contratante: IFPB - REITORIA. Contratado: 17.310.402/0001-95 - 5S SEGURANCA DE VALORES LTDA. Objeto: Inclusão do benefício de reembolso-creche, com fundamento no Art. 3o, inciso iii, e Art. 5o do Decreto no 12.174, de 11 de setembro de 2024 (incluído pelo Decreto no 12.926, de 13 de abril de 2026), e na Instrução Normativa SEGES/MGI no 147, de 13 de abril de 2026.. Vigência: 27/11/2026 a 04/12/2027. Valor Total Atualizado do Contrato: R$ 148.820,40. Data de Assinatura: 27/11/2026.
+
+(COMPRASNET 4.0 - 27/11/2026).

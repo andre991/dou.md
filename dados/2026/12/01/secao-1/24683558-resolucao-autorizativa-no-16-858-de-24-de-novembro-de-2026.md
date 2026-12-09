@@ -1,0 +1,56 @@
+---
+id: "52426251"
+id_materia: "24683558"
+titulo: "RESOLUÇÃO AUTORIZATIVA Nº 16.858, DE 24 DE NOVEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "150"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=150"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 01/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Diretoria Colegiada
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.858, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.025654/2026-89. Interessado: Graça Aranha Silvânia Transmissora de Energia S.A., CNPJ nº 53.819.657/0001‐41. Objeto: Declarar de utilidade pública, para desapropriação, em favor da Graça Aranha Silvânia Transmissora de Energia S.A., as áreas de terra necessárias à implantação da Estação Repetidora Balsas, localizada no estado do Maranhão. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.859, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.025654/2026-89. Interessado: Graça Aranha Silvânia Transmissora de Energia S.A., CNPJ nº 53.819.657/0001‐41. Objeto: Declarar de utilidade pública, para desapropriação, em favor da Graça Aranha Silvânia Transmissora de Energia S.A., as áreas de terra necessárias à implantação da Estação Repetidora Niquelândia e respectivo acesso, localizada no estado de Goiás. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.860, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.025654/2026-89. Interessado: Graça Aranha Silvânia Transmissora de Energia S.A., CNPJ nº 53.819.657/0001‐41. Objeto: Declarar de utilidade pública, para desapropriação, em favor da Graça Aranha Silvânia Transmissora de Energia S.A., as áreas de terra necessárias à implantação da Estação Repetidora Peixe e respectivo acesso, localizada no estado de Tocantins. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.861, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.025654/2026-89. Interessado: Graça Aranha Silvânia Transmissora de Energia S.A., CNPJ nº 53.819.657/0001‐41. Objeto: Declarar de utilidade pública, para desapropriação, em favor da Graça Aranha Silvânia Transmissora de Energia S.A., as áreas de terra necessárias à implantação da Estação Repetidora Ponte Alta do Tocantins e respectivo acesso, localizada no estado de Tocantins. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO
+
+## RESOLUÇÃO AUTORIZATIVA Nº 16.862, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
+
+Processo nº: 48500.025654/2026-89. Interessado: Graça Aranha Silvânia Transmissora de Energia S.A., CNPJ nº 53.819.657/0001‐41. Objeto: Declarar de utilidade pública, para desapropriação, em favor da Graça Aranha Silvânia Transmissora de Energia S.A., as áreas de terra necessárias à implantação da Estação Repetidora São Felix de Balsas e respectivo acesso, localizada no estado do Maranhão. A íntegra desta Resolução consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO

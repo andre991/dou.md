@@ -1,0 +1,20 @@
+---
+id: "52487969"
+id_materia: "24668935"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "177"
+orgao: "Ineditoriais/Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 04/12/2026
+
+> **Órgão:** Ineditoriais › Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul
+
+## EXTRATO DE TERMO ADITIVO
+
+Processo 00001.000169/2026; Termo Aditivo 077/2026; Contratante: Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul - AGEVAP; CNPJ: 05.422.000/0001-01; Contratada: HCF NETWORK TECNOLOGIA E REPRESENTAÇÕES DE TI LTDA; CNPJ: 07.862.369/0001-52; Objeto: O acréscimo quantitativo de 34 (trinta e quatro) licenças Microsoft 365 Business Standard; Prazo: 10 meses; Valor: R$ 7.302,92; Data de Assinatura: 19/11/2026.

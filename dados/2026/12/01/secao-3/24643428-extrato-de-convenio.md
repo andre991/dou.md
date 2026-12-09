@@ -1,0 +1,22 @@
+---
+id: "52418884"
+id_materia: "24643428"
+titulo: "EXTRATO DE CONVÊNIO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "148"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Psicologia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=148"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 01/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Federal de Psicologia
+
+## EXTRATO DE CONVÊNIO
+
+Processo nº 571000585.000065/2026-95. Convênio nº 16/2026.
+
+Convenente: CONSELHO REGIONAL DE PSICOLOGIA DA 10ª REGIÃO-PA/AP, CNPJ nº 37.115.540/0001-20. Objeto: Fomento financeiro das atividades do Centro de Referência Técnica em Psicologia e Políticas Públicas (CREPOP). Valor: R$ 301.519,00. Vigência: 16/11/2026 a 16/11/2027. Data de assinatura: 16/11/2026.

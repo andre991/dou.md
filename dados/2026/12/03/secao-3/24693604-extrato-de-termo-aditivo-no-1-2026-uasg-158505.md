@@ -1,0 +1,26 @@
+---
+id: "52480764"
+id_materia: "24693604"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158505"
+tipo: "Retificação"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "49"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/CAMPUS PANAMBI"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=49"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Retificação — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia Farroupilha › CAMPUS PANAMBI
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158505
+
+Número do Contrato: 15/2025.
+
+Nº Processo: 23240.004610/2025-11.
+
+Pregão. Nº 90045/2024. Contratante: INST.FED.FARROUPILHA CAMPUS PANAMBI. Contratado: 08.475.237/0001-30 - A.P. DUARTE & CIA LTDA. Objeto: Reajuste de valor e retificação de cláusulas. Vigência: 26/11/2026 a 05/05/2028. Valor Total Atualizado do Contrato: R$ 63.765,00. Data de Assinatura: 26/11/2026.
+
+(COMPRASNET 4.0 - 26/11/2026).

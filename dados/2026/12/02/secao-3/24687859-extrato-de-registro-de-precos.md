@@ -1,0 +1,20 @@
+---
+id: "52443612"
+id_materia: "24687859"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+tipo: "Aviso de Registro de Preços"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "105"
+orgao: "Ministério da Educação/Universidade Federal de São Paulo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=105"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Registro de Preços — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal de São Paulo
+
+## EXTRATO DE REGISTRO DE PREÇOS
+
+A Universidade Federal de São Paulo torna público o registro de preços nº 113/2026.. PREGÃO ELETRÔNICO nº 113/2026. OBJETO: Registro de preços para contratação de aquisição de materiais de consumo e equipamentos audiovisual para atender às demandas do Campus Guarulhos da Universidade Federal de São Paulo. EMPRESA: PRODUMIX COMERCIO E SERVIÇOS LTDA- CNPJ nº: 26.132.614/0001-10 - VALOR TOTAL: R$ 42.500,00.. DATA DE ASSINATURA: 01/12/2026. VIGÊNCIA: 12 meses. Os itens e respectivos valores registrados podem ser consultados no site https://www.gov.br/compras/pt-br/Acesso Livre. Michele Lopes da Cruz - Pregoeira

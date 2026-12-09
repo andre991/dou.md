@@ -1,0 +1,36 @@
+---
+id: "52498527"
+id_materia: "24687729"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "252"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal da Estância Turística de Batatais"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=252"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 04/12/2026
+
+> **Órgão:** Prefeituras › Estado de São Paulo › Prefeitura Municipal da Estância Turística de Batatais
+
+## AVISO DE INEXIGIBILIDADE DE LICITAÇÃO
+
+Processo de Inexigibilidade nº 51/26
+
+A Prefeitura da Estância Turística de Batatais, neste ato legalmente representada pelas Secretária Municipal de Saúde e Secretária Municipal de Assistência Social, RATIFICA, nos termos do artigo 74 inciso I da Lei Federal 14.133/2021 e atualizações posteriores, o processo de Inexigibilidade nº 51/26; Contratada: NP Tecnologia e Gestão de Dados Ltda.; Objeto: Assinatura de ferramenta de pesquisa e comparação de preços e soluções integradas praticados pela Administração Pública, mediante disponibilização de 03(três) licenças simultâneas de software, pelo período de 12(doze) meses consecutivos; Valor: R$ 38.250,00; Código de Cadastro no PNCP: 45299104000187-1-000185/2026, parecer e informações constantes no processo.
+
+Batatais - SP, 1º de dezembro de 2026.
+
+Vanessa Cristina Silva Mazaron
+
+Secretária Municipal de Saúde
+
+Aline Cristina Duarte
+
+Secretária Municipal de Assistência Social
+
+## EXTRATO DE CONTRATO
+
+Credenciamento 01/2026 - 6010/2026 - Contratada: Santa Casa de Misericórdia e Beneficencia Portuguesa; Valor: R$ 67.349,60; Assinatura: 09.11.2026; Objeto: Prestação de serviço de exames de média e alta complexidade; Id contrato PNCP: 45299104000187-1-000109/2026; Vigência: 12 (doze) meses. Bts, 01.12.2026 - Vanessa Cristina Silva Mazaron - Secretária Municipal de Saúde.

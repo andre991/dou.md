@@ -1,0 +1,26 @@
+---
+id: "52426041"
+id_materia: "24683501"
+titulo: "DELIBERAÇÃO PAS Nº 29/GREFL/SFC, DE 14 DE OUTUBRO DE 2026"
+tipo: "Deliberação"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "196"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Florianópolis"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Deliberação — DOU 01/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Agência Nacional de Transportes Aquaviários › Superintendência de Fiscalização e Coordenação das Unidades Regionais › Gerência Regional de Florianópolis
+
+## DELIBERAÇÃO PAS Nº 29/GREFL/SFC, DE 14 DE OUTUBRO DE 2026
+
+O Gerente Regional Sul - Florianópolis - da Agência Nacional de Transportes Aquaviários - ANTAQ, no uso das atribuições que lhe são conferidas pelo Regimento Interno da Agência e considerando a análise dos fatos apurados, consignados no Processo de Fiscalização nº 50300.010476/2024-28, decide:
+
+I - pela subsistência do Auto de Infração nº 006565-0 (SEI nº 2291577), lavrado em face de NAVEGAÇÃO CAISM MURATTA LTDA., CNPJ nº 92.653.823/0001-34;
+
+II - pela aplicação da penalidade de ADVERTÊNCIA, por não comprovar operação comercial por período superior a 180 dias, com infração capitulada no art. 32, inciso I, da Resolução ANTAQ nº 62/2021.
+
+MAURÍCIO MEDEIROS DE SOUZA

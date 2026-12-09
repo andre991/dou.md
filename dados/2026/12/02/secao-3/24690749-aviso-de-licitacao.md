@@ -1,0 +1,28 @@
+---
+id: "52450011"
+id_materia: "24690749"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "257"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Santo Antônio do Descoberto"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso — DOU 02/12/2026
+
+> **Órgão:** Prefeituras › Estado de Goiás › Prefeitura Municipal de Santo Antônio do Descoberto
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 41/2026
+
+EDITAL RETIFICADO. Abertura: 14 de Dezembro de 2026, às 10h00min, do tipo menor preço, local de realização: no endereço eletrônico https://bnc.org.br/. Objeto: Registro de Preços para aquisição de materiais de limpeza, higiene e descartáveis para atender às demandas da Prefeitura Municipal, Secretarias e dos Fundos Municipais de Santo Antônio do Descoberto - GO. Informações e cópia do edital poderão ser obtidas no portal eletrônico www.santoantoniododescoberto.go.gov.br ou e-mail: licitacao@santoantoniododescoberto.go.gov.br.
+
+Santo Antônio do Descoberto - GO, 1º de dezembro de 2026.
+
+WANDERSON DUTRA CORREA
+
+Agente de Contratação

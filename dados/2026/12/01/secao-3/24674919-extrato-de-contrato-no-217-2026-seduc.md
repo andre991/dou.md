@@ -1,0 +1,22 @@
+---
+id: "52418689"
+id_materia: "24674919"
+titulo: "EXTRATO DE CONTRATO Nº 217/2026 - SEDUC"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "212"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PIRIPIRI"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=212"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 01/12/2026
+
+> **Órgão:** Prefeituras › Estado do Piauí › PREFEITURA MUNICIPAL DE PIRIPIRI › SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PIRIPIRI
+
+## EXTRATO DE CONTRATO Nº 217/2026 - SEDUC
+
+Espécie: Contrato para serviços: Procedimento licitatório P.E N° 41/2026-Compras Gov nº 35/2026. OBJETO: Registro de preço para futura e eventual aquisição de material gráfico para atender às necessidades da Secretaria Municipal de Educação de Piripiri-PI SEDUC. CONTRATANTE: O MUNICÍPIO DE PIRIPIRI, através da SECRETARIA MUNICIPAL DE EDUCAÇÃO, pessoa jurídica de direito público interno, CNPJ. nº 63.723.600/0001-06. CONTRATADA: RB COMUNICAÇÃO VISUAL LTDA, inscrita no C.N.P.J. (MF)
+
+sob o n.º 27.232.288/0001-86, VALOR DE R$ 24.512,60. DATA DA ASSINATURA: 09/11/2026. HOLAYNA SILVA FERNANDES, Pregoeira.

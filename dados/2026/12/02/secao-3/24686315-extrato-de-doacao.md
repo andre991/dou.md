@@ -1,0 +1,20 @@
+---
+id: "52440154"
+id_materia: "24686315"
+titulo: "EXTRATO DE DOAÇÃO"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "4"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Mato Grosso"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=4"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 02/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado do Mato Grosso
+
+## EXTRATO DE DOAÇÃO
+
+Processo: nº 21000.056410/2025-41. ESPÉCIE: Termo de Doação de Bens, que celebram o MINISTÉRIO DA AGRICULTURA E PECUÁRIA - MAPA e o MUNICÍPIO DE GLÓRIA D'OESTE/MT. OBJETO: Doação de bens móveis (maquinário agrícola) relacionados no Termo de Doação nº 1600/2026, em favor do DONATÁRIO, no âmbito do Programa Nacional de Modernização e Apoio à Produção Agrícola - PROMAQ, para utilização exclusiva no atendimento dos objetivos da política pública de mecanização agrícola, com fundamento na Lei nº 14.133, de 1º de abril de 2021, no Decreto nº 12.785, de 19 de dezembro de 2025, Portaria MAPA nº 775, de 18 de fevereiro de 2025. DATA DA ASSINATURA: 25 de novembro de 2026. SIGNATÁRIOS: pelo MINISTÉRIO DA AGRICULTURA E PECUÁRIA - MAPA: EDSON PAULINO DE OLIVEIRA - Superintendente de Agricultura e Pecuária do Estado de Mato Grosso; pelo MUNICÍPIO DE GLÓRIA D'OESTE/MT: GHEYSA MARIA BONFIM BORGATO - Prefeita do Município de Glória D'Oeste/MT.

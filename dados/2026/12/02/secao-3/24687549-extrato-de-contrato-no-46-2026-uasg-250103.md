@@ -1,0 +1,28 @@
+---
+id: "52452648"
+id_materia: "24687549"
+titulo: "EXTRATO DE CONTRATO Nº 46/2026 - UASG 250103"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "182"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal de Ipanema"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 02/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Especializada à Saúde › Departamento de Gestão Hospitalar no Estado do Rio de Janeiro › Hospital Federal de Ipanema
+
+## EXTRATO DE CONTRATO Nº 46/2026 - UASG 250103
+
+Nº Processo: 33401.057219/2025-83.
+
+Pregão Nº 90014/2025. Contratante: HOSPITAL FEDERAL DE IPANEMA.
+
+Contratado: 46.271.011/0001-07 - ERVIEGAS QUIMICA FINA E PLASTICOS LTDA. Objeto: O objeto do presente instrumento é a aquisição de materiais permanentes destinados a atender a área de anatomia patológica do hospital federal de ipanema, conforme condições e quantidades estabelecidas, nos termos da tabela abaixo, nas condições estabelecidas no termo de referência..
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 11/11/2026 a 11/11/2027. Valor Total: R$ 1.458,00. Data de Assinatura: 11/11/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

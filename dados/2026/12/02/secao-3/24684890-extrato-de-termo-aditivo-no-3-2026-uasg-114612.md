@@ -1,0 +1,26 @@
+---
+id: "52455252"
+id_materia: "24684890"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 114612"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "174"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual no Rio Grande do Norte"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=174"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério do Planejamento e Orçamento › Fundação Instituto Brasileiro de Geografia e Estatística › Unidade Estadual no Rio Grande do Norte
+
+## EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 114612
+
+Número do Contrato: 90041/2023.
+
+Nº Processo: 03624.000223/2023-22.
+
+Dispensa. Nº 90041/2023. Contratante: UNIDADE ESTADUAL DO IBGE NO RIO G. NORTE. Contratado: 47.036.046/0001-24 - PIT STOP DISTRIBUIDORA DE AGUA E GAS LTDA. Objeto: Acrescentar 25% do valor inicial atualizado do contrato. Passrá de 72 garrafões para 90 garrafões.. Vigência: 01/10/2026 a 03/12/2026. Valor Total Atualizado do Contrato: R$ 765,00. Data de Assinatura: 30/09/2026.
+
+(COMPRASNET 4.0 - 30/09/2026).

@@ -1,0 +1,46 @@
+---
+id: "52521766"
+id_materia: "24717212"
+titulo: "RESOLUÇÃO-RE nº 4.749, DE 3 DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "221"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Cosméticos e Saneantes"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=221"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 07/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 3ª Diretoria › Gerência-Geral de Cosméticos e Saneantes
+
+## RESOLUÇÃO-RE nº 4.749, DE 3 DE DEZEMBRO DE 2026
+
+O GERENTE-GERAL DE COSMÉTICOS E SANEANTES DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA no uso das atribuições que lhe confere o art. 129, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Deferir as petições de transferência de titularidade e, por consequente, cancelar o registro dos produtos saneantes de risco 2 (dois), conforme relação anexa.
+
+Art. 2º Esta Resolução entra em vigor no prazo de 90 (noventa) dias após a sua publicação.
+
+BRUNO GONÇALVES ARAÚJO RIOS
+
+ANEXO
+
+DA ILHA COMERCIO DE ALCOOL LTDA. / 78.700.929/0001-10
+
+ÁLCOOL EM GEL 70° INPM FRILAR
+
+25351.211973/2014-03 / 301660011
+
+391 - REG. SANEANTES - Cancelamento de Registro de Produto de Risco 2 por Transferência de Titularidade / 1192074262
+
+--------------------------------------
+
+CNA S.A. / 60.881.299/0001-62
+
+ÁLCOOL EM GEL 70° INPM FRILAR
+
+25351.211601/2026-34 / 303020044
+
+333 - REG. SANEANTES - Transferência de Titularidade de Produto de Risco 2 / 1263220266

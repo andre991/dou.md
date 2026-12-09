@@ -1,0 +1,20 @@
+---
+id: "52513205"
+id_materia: "24713317"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "91"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência em São Paulo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=91"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 07/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria do Patrimônio da União › Superintendência em São Paulo
+
+## EXTRATO DE CONTRATO
+
+PROCESSO: 10154.056039/2025-48 INSTRUMENTO: Concessão de Direito Real de Uso Gratuita OUTORGANTE: União OUTORGADO: ASSOCIACAO ESPERANCA DE UM NOVO MILENIO OBJETO: RIP: 7107 0002038-33; Localização: RUA DO BOSQUE, nº S/N AREA 1, BARRA FUNDA, São Paulo, São Paulo ÁREA DO TERRENO DA UNIÃO: 2.897,00 m² ÁREA DA BENFEITORIA: 0,00 m² VALOR DO IMÓVEL: R$ 17.574.969,17 FINALIDADE: Implantação do Condomínio Eunice Paiva I com capacidade de prover aproximadamente 206 (duzentos e seis) unidades habitacionais em benefício de famílias de baixa renda. FAMÍLIAS BENEFICIADAS:206,00 FUNDAMENTO LEGAL: art. 7° do Decreto-Lei nº 271, de 28 de fevereiro de 1967 e art. 18, inciso II, § 1° da Lei nº 9.636, de 15 de maio de 1998 PRAZO DE VIGÊNCIA: 4 anos DATA DE ASSINATURA: 03.12.2026.

@@ -1,0 +1,26 @@
+---
+id: "52414141"
+id_materia: "24679469"
+titulo: "PORTARIA Nº 408/SVPM, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "15"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Serviço de Veteranos e Pensionista da Marinha"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Diretoria-Geral do Pessoal da Marinha › Diretoria do Pessoal da Marinha › Serviço de Veteranos e Pensionista da Marinha
+
+## PORTARIA Nº 408/SVPM, DE 26 DE NOVEMBRO DE 2026
+
+O DIRETOR DO SERVIÇO DE VETERANOS E PENSIONISTAS DA MARINHA, no uso da subdelegação de competência que lhe confere o contido no art. 1º da Portaria nº 176/2025, da Diretoria do Pessoal da Marinha, resolve:
+
+Art. 1º Conceder pensão a MARIA ELIZABETH DE SOUZA, na qualidade de viúva do ex-servidor EDISON EUCLYDES DE SOUZA, ocupante do cargo de Agente de Serviços de Engenharia, Matrícula SIAPE nº 0971860, do Quadro de Pessoal do Comando da Marinha, falecido na condição de aposentado, em 23 de agosto de 2026, com fundamento no inciso I do art. 3º da Portaria SGP/SEDGG/ME nº 4645, de 24 de maio de 2022, de acordo com o art. 217 da Lei nº 8.112, de 11 de dezembro de 1990, e arts. 23 e 24 da Emenda Constitucional nº 103, de 12 de novembro de 2019.
+
+Art. 2º Os efeitos desta Portaria entram em vigor em 23 de agosto de 2026, data do óbito do instituidor.
+
+CMG (IM) ROBSON APARECIDO CAMPOS DE LIMA

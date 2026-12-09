@@ -1,0 +1,24 @@
+---
+id: "52449119"
+id_materia: "24690442"
+titulo: "PORTARIA DE PESSOAL DRJ03 Nº 38, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "38"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Delegacia da Receita Federal  de Julgamento"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=38"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 02/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Delegacia da Receita Federal  de Julgamento
+
+## PORTARIA DE PESSOAL DRJ03 Nº 38, DE 1º DE DEZEMBRO DE 2026
+
+O DELEGADO SUBSTITUTO DA DELEGACIA DE JULGAMENTO DA RECEITA FEDERAL DO BRASIL 03 (DRJ03), no uso da competência que lhe confere o art. 362, inciso II, Anexo I do Regimento Interno da Secretaria Especial da Receita Federal do Brasil do Ministério da Economia, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, publicada no DOU de 27 de julho de 2020, c/c artigo 13 da Portaria MF nº 20, de 17 de fevereiro de 2023, publicada no DOU de 22 de fevereiro de 2023, resolve:
+
+Designar o servidor LEANDRO SANTOS DOS SANTOS, Auditor-Fiscal da Receita Federal do Brasil, matrícula Siapecad nº 01494130 em exercício na Terceira Turma da DRJ03 (TUR3), para atuar como julgador "ad hoc" na sessão de Julgamento da Quarta Turma da DRJ03 (TUR4) a ser realizada no dia 15 de dezembro de 2026.
+
+RAIMUNDO PARENTE DE ALBUQUERQUE JUNIOR

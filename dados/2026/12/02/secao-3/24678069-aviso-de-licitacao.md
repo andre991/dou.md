@@ -1,0 +1,34 @@
+---
+id: "52441818"
+id_materia: "24678069"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "313"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Jahu"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=313"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso — DOU 02/12/2026
+
+> **Órgão:** Prefeituras › Estado de São Paulo › Prefeitura Municipal de Jahu
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 192/2026
+
+PROCESSO n.º 0300011020/2026-PG-3 - MODALIDADE: PREGÃO ELETRÔNICO N.º 192/2026 - SISTEMA DE REGISTRO DE PREÇO Nº 076/2026.
+
+OBJETO: Registro de Preços Para Contratação de Serviços Para Impressão de Imagens Médicas Pelo Período de 12 Meses.
+
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS: 16 de dezembro de 2026 - HORÁRIO: 09:00 horas.
+
+O Edital estará disponível a partir de 02 de dezembro de 2026, no Departamento de Licitações situada na Rua Paissandu, 444, Centro no município de Jaú, através de mídia eletrônica, mediante o fornecimento pelo interessado de um Pen Drive; no sistema eletrônico de contratações denominado SCPI - Portal de Compras - Pregão Eletrônico - FIORILLI, (http://servicos.jau.sp.gov.br:8079/COMPRASEDITAL/) ou no site www.jau.sp.gov.br/licitacoes - GRATUITO - INFORMAÇÕES: fone (14) 3602-1718 ou (14) 3602-1804 das 08:00 às 17:00 horas.
+
+Jahu, 27 de novembro de 2026.
+
+NELSON RICARDO SANCHES
+
+SECRETÁRIO DE ECONOMIA E FINANÇAS

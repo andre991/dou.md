@@ -1,0 +1,28 @@
+---
+id: "52435958"
+id_materia: "24682268"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "252"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Varjota"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 02/12/2026
+
+> **Órgão:** Prefeituras › Estado do Ceará › Prefeitura Municipal de Varjota
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 17.26-PE-ESP
+
+A Prefeitura Municipal de Varjota torna público que a partir do dia 02 de Dezembro de 2026, estará disponível o Cadastramento das Propostas de Preços no Site: https://compras.m2atecnologia.com.br/, referente ao Pregão Eletrônico Nº 017.26-PE-ESP, cujo Objeto é: Aquisição de materiais esportivos diversos para implementação e desenvolvimento do Projeto Esportivo Movimenta Varjota, junto a Secretaria de Esporte e Juventude deste Município. Início da Sessão: dia 16 de Dezembro de 2026 às 08h00min. O referido Edital poderá ser adquirido no Site: https://municipios.tce.ce.gov.br/, no Site: https://compras.m2atecnologia.com.br/ ou ainda no horário de 08h00min as 14h00min na Sala da Comissão de Licitação, situada na Rua Artur Ramos, 268 e 323, Centro, Varjota.
+
+Varjota/CE, 30 de novembro de 2026.
+
+Francisco César Farias de Aquino
+
+Agente de Contratação / Pregoeiro

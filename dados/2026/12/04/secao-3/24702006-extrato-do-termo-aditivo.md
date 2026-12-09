@@ -1,0 +1,20 @@
+---
+id: "52498344"
+id_materia: "24702006"
+titulo: "Extrato do Termo Aditivo"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "202"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 04/12/2026
+
+> **Órgão:** Prefeituras › Estado do Ceará › Prefeitura Municipal de Trairi
+
+## Extrato do Termo Aditivo
+
+Extrato do 5º Aditivo Contratual nº 20220397. A Secretaria de Infraestrutura do Município de Trairi/CE, torna público o Extrato do 5º Aditivo de Vigência Contratual n° 20220397, resultante da Concorrência Pública nº 2022.01.11.001 com Objeto: Pavimentação em pedra tosca de diversas ruas no Bairro Boa Esperança no Município de Trairi- Etapa 0' - MAPP: 5138; Contratada: Construtura & Serviços Sobralenses EIRELI, CNPJ: 33.159.524/0001-89; Valor do Contrato: R$ 615.280,59 (seiscentos e quinze mil, duzentos e oitenta reais e cinquenta e nove centavos). Vigência: Prazo de até 27/12/2024 a 27/06/2025.

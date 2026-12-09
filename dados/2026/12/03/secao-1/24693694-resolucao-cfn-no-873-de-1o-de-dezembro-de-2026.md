@@ -1,0 +1,67 @@
+---
+id: "52471536"
+id_materia: "24693694"
+titulo: "RESOLUÇÃO CFN Nº 873, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "325"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
+ementa: "Fixa os valores de anuidades devidas pelos profissionais aos Conselhos Regionais de Nutrição da 3ª Região (CRN-3) e da 4ª Região (CRN-4), para o exercício de 2027, e dá outras providências."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=325"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 03/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Federal de Nutrição
+
+## RESOLUÇÃO CFN Nº 873, DE 1º DE DEZEMBRO DE 2026
+
+Fixa os valores de anuidades devidas pelos profissionais aos Conselhos Regionais de Nutrição da 3ª Região (CRN-3) e da 4ª Região (CRN-4), para o exercício de 2027, e dá outras providências.
+
+A Presidente do Conselho Federal de Nutrição (CFN), no uso das atribuições que lhe são conferidas pela Lei nº 6.583, de 20 de outubro de 1978, regulamentada pelo Decreto nº 84.444, de 30 de janeiro de 1980, e no Regimento Interno do CFN, aprovado pela Resolução CFN nº 758, de 14 de setembro de 2023, em cumprimento ao disposto na Lei nº 12.514, de 28 de outubro de 2011, em conformidade com a Resolução CFN nº 734, de 3 de outubro de 2022, e tendo em vista o que foi deliberado na 578ª Reunião Plenária Ordinária, realizada no formato híbrido no dia 28 de novembro de 2026, resolve:
+
+Art. 1º Fixar, para o exercício de 2027, os seguintes valores de anuidades devidas pelos profissionais inscritos nos Conselhos Regionais de Nutrição da 3ª Região (CRN-3) e da 4ª Região (CRN-4):
+
+I - Para os nutricionistas: R$ 625,67 (seiscentos e vinte e cinco reais e sessenta e sete centavos);
+
+II - Para os técnicos em nutrição e dietética: R$ 312,84 (trezentos e doze reais e oitenta e quatro centavos) .
+
+§ 1º As anuidades previstas neste artigo poderão ser pagas da seguinte forma:
+
+a) Em cota única, com vencimento no dia 30 de junho de 2027, sem qualquer desconto;
+
+b) Em 10 (dez) parcelas mensais, com vencimentos no último dia dos meses de janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro e outubro de 2027;
+
+§ 2º O pagamento dos valores de anuidades de que tratam os incisos I e II deste artigo poderá ainda ocorrer, sem qualquer acréscimo, até o dia 10 (dez) do mês subsequente aos meses previstos nas alíneas "a" e "b" do § 1º deste artigo.
+
+Art. 2º As anuidades de que trata o art. 1º desta Resolução poderão ser pagas, em cota única, até o dia 31 de janeiro de 2027, nos seguintes valores reduzidos no percentual de 15% (quinze por cento):
+
+I - Nutricionistas: R$ 531,82 (quinhentos e trinta e um reais e oitenta e dois centavos);
+
+II - Técnicos em nutrição e dietética: R$ 265,92 (duzentos e sessenta e cinco reais e noventa e dois centavos).
+
+Parágrafo único. A quitação dos valores de anuidades de que trata este artigo poderá ainda ocorrer, sem qualquer acréscimo, até o dia 10 (dez) do mês subsequente ao de referência.
+
+Art. 3º Os profissionais inscritos em municípios nos quais, por razão de fator ambiental, seja decretado estado de calamidade pública na vigência dos prazos previstos nas alíneas "a" e "b" do § 1º do art. 1º, poderão ser contemplados com a prorrogação do vencimento de seus boletos ao limite de até 60 (sessenta) dias a contar do vencimento original da parcela, mediante ato justificado do(a) Presidente do CRN, sobre o qual deverá dar ciência ao CFN.
+
+Art. 4º Os acréscimos pelo pagamento com atraso, a cobrança e as demais questões relacionadas às anuidades serão reguladas pelas normas gerais aplicáveis às anuidades constantes de resolução própria do CFN.
+
+Art. 5º As anuidades referentes à inscrição secundária serão devidas exclusivamente ao Conselho Regional onde a atividade profissional estiver sendo exercida, observadas as disposições previstas na legislação vigente.
+
+§ 1º O pagamento da anuidade da inscrição principal não exime o profissional da obrigação de quitação junto ao CRN correspondente à inscrição secundária, nos seguintes valores:
+
+I - Para os Nutricionistas: R$ 125,13 (cento e vinte e cinco reais e treze centavos);
+
+II - Para os Técnicos em Nutrição e Dietética: R$ 62,57 (sessenta e dois reais e cinquenta e sete centavos);
+
+§ 2º É vedada a cobrança em duplicidade para o mesmo exercício financeiro.
+
+§ 3º A quitação dos valores de anuidades de que trata este artigo poderá ainda ocorrer, sem qualquer acréscimo, até o dia 10 (dez) do mês subsequente ao de referência.
+
+Art. 6º Fica revogada a Resolução CFN nº 828, de 1º de dezembro de 2025.
+
+Art. 7º Esta Resolução entra em vigor na data de sua publicação e produzirá efeitos a partir de 1º de janeiro de 2027.
+
+MANUELA DOLINSKY

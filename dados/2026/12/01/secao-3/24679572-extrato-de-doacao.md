@@ -1,0 +1,20 @@
+---
+id: "52415754"
+id_materia: "24679572"
+titulo: "EXTRATO DE DOAÇÃO"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "9"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Milho e Sorgo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=9"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 01/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Empresa Brasileira de Pesquisa Agropecuária › Embrapa Milho e Sorgo
+
+## EXTRATO DE DOAÇÃO
+
+Extrato de Termo de Entrega e Recebimento de bem patrimonial; Partes: Empresa Brasileira de Pesquisa Agropecuária - Embrapa e Fundação de Apoio à Pesquisa e ao Desenvolvimento - Faped; Objeto: Formalizar a entrega à Embrapa, em caráter definitivo e gratuito, dos bens patrimoniais relacionados no termo n° 428/2026 - Faped. Valor: R$3.598,27; Modalidade de licitação: Não se aplica; Data da Lavratura: 27/11/2026; Signatários: Vinícius Pereira Guimarães - Chefe-Geral e Vanessa França Abreu Lacerda - Chefe Adjunta de Administração da Embrapa Milho e Sorgo, e Robert Eugene Schaffert - Diretor Executivo - Faped.

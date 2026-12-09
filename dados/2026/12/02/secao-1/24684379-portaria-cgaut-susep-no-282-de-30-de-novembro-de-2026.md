@@ -1,0 +1,32 @@
+---
+id: "52436465"
+id_materia: "24684379"
+titulo: "PORTARIA CGAUT/SUSEP nº 282, de 30 De NOVEMBRO de 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "129"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=129"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 02/12/2026
+
+> **Órgão:** Ministério da Fazenda › Superintendência de Seguros Privados › Diretoria de Organização de Mercado e Regulação de Conduta › Coordenação-Geral de Autorizações
+
+## PORTARIA CGAUT/SUSEP nº 282, de 30 De NOVEMBRO de 2026
+
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no artigo I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso I do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.619410/2026-81, resolve:
+
+Art.1º Ficam homologadas as seguintes deliberações tomadas pelos acionistas de KAPAM SEGURADORA S.A., CNPJ nº 55.843.756/0001-94, com sede na cidade de Florianópolis - SC, nas assembleias gerais extraordinárias realizadas em 10 de março de 2026, 15 de abril de 2026 e 3 de junho de 2026:
+
+I - aumento do capital social em R$250.000,00, elevando-o para R$2.750.000,00, dividido em 2.110.000 ações, sendo 1.055.000 ordinárias e 1.055.000 preferenciais, todas nominativas e sem valor nominal; e
+
+II - reforma e consolidação do estatuto social.
+
+Art. 2º Ratificar que a parcela a integralizar do capital social no valor de R$100.000,00 deverá ser integralizada no prazo de doze meses.
+
+Art. 3º Esta portaria entra em vigor na data de sua publicação.
+
+MAUREL ALEXIS WEICHERT

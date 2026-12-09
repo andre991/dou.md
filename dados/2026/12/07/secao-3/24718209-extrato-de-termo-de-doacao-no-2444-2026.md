@@ -1,0 +1,30 @@
+---
+id: "52524181"
+id_materia: "24718209"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 2444/2026"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "133"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=133"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 07/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Primária à Saúde
+
+## EXTRATO DE TERMO DE DOAÇÃO Nº 2444/2026
+
+Doador: MINISTÉRIO DA SAÚDE - MS, CNPJ sob nº 00.394.544/0108-14.
+
+Donatário: MUNICÍPIO DE MACAPÁ/AP, CNPJ sob nº 05.995.766/0001-77.
+
+Objeto: Doação de 01 veículo tipo furgão adaptado para utilização como Unidade Odontológica Móvel - UOM e equipamentos, com encargos no valor de R$ 399.380,26 (trezentos e noventa e nove mil, trezentos e oitenta reais e vinte e seis centavos), tendo por finalidade a implantação do Componente Móvel da Atenção à Saúde Bucal, sendo vedada a sua destinação para quaisquer outros fins.
+
+Número Único de Protocolo - NUP 25000.093035/2026-52 e Pregão Eletrônico nº 90105/2024, sob NUP 25000.143425/2023-38.
+
+Signatários: PEDRO DOS SANTOS MARTINS, pelo MUNICÍPIO DE MACAPÁ/AP e ANA LUIZA FERREIRA RODRIGUES CALDAS, pela SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE DO MINISTÉRIO DA SAÚDE - Saps/MS.
+
+Data de Assinatura do Termo de Doação: 11/11/2026.

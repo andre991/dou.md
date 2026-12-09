@@ -1,0 +1,28 @@
+---
+id: "52458081"
+id_materia: "24687655"
+titulo: "EXTRATO DE CONTRATO Nº 48/2026 - UASG 250103"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "182"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal de Ipanema"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 02/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Especializada à Saúde › Departamento de Gestão Hospitalar no Estado do Rio de Janeiro › Hospital Federal de Ipanema
+
+## EXTRATO DE CONTRATO Nº 48/2026 - UASG 250103
+
+Nº Processo: 33401.057219/2025-83.
+
+Pregão Nº 90014/2025. Contratante: HOSPITAL FEDERAL DE IPANEMA.
+
+Contratado: 05.731.550/0001-02 - WEBMED SOLUCOES EM SAUDE LTDA. Objeto: O objeto do presente instrumento é a aquisição de materiais permanentes destinados a atender a área de anatomia patológica do hospital federal de ipanema, conforme condições e quantidades estabelecidas, nos termos da tabela abaixo, nas condições estabelecidas no termo de referência..
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 17/11/2026 a 17/11/2027. Valor Total: R$ 474.000,00. Data de Assinatura: 17/11/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

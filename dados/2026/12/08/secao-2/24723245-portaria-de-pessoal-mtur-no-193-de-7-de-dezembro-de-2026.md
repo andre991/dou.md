@@ -1,0 +1,24 @@
+---
+id: "52545069"
+id_materia: "24723245"
+titulo: "PORTARIA DE PESSOAL MTUR Nº 193, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "47"
+orgao: "Ministério do Turismo/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=47"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério do Turismo › Gabinete do Ministro
+
+## PORTARIA DE PESSOAL MTUR Nº 193, DE 7 DE DEZEMBRO DE 2026
+
+O MINISTRO DE ESTADO DO TURISMO, no uso de suas atribuições, tendo em vista o disposto no inciso II, do art. 6º do Decreto nº 9.794, de 14 de maio de 2019, bem como no Decreto nº 11.416, de 16 de fevereiro de 2023, alterado pelo Decreto nº 12.982, de 21 de maio de 2026, resolve:
+
+Designar OLÍMPIO TAVARES DA SILVA para exercer a função comissionada executiva de Coordenador-Geral, código FCE 1.13, de Tecnologia da Informação, da Subsecretaria de Administração, da Secretaria Executiva deste Ministério, ficando dispensado da função que atualmente ocupa.
+
+GUSTAVO FELICIANO

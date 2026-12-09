@@ -1,0 +1,38 @@
+---
+id: "52513178"
+id_materia: "24712948"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "198"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de São Roque do Canaã"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=198"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 07/12/2026
+
+> **Órgão:** Prefeituras › Estado do Espírito Santo › Prefeitura Municipal de São Roque do Canaã
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 980764-25/2026 - SRP
+
+ID CidadES: 2026.068E0700001.01.0027.
+
+O MUNICÍPIO DE SÃO ROQUE DO CANAÃ - ES, inscrito no CNPJ sob o nº 01.612.865/0001-71, UASG 980764, por meio do Setor de Licitações, TORNA PÚBLICO, para conhecimento de quantos possam se interessar, que na data, horário e local abaixo assinalado, fará realizar licitação na modalidade PREGÃO, sob a forma ELETRÔNICA, pelo modo de disputa ABERTO, com o critério de julgamento MENOR PREÇO POR ITEM conforme processo administrativo nº 003320/2026, objetivando a formalização de registro de preços para futura e eventual aquisição de COMBUSTIVÉIS (Gasolina, Diesel S500, Diesel S10 e ARLA 32), de forma parcelada e ininterrupta, pelo período de 12 (doze) meses, conforme especificações e condições constantes no Anexo I - Termo de Referência.
+
+Prazo final de acolhimento de propostas: 17/12/2026 às 08h00min. Abertura da Sessão Pública: 17/12/2026 às 08h30min.
+
+O edital completo e seus anexos encontram-se disponível:
+
+a) Gratuitamente na internet no site www.saoroquedocanaa.es.gov.br, bem como no Portal de Compras do Governo Federal - www.comprasgovernamentais.gov.br.
+
+b) Para consulta gratuita na sala de licitações na Sede da Prefeitura Municipal de São Roque do Canaã-ES, sito à Rua Lourenço Roldi, 88 - Bairro São Roquinho - São Roque do Canaã-ES - CEP 29.665-000, em dias úteis, de segunda-feira a sexta-feira das 7h30min às 16h30min, período no qual os autos do processo administrativo permanecerão com vista franqueada aos interessados.
+
+São Roque do Canaã - ES, 4 de dezembro de 2026.
+
+GABRIELA PERINI AUER
+
+Assessor do Executivo IV

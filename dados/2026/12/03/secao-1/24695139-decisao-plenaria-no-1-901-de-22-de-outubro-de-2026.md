@@ -1,0 +1,28 @@
+---
+id: "52473108"
+id_materia: "24695139"
+titulo: "DECISÃO PLENÁRIA Nº 1.901, DE 22 DE OUTUBRO DE 2026"
+tipo: "Decisão"
+secao: "DO1"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "322"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Decisão — DOU 03/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Federal de Engenharia e Agronomia
+
+## DECISÃO PLENÁRIA Nº 1.901, DE 22 DE OUTUBRO DE 2026
+
+O Plenário do Confea, reunido em Brasília-DF, no dia 22 de outubro de 2026, apreciando a Deliberação nº 199/2026-CCSS, que trata da Proposta Orçamentária do CREA-SE para o exercício de 2027, considerando a Resolução nº 1138/2023, decidiu aprovar a Proposta Orçamentária por unidade de centro de custos para o exercício de 2027, no valor total de R$ 16.744.973,40 (dezesseis milhões, setecentos e quarenta e quatro mil novecentos e setenta e três reais e quarenta centavos); Processo Sei nº 00.005746/2026-57, conforme demonstrado abaixo:
+
+- Receitas correntes R$ 16.744.973,40, R. de Capital R$ 0,00; totalizando em R$ 16.744.973,40.
+
+- Despesas correntes R$ 16.644.973,40, D. de Capital R$ 100.000,00; totalizando em R$ 16.744.973,40.
+
+VINICIUS MARCHESE MARINELLI
+
+Presidente do Conselho

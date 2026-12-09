@@ -1,0 +1,31 @@
+---
+id: "52555662"
+id_materia: "24724938"
+titulo: "PORTARIA GM/MPO Nº 548, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "145"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal, crédito suplementar no valor de R$ 135.518.615,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=145"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério do Planejamento e Orçamento › Gabinete do Ministro
+
+## PORTARIA GM/MPO Nº 548, DE 7 DE DEZEMBRO DE 2026
+
+Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal, crédito suplementar no valor de R$ 135.518.615,00, para reforço de dotações constantes da Lei Orçamentária vigente.
+
+O MINISTRO DE ESTADO DO PLANEJAMENTO E ORÇAMENTO, no uso da competência que lhe foi delegada pelo art. 1º, inciso II, do Decreto nº 12.813, de 9 de janeiro de 2026, e tendo em vista a autorização contida no art. 4º, § 9º, da Lei nº 15.346, de 14 de janeiro de 2026, resolve:
+
+Art. 1º Abrir aos Orçamentos Fiscal e da Seguridade Social da União (Lei nº 15.346, de 14 de janeiro de 2026), em favor de diversos órgãos do Poder Executivo Federal, crédito suplementar no valor de R$ 135.518.615,00 (cento e trinta e cinco milhões, quinhentos e dezoito mil, seiscentos e quinze reais), referente a emendas individuais, para atender às programações constantes do Anexo I.
+
+Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º decorrem de anulação de dotações orçamentárias, conforme indicado no Anexo II.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+BRUNO MORETTI

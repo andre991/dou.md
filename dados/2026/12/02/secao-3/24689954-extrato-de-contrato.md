@@ -1,0 +1,20 @@
+---
+id: "52447918"
+id_materia: "24689954"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "155"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/13ª Superintendência Regional - João Pessoa/PB"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=155"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 02/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba › 13ª Superintendência Regional - João Pessoa › PB
+
+## EXTRATO DE CONTRATO
+
+PROCESSO Nº 59512.001095/2026-07. ESPÉCIE Contrato nº 13.0018.00/2026, celebrado entre a CODEVASF, CNPJ nº 00.399.857/0001-26 e a empresa AGROINDUSTRIAL FREITAS LTDA, inscrita no CNPJ/MF sob o n. 21.344.856/0001-54. 1. OBJETO: 1.1. O objeto do presente contrato é o fornecimento, transporte, carga e descarga de 26 (vinte e seis) grades aradoras com 14 discos de 26", destinadas ao atendimento de diversos municípios na área de atuação da 13ª/SR da CODEVASF, no Estado da Paraíba, consoante especificações do item 10-PB da ARP n. 213/2025. 2. VALOR: O valor global deste contrato é de R$ 676.000,00 (seiscentos e setenta e seis mil reais), obedecidos os preços registrados para o item 10-PB da Ata de Registro de Preços n. 213/2025. 3. PRAZO: 3.1. O prazo de execução será de 180 (cento e oitenta) dias, conforme item 11 do Anexo I - Termo de Referência, que integra o Edital n. 90037/2025, contado da data de emissão da Ordem de Fornecimento expedida pela CODEVASF, podendo ser prorrogado, mediante manifestação expressa das partes, da seguinte forma: a) Primeira Parcela: 30% da quantidade total da Ordem de Fornecimento deverá ser entregue no prazo de até 120 dias; b) Segunda Parcela: Os 70% restantes da quantidade total da Ordem de Fornecimento deverão ser entregues no prazo de ATÉ 180 dias, totalizando, ao final desse período, 100% da quantidade total da Ordem de Fornecimento. 3.2. O prazo máximo para emissão da Ordem de Fornecimento é de 60 (sessenta) dias, contados da data de assinatura do contrato. DATA DA ASSINATURA: 25/11/2026. SIGNATÁRIOS: Pela CODEVASF, Sr. FRED QUEIROGA PINTO, SUPERINTENDENTE REGIONAL - 13ª/SR, nomeado por meio da Decisão/PR n. 1.357, de 21.08.2025, e pela CONTRATADA, o Sr. SIDINEI MOISÉS DE FREITAS, CPF n. ***.072.000-**.

@@ -1,0 +1,34 @@
+---
+id: "52521790"
+id_materia: "24717226"
+titulo: "PORTARIA DEPRO/SGP/MGI Nº 14.272, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "44"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Planejamento da Força de Trabalho"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=44"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria de Gestão de Pessoas › Diretoria de Planejamento da Força de Trabalho
+
+## PORTARIA DEPRO/SGP/MGI Nº 14.272, DE 1º DE DEZEMBRO DE 2026
+
+A DIRETORA DE PLANEJAMENTO DA FORÇA DE TRABALHO DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso da competência subdelegada pela Portaria SGP/MGI nº 3.173, de 10 de abril de 2026, republicada no DOU de 06 de maio de 2026, seção 1, pág. 118, conforme disposto nos arts. 16 e 17 da Lei nº 13.681, de 18 de junho de 2018, e considerando o que consta do Processo SEI nº 14021.071259/2026-49, resolve:
+
+Art. 1º Alterar o exercício da empregada pública ELIDETE RODRIGUES PEIXOTO BINDÁ, matrícula SIAPE nº 3547042, ocupante do emprego de Auxiliar de Enfermagem, oriunda do ex-Território Federal de Roraima do quadro em extinção da União, para compor força de trabalho no Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, por tempo indeterminado.
+
+Art. 2º Cabe ao Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM assegurar que a empregada não exercerá atividades incompatíveis com as atribuições do seu emprego, de forma a não ocorrer desvio de função.
+
+Art. 3º O ônus da remuneração é do órgão de origem.
+
+Art. 4º Torna-se sem efeito o disposto nesta Portaria, caso a empregada não se apresente ao órgão de destino no prazo de trinta dias.
+
+Art. 5º A empregada deverá apresentar-se imediatamente ao órgão de origem (Ministério da Gestão e da Inovação em Serviços Públicos) ao término do exercício.
+
+Art. 6º Esta Portaria entra em vigor na data da sua publicação.
+
+MARIA APARECIDA CHAGAS FERREIRA

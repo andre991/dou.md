@@ -1,0 +1,32 @@
+---
+id: "52413940"
+id_materia: "24610719"
+titulo: "ATO TRT6-GP nº 279, de  4 de novembro de 2026"
+tipo: "Ato"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "92"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 6ª Região/Presidência/Diretoria-Geral/Secretaria de Recursos Humanos"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=92"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Ato — DOU 01/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 6ª Região › Presidência › Diretoria-Geral › Secretaria de Recursos Humanos
+
+## ATO TRT6-GP nº 279, de 4 de novembro de 2026
+
+O DESEMBARGADOR PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA SEXTA REGIÃO, no uso de suas atribuições legais e regimentais, e tendo em vista o decidido no processo nº 20741/2026 - PROAD,
+
+CONSIDERANDO o disposto no art. 37 da Lei Nº 8.112/1990 e o que regulamenta a Resolução Nº 146/2012, do Conselho Nacional de Justiça - CNJ, resolve:
+
+I. FAZER CESSAR os efeitos do ATO TRT6-GP nº 694/2023, publicado no Diário Oficial da União de 16/11/2023;
+
+II. REDISTRIBUIR o cargo de Técnico Judiciário, Área Administrativa, sem especialidade, do Quadro de Pessoal efetivo deste Tribunal, ocupado pela servidora THAMIRES ÁTHYNA MENDONÇA DA ROCHA, para o Quadro de Pessoal efetivo do Tribunal Regional do Trabalho da 20ª Região, por reciprocidade, com idêntico cargo, ocupado pelo servidor MARDÔNIO DE ANDRADE LIMA COELHO NETO, daquela Corte;
+
+III. MANTER o servidor MARDÔNIO DE ANDRADE LIMA COELHO NETO lotado na Seção de Apoio ao Planejamento e Projetos de TIC.
+
+Este Ato produzirá efeitos a contar de sua publicação.Publique-se no Diário Oficial da União.
+
+RUY SALATHIEL DE A. E M. VENTURA

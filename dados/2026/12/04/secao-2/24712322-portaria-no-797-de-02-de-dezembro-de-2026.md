@@ -1,0 +1,28 @@
+---
+id: "52505449"
+id_materia: "24712322"
+titulo: "PORTARIA Nº 797 DE 02 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "72"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Diretoria-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=72"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 04/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Superior Eleitoral › Secretaria do Tribunal › Diretoria-Geral
+
+## PORTARIA Nº 797 DE 02 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA SECRETARIA DO TRIBUNAL SUPERIOR ELEITORAL, com base no inciso XV do art. 116 do Regulamento Interno e no inciso II do art. 9º da Portaria TSE nº 173, de 23 de abril de 2025, resolve:
+
+Art. 1º Dispensar Camila Milhomem Fernandes, Técnica Judiciária, Área Administrativa, da Função Comissionada de Assistente IV, Nível FC-4, da Secretaria de Gestão de Pessoas, da Secretaria do Tribunal.
+
+Art. 2º Designar Camila Milhomem Fernandes, Técnica Judiciária, Área Administrativa, para exercer a Função Comissionada de Assistente IV, Nível FC-4, da Diretoria de Assuntos Estratégicos, da Presidência.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+Daniel Santos Rocha Sobral

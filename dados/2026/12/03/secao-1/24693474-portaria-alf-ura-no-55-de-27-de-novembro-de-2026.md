@@ -1,0 +1,31 @@
+---
+id: "52467523"
+id_materia: "24693474"
+titulo: "PORTARIA ALF/URA Nº 55, DE 27 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "150"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Uruguaiana"
+ementa: "Aprova a versão 3.0 do Manual do Sistema VAI - Vigilância Aduaneira Inteligente - Módulo Transportador."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 03/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Secretaria-Adjunta › Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal › Alfândega da Receita Federal do Brasil em Uruguaiana
+
+## PORTARIA ALF/URA Nº 55, DE 27 DE NOVEMBRO DE 2026
+
+Aprova a versão 3.0 do Manual do Sistema VAI - Vigilância Aduaneira Inteligente - Módulo Transportador.
+
+O DELEGADO DA RECEITA FEDERAL EM URUGUAIANA, no uso da atribuição que lhe confere o inciso III do art. 360 do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria MF nº 284, de 27 de julho de 2020, e considerando a necessidade de padronizar os procedimentos de utilização da plataforma VAI - Vigilância Aduaneira Inteligente, da Alfândega da Receita Federal em Uruguaiana, resolve:
+
+Art. 1º. Aprovar a versão 3.0 do Manual do VAI - Vigilância Aduaneira Inteligente - Transportador.
+
+Art. 2º. As orientações para acesso à nova versão do Manual estão disponíveis no Comunicado Gabinete/ALF/URA nº 15/2026, que integra o Anexo único desta Portaria.
+
+Art. 3º. Esta Portaria entra em vigor na data de sua publicação.
+
+WILSIMAR GARCIA JUNIOR

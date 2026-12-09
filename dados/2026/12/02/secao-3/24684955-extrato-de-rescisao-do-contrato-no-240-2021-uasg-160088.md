@@ -1,0 +1,24 @@
+---
+id: "52457958"
+id_materia: "24684955"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 240/2021 - UASG 160088"
+tipo: "Extrato de Rescisão"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "39"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=39"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Rescisão — DOU 02/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar do Planalto › 11ª Região Militar › Hospital Militar de Área de Brasília
+
+## EXTRATO DE RESCISÃO DO CONTRATO Nº 240/2021 - UASG 160088
+
+Nº Processo: 64576.025931/2021-11. Contratante: HOSPITAL MILITAR DE AREA DE BRASILIA. Contratado: 01.856.738/0001-18 - DAVITA SERVICOS DE NEFROLOGIA PLANALTO LTDA.. Objeto: O objeto do presente termo é a rescisão amigável do contrato de credeciamento n° 240/2021, com base no edital 02/2020.
+
+rescisão contratual em razão a adesão ao edital de credenciamento 001/2024 e assinatura de novo contrato n° 105/2026.. Fundamento Legal: LEI 8.666 / 1993 - Artigo: 25 - Inciso: II. Data de Rescisão: 30/06/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

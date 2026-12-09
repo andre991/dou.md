@@ -1,0 +1,20 @@
+---
+id: "52513022"
+id_materia: "24713266"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "87"
+orgao: "Ministério do Esporte/Secretaria Nacional de Futebol e Defesa dos Direitos do Torcedor"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=87"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 07/12/2026
+
+> **Órgão:** Ministério do Esporte › Secretaria Nacional de Futebol e Defesa dos Direitos do Torcedor
+
+## EXTRATO DE TERMO ADITIVO
+
+ESPÉCIE: Extrato Primeiro Aditivo ao Fomento nº 975642/2025. Concedente: MINISTÉRIO DO ESPORTE - CNPJ nº 02.961.362/0001-74. Convenente: Sociedade Esportiva Recreativa e Cultural Santa Maria - CNPJ: 44.399.327/0001-53. Objeto: "Apoio a implementação do Projeto Futsal de Base-Zona Leste 4, conforme previsto no plano de trabalho". Vigência: 09/12/2025 a 09/02/2027. Data de Assinatura: 02/12/2026. Signatários: Concedente: Concedente: PATRICK CORRÊA DE OLIVEIRA LEITE - SECRETÁRIO NACIONAL DE FUTEBOL E DEFESA DOS DIREITOS DO TORCEDOR - CPF: ***.214.187-**, Convenente: ROSALIA EBERT - CPF: ***.326.768. -**. Processo: 71000.057002/2025-85.

@@ -1,0 +1,24 @@
+---
+id: "52513799"
+id_materia: "24713531"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 943, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Edital de Notificação"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "130"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=130"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital de Notificação — DOU 07/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Primária à Saúde
+
+## EDITAL DE NOTIFICAÇÃO Nº 943, DE 26 DE NOVEMBRO DE 2026
+
+O Coordenador-Geral de Planejamento, Orçamento e Monitoramento da Execução Financeira da Secretaria de Atenção Primária à Saúde convoca o Sr. Daniel de Sousa Lima, inscrito no CPF nº 053.***.***-11, que se encontra em local incerto ou não sabido, para retirar a notificação contida no Ofício nº 8029/2026/Cotrans/CGPO/Saps/MS, referente ao Parecer nº 1254/2026/Cotrans/CGPO/Saps/MS, no âmbito do processo SEI nº 25000.093802/2023-81, no prazo de 15 (quinze) dias, a contar da publicação do Edital.
+
+No caso de dúvidas, entrar em contato com os técnicos da Coordenação de Monitoramento de Transferências e Devolução de Recursos - Cotrans/CGPO/Saps/MS pelo telefone (61) 3315-8951 ou pelo endereço de e-mail: aadr.saps@saude.gov.br.
+
+MATHEUS VALADÃO MOREIRA CASTELO BRANCO

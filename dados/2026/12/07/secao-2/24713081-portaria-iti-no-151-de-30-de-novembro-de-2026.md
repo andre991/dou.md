@@ -1,0 +1,26 @@
+---
+id: "52512728"
+id_materia: "24713081"
+titulo: "PORTARIA ITI Nº 151, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "48"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=48"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Instituto Nacional de Tecnologia da Informação
+
+## PORTARIA ITI Nº 151, DE 30 DE NOVEMBRO DE 2026
+
+O DIRETOR-PRESIDENTE DO INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO, AUTARQUIA FEDERAL VINCULADA AO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PUBLICOS, no uso da competência que lhe é conferida pela Portaria ITI nº 102, de 23 de setembro de 2026, considerando ainda o Decreto nº 12.103, de 8 de julho de 2024 e a competência que lhe foi subdelegada pelo art. 12 da Portaria MGI Nº 4.088, de 19 de maio de 2026, bem como o que consta no Processo nº 00100.002880/2026-78, resolve:
+
+Art. 1º Fica designado o servidor Mauro Sergio Braz, matrícula SIAPE nº 1863542, para, sem prejuízo de suas atribuições, exercer o encargo de 2º pessoa substituta eventual da Função Comissionada Executiva de Coordenador-Geral de Tecnologia da Informação, código FCE 1.13, nos afastamentos, impedimentos legais ou regulamentares do titular e de seu respectivo substituto na vacância do cargo.
+
+Art. 2º Esta Portaria entre em vigor na data de sua publicação.
+
+ENYLSON FLÁVIO MARTINEZ CAMOLESI

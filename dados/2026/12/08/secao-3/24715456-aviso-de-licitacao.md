@@ -1,0 +1,28 @@
+---
+id: "52536726"
+id_materia: "24715456"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "228"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=228"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 08/12/2026
+
+> **Órgão:** Prefeituras › Estado de Pernambuco › Prefeitura Municipal de Caruaru
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 90375/2026 - SRP
+
+PROCESSO Nº 375/2026-UC-G PREGÃO ELETRÔNICO Nº 90375/2026 - SRP nº 076/2026 - UC-G Objeto Nat.: Serviço. Objeto Descr.: PROCESSO DE LICITAÇÃO Nº 375/2026 - PREGÃO ELETRÔNICO Nº 90375/2026 - SRP nº 076/2026-UC-G. OBJETO: Registro de preços visando à eventual e futura contratação de empresa especializada na locação de sistemas e equipamentos de sonorização e iluminação para eventos, incluindo os acessórios, componentes e serviços técnicos e operacionais necessários à montagem, instalação, configuração, operação, acompanhamento e desmontagem, destinados ao atendimento das demandas dos órgãos e entidades da Administração Direta e Indireta do Município de Caruaru, pelo período de 12 (doze) meses. VALOR TOTAL MÁXIMO ADMITIDO: R$ 12.763.435,61. DATA E HORA DE ABERTURA: 23/12/2026, às 11h00. (horário de Brasília/DF). LOCAL DA SESSÃO: PORTAL BOLSA NACIONAL DE COMPRAS - BNC (www.bnc.org.br ). INFORMAÇÕES E EDITAL: Na plataforma do BNC, no Portal Nacional de Compras Públicas - PNCP (https://pncp.gov.br/app/editais?pagina=1 ), no site oficial do município (https://avisosdelicitacoes.caruaru.pe.gov.br/ ), no Portal da Transparência: https://caruaru.pe.gov.br/portal-da-transparencia /) e através de solicitação via e-mail: ucg.caruaru@gmail.com. Outras informações: na sala da Unidade de Contratação, localizado Centro Administrativo I, situado na Rua Professor Lourival Vila Nova, nº 118, Bairro Universitário, no horário das 08hs às 14hs. Fone: (81) 9.8384.5665.
+
+Caruaru/PE, 7 de dezembro de 2026.
+
+Leandro Diogo Monteiro
+
+Pregoeiro

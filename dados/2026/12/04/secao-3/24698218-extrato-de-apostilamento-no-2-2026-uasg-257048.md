@@ -1,0 +1,26 @@
+---
+id: "52507035"
+id_materia: "24698218"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 257048"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "142"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Litoral Sul"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=142"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 04/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Saúde Indígena › Distrito Sanitário Especial Indígena - Litoral Sul
+
+## EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 257048
+
+Número do Contrato: 1/2024.
+
+Nº Processo: 25060.000862/2022-72.
+
+Contratante: DISTRITO SANIT.ESP.INDIGENA - LITORAL SUL. Contratado: 11.345.107/0001-98 - COMPLIANCE SERVICOS DE LOCACAO E GESTAO DE MAO DE OBRA LTDA. Objeto: Repactuação dos custos de mão de obra dos postos de motorista (itens 3 a 12) do contrato nº 01/2024, em decorrência da atualização da base de cálculo do adicional de insalubridade e das convenções coletivas de trabalho de 2025 aplicáveis no paraná, em são paulo e no rio de janeiro, e reajuste dos preços da locação de veículos (itens 1 e 2) pelo ipca/ibge acumulado de janeiro a dezembro de 2025, no percentual de 4,264380%, conforme a cláusula sétima do contrato. Vigência: 22/01/2024 a 21/01/2027. Valor Total Atualizado do Contrato: R$ 27.461.461,04. Data de Assinatura: 01/12/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

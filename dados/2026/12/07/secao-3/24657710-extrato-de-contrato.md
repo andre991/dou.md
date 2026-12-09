@@ -1,0 +1,20 @@
+---
+id: "52524094"
+id_materia: "24657710"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "215"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Montes Claros"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=215"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 07/12/2026
+
+> **Órgão:** Prefeituras › Estado de Minas Gerais › Prefeitura Municipal de Montes Claros
+
+## EXTRATO DE CONTRATO
+
+EXTRATO 1118/2026. Processo nº 442/2026 - Inexigibilidade n° 169/2026. Objeto: Prestação de ações e serviços de assistência à saúde aos usuários do SUS, de forma complementar, em âmbito hospitalar, ambulatorial, apoio diagnóstico e terapêutico, em caráter eletivo e de urgência/emergência, em conformidade com o chamamento público 04/2025. Contrato: P0442/26-01. Contratada: Universidade Estadual de Montes Claros, inscrita no CNPJ/MF sob o nº. 22.675.359/0001-00. Valor: R$ 35.767.037,14. Vigência: O prazo de vigência da contratação é de 12 (doze) meses contados da data de assinatura do contrato. Fundamento Legal: Lei nº. 14.133/2021 e suas alterações. Assinado por meio digital em 19 de novembro de 2026. Secretaria Municipal de Saúde. Montes Claros/MG, 23 de novembro de 2026. Leylianne Souto Rocha, Agente de Contratação.

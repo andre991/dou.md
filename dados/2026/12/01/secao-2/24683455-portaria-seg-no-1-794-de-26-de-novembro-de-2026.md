@@ -1,0 +1,26 @@
+---
+id: "52425761"
+id_materia: "24683455"
+titulo: "PORTARIA SEG Nº 1.794, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "90"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=90"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal de Justiça do Distrito Federal e dos Territórios › Presidência › Secretaria-Geral
+
+## PORTARIA SEG Nº 1.794, DE 26 DE NOVEMBRO DE 2026
+
+O SECRETÁRIO-GERAL DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no uso de sua competência delegada pelo art. 1º, incisos I e II da Portaria GPR 278, de 6 de maio de 2026, e tendo em vista o contido no Processo Administrativo 1048007/2026, resolve:
+
+Art. 1º Designar GERALDA APARECIDA PEREIRA MARIZ, matrícula N. 310.113, Técnico Judiciário, Área Administrativa, Especialidade Telefonia, do Quadro de Pessoal deste Tribunal, para substituir o titular da Função Comissionada, FC-05, de Supervisor do Núcleo de Pesquisa e Atendimento ao Usuário (seq. 7785), no período de 03 a 15 de novembro de 2026, em virtude do afastamento do titular e não haver substituto legal e eventual designado.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+CELSO DE OLIVEIRA E SOUSA NETO

@@ -1,0 +1,26 @@
+---
+id: "52454556"
+id_materia: "24685592"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2024 - UASG 771100"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "50"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Controle de Inventário/Base de Abastecimento da Marinha no Rio de Janeiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=50"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 02/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Secretaria-Geral › Diretoria de Abastecimento › Centro de Controle de Inventário › Base de Abastecimento da Marinha no Rio de Janeiro
+
+## EXTRATO DE APOSTILAMENTO Nº 2/2024 - UASG 771100
+
+Número do Contrato: 27/2024.
+
+Nº Processo: 63079.003697/2022-09.
+
+Contratante: BASE DE ABASTEC. DA MARINHA NO RIO DE JANEIRO. Contratado: 39.092.598/0001-21 - BAKTRON MICROBIOLOGIA LTDA. Objeto: Pelo presente termo de apostilamento, em conformidade com o artigo 136, inciso i, da lei nº 14.133/2021, de 1º de abril de 2021 e cláusula sétima (repactuação) do acordo inicial, tendo em vista o reajuste do piso salarial da categoria de técnico de alimentos, conforme a nova exigência salarial prevista na convenção coletiva de trabalho 2026/2027 do sindicato dos trabalhadores nas indústrias de produtos químicos para fins industriais, de produtos farmacêuticos, de tintas e vernizes, de sabão e velas, de resinas sintéticas, de adubos e colas, de defensivos agrícolas e de material plástico do município do rio de janeiro, de duque de caxias, nilópolis e são joão de meriti (traquimfar) e do sindicato da indústria de produtos químicos para fins industriais do estado do rio de janeiro (siquirj), reajustando o piso da categoria em 5,0% e de acordo com o índice financeiro igp-m, acumulado no período de 12 meses, cuja variação é de 1,950140% referente ao mês de maio/2026, atualiza-se: o subitem 5.1 da cláusula quinta - preço, o subitem 11.1 da cláusula décima primeira - garantia de execução e o subitem 15.1 da cláusula décima quinta - dotação orçamentária.. Vigência: 10/09/2024 a 10/09/2029. Valor Total Atualizado do Contrato: R$ 3.762.884,40. Data de Assinatura: 17/11/2026.
+
+(COMPRASNET 4.0 - 17/11/2026).

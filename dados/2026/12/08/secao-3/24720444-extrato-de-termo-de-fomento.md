@@ -1,0 +1,20 @@
+---
+id: "52551277"
+id_materia: "24720444"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "28"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria de Inclusão Socioeconômica"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=28"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 08/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria de Inclusão Socioeconômica
+
+## EXTRATO DE TERMO DE FOMENTO
+
+Espécie: Termo de Fomento Código 7AAHMP, Nº Processo: 71000009113202666, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE FOME, Convenente: FUNDACAO GIACOMO E LUCIA PERRONE CNPJ nº 05596271000175, Objeto: Promover a qualificação profissional e a inclusão produtiva de 180 pessoas inscritas no Cadastro Único (CadÚnico), por meio da oferta dos cursos de Instalação de Sistemas Fotovoltaicos, Massoterapia e Beleza Empreendedora, com ações de apoio à permanência, certificação e incentivo à empregabilidade, ao empreendedorismo e à geração de trabalho e renda, Valor Total: R$ 500.000,00, Valor de Contrapartida: R$ 0,00, Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 500.000,00, Crédito Orçamentário: Num Empenho: 2026NE000027, Valor: R$ 500.000,00, PTRES: 268284, Fonte Recurso: 1000000000, ND: 335041, Vigência: 07/12/2026 a 07/12/2027, Data de Assinatura: 07/12/2026, Signatários: Concedente: OSMAR RIBEIRO DE ALMEIDA JUNIOR CPF nº ***.916.863-**, Convenente: HELAINE ALVES ALENCAR CPF nº ***.243.334-**.

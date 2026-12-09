@@ -1,0 +1,26 @@
+---
+id: "52419607"
+id_materia: "24680877"
+titulo: "PORTARIA SGA/AGU Nº 1.805, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "5"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=5"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Presidência da República › Advocacia-Geral da União › Secretaria-Geral de Consultoria › Secretaria de Gestão Administrativa
+
+## PORTARIA SGA/AGU Nº 1.805, DE 26 DE NOVEMBRO DE 2026
+
+**A SECRETÁRIA DE GESTÃO ADMINISTRATIVADA ADVOCACIA-GERAL DA UNIÃO**, no uso das atribuições que lhe foram subdelegadas pela Portaria Normativa AGU nº 222, de 27 de maio de 2026, e considerando o que consta no Processo Administrativo nº 00410.165259/2026-11, resolve:
+
+**DESIGNAR**
+
+GABRIEL FERNANDES FERREIRA TAVARES, matrícula Siape nº 1880104, Advogado da União, para exercer a Função Comissionada Executiva de Chefe, código FCE 1.07 (2101220), da Divisão de Coordenação-Regional Adjunta, da Coordenação Regional de Recuperação de Ativos, da Coordenação-Geral Jurídica, da Procuradoria Regional da União da 1ª Região, da Procuradoria-Geral da União.
+
+MARIANA CRUZ MONTENEGRO

@@ -1,0 +1,20 @@
+---
+id: "52550506"
+id_materia: "24720415"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "28"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria de Inclusão Socioeconômica"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=28"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 08/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria de Inclusão Socioeconômica
+
+## EXTRATO DE TERMO DE FOMENTO
+
+Espécie: Termo de Fomento Código 7AAHMR, Nº Processo: 71000008983202618, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE FOME, Convenente: PROAME - PROJETO AMOR E ESPERANCA CNPJ nº 23583286000180, Objeto: Promover o Projeto Anjos do Socorro, por meio da oferta de curso profissionalizante de Brigadista e Socorrista, destinado a beneficiários do Cadastro Único no Distrito Federal, visando qualificação profissional, inserção no mercado de trabalho e fortalecimento da inclusão socioeconômica., Valor Total: R$ 200.000,00, Valor de Contrapartida: R$ 0,00, Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 200.000,00, Crédito Orçamentário: Num Empenho: 2026NE000030, Valor: R$ 200.000,00, PTRES: 268332, Fonte Recurso: 1000000000, ND: 335041, Vigência: 07/12/2026 a 07/05/2027, Data de Assinatura: 07/12/2026, Signatários: Concedente: OSMAR RIBEIRO DE ALMEIDA JUNIOR CPF nº ***.916.863-**, Convenente: MISAEL LEMOS SILVA CPF nº ***.940.561-**.

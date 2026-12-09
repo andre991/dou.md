@@ -1,0 +1,30 @@
+---
+id: "52420972"
+id_materia: "24681368"
+titulo: "DELIBERAÇÃO-SOG Nº 231, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Deliberação"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "196"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Deliberação — DOU 01/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Agência Nacional de Transportes Aquaviários › Superintendência de Outorgas
+
+## DELIBERAÇÃO-SOG Nº 231, DE 26 DE NOVEMBRO DE 2026
+
+O SUPERINTENDENTE DE OUTORGAS DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS, no uso da competência delegada que lhe é conferida por meio da Portaria nº 530-DG/ANTAQ, de 7 de novembro de 2024, e considerando o art. 4º, inciso VII, do Regimento Interno e os autos do Processo nº 50300.019950/2026-49, resolve:
+
+Art. 1º Expedir o Termo de Autorização nº 2.526-ANTAQ, em favor da empresa OOS SHIPPING DO BRASIL LTDA., inscrita no CNPJ sob o nº 42.030.407/0001-01, para operar como Empresa Brasileira de Navegação (EBN), na prestação de serviços na navegação de apoio marítimo, operando exclusivamente com embarcações de potência de até 2.000 HP, com fulcro na Resolução ANTAQ nº 133, de 10 de dezembro de 2025.
+
+Art. 2º Condicionar a autorização de que trata o art. 1º à apresentação do documento de propriedade da embarcação SAFRA FRDC com a averbação do respectivo contrato de afretamento, no prazo de 120 (cento e vinte) dias, contado da data do protocolo perante a Autoridade Marítima, SEI 3086740, nos termos do art. 6º, inciso II, da Instrução Normativa ANTAQ nº 1, de 23 de junho de 2023.
+
+Art. 3º A íntegra do Termo de Autorização encontra-se disponível no sítio eletrônico desta Agência: https://gov.br/antaq.
+
+Art. 4º Esta Deliberação-SOG entra em vigor na data de sua publicação no Diário Oficial da União - DOU.
+
+RENILDO BARROS

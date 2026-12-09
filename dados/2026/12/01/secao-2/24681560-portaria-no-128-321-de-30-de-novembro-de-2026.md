@@ -1,0 +1,26 @@
+---
+id: "52421302"
+id_materia: "24681560"
+titulo: "PORTARIA Nº 128.321, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "71"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Infraestrutura e Gestão Patrimonial"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=71"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Banco Central do Brasil › Área de Administração › Departamento de Infraestrutura e Gestão Patrimonial
+
+## PORTARIA Nº 128.321, DE 30 DE NOVEMBRO DE 2026
+
+O Chefe do Departamento de Infraestrutura e Gestão Patrimonial do Banco Central do Brasil (DEMAP), no uso da atribuição que lhe confere o art. 23, inciso V, do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, e suas alterações, resolve:
+
+Art. 1º Designar o servidor GUILHERME DE AZEVEDO DOS SANTOS NOBREGA, matrícula 3.868.489-6, para exercer interinamente, até o dia 24 de janeiro de 2027, a função comissionada de ASSESSOR PLENO, sigla FCA-4, no DEMAP/GEPON/DIDOC, sem prejuízo das atribuições da função de que é titular, com efeitos a partir de 01 de dezembro de 2026.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+DANIEL CARDIM HELLER

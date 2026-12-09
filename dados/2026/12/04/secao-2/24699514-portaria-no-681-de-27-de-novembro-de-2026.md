@@ -1,0 +1,26 @@
+---
+id: "52492466"
+id_materia: "24699514"
+titulo: "Portaria nº 681, de 27 de novembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "33"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=33"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 04/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares
+
+## Portaria nº 681, de 27 de novembro de 2026
+
+O PRESIDENTE DA HU BRASIL, no uso das atribuições que lhe são conferidas pelo art. 56 do Estatuto Social vigente, considerando a delegação de competência estabelecida na Portaria nº 1.819, de 11 de setembro de 2023, publicada no Diário Oficial da União em 13 de setembro de 2023, do Ministro de Estado da Educação, resolve:
+
+Art. 1º Autorizar o afastamento do país, com ônus limitado para a HU Brasil, de LUCAS FREIRE CASTELO, matrícula Siape nº 342, empregado público ocupante do cargo de Médico - Transplante de Medula Óssea, do Complexo Hospitalar da Universidade Federal do Ceará (CH-UFC), da Rede HU Brasil, no período de 10 a 16 de dezembro de 2026, incluindo o trânsito, para participar do congresso "68th American Society of Hematology (ASH 2026)", em Nova Orleans, Estados Unidos. (Processo nº 23533.037844/2026-31)
+
+Art. 2º Esta Portaria entra em vigor a partir de sua publicação.
+
+ARTHUR CHIORO

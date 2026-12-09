@@ -1,0 +1,28 @@
+---
+id: "52453329"
+id_materia: "24684193"
+titulo: "EXTRATO DE CONTRATO Nº 2462/2026 - UASG 373058"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "53"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Mato Grosso do Sul"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=53"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 02/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento Agrário e Agricultura Familiar › Instituto Nacional de Colonização e Reforma Agrária › Superintendência Regional em Mato Grosso do Sul
+
+## EXTRATO DE CONTRATO Nº 2462/2026 - UASG 373058
+
+Nº Processo: 54000.109619/2026-55.
+
+Dispensa Nº 47/2026. Contratante: SUPERINT. REG. DE MATO GROSS0 DO SUL - SR(MS).
+
+Contratado: 07.085.775/0001-56 - SERGIO RICARDO DA SILVA. Objeto: Contratação de serviço de desinsetização, desratização, descupinização e descorpinização das dependências internas e externas da sede da superintendência regional do incra em campo grande/ms.
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: II. Vigência: 27/11/2026 a 27/11/2031. Valor Total: R$ 31.500,00. Data de Assinatura: 27/11/2026.
+
+(COMPRASNET 4.0 - 30/11/2026).

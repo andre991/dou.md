@@ -1,0 +1,26 @@
+---
+id: "52515114"
+id_materia: "24713546"
+titulo: "AVISO DE Dispensa de Licitação"
+tipo: "Aviso de Dispensa de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "227"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de São Domingos do Araguaia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=227"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Dispensa de Licitação — DOU 07/12/2026
+
+> **Órgão:** Prefeituras › Estado do Pará › Prefeitura Municipal de São Domingos do Araguaia
+
+## AVISO DE Dispensa de Licitação
+
+O Departamento Municipal de Trânsito de São Domingos do Araguaia, torna público que intenciona realizar a: Aquisição De Uniformes e Vestuários Para Atender As Necessidades Do Departamento Municipal De Trânsito Urbano de São Domingos Do Araguaia-Pa, mediante dispensa de licitação eletrônica com fulcro no art. 75, inciso II "a", da Lei Federal nº 14.133 de 01 de Abril de 2021. Informamos que a Prefeitura tem interesse em obter propostas adicionais e, considerando o que preconiza o Art. 75 da Lei Federal nº 14.133/2021, fica aberto o prazo de 03 (três) dias úteis a contar desta publicação para que qualquer interessado, caso queira, apresente sua proposta e documentos de habilitação: Limite para Apresentação da Proposta de Preços: 08:00 até às 14h00 do dia 10 de dezembro de 2026. A proposta de Preços e os documentos de habilitação deverá ser entregue em formato digital no endereço eletrônico: cplsda1@gmail.com. O ato convocatório e todos os anexos estão disponíveis nos seguintes endereços www.tcm.pa.gov.br, www.saodomingosdoaraguaia.pa.gov.br
+
+São Domingos do Araguaia - PA, 4 de dezembro de 2026.
+
+Edileusa Viana de Sales
+
+Agente de Contratação

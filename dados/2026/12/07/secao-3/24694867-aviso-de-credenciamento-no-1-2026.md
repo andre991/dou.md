@@ -1,0 +1,24 @@
+---
+id: "52517167"
+id_materia: "24694867"
+titulo: "AVISO DE CREDENCIAMENTO Nº 1/2026"
+tipo: "Aviso de Credenciamento"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "174"
+orgao: "Ineditoriais/Serviço Social da Indústria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=174"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Credenciamento — DOU 07/12/2026
+
+> **Órgão:** Ineditoriais › Serviço Social da Indústria
+
+## AVISO DE CREDENCIAMENTO Nº 1/2026
+
+O Sistema Indústria, por intermédio de sua Comissão Permanente de Contratação e Alienação, torna público, para conhecimento dos interessados, que realizará procedimento de CREDENCIAMENTO, na forma eletrônica, cujo objeto é o credenciamento de empresas especializadas para a prestação, quando demandada pelos usuários autorizados, de serviços de intermediação digital de transporte privado de passageiros por meio de plataforma tecnológica, conforme o Regulamento de Credenciamento e o Termo de Referência. Período de inscrição: 02/12/2026 a 02/12/2028. Acesso ao credenciamento e envio de documentação: https://compras.sistemaindustria.com.br/ Informações: (61) 3317-9823.
+
+Brasília - DF, 4 de dezembro de 2026.
+
+COMISSÃO PERMANENTE DE CONTRATAÇÃO E ALIENAÇÃO

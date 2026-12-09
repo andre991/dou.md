@@ -1,0 +1,26 @@
+---
+id: "52512767"
+id_materia: "24713101"
+titulo: "PORTARIA UFOB Nº 274, DE 2 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "30"
+orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia/Reitoria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=30"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Oeste da Bahia › Reitoria
+
+## PORTARIA UFOB Nº 274, DE 2 DE DEZEMBRO DE 2026
+
+O VICE-REITOR, NO EXERCÍCIO DA REITORIA, DA UNIVERSIDADE FEDERAL DO OESTE DA BAHIA, nomeado pela Portaria UFOB nº 250, de 28 de setembro de 2023, publicada no Diário Oficial da União, em 29 de setembro de 2023, seção 2, pág. 28, no uso das atribuições que lhe conferem o art. 8º da Lei nº 12.825, de 5 de junho de 2013, resolve:
+
+Art. 1º Dispensar, a pedido, a partir de 01/12/2026, WEMERSON SAULO DA SILVA BARBOSA, Professor do Magistério Superior, matrícula SIAPE nº 1245160, da função de Coordenador do Curso de Agronomia, código FCC, vinculado à Coordenadoria de Ensino do Centro Multidisciplinar de Barra desta Universidade.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
+
+ANTONIO OLIVEIRA DE SOUZA

@@ -1,0 +1,26 @@
+---
+id: "52540084"
+id_materia: "24717153"
+titulo: "EDITAL DE INTIMAÇÃO"
+tipo: "Edital de Intimação"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "175"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia de Mato Grosso"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=175"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital de Intimação — DOU 08/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Regional de Engenharia e Agronomia de Mato Grosso
+
+## EDITAL DE INTIMAÇÃO
+
+O Conselho Regional de Engenharia e Agronomia de Cuiabá - MT, com sede na Av. Historiador Rubens de Mendonça, 491 - Araés - CEP 78005-725 - CUIABÁ - MT, com fulcro no Art. 54 da Resolução do CONFEA nº 1.008/04 e a Lei 5.194/66, que vem por meio deste dar ciência e intimar a pessoa Física/Jurídica abaixo relacionada com a informação do número do respectivo processo administrativo, atendendo à solicitação do Colegiado, para que exerça o direito constitucional à ampla defesa, comparecendo neste Conselho, no horário das 12:00 às 17:30, no prazo máximo de 10 (dez) dias, uma vez que foram esgotadas todas as tentativas de dar ciência ao abaixo mencionado, e cujos conteúdos estão preservados em razão dos mais elevados preceitos constitucionais. Processo nº: 2026005854. Interessado: Aledir Pereira de Magalhães Tocantins.
+
+Cuiabá-MT, 3 de dezembro de 2026.
+
+Sérgio Carvalho da Silva
+
+1º Vice-Presidente

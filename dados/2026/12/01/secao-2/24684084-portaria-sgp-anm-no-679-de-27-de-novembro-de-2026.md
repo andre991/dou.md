@@ -1,0 +1,32 @@
+---
+id: "52428173"
+id_materia: "24684084"
+titulo: "Portaria SGP/ANM nº 679, de 27 de Novembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "59"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=59"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Mineração › Superintendência de Gestão de Pessoas
+
+## Portaria SGP/ANM nº 679, de 27 de Novembro de 2026
+
+A SUPERINTENDENTE DE GESTÃO DE PESSOAS DA ANM, no uso da competência delegada pela Diretoria Colegiada da ANM, por meio da Portaria SEI nº 202, de 25 de março de 2019, publicada no Boletim Interno Eletrônico em 27 de março de 2019, e, considerando o disposto na Resolução ANM nº 211, de 09 de julho de 2025, publicada no Diário Oficial da União de 11 de julho de 2025, e demais alterações, resolve:
+
+Art. 1º Dispensar JOSÉ PALMA DE CARVALHO JUNIOR, matrícula SIAPE nº 1554885, da função de Chefe do Serviço de Sistemas e Atendimento de Gestão Documental, da Divisão de Gestão Documental e Arquivos Digitais, da Gerência de Governança de Dados, Gestão Documental e Memória, da Superintendência de Planejamento e Estratégia, código FCE 1.05.
+
+Art. 2º Dispensar GERSON DA SILVA, matrícula SIAPE n º 453008, da função de Chefe do Serviço de Protocolo e Tramitação Digital, da Divisão de Gestão de Fluxo de Informações, da Gerência de Governança de Dados, Gestão Documental e Memória, da Superintendência de Planejamento e Estratégia, código FCE 1.05.
+
+Art. 3º Designar JOSÉ PALMA DE CARVALHO JUNIOR, matrícula SIAPE nº 1554885, para a função de Chefe Serviço de Protocolo e Tramitação Digital, da Divisão de Gestão de Fluxo de Informações, da Gerência de Governança de Dados, Gestão Documental e Memória, da Superintendência de Planejamento e Estratégia, código FCE 1.05.
+
+Art. 4º Designar GERSON DA SILVA, matrícula SIAPE n º 453008, para a função de Chefe do Serviço de Sistemas e Atendimento de Gestão Documental, da Divisão de Gestão Documental e Arquivos Digitais, da Gerência de Governança de Dados, Gestão Documental e Memória, da Superintendência de Planejamento e Estratégia, código FCE 1.05.
+
+Art. 5º Esta Portaria de Pessoal entra em vigor na data de sua publicação.
+
+ALINE FERNANDES DAS CHAGAS

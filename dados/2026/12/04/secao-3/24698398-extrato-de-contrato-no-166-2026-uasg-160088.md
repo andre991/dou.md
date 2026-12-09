@@ -1,0 +1,28 @@
+---
+id: "52504314"
+id_materia: "24698398"
+titulo: "EXTRATO DE CONTRATO Nº 166/2026 - UASG 160088"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "24"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=24"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 04/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar do Planalto › 11ª Região Militar › Hospital Militar de Área de Brasília
+
+## EXTRATO DE CONTRATO Nº 166/2026 - UASG 160088
+
+Nº Processo: 64576.009395/2026-11.
+
+Inexigibilidade Nº 176/2026. Contratante: HOSPITAL MILITAR DE AREA DE BRASILIA.
+
+Contratado: 21.054.669/0001-36 - FISIOPRIME - CLINICA DE REABILITACAO LTDA. Objeto: Credenciamento de prestadores de serviços de assistência à saúde, na região integrada de desenvolvimento do distrito federal e entorno, para atendimento, em caráter complementar, aos beneficiários e dependentes do sistema de saúde do exército (ssex), conforme condições e exigências estabelecidas neste edital e seus anexos..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 74 - Inciso: IV. Vigência: 01/12/2026 a 01/12/2031. Valor Total: R$ 50.000,00. Data de Assinatura: 18/11/2026.
+
+(COMPRASNET 4.0 - 02/12/2026).

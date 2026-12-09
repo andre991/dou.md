@@ -1,0 +1,32 @@
+---
+id: "52477127"
+id_materia: "24685669"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "239"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Anápolis"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=239"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 03/12/2026
+
+> **Órgão:** Prefeituras › Estado de Goiás › Prefeitura Municipal de Anápolis
+
+## AVISO DE LICITAÇÃO
+
+## CONCORRÊNCIA ELETRÔNICA Nº 150/2026
+
+O MUNICÍPIO DE ANÁPOLIS torna público aos interessados que no dia 15 de janeiro de 2027, às 09h00min (horário de Brasília-DF), far-se-á a abertura da sessão pública de lances da CONCORRENCIA ELETRÔNICA Nº 150/2026, modo de disputa fechado e aberto, Critério de Julgamento Menor Preço Global, nos termos da Lei 14.133, de 1º de abril de 2021, Decreto Municipal nº. 48.980, de 27 de abril de 2023 e demais legislações aplicáveis, conforme processo nº 01120.00001271/2026-53, que tem por objeto a "Contratação de obra de engenharia para execução da Praça Recreativa no Residencial do Trabalhador, conforme condições, especificações e exigências estabelecidas o edital e seus anexos. A Concorrência Eletrônica acontecerá por meio do Portal de Compras do Governo Federal - https://www.gov.br/compras/pt-br. O edital estará disponível a partir de 04/12/2026, na Av. Profa. Zenaide de Calle Roriz, 1350 - Jundiaí, CEP: 75110-030 - Centro de Empreendedorismo, Inovação e Tecnologia de Anápolis (CEITEC), Anápolis-Go, e-mail: licitacao@anapolis.go.gov.br, das 08h00min às 12h00min e das 14h00min às 18h00min ou pelos portais eletrônicos: https://acessoainformacao.anapolis.go.gov.br/, www.compras/pt-br/ e https://www.gov.br/pncp/pt-br.
+
+Anápolis-GO, 30 de novembro de 2026.
+
+Giselle Alves Cecílio
+
+Diretora de Compras e Licitações
+
+PAULO ROBERTO SILVA
+
+Secretário Municipal de Administração, Gestão de Pessoas e Inovação

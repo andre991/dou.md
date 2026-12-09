@@ -1,0 +1,58 @@
+---
+id: "52521775"
+id_materia: "24717215"
+titulo: "RESOLUÇÃO-RE nº 4.773, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "205"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=205"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 07/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas
+
+## RESOLUÇÃO-RE nº 4.773, DE 4 DE DEZEMBRO DE 2026
+
+O GERENTE-GERAL SUBSTITUTO DE PRODUTOS BIOLÓGICOS, RADIOFÁRMACOS, SANGUE, TECIDOS, CÉLULAS, ÓRGÃOS E PRODUTOS DE TERAPIAS AVANÇADAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 109, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Indeferir petições relacionadas à Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas, conforme anexo.
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+ANDERSON VEZALI MONTAI
+
+ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+_________________________________________________________________
+
+EQUILIBRIO COMERCIO DE PRODUTOS FARMACEUTICOS LTDA 05215461000103
+
+ADALIMUMABE
+
+AHRASIN 25351.087713/2025-87
+
+12342 PRODUTO BIOLÓGICO - REGISTRO - VIA DE DESENVOLVIMENTO POR COMPARABILIDADE - ANTICORPOS MONOCLONAIS 0723389/25-2
+
+50 MG/ML SOL INJ CT SER PREENC VD TRANS X 0,8 ML + AGU
+
+Não Informado
+
+ADALIMUMABE

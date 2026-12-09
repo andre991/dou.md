@@ -1,0 +1,20 @@
+---
+id: "52417972"
+id_materia: "24679465"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "176"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Ipameri"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 01/12/2026
+
+> **Órgão:** Prefeituras › Estado de Goiás › Prefeitura Municipal de Ipameri
+
+## EXTRATO DE CONTRATO
+
+NÚMERO DO CONTRATO: 761/2026. NÚMERO DO PROCESSO: 2025011386. CONTRATANTE: MUNICIPIO DE IPAMERI-GO, pessoa jurídica de direito público interno, inscrita no CNPJ/MF sob o n°. 01.763.606/001-41, CONTRATADO: DHN ENGENHARIA LTDA, inscrita no CNPJ sob n.º 40.442.516/0001-00, localizada na Rua 30 quadra 106 lote 14-a, centro - Alexânia/GO, CEP 72.930-000, neste ato representado pelo Sr. JOSÉ RUBENS RODRIGUES, residente e domiciliado na rua 30, quadra 106, lote 14B, Alexânia GO, CEP: 72.930-000, neste instrumento, doravante denominada simplesmente CONTRATADA. Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE UMA UNIDADE DE EDUCAÇÃO INFANTIL - CRECHE TIPO 1 - LOCALIZADA EM DOMICIANO RIBEIRO, MUNICÍPIO DE IPAMERI/GO (CONVÊNIO N.º 958993/2024). Com o valor total de R$ 4.472.329,70 (quatro milhões, quatrocentos e setenta e dois mil, trezentos e vinte e nove reais e setenta centavos). Em 27/11/2026. JÂNIO PACHECO - PREFEITO MUNICIPAL.

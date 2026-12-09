@@ -1,0 +1,26 @@
+---
+id: "52478871"
+id_materia: "24697808"
+titulo: "Portaria ANM nº 671, de 25 de Novembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "37"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=37"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 03/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Mineração
+
+## Portaria ANM nº 671, de 25 de Novembro de 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE MINERAÇÃO, em conformidade com o artigo 5º da Lei 13.575, de 26 de dezembro de 2017, publicada no Diário Oficial da União de 27 de dezembro de 2017, no uso da competência definida pelo Decreto nº 9.587 de 27 de novembro de 2018, publicada no Diário Oficial da União de 28 de novembro de 2018, e, considerando o disposto na Resolução ANM nº 211, de 09 de julho de 2025, publicada no Diário Oficial da União de 11 de julho de 2025, e suas alterações, resolve:
+
+Art. 1º Declarar a vacância, do cargo efetivo de Especialista em Recursos Minerais, Classe B, Padrão IV, do Quadro de Pessoal desta Agência Nacional de Mineração, ocupado pelo servidor MATHEUS RIBEIRO GOMES HERCULANO, matrícula SIAPE nº 1142566, lotado na Coordenação de Infraestrutura e Suporte em Tecnologia da Informação, da Gerência de Operação de Tecnologia da Informação, da Superintendência de Tecnologia da Informação e Inovação da ANM, na forma do inciso VIII, do artigo 33 da Lei nº 8.112, de 11 de dezembro de 1990, processo SEI nº 48051.014072/2026-11.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+MAURO HENRIQUE MOREIRA SOUSA

@@ -1,0 +1,24 @@
+---
+id: "52538545"
+id_materia: "24720089"
+titulo: "PORTARIA N° 1.647, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "6"
+orgao: "Ministério das Cidades/Secretaria Executiva"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=6"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério das Cidades › Secretaria Executiva
+
+## PORTARIA N° 1.647, DE 4 DE DEZEMBRO DE 2026
+
+A SECRETÁRIA-EXECUTIVA DO MINISTÉRIO DAS CIDADES, no uso da competência que lhe foi subdelegada pelo art. 9º da Portaria MCID nº 535, de 15 de maio de 2023, considerando o disposto no art. 38 da Lei nº 8.112, de 11 de dezembro de 1990, no Decreto nº 12.553, de 14 de julho de 2025, e demais informações constantes do Processo SEI nº 80000.009266/2026-02, resolve:
+
+DESIGNAR WESLENE VALENTE DA SILVA, matrícula Siape 1902162, para exercer o encargo de substituta eventual da função comissionada executiva de Coordenadora da Coordenação de Governança da Coordenação-Geral de Planejamento, Governança e Estrutura da Diretoria de Governança e Colegiados da Secretaria-Executiva, código FCE 1.10, deste Ministério, sem prejuízo do cargo que atualmente exerce.
+
+MIRNA QUINDERÉ BELMINO CHAVES

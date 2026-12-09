@@ -1,0 +1,28 @@
+---
+id: "52437866"
+id_materia: "24685382"
+titulo: "PORTARIA DE PESSOAL Nº 356, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "60"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Gabinete do Diretor-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=60"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 02/12/2026
+
+> **Órgão:** Ministério dos Transportes › Agência Nacional de Transportes Terrestres › Gabinete do Diretor-Geral
+
+## PORTARIA DE PESSOAL Nº 356, DE 30 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT, no uso das atribuições que lhe confere o art. 12 do Regimento Interno, e tendo em vista o disposto no art. 38 da Lei nº 8.112, de 11 de dezembro de 1990, e no que consta do processo nº 50500.052012/2026-02, resolve:
+
+Art. 1º Designar a servidora Laiane Martins Barbosa, SIAPE nº 1534265, para exercer o encargo de substituta eventual da Função Comissionada Executiva de Coordenador, código FCE 1.11, da Coordenação de Procedimentos Disciplinares e Responsabilização de Pessoas Jurídicas - Cprod, subordinada à Corregedoria - Coreg desta Agência, durante os afastamentos ou impedimentos regulamentares do titular, sem prejuízo das respectivas atribuições.
+
+Art. 2º Dispensar a servidora Paula de Almeida Lemos Pita, SIAPE nº 1512397, do referido encargo, para o qual foi designada conforme Portaria de Pessoal nº 416, de 19 de novembro de 2025.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+GUILHERME THEO SAMPAIO

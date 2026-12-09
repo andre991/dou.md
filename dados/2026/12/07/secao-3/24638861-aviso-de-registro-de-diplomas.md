@@ -1,0 +1,28 @@
+---
+id: "52510817"
+id_materia: "24638861"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "169"
+orgao: "Ineditoriais/ASPER ENSINO SUPERIOR DA PARAIBA LTDA."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=169"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 07/12/2026
+
+> **Órgão:** Ineditoriais › ASPER ENSINO SUPERIOR DA PARAIBA LTDA.
+
+## AVISO DE REGISTRO DE DIPLOMAS
+
+Mantenedora: ASPER ENSINO SUPERIOR DA PARAÍBA LTDA, CNPJ nº 11.888.849/0001-60 Mantida: Centro Universitário Natalense - UNICEUNA, para fins do disposto no art. 21 da Portaria MEC nº 1.095, de 25/10/18, publicada no DOU em 26/10/18, esta instituição de Educação Superior informa que foi registrado pelo Departamento de Registros de Diplomas, 1(um) diploma no período de 13/10/2026 a 13/11/2026, no seguinte livro de registro e sequência numérica: livro 26/2 - registro: 002624. O registro desse diploma poderá ser consultado em até quinze dias, no endereço.
+
+www.uniceuna.com.br
+
+Natal - RN, 17 de novembro de 2026.
+
+Fabio Romeu de Carvalho
+
+Reitor

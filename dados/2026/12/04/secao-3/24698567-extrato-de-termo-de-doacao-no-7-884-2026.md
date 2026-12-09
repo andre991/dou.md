@@ -1,0 +1,30 @@
+---
+id: "52490342"
+id_materia: "24698567"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 7.884/2026"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "140"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=140"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 04/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Primária à Saúde
+
+## EXTRATO DE TERMO DE DOAÇÃO Nº 7.884/2026
+
+Doador: a União, por intermédio do Ministério da Saúde, neste ato representado pela Secretaria de Atenção Primária à Saúde, CNPJ sob nº 00.394.544/0108-14.
+
+Donatário: Monte Alegre dos Campos/RS, neste ato representado pela Secretaria Municipal de Saúde, CNPJ sob nº 12.057.456/0001-77.
+
+Objeto: doação, com encargos, de bens destinados à estruturação de Unidades Básicas de Saúde - UBS, no âmbito da modalidade Equipamentos para UBS do eixo Saúde do Programa de Aceleração do Crescimento - Novo PAC 2025, com previsão de entregas sucessivas por lote ou remessa, cuja descrição individualizada dos bens constará dos Anexos integrantes deste Termo.
+
+Número Único de Protocolo: 25000.151838/2026-39.
+
+Signatários: André de Abreu Pinheiro, pelo município de Monte Alegre dos Campos/RS e Ana Luiza Ferreira Rodrigues Caldas, pela Secretaria de Atenção Primária à Saúde do Ministério da Saúde - Saps/MS.
+
+Data de assinatura do termo de doação: 27/11/2026.

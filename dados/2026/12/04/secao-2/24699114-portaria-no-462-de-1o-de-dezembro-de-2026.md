@@ -1,0 +1,26 @@
+---
+id: "52491530"
+id_materia: "24699114"
+titulo: "PORTARIA Nº 462, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "69"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 1ª Região"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 04/12/2026
+
+> **Órgão:** Ministério Público da União › Ministério Público do Trabalho › Procuradoria Regional do Trabalho da 1ª Região
+
+## PORTARIA Nº 462, DE 1º DE DEZEMBRO DE 2026
+
+O PROCURADOR-CHEFE DA PROCURADORIA REGIONAL DO TRABALHO DA 1ª REGIÃO, no uso das suas atribuições legais, considerando o disposto nos artigos 91, XXI e 92, II da Lei Complementar n° 75/93 e no artigo 1°, § 2°, inciso XXIII da Portaria PGT nº 1.728/2017, resolve:
+
+Art. 1° Dispensar a servidora LAIZ SOUZA DE OLIVEIRA, analista do MPU/Direito, matrícula 6007086-2, do encargo de chefe substituta da Assessoria Jurídica do Gabinete do Procurador-Chefe, cargo em comissão, código Cc-4, da Procuradoria Regional do Trabalho da 1ª Região.
+
+Art. 2° Designar a servidora CRISTIANE ALVARENGA DA SILVA, técnica do MPU/Administração, bacharel em Direito, matrícula 6007656-9, para o encargo de chefe substituta da Assessoria Jurídica do Gabinete do Procurador-Chefe, cargo em comissão, código Cc-4, da Procuradoria Regional do Trabalho da 1ª Região.
+
+FABIO GOULART VILLELA

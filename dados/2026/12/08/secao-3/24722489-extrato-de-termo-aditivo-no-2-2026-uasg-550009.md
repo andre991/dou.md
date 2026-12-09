@@ -1,0 +1,26 @@
+---
+id: "52550791"
+id_materia: "24722489"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 550009"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "33"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=33"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 08/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 550009
+
+Número do Contrato: 162/2024.
+
+Nº Processo: 23072.270593/2023-26.
+
+Inexigibilidade. Nº 90006/2024. Contratante: DEPARTAMENTO DE APOIO A COMUNID. TERAPEUTICAS. Contratado: 09.165.339/0001-12 - INSTITUTO NEEMIAS DE RECUPERACAO CRISTA PARA DEPENDENTES QUIMICOS. Objeto: Constitui objeto deste aditivo a prorrogação de vigência nos termos previstos em sua cláusula oitava do contrato n° 162/2024.. Vigência: 05/12/2026 a 04/12/2027. Valor Total Atualizado do Contrato: R$ 196.934,64. Data de Assinatura: 03/12/2026.
+
+(COMPRASNET 4.0 - 03/12/2026).

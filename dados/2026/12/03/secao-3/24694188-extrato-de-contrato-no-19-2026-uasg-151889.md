@@ -1,0 +1,28 @@
+---
+id: "52481957"
+id_materia: "24694188"
+titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 151889"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "46"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Bom Jesus da Lapa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=46"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia Baiano › Campus Bom Jesus da Lapa
+
+## EXTRATO DE CONTRATO Nº 19/2026 - UASG 151889
+
+Nº Processo: 23328.252495/2026-19.
+
+Pregão Nº 24/2026. Contratante: IF BAIANO CAMPUS BOM JESUS DA LAPA.
+
+Contratado: 19.632.641/0001-97 - ORGANIZA EVENTOS LTDA. Objeto: Contratação de serviços comuns de realização de eventos do instituto federal baiano - campus bom jesus da lapa.
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 01/12/2026 a 01/12/2027. Valor Total: R$ 157.785,54. Data de Assinatura: 23/11/2026.
+
+(COMPRASNET 4.0 - 02/12/2026).

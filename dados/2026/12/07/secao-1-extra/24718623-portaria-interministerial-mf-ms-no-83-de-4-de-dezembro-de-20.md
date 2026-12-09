@@ -1,0 +1,43 @@
+---
+id: "52525644"
+id_materia: "24718623"
+titulo: "PORTARIA INTERMINISTERIAL MF/MS Nº 83, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria Interministerial"
+secao: "DO1E"
+data_publicacao: "2026-12-07"
+edicao: "229-A"
+pagina: "18"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+ementa: "Fixa, para o ano de 2027, o valor global máximo das deduções do imposto sobre a renda correspondentes às doações e aos patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria Interministerial — DOU 07/12/2026
+
+> **Órgão:** Ministério da Fazenda › Gabinete do Ministro
+
+## PORTARIA INTERMINISTERIAL MF/MS Nº 83, DE 4 DE DEZEMBRO DE 2026
+
+Fixa, para o ano de 2027, o valor global máximo das deduções do imposto sobre a renda correspondentes às doações e aos patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD.
+
+O MINISTRO DE ESTADO DA FAZENDA e o MINISTRO DE ESTADO DA SAÚDE, no uso da atribuição que lhes confere o art. 87, parágrafo único, inciso II, da Constituição, e tendo em vista o disposto no art. 4º , § 5º, da Lei 12.715, de 17 de setembro de 2012, e no art. 16, § 5º, do Decreto nº 7.988, de 17 de abril de 2013, que dispõem sobre o Programa Nacional de Apoio à Atenção Oncológica - PRONON e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD, resolvem:
+
+Art. 1º Fixar, para o ano de 2027, o valor global máximo das deduções do imposto sobre a renda correspondentes às doações e aos patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD.
+
+Art. 2º No âmbito do PRONON, o valor global máximo das deduções do imposto sobre a renda para as pessoas jurídicas é de R$ 515.045.937,51 (quinhentos e quinze milhões, quarenta e cinco mil, novecentos e trinta e sete reais e cinquenta e um centavos).
+
+Art. 3º No âmbito do PRONAS/PCD, o valor global máximo das deduções do imposto sobre a renda para as pessoas jurídicas é de R$ 189.672.514,29 (cento e oitenta e nove milhões, seiscentos e setenta e dois mil, quinhentos e quatorze reais e vinte e
+
+nove centavos).
+
+Art. 4º O disposto nesta Portaria aplica-se às doações realizadas entre dezembro de 2026 e novembro de 2027.
+
+Art. 5º Esta Portaria entra em vigor na data de sua publicação.
+
+DARIO CARNEVALLI DURIGAN
+
+Ministro de Estado da Fazenda
+
+ALEXANDRE ROCHA SANTOS PADILHA
+
+Ministro de Estado da Saúde

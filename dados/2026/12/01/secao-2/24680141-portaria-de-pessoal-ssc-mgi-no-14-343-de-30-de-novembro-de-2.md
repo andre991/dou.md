@@ -1,0 +1,26 @@
+---
+id: "52417542"
+id_materia: "24680141"
+titulo: "PORTARIA DE PESSOAL SSC/MGI Nº 14.343, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "49"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=49"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria de Serviços Compartilhados
+
+## PORTARIA DE PESSOAL SSC/MGI Nº 14.343, DE 30 DE NOVEMBRO DE 2026
+
+A SECRETÁRIA DE SERVIÇOS COMPARTILHADOS DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso da competência que lhe foi subdelegada pelo art. 11 da Portaria MGI nº 4.088, de 19 de maio de 2026, publicada no Diário Oficial da União de 20 de maio de 2026, e demais informações que constam do Processo nº 12600.004446/2026-71, resolve:
+
+Art. 1º Designar THIAGO ASCHAUER CRISTO REIS, matrícula Siape nº 3515702, para exercer a Função Comissionada Executiva de Chefe de Projeto II, código FCE 3.07, da Coordenação-Geral de Monitoramento de Contratações das Unidades Descentralizadas da Diretoria de Contratações e Unidades Descentralizadas da Secretaria de Serviços Compartilhados deste Ministério, ficando dispensado da função que atualmente ocupa.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+ISABELA GOMES GEBRIM

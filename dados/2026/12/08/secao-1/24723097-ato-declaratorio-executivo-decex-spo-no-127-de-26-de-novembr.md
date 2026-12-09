@@ -1,0 +1,31 @@
+---
+id: "52544594"
+id_materia: "24723097"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 127, DE 26 DE NOVEMBRO DE 2026"
+tipo: "Ato Declaratório"
+secao: "DO1"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "96"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo"
+ementa: "Concede habilitação ao Regime Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped) à pessoa jurídica que especifica."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Ato Declaratório — DOU 08/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Secretaria-Adjunta › Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal › Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo
+
+## ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 127, DE 26 DE NOVEMBRO DE 2026
+
+Concede habilitação ao Regime Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped) à pessoa jurídica que especifica.
+
+A DELEGADA ADJUNTA DA DELEGACIA DE FISCALIZAÇÃO DE COMÉRCIO EXTERIOR DA RECEITA FEDERAL DO BRASIL EM SÃO PAULO - DECEX/SPO, no uso das atribuições que lhe são conferidas pela Portaria RFB nº 1215, de 23 de julho de 2020, Anexo III e tendo em vista o disposto nos artigos 7º, 8º e 9º da Instrução Normativa RFB nº 2.126, de 29 de dezembro de 2022, no artigo 4º, §1º da Portaria Coana nº 114, de 30 de dezembro de 2022, bem como o que consta no processo digital nº 13032.699899/2026-26, declara:
+
+Art. 1º Fica a empresa TRAMONTINA FARROUPILHA S.A. INDÚSTRIA METALÚRGICA, por meio do estabelecimento de CNPJ n° 87.834.883/0001-13, habilitada a operar o Regime Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped), nos termos e condições estabelecidos pela Instrução Normativa RFB 2.126, de 29 de dezembro de 2022 e pela Portaria Coana nº 114, de 30 de dezembro de 2022.
+
+Art. 2º A habilitação a que se refere o artigo anterior é concedida em caráter precário, podendo ser cancelada ou suspensa a qualquer tempo, nos casos de descumprimento das condições estabelecidas ou de infringência a disposições legais ou regulamentares, sem prejuízo da aplicação de penalidade cabível.
+
+Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
+
+ANA CLAUDIA FERNANDES LOURENÇO

@@ -1,0 +1,22 @@
+---
+id: "52494754"
+id_materia: "24699975"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "218"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE RIACHO DOS MACHADOS"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=218"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 04/12/2026
+
+> **Órgão:** Prefeituras › Estado de Minas Gerais › PREFEITURA MUNICIPAL DE RIACHO DOS MACHADOS
+
+## EXTRATO DE TERMO ADITIVO
+
+PRORROGAÇÃO DE PRAZO.
+
+A Prefeitura Municipal de Riacho dos Machados/MG, torna público o Extrato de Termo Aditivo, do Contrato 143/2023 referente ao Processo Licitatório n° 118/2022, Pregão Presencial 039/2022, cujo objeto é o Registro de preços para contratação de empresa para prestação de serviço de malharia e confecções em geral para atender as necessidades do município de Riacho dos Machados, conforme especificações do termo de referência. CONTRATADA: MALHARIA XAVIER LTDA, CNPJ: 02.109.896/0001-77. Vigência Final: 29/11/2027. Riacho dos Machados-MG, 3 de dezembro de 2026.RICARDO DA SILVA PAZ. PREFEITO MUNICIPAL.

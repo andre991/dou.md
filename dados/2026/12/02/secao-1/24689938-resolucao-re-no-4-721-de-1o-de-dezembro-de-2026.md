@@ -1,0 +1,35 @@
+---
+id: "52447885"
+id_materia: "24689938"
+titulo: "RESOLUÇÃO-RE nº 4.721, DE 1º DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "162"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=162"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 02/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos
+
+## RESOLUÇÃO-RE nº 4.721, DE 1º DE DEZEMBRO DE 2026
+
+O COORDENADOR DE PESQUISA CLÍNICA EM MEDICAMENTOS E PRODUTOS BIOLÓGICOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 112, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Publicar a suspensão temporária a pedido das petições/processos relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo;
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+CLAUDIOSVAM MARTINS ALVES DE SOUSA
+
+ANEXO
+
+|  |  |  |  |  |
+|---|---|---|---|---|
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Suspensão Temporária** | **Assunto** |
+| IQVIA RDS Brasil Ltda. - 02.529.870/0001-88 | 25351.143448/2025-24 | 1072997/25-6 | 1210941/26-1 | 10751 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Sintético |
+| IQVIA RDS Brasil Ltda. - 02.529.870/0001-88 | 25351.143447/2025-80 | 1072990/25-9 | 1210834/26-0 | 10751 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Sintético |
+| Syneos Health Brasil Ltda - 08.190.722/0001-68 | 25351.096120/2026-92 | 0536054/26-6 | 1262832/26-8 | 12405 - ENSAIOS CLÍNICOS - Anuência em Processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) - Medicamentos e Produtos Biológicos |

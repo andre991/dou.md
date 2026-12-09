@@ -1,0 +1,30 @@
+---
+id: "52454235"
+id_materia: "24684673"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155013"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "112"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Onofre Lopes"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=112"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital Universitário Onofre Lopes
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155013
+
+Número do Contrato: 48/2025.
+
+Nº Processo: 23526.012312/2025-07.
+
+Inexigibilidade. Nº 84/2025. Contratante: HOSPITAL UNIVERSITARIO ONOFRE LOPES. Contratado: 10.734.681/0001-75 - SUPPORTCARE TECNOLOGIA HOSPITALAR LTDA. Objeto: O presente termo aditivo tem por objeto:
+
+a) a prorrogação do prazo de vigência do contrato por mais 12 (doze) meses, com início na data de 10/12/2026 e encerramento em 10/12/2027, com fundamento no art. 150 do RLCE 2.0.
+
+b)o reajuste do valor contratual, conforme a Cláusula Décima do contrato. Vigência: 10/12/2026 a 10/12/2027. Valor Total Atualizado do Contrato: R$ 187.728,36. Data de Assinatura: 19/11/2026.
+
+(COMPRASNET 4.0 - 19/11/2026).

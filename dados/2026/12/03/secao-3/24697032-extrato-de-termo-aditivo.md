@@ -1,0 +1,20 @@
+---
+id: "52476396"
+id_materia: "24697032"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "41"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=41"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 03/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO ADITIVO
+
+ESPÉCIE: Extrato - Termo Aditivo ao Termo de Fomento nº 982208/2025, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME - CNPJ nº 05.526.783/0001-65. Convenente: INSTITUIÇÃO PADRE HAROLDO RAHM, CNPJ/MF nº 50.068.188/0001-88. Objeto: O presente Termo Aditivo visa prorrogar a vigência do TERMO DE FOMENTO Nº 982208/2025. Vigência: 19/12/2025 a 15/04/2027. Data de Assinatura: 01/12/2026. Signatários: Concedente - SÂMIO FALCÃO MENDES - DIRETOR DO DEPARTAMENTO DE ENTIDADES DE APOIO E ACOLHIMENTO ATUANTES EM ÁLCOOL E DROGAS - DEPAD. Convenente: LUCIA DECOT SDOIA. Processo: 71000.064586/2025-45.

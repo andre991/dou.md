@@ -1,0 +1,28 @@
+---
+id: "52480406"
+id_materia: "24692003"
+titulo: "EXTRATO DE CONTRATO Nº 75/2026 - UASG 155125"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "112"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Santa Maria"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=112"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 03/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital Universitário de Santa Maria
+
+## EXTRATO DE CONTRATO Nº 75/2026 - UASG 155125
+
+Nº Processo: 23541.000283/2026-15.
+
+Dispensa Nº 99/2026. Contratante: HOSPITAL UNIVERSITÁRIO DE SANTA MARIA.
+
+Contratado: 00.028.986/0069-04 - ELEVADORES ATLAS SCHINDLER LTDA. Objeto: Prestação de serviços técnicos especializados de manutenção preventiva e corretiva com fornecimento de peças e insumos, incluindo a execução de atendimentos e procedimentos relacionados a situações de falhas ou interrupções inesperadas dos equipamentos, inclusive com a retirada segura de passageiros eventualmente retidos em cabines, em 08 (oito) elevadores instalados no Hospital Universitário de Santa Maria (HUSM-UFSM).
+
+Fundamento Legal: LEI 13.303 / 2016 - Artigo: 29 - Inciso: XV. Vigência: 26/11/2026 a 24/05/2027. Valor Total: R$ 209.352,78. Data de Assinatura: 25/11/2026.
+
+(COMPRASNET 4.0 - 02/12/2026).

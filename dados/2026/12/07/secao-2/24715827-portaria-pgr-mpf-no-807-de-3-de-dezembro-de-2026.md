@@ -1,0 +1,26 @@
+---
+id: "52518983"
+id_materia: "24715827"
+titulo: "PORTARIA PGR/MPF Nº 807, DE 3 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "69"
+orgao: "Ministério Público da União/Atos do Vice-Procurador-Geral da República"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=69"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério Público da União › Atos do Vice-Procurador-Geral da República
+
+## PORTARIA PGR/MPF Nº 807, DE 3 DE DEZEMBRO DE 2026
+
+O VICE-PROCURADOR-GERAL DA REPÚBLICA, no uso das atribuições delegadas pela Portaria PGR/MPU nº 288, de 26 de dezembro de 2023, com fundamento no art. 49, incisos XX e XXII, da Lei Complementar nº 75, de 20 de maio de 1993, considerando o previsto no art. 24 do Ato Conjunto PGR/CASMPU nº 1, de 2014, e tendo em vista o contido no Procedimento de Gestão Administrativa nº 1.00.000.011490/2026-61, resolve:
+
+Art. 1º Fica designado o Procurador da República EDMILSON DA COSTA BARREIROS JUNIOR, na condição de membro integrante do Grupo de Apoio ao Tribunal do Júri (GATJ), para atuar em conjunto com o Procurador da República LUÍS EDUARDO PIMENTEL VIEIRA ARAÚJO, titular do 9º Ofício da Procuradoria da República no Estado do Amazonas, na Ação Penal nº 0013570-95.2017.4.01.3200, bem como nos feitos extrajudiciais conexos e nos feitos judiciais decorrentes.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+HINDENBURGO CHATEAUBRIAND PEREIRA DINIZ FILHO

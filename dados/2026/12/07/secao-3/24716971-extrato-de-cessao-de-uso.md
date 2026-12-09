@@ -1,0 +1,96 @@
+---
+id: "52521423"
+id_materia: "24716971"
+titulo: "EXTRATO DE CESSÃO DE USO"
+tipo: "Extrato de Cessão de Uso"
+secao: "DO3"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "67"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=67"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Cessão de Uso — DOU 07/12/2026
+
+> **Órgão:** Ministério da Educação › Hospital de Clínicas de Porto Alegre
+
+## EXTRATO DE CESSÃO DE USO
+
+Órgão Superior: Ministério da Educação
+
+Órgão Subordinado: Hospital de Clínicas de Porto Alegre
+
+CEDENTE: Hospital de Clínicas de Porto Alegre
+
+Nº do Contrato de Cessão de Uso de Bem Móvel: 1900090
+
+Nº do Processo: PAC 161400 SEI HCPA 23092.008771/2026-14
+
+FORNECEDORA: SOMA/RS PRODUTOS HOSPITALARES LTDA.
+
+Nº CNPJ: 06.294.126/0001-00
+
+Fundamento Legal: Lei nº 13.303, de 30 de junho de 2016, sujeitando-se, subsidiariamente às disposições da Lei nº 12.846/2013, de 1º de agosto de 2013, pelo Decreto nº 5.450, de 31/05/2005, pelo Decreto n. 8.538, de 06/10/2015 e pela Lei Complementar nº 123, de 14/12/2006.
+
+Objeto: CESSÃO GRATUITA DE USO DE EQUIPAMENTOS.
+
+Período de Vigência: o contrato terminará pelo decurso de prazo da Ata de Registro de Preço ou do contrato principal (no caso de restarem insumos/reagentes não consumidos no término da vigência da Ata de Registro de Preço), após o total esgotamento do saldo em estoque, ficando vedadas autorizações de fornecimento por parte do HCPA após o decurso do prazo estabelecido no contrato principal.
+
+Situação do Contrato: ativo
+
+Data de Assinatura: 30/11/2026
+
+Signatários: Pela Contratante: Profª. Dr Brasil Silva Neto, Diretora-Presidente do HCPA; Pelo Contratado: Senhor Maurício Ciceri CPF: ***.162.590-**.
+
+Órgão Superior: Ministério da Educação
+
+Órgão Subordinado: Hospital de Clínicas de Porto Alegre
+
+CEDENTE: Hospital de Clínicas de Porto Alegre
+
+Nº do Contrato de Cessão de Uso de Bem Móvel: 1900129
+
+Nº do Processo: PAC 161400 SEI HCPA 23092.008771/2026-14
+
+FORNECEDORA: FIVE MEDICAL COMERCIO DE MATERIAL MEDICO HOSPITALAR EIRELI
+
+Nº CNPJ: 29.130.664/0001-57
+
+Fundamento Legal: Lei nº 13.303, de 30 de junho de 2016, sujeitando-se, subsidiariamente às disposições da Lei nº 12.846/2013, de 1º de agosto de 2013, pelo Decreto nº 5.450, de 31/05/2005, pelo Decreto n. 8.538, de 06/10/2015 e pela Lei Complementar nº 123, de 14/12/2006.
+
+Objeto: CESSÃO GRATUITA DE USO DE EQUIPAMENTOS.
+
+Período de Vigência: o contrato terminará pelo decurso de prazo da Ata de Registro de Preço ou do contrato principal (no caso de restarem insumos/reagentes não consumidos no término da vigência da Ata de Registro de Preço), após o total esgotamento do saldo em estoque, ficando vedadas autorizações de fornecimento por parte do HCPA após o decurso do prazo estabelecido no contrato principal.
+
+Situação do Contrato: ativo
+
+Data de Assinatura: 30/11/2026
+
+Signatários: Pela Contratante: Profª. Dr Brasil Silva Neto, Diretora-Presidente do HCPA; Pelo Contratado: Senhor Cristiano Romero Cardoso CPF: ***.690.400-**.
+
+Órgão Superior: Ministério da Educação
+
+Órgão Subordinado: Hospital de Clínicas de Porto Alegre
+
+CEDENTE: Hospital de Clínicas de Porto Alegre
+
+Nº do Contrato de Cessão de Uso de Bem Móvel: 1900467
+
+Nº do Processo: PAC 162184 SEI HCPA 23092.012805/2026-67
+
+FORNECEDORA: PROMEGA BIOTECNOLOGIA DO BRASIL LTDA
+
+Nº CNPJ: 11.909.227/0001-70
+
+Fundamento Legal: Lei nº 13.303, de 30 de junho de 2016, sujeitando-se, subsidiariamente às disposições da Lei nº 12.846/2013, de 1º de agosto de 2013, pelo Decreto nº 10.024, de 20/09/2019, pelo Decreto n. 8.538, de 06/10/2015 e pela Lei Complementar nº 123, de 14/12/2006.
+
+Objeto: CESSÃO GRATUITA DE USO DE EQUIPAMENTOS.
+
+Período de Vigência: O contrato terminará pelo decurso de prazo do contrato principal (no caso de restarem insumos/reagentes não consumidos no término da vigência do contrato), após o total esgotamento do saldo em estoque, ficando vedadas autorizações de fornecimento por parte do HCPA após o decurso do prazo estabelecido no contrato principal.
+
+Situação do Contrato: ativo
+
+Data de Assinatura: 30/11/2026
+
+Signatários: Pela Contratante: Profª. Dr Brasil Silva Neto, Diretora-Presidente do HCPA; Pelo Contratado: Senhor Elias de Souza Vieira CPF: ***.626.828-**.

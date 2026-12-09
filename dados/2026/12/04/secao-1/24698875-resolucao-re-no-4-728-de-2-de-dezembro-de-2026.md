@@ -1,0 +1,48 @@
+---
+id: "52491044"
+id_materia: "24698875"
+titulo: "RESOLUÇÃO-RE Nº  4.728, DE 2 DE DEZEMBRO DE 2026"
+tipo: "Resolução"
+secao: "DO1"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "90"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=90"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Resolução — DOU 04/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas
+
+## RESOLUÇÃO-RE Nº 4.728, DE 2 DE DEZEMBRO DE 2026
+
+O GERENTE-GERAL SUBSTITUTO DE PRODUTOS BIOLÓGICOS, RADIOFÁRMACOS, SANGUE, TECIDOS, CÉLULAS, ÓRGÃOS E PRODUTOS DE TERAPIA AVANÇADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe foram conferidas pelo art. 109, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Deferir petição referente a pesquisa clínica com produto de terapia avançada, conforme anexo.
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+ANDERSON vezali montai
+
+ANEXO
+
+Patrocinador: AstraZeneca do Brasil Ltda
+
+Empresa solicitante: AstraZeneca AB
+
+CNPJ: 60.318.797/0001-00
+
+Número do processo: 25351.202752/2025-11
+
+Expediente: 0537045/26-1
+
+Código de assunto: 11619 - Produto de Terapia Avançada- Modificação de DDCTA- Alteração que gera impacto na qualidade ou segurança de Produto de Terapia Avançada Investigacional Classe II
+
+CE/Documento de importação:
+
+CE Nº 0007/26 GSTCO/GGBIO/DIRE2/ANVISA - DURGA-4
+
+CE Nº 0009/26 GSTCO/GGBIO/DIRE2/ANVISA - DURGA-5
+
+CE Nº 0011/26 GSTCO/GGBIO/DIRE2/ANVISA - DURGA-6

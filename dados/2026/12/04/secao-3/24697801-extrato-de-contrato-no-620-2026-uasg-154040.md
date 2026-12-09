@@ -1,0 +1,28 @@
+---
+id: "52503864"
+id_materia: "24697801"
+titulo: "EXTRATO DE CONTRATO Nº 620/2026 - UASG 154040"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-04"
+edicao: "228"
+pagina: "87"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=87"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 04/12/2026
+
+> **Órgão:** Ministério da Educação › Fundação Universidade de Brasília
+
+## EXTRATO DE CONTRATO Nº 620/2026 - UASG 154040
+
+Nº Processo: 23106.127505/2026-85.
+
+Dispensa Nº 620/2026. Contratante: FUNDACAO UNIVERSIDADE DE BRASILIA - FUB/DF.
+
+Contratado: 37.116.704/0001-34 - FUNDACAO DE EMPREENDIMENTOS CIENTIFICOS E TECNOLOGICOS. Objeto: Constitui objeto deste instrumento a contratação da finatec para apoiar a execução e o desenvolvimento do projeto de extensão intitulado "seminário internacional de participação social" oriundo do termo de execução descentralizada nº 15212486, celebrado entre a secretaria-geral da presidência da república e a universidade de brasília, em 26/11/2026..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: XV. Vigência: 02/12/2026 a 26/01/2027. Valor Total: R$ 2.030.052,73. Data de Assinatura: 02/12/2026.
+
+(COMPRASNET 4.0 - 02/12/2026).

@@ -1,0 +1,32 @@
+---
+id: "52547076"
+id_materia: "24724580"
+titulo: "DELIBERAÇÃO ANTT Nº 346, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Deliberação"
+secao: "DO1"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "175"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=175"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Deliberação — DOU 08/12/2026
+
+> **Órgão:** Ministério dos Transportes › Agência Nacional de Transportes Terrestres › Diretoria Colegiada
+
+## DELIBERAÇÃO ANTT Nº 346, DE 4 DE DEZEMBRO DE 2026
+
+A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, fundamentada no Voto DAA - 056, de 30 de novembro de 2026, no disposto no Contrato de Concessão celebrado entre a União e a Concessionária Nova Rota do Oeste S.A., bem como nos Termos Aditivos nºs 20, 22 e 23, com base no Edital de Concessão nº 03/2013, e no que consta do processo nº 50505.005203/2026-27, delibera:
+
+Art. 1º Fica aprovada a 13ª Revisão Extraordinária da Tarifa Básica de Pedágio - TBP da Concessionária Nova Rota do Oeste S.A. - CNRO, CNPJ nº 19.521.322/0001-04, alterando a TBP quilométrica acumulada nos Fluxos de Caixa Marginais, de R$ 0,00876 - aprovada por meio da Decisão Surod nº 1.114, de 16 de setembro de 2025, para R$ 0,01091.
+
+Art. 2º Fica determinado que os efeitos econômico-financeiros decorrentes da 13ª Revisão Extraordinária da TBP sejam implementados de forma simultânea à 11ª Revisão Ordinária, com data-base de reequilíbrio contratual em 21/09/2026, com vistas à recomposição do equilíbrio econômico-financeiro do Contrato de Concessão.
+
+Parágrafo único. Os efeitos econômico-financeiros decorrentes do atraso na implementação da 11ª Revisão Ordinária serão computados na revisão ordinária subsequente.
+
+Art. 3º Esta Deliberação entra em vigor na data de sua publicação.
+
+GUILHERME THEO SAMPAIO
+
+Diretor-Geral

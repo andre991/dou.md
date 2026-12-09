@@ -1,0 +1,24 @@
+---
+id: "52417052"
+id_materia: "24679920"
+titulo: "Portaria Nº 3.056, DE 24 DE novembro DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "29"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=29"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 01/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal Fluminense
+
+## Portaria Nº 3.056, DE 24 DE novembro DE 2026
+
+O REITOR DA UNIVERSIDADE FEDERAL FLUMINENSE, no uso de suas atribuições legais, estatutárias e regimentais e considerando o que consta no processo de nº 23069.188326/2026-16, resolve:
+
+Art. 1º Declarar vago, nos termos do inciso VIII, do artigo 33 da Lei nº 8.112/90, o cargo de Assistente em Administração, ocupado pelo (a) servidor (a) MIURA VIANA SOUZA DOS SANTOS, matrícula SIAPE nº 3364767, código de vaga nº 0999920, a partir de 11/11/2026, tendo em vista a posse no cargo de Administrador, na Universidade Federal do Rio de Janeiro, ressalvando o que preceitua o parágrafo 2º do artigo 20 da referida Lei.
+
+ROBERTO DE SOUZA SALLES

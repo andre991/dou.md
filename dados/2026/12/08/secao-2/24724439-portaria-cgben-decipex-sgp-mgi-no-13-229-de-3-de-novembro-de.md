@@ -1,0 +1,26 @@
+---
+id: "52546839"
+id_materia: "24724439"
+titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 13.229, DE 3 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "28"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=28"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 08/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria de Gestão de Pessoas › Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos › Coordenação-Geral de Benefícios
+
+## PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 13.229, DE 3 DE NOVEMBRO DE 2026
+
+O COORDENADOR-GERAL DE BENEFÍCIOS DA DIRETORIA DE SERVIÇOS DE APOSENTADOS E DE PENSIONISTAS E ÓRGÃOS EXTINTOS, DA SECRETARIA DE GESTÃO DE PESSOAS, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso da competência atribuída pela Portaria DECIP/SGP/MPDG nº 13.530, de 27 de dezembro de 2018, publicada no DOU de 28 de dezembro de 2018, e tendo em vista o que consta no Processo nº 14021.053367/2026-30, resolve:
+
+Art. 1º Conceder pensão à RAQUEL DA SILVA TORRES, na qualidade de filha maior solteira, não ocupante de cargo público permanente, do ex-servidor JOÃO BELMIRO TORRES, ocupante do cargo de Artífice de Mecânica, matrícula SIAPE nº ***03**, do quadro de pessoal deste Ministério da Gestão e da Inovação em Serviços Públicos, falecido em atividade, em 31 de outubro de 1980, com fundamento no inciso II, alínea "c" do art. 38 da Portaria SGP/SEDGG/ME Nº 4645, de 24 de maio de 2022, c/c com o art. 5º da Lei nº 3.373, de 1958.
+
+Art. 2º Os efeitos desta Portaria entram em vigor na data da publicação.
+
+ROBERTO FAGNER DE FIGUEIREDO BRAGA

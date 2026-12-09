@@ -1,0 +1,28 @@
+---
+id: "52513544"
+id_materia: "24713402"
+titulo: "PORTARIA CGCCR/SUSEP nº 78, de 3 de DEZEMBRO de 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "116"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Credenciamentos, Cadastros e Regimes Especiais"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=116"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 07/12/2026
+
+> **Órgão:** Ministério da Fazenda › Superintendência de Seguros Privados › Diretoria de Organização de Mercado e Regulação de Conduta › Coordenação-Geral de Credenciamentos, Cadastros e Regimes Especiais
+
+## PORTARIA CGCCR/SUSEP nº 78, de 3 de DEZEMBRO de 2026
+
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE CREDENCIAMENTOS, CADASTROS E REGIMES ESPECIAIS DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria Susep nº 8.186, de 21 de julho de 2023, c/c a RESOLUÇÃO CNSP N° 490, de 12 de março de 2026, Resolução SUSEP nº 82, de 26 de março de 2026 e tendo em vista o disposto no inciso III do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007, no inciso II do art. 5º, no §2º do art. 26 e no §7º do art. 28, todos da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.635370/2026-15, resolve:
+
+Art.1º Fica homologada a atualização cadastral anual de 2026 da MS Amlin AG, sociedade organizada e constituída de acordo com as leis da Suíça, cadastrada junto à SUSEP como resseguradora eventual, nos termos da Portaria SUSEP n° 851, de 17 de abril de 2018.
+
+Art. 2º Fica ratificado que o Sr. Guilherme Panisset Barreto Bernardes exerce a função de procurador da Resseguradora.
+
+Art. 3º Esta portaria entra em vigor na data de sua publicação.
+
+JONAS DOS SANTOS SOUSA

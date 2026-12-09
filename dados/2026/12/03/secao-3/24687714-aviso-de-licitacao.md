@@ -1,0 +1,30 @@
+---
+id: "52481618"
+id_materia: "24687714"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "176"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Cardiologia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=176"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 03/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Atenção Especializada à Saúde › Instituto Nacional de Cardiologia
+
+## AVISO DE LICITAÇÃO
+
+Modalidade: Pregão 18/2027 / Número do processo: 33409007548202694 / Objeto: AQUISIÇÃO DE MEDICAMENTOS USO GERAL III
+
+Data de início de recebimento de propostas: 03/12/2026, 08:00. Forma de apresentação: Eletrônica
+
+Data de Abertura: 15/12/2026, 14:00
+
+Endereço eletrônico do Edital: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25005905000182027
+
+REINALDO CESAR LOPES MARANHAO
+
+Agente Administrativo

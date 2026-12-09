@@ -1,0 +1,26 @@
+---
+id: "52455015"
+id_materia: "24687202"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155020"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "115"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Walter Cantídio"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=115"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital Universitário Walter Cantídio
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155020
+
+Número do Contrato: 31/2025.
+
+Nº Processo: 23533.014442/2026-68.
+
+Pregão. Nº 90063/2025. Contratante: HU BRASIL, RAZÃO SOCIAL EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES, FILIAL COMPLEXO HOSPITALAR DA UFC (HUWC E MEAC). Contratado: 21.635.363/0001-73 - MARQUISE SERVIÇOS AMBIENTAIS S/A. Objeto: A prorrogação do prazo de vigência do contrato por mais 12 (doze) meses, com início na data de 01/12/2026 e encerramento em 30/11/2027, com fundamento no art. 150 do RLCE 2.0; e o reajuste do valor contratual, conforme o item 22 do termo de referência (52342737). Vigência: 01/12/2026 a 30/11/2027. Valor Total Atualizado do Contrato: R$ 603.527,50. Data de Assinatura: 26/11/2026.
+
+(COMPRASNET 4.0 - 26/11/2026).

@@ -1,0 +1,24 @@
+---
+id: "52427726"
+id_materia: "24683941"
+titulo: "DESPACHO Nº 4.466, DE 24 DE NOVEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "186"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=186"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 01/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Diretoria Colegiada
+
+## DESPACHO Nº 4.466, DE 24 DE NOVEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso de suas atribuições regimentais, tendo em vista deliberação da Diretoria e o que consta do Processo nº 48500.901455/2024-13, decide:
+
+conhecer e, no mérito, negar provimento aos Recursos Administrativos interpostos contra os Autos de Infração nº 434/2024 a 477/2024, mantendo integralmente as penalidades de multa aplicadas pela Superintendência de Fiscalização Técnica dos Serviços de Energia Elétrica - SFT, que totalizam R$ 20.485.688,18 (vinte milhões, quatrocentos e oitenta e cinco mil, seiscentos e oitenta e oito reais e dezoito centavos).
+
+SANDOVAL DE ARAÚJO FEITOSA NETO

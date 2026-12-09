@@ -1,0 +1,26 @@
+---
+id: "52549930"
+id_materia: "24722387"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 36/2026 - UASG 155912"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-08"
+edicao: "230"
+pagina: "82"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Júlio Maria Bandeira de Mello"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=82"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 08/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital Universitário Júlio Maria Bandeira de Mello
+
+## EXTRATO DE TERMO ADITIVO Nº 36/2026 - UASG 155912
+
+Número do Contrato: 21/2024.
+
+Nº Processo: 23771.008279/2024-20.
+
+Pregão. Nº 41/2023. Contratante: HOSPITAL UNIVERSITARIO JULIO BANDEIRA. Contratado: 02.760.686/0001-44 - POTENZA CONSTRUCOES LTDA. Objeto: A prorrogação do prazo de vigência do contrato por mais 06 (seis) meses, compreendendo o período de 26/12/2026 a 26/06/2027, com fundamento nos artigos 149, inciso ii, e 150, do rlce 2.0.. Vigência: 26/12/2026 a 26/06/2027. Valor Total Atualizado do Contrato: R$ 516.335,89. Data de Assinatura: 04/12/2026.
+
+(COMPRASNET 4.0 - 04/12/2026).

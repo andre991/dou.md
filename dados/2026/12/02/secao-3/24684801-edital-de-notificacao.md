@@ -1,0 +1,26 @@
+---
+id: "52437047"
+id_materia: "24684801"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+tipo: "Aviso"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "113"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Onofre Lopes"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=113"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso — DOU 02/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital Universitário Onofre Lopes
+
+## EDITAL DE NOTIFICAÇÃO
+
+UASG 155013
+
+NOTIFICAÇÃO PARA FINS DE APRESENTAÇÃO DE DEFESA PRÉVIA - Processo n° 23526.017879/2026-42. NOTIFICADA: ANCORA - SUPRIMENTOS E DISTRIBUICAO DE PRODUTOS DE HIGIENE LTDA - CNPJ: 52.815.121/0001-95. INSTITUIÇÃO: CNPJ 15.126.437/0007-39 - EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH, por sua filial, HOSPITAL UNIVERSITARIO ONOFRE LOPES. NOTIFICAÇÃO: Notificamos a empresa, após o não atendimento a aplicativo de mensagens, de e-mail e carta com aviso de recebimento, devidamente registrado no processo citado, tornando-a como em lugar incerto e não sabido, a apresentar defesa prévia no prazo de 10 (dez) dias úteis, conforme determina a NORMA OPERACIONAL nº 07/2023 DEFESA PRÉVIA, através do e-mail: ufac.huol-ufrn@ebserh.gov.br.
+
+Myrna Albuquerque Fonseca
+
+Chefe do Setor de Administração

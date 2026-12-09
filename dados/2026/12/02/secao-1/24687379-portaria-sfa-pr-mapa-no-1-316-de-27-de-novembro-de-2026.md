@@ -1,0 +1,26 @@
+---
+id: "52442574"
+id_materia: "24687379"
+titulo: "PORTARIA SFA-PR/MAPA Nº 1.316, DE 27 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "58"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Paraná"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=58"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 02/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado do Paraná
+
+## PORTARIA SFA-PR/MAPA Nº 1.316, DE 27 DE NOVEMBRO DE 2026
+
+O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DO PARANÁ, no uso das atribuições que lhe foram conferidas no art. 262 Regimento Interno da Secretaria Executiva do Ministério da Agricultura e Pecuária, aprovado pela Portaria Ministerial nº 561, de 11 de abril de 2018, os Art. 40 e 49 do Anexo I do Decreto nº 12642, de 1º de outubro de 2025, e tendo em vista o disposto no art. 75 do Decreto nº 5.741, de 30 de março de 2006, e nos art. 3º a 6º da Instrução Normativa SDA/MAPA nº 6, de 16 de janeiro de 2018, e o que consta no Processo nº 21034.044974/2026-25, resolve:
+
+Art. 1º Habilitar a médica veterinária MARIANA GOMES DE SANTI, inscrita na CRMV-PR sob nº 24857, para fins de colheita e envio de amostras aos laboratórios credenciados para diagnóstico de mormo, conforme diretrizes gerais para prevenção, controle e erradicação do mormo, no âmbito do Programa Nacional de Sanidade dos Equídeos - PNSE no estado do Paraná.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+ALMIR ANTONIO GNOATTO

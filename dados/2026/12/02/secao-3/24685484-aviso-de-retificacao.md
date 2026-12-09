@@ -1,0 +1,28 @@
+---
+id: "52438082"
+id_materia: "24685484"
+titulo: "AVISO DE RETIFICAÇÃO"
+tipo: "Aviso de Retificação"
+secao: "DO3"
+data_publicacao: "2026-12-02"
+edicao: "226"
+pagina: "296"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE AGUA BRANCA"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=296"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Retificação — DOU 02/12/2026
+
+> **Órgão:** Prefeituras › Estado do Piauí › PREFEITURA MUNICIPAL DE AGUA BRANCA
+
+## AVISO DE RETIFICAÇÃO
+
+## DISPENSA ELETRÔNICA Nº 23/2026 - PMAB/PI
+
+No AVISO DE DISPENSA ELETRÔNICA Nº 023/2026 - PMAB/PI, publicado no Diário Oficial da União, de 30 de novembro de 2026, na Edição nº 224, Seção 03, Página 288, onde se lê: 04 de dezembro de 2026. Leia-se: 09 de dezembro de 2026.
+
+Água Branca/PI, 25 de novembro de 2026.
+
+José Ribeiro da Cruz Júnior
+
+Prefeito

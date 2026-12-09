@@ -1,0 +1,28 @@
+---
+id: "52463610"
+id_materia: "24681619"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Concorrência"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "245"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Presidente Juscelino"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=245"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Concorrência — DOU 03/12/2026
+
+> **Órgão:** Prefeituras › Estado do Maranhão › Prefeitura Municipal de Presidente Juscelino
+
+## AVISO DE LICITAÇÃO
+
+## CONCORRÊNCIA ELETRÔNICA Nº 4/2026
+
+AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA 004/2026: A Prefeitura Municipal de PRESIDENTE JUSCELINO/MA, através da Secretaria Municipal de Administração por força do Decreto 002/2021, torna público para conhecimento dos interessados, que fará realizar, sob a égide da Lei Nº 14.133/2021, da Lei Complementar Nº 123/2006 e Decreto Municipal Nº 71 de 22 de Março de 2024, que Licitação na modalidade Concorrência Eletrônica Sistema Regitro de Preços, sob o nº. 004/2026, regime de execução tipo menor preço Global, tendo por objeto: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE SERVIÇOS MANUTENÇÃO, AMPLIAÇÃO E PERFURAÇÃO DE POÇOS E SISTEMAS DE ABASTECIMENTO DE ÁGUA EM PRESIDENTE JUSCELINO-MA. A realização da sessão será no dia 13 de Janeiro de 2027 - às 09h00 no endereço eletrônico: www.portaldecompraspublicas.com.br. O Edital completo está disponível para consulta e retirada nos endereços eletrônicos: www.portaldecompraspublicas.com.br e https://presidentejuscelino.ma.gov.br/portal/portal-editais-licitacao-local. Maiores informações poderão ser obtidas pelo e-mail cplpj2025@gmail.com.
+
+Presidente Juscelino - MA, 2 de dezembro de 2026.
+
+MARCELINO SANTOS MORAES JUNIOR
+
+Secretaria Municipal de Administração e Planejamento

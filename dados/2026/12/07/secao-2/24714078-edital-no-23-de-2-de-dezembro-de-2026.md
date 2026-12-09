@@ -1,0 +1,37 @@
+---
+id: "52515135"
+id_materia: "24714078"
+titulo: "EDITAL Nº 23, DE 2 DE DEZEMBRO DE 2026"
+tipo: "Edital"
+secao: "DO2"
+data_publicacao: "2026-12-07"
+edicao: "229"
+pagina: "78"
+orgao: "Editais e Avisos/Ministério da Educação"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=78"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 07/12/2026
+
+> **Órgão:** Editais e Avisos › Ministério da Educação
+
+## EDITAL Nº 23, DE 2 DE DEZEMBRO DE 2026
+
+O PRÓ-REITOR DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE MATO GROSSO, em conformidade com as disposições estabelecidas pelo Decreto nº 7.862/2012, de 08 de dezembro de 2012, Portaria nº 08 - GM/MP, de 07 de janeiro de 2013 e pela Orientação Normativa nº 1 - SEGEP/MP, de 10 de janeiro de 2013, resolve:
+
+1.Tornar pública a relação dos aposentados e/ou pensionistas que terão o pagamento do provento e/ou benefício de pensão, restabelecido na folha de pagamento de Novembro de 2026, devido ao seu comparecimento para realizar o recadastramento anual, referente aos lotes no processo: 23108.092093/2026-35.
+
+|  |  |  |  |  |
+|---|---|---|---|---|
+| Nomes | Situação Funcional | Data de Início da Prova de Vida | Órgão/Matrícula |  |
+|  | 1.DEUSA EVANIL DE OLIVEIRA | Aposentado | 01/06/2026 | 26276/1152499 |
+|  | 2.ACY CASTRILLON FERREIRA | Aposentado | 01/07/2026 | 26276-0416146 |
+|  | 3.AIDERSONIA MARTINS DA SILVA | Aposentado | 01/07/2026 | 26276-1367719 |
+|  | 4.ALEXANDRE TAVOLONI JUNIOR | Aposentado | 01/07/2026 | 26276-0415856 |
+|  | 5.CIRENE DOS REIS AMORIM | Aposentado | 01/07/2026 | 26276-0417034 |
+|  | 6.FLORIZIA PAULA NEVES | Aposentado | 01/07/2026 | 26276-1123804 |
+|  | 7.JOAO CARLOS CASARIN | Aposentado | 01/07/2026 | 26276-0416389 |
+|  | 8.ELIETE MARIA DA COSTA QUEIROZ | Beneficiário de Pensão | 01/07/2026 | 26276-0416512 |
+|  | 9.FRANCISCO ARTHUR TEIXEIRA MOREIRA | Beneficiário de Pensão | 01/07/2026 | 26276-2213825 |
+
+LÉIA DE SOUZA OLIVEIRA

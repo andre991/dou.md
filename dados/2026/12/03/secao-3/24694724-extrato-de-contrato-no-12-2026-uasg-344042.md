@@ -1,0 +1,28 @@
+---
+id: "52481162"
+id_materia: "24694724"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 344042"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-03"
+edicao: "227"
+pagina: "20"
+orgao: "Ministério da Cultura/Fundação Biblioteca Nacional"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=20"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 03/12/2026
+
+> **Órgão:** Ministério da Cultura › Fundação Biblioteca Nacional
+
+## EXTRATO DE CONTRATO Nº 12/2026 - UASG 344042
+
+Nº Processo: 01430.000162/2026-98.
+
+Dispensa Nº 89/2026. Contratante: FUNDACAO BIBLIOTECA NACIONAL.
+
+Contratado: 87.140.307/0001-76 - FORALL ASSINATURAS E LIVROS LTDA. Objeto: O objeto do presente instrumento é a contratação da assinatura online do cdd (oclc) - webdewey nas condições estabelecidas no termo de referência..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: II. Vigência: 26/11/2026 a 26/11/2027. Valor Total: R$ 12.980,00. Data de Assinatura: 26/11/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

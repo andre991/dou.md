@@ -1,0 +1,20 @@
+---
+id: "52427495"
+id_materia: "24683912"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAHQQ/2026"
+tipo: "Extrato de Termo de Fomento"
+secao: "DO3"
+data_publicacao: "2026-12-01"
+edicao: "225"
+pagina: "31"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=31"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo de Fomento — DOU 01/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO DE FOMENTO Nº 7AAHQQ/2026
+
+ESPÉCIE: Termo de Fomento 7AAHQQ/2026, Nº Processo: 71000.060700/2026-49, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME, CNPJ/MF Nº 05.526.783/0001-65, Convenente: ASSOCIAÇÃO TEMPO DE MILAGRES, CNPJ/MF Nº 17.284.120/0002-41. Objeto: "Promover o acompanhamento pós-tratamento e a reinserção social de pessoas egressas do acolhimento decorrente do uso, abuso ou dependência de álcool e outras drogas, por meio de ações voltadas à continuidade do processo de recuperação, fortalecimento de vínculos, desenvolvimento da autonomia e integração familiar, comunitária e produtiva, mediante a contratação de serviços de gestão e equipe técnica especializada." Valor Total: - R$ 200.000,00 (duzentos mil reais). Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 200.000,00 (duzentos mil reais). Crédito Orçamentário: Empenho nº: 2026NE000830, Valor: R$ 200.000,00, PTRES: 268193, Fonte Recurso: 1000, ND: 33.50.41. Vigência: 30/11/2026 a 30/11/2027. Data de Assinatura: 30/11/2026. Signatários: Concedente: SÂMIO FALCÃO MENDES. Convenente: INGLE FALCÃO FERREIRA DE FREITAS.
