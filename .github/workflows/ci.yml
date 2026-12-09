@@ -65,6 +65,11 @@ jobs:
                   print("  url:", u)
           PY
           done
+      - name: INLABS (status)
+        if: always()
+        run: |
+          curl -sSL -A "dou.md/0.1" -o inlabs.html -w "HTTP %{http_code}, %{size_download} bytes, final %{url_effective}\n" "https://inlabs.in.gov.br/" || true
+          sed -e 's/<[^>]*>/ /g' inlabs.html | tr -s ' \n' ' ' | head -c 800; echo
       - name: Lista de edições do portal de pesquisa (amostra)
         if: always()
         run: |
