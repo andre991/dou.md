@@ -30,6 +30,8 @@ jobs:
         env:
           DE: ${{ inputs.de }}
           ATE: ${{ inputs.ate }}
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: |
           if [ -n "$ATE" ]; then python -m dou_md mapear --de "$DE" --ate "$ATE"; else python -m dou_md mapear --de "$DE"; fi
       - name: Commit

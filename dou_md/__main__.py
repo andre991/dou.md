@@ -7,6 +7,8 @@
     python -m dou_md converter <zip|pasta|xml> <saida>
 """
 import argparse
+import os
+import re
 import shutil
 import subprocess
 import sys
@@ -15,7 +17,7 @@ import zipfile
 from datetime import date
 from pathlib import Path
 
-from . import converter, fonte, inventario, progresso
+from . import converter, fonte, inlabs, inventario, progresso
 
 DADOS = Path("dados")
 
@@ -42,13 +44,26 @@ def _na_janela(ano, mes, janela):
     return (a * 12 + m) - (ano * 12 + mes) < janela
 
 
+def _fonte_mapeamento():
+    """INLABS quando há credenciais (ou DOU_FONTE=inlabs); senão, a Base de Dados."""
+    escolha = os.environ.get("DOU_FONTE") or ("inlabs" if inlabs.configurado() else "base")
+    return inlabs if escolha == "inlabs" else fonte
+
+
+def _baixar(url, destino):
+    mod = inlabs if url.startswith(inlabs.URL) else fonte
+    return mod.baixar(url, destino)
+
+
 def cmd_mapear(args):
+    origem = _fonte_mapeamento()
+    print(f"fonte: {'INLABS' if origem is inlabs else 'Base de Dados'}")
     linhas = inventario.carregar()
     de = _parse_mes(args.de) if args.de else (fonte.ANO_INICIAL, 1)
     ate = _parse_mes(args.ate) if args.ate else _mes_atual()
     total_novos = 0
     for ano, mes in _meses(de, ate):
-        itens = fonte.listar_mes(ano, mes)
+        itens = origem.listar_mes(ano, mes)
         novos = inventario.registrar_mapeamento(linhas, ano, mes, itens)
         total_novos += novos
         print(f"{ano}-{mes:02d}: {len(itens)} arquivo(s) na fonte, {novos} novo(s)")
@@ -57,9 +72,15 @@ def cmd_mapear(args):
     progresso.gerar(linhas)
 
 
-def _publicar_release(ano, mes, secao, pasta_md):
+def _nome_asset(ano, mes, secao, arquivo=""):
+    # INLABS: um arquivo por dia e seção (2026-07-01-DO1.zip) vira dou-2026-07-01-DO1.zip.
+    m = re.match(r"(\d{4}-\d{2}-\d{2}-[A-Z0-9]+)\.zip$", arquivo or "", re.I)
+    return f"dou-{m.group(1)}.zip" if m else f"dou-{ano}-{mes:02d}-{secao}.zip"
+
+
+def _publicar_release(ano, mes, secao, pasta_md, arquivo=""):
     tag = f"dou-{ano}-{mes:02d}"
-    nome = f"dou-{ano}-{mes:02d}-{secao}.zip"
+    nome = _nome_asset(ano, mes, secao, arquivo)
     caminho = Path(tempfile.gettempdir(), nome)
     with zipfile.ZipFile(caminho, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(pasta_md.rglob("*.md")):
@@ -67,7 +88,7 @@ def _publicar_release(ano, mes, secao, pasta_md):
     existe = subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode == 0
     if not existe:
         subprocess.run(["gh", "release", "create", tag, "--title", f"DOU {mes:02d}/{ano}",
-                        "--notes", f"Matérias do DOU de {mes:02d}/{ano} em Markdown, um .zip por seção."],
+                        "--notes", f"Matérias do DOU de {mes:02d}/{ano} em Markdown (.zip por seção ou por dia e seção)."],
                        check=True)
     subprocess.run(["gh", "release", "upload", tag, str(caminho), "--clobber"], check=True)
     caminho.unlink()
@@ -78,13 +99,13 @@ def migrar_item(linha, publicar, janela):
     ano, mes, secao = int(linha["ano"]), int(linha["mes"]), linha["secao"]
     with tempfile.TemporaryDirectory() as tmp:
         zip_path = Path(tmp, "fonte.zip")
-        fonte.baixar(linha["url"], zip_path)
+        _baixar(linha["url"], zip_path)
         saida = Path(tmp, "md")
         ok, falhas, _ = converter.converter_origem(zip_path, saida)
         if ok == 0:
             raise RuntimeError(f"nenhuma matéria convertida ({falhas} falhas)")
         if publicar:
-            linha["release"] = _publicar_release(ano, mes, secao, saida)
+            linha["release"] = _publicar_release(ano, mes, secao, saida, linha.get("arquivo", ""))
         if _na_janela(ano, mes, janela):
             for f in saida.rglob("*.md"):
                 destino = DADOS / f.relative_to(saida)

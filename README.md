@@ -2,9 +2,13 @@
 
 DOU.md: o Diário Oficial da União em Markdown, organizado para ser lido por IAs.
 
-Todas as matérias do DOU viram arquivos `.md`, um por matéria, com metadados em YAML no topo. A fonte é a
-[Base de Dados de Publicações do DOU](https://www.in.gov.br/acesso-a-informacao/dados-abertos/base-de-dados),
-dados abertos da Imprensa Nacional (XML oficial, sem login).
+Todas as matérias do DOU viram arquivos `.md`, um por matéria, com metadados em YAML no topo. A fonte é o XML
+oficial da Imprensa Nacional, por um destes caminhos:
+
+- [INLABS](https://inlabs.in.gov.br): um `.zip` por dia e seção. Precisa de conta gratuita, cadastrada nos
+  secrets `INLABS_EMAIL` e `INLABS_SENHA` do repositório. Quando os secrets existem, é a fonte usada.
+- [Base de Dados de Publicações do DOU](https://www.in.gov.br/acesso-a-informacao/dados-abertos/base-de-dados):
+  um `.zip` por mês e seção, sem login (fora do ar desde a migração do site para o gov.br, dez/2026).
 
 O andamento da migração está em **[PROGRESS.md](PROGRESS.md)**.
 
@@ -51,7 +55,7 @@ as edições extras (`secao-1-extra` etc.).
 
 | Workflow | Quando | O que faz |
 |---|---|---|
-| **Mapear DOU** | manual | Percorre a fonte de 2002 até hoje e registra cada `.zip` (mês × seção) em `estado/inventario.csv` |
+| **Mapear DOU** | manual | Percorre a fonte de 2002 até hoje e registra cada `.zip` (dia × seção no INLABS, mês × seção na Base de Dados) em `estado/inventario.csv` |
 | **Migrar histórico do DOU** | a cada 3 horas | Pega um lote de arquivos pendentes (do mais recente para o mais antigo), converte e publica nas Releases |
 | **Bot diário do DOU** | todo dia, 13h de Brasília | Remapeia o mês atual e o anterior, converte o que mudou, atualiza `dados/` e o `PROGRESS.md` |
 

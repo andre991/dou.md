@@ -80,12 +80,18 @@ jobs:
         with:
           name: pagina-base-de-dados
           path: pagina.html
-      - name: Mapear agosto/2026
+      - name: Julho/2026 pelo INLABS (mapear e converter, sem publicar)
         if: always()
-        run: python -m dou_md mapear --de 2026-08 --ate 2026-08 && cat estado/inventario.csv
-      - name: Migrar Seção 1 de agosto/2026 (sem publicar)
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: |
-          python -m dou_md migrar --mes 2026-08 --janela 999
+          if [ -z "$INLABS_EMAIL" ] || [ -z "$INLABS_SENHA" ]; then
+            echo "Secrets INLABS_EMAIL/INLABS_SENHA ainda não cadastrados: pulando."; exit 0
+          fi
+          python -m dou_md mapear --de 2026-07 --ate 2026-07
+          echo "Arquivos mapeados: $(($(wc -l < estado/inventario.csv) - 1))"
+          python -m dou_md migrar --mes 2026-07 --janela 999
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
           find dados -name '*.md' | head -3 | xargs -I{} sh -c 'echo "=== {}"; head -c 2500 "{}"; echo'
           cat PROGRESS.md

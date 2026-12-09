@@ -17,7 +17,8 @@ def agora():
 
 
 def chave(linha):
-    return (int(linha["ano"]), int(linha["mes"]), linha["secao"])
+    # O arquivo entra na chave porque o INLABS tem um .zip por dia e seção.
+    return (int(linha["ano"]), int(linha["mes"]), linha["secao"], linha.get("arquivo", ""))
 
 
 def carregar(caminho=ARQUIVO):
@@ -40,7 +41,7 @@ def registrar_mapeamento(linhas, ano, mes, itens):
     """Acrescenta/atualiza os arquivos encontrados num mês. Não apaga o status de migração."""
     novos = 0
     for it in itens:
-        k = (ano, mes, it["secao"])
+        k = (ano, mes, it["secao"], it["arquivo"])
         atual = linhas.get(k)
         if atual is None:
             linhas[k] = {"ano": ano, "mes": f"{mes:02d}", "secao": it["secao"], "arquivo": it["arquivo"],

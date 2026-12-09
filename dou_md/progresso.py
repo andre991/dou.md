@@ -23,6 +23,22 @@ def _mb(b):
     return f"{_n(round(b / 1_048_576))} MB"
 
 
+def _secoes(itens):
+    """Seções de uma lista de arquivos: "DO1, DO2" ou, com vários dias, "DO1 (20), DO2 (20)"."""
+    cont = defaultdict(lambda: [0, 0])
+    for i in itens:
+        cont[i["secao"]][0] += 1
+        cont[i["secao"]][1] += i.get("status") == "falha"
+    partes = []
+    for s in sorted(cont):
+        n, falhas = cont[s]
+        txt = s if n == 1 else f"{s} ({n})"
+        if falhas:
+            txt += f" ({falhas} falha{'s' if falhas > 1 else ''})"
+        partes.append(txt)
+    return ", ".join(partes) or "-"
+
+
 def gerar(linhas, caminho="PROGRESS.md"):
     por_ano = defaultdict(list)
     for l in linhas.values():
@@ -77,9 +93,8 @@ def gerar(linhas, caminho="PROGRESS.md"):
         for mes in sorted(por_mes, reverse=True):
             itens = sorted(por_mes[mes], key=lambda i: i["secao"])
             t, m, f, mat, _ = resumo(itens)
-            ok = ", ".join(i["secao"] for i in itens if i.get("status") == "migrado") or "-"
-            pend = ", ".join(i["secao"] + (" (falha)" if i.get("status") == "falha" else "")
-                             for i in itens if i.get("status") != "migrado") or "-"
+            ok = _secoes([i for i in itens if i.get("status") == "migrado"])
+            pend = _secoes([i for i in itens if i.get("status") != "migrado"])
             out.append(f"| {MESES[mes - 1]} | {_pct(m, t):.0f}% | {m} / {t} | {ok} | {pend} | {_n(mat)} |")
         out += ["", "</details>", ""]
     Path(caminho).write_text("\n".join(out), encoding="utf-8")
