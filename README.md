@@ -17,7 +17,7 @@ O andamento da migração está em **[PROGRESS.md](PROGRESS.md)**.
 | O quê | Onde |
 |---|---|
 | Mês atual | Pasta [`dados/`](dados/), em `AAAA/MM/DD/<seção>/<idMateria>-<título>.md` |
-| Histórico completo | [Releases](../../releases): uma release por mês (`dou-AAAA-MM`), com um `.zip` de Markdown por seção |
+| Histórico completo | [Releases](../../releases): uma release por mês (`dou-AAAA-MM`), com um `.zip` de Markdown por dia e seção |
 | Inventário (o que existe na fonte e o que já foi migrado) | [`estado/inventario.csv`](estado/inventario.csv) |
 
 O histórico inteiro tem centenas de GB, por isso não cabe no git: os meses antigos ficam nas Releases.
