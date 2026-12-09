@@ -124,6 +124,16 @@ def migrar_item(linha, publicar, janela):
     return ok, falhas
 
 
+def _saiu_do_inlabs(linha):
+    m = re.match(r"(\d{4}-\d{2}-\d{2})-", linha.get("arquivo", ""))
+    if not (m and linha.get("url", "").startswith(inlabs.URL)):
+        return False
+    try:
+        return date.fromisoformat(m.group(1)) < inlabs.datas_disponiveis()[0]
+    except Exception:  # noqa: BLE001 - na dúvida, fica como falha comum
+        return False
+
+
 def cmd_migrar(args):
     linhas = inventario.carregar()
     if args.mes:
@@ -131,7 +141,8 @@ def cmd_migrar(args):
         if not args.forcar:
             alvos = [l for l in alvos if l.get("status") != "migrado"]
     else:
-        pend = [l for l in linhas.values() if l.get("status") != "migrado"]
+        # "indisponivel" = dia que já saiu do INLABS antes de ser baixado: não adianta tentar de novo.
+        pend = [l for l in linhas.values() if l.get("status") not in ("migrado", "indisponivel")]
         # do mais recente para o mais antigo: o que é mais útil primeiro
         alvos = sorted(pend, key=inventario.chave, reverse=True)[: args.pendentes]
     erros = 0
@@ -142,7 +153,7 @@ def cmd_migrar(args):
             print(f"{rotulo}: {ok} matérias convertidas, {falhas} falhas")
         except Exception as e:  # noqa: BLE001
             erros += 1
-            l["status"] = "falha"
+            l["status"] = "indisponivel" if _saiu_do_inlabs(l) else "falha"
             print(f"{rotulo}: FALHA - {e}", file=sys.stderr)
         inventario.salvar(linhas)
     progresso.gerar(linhas)

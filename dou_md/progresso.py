@@ -28,7 +28,7 @@ def _secoes(itens):
     cont = defaultdict(lambda: [0, 0])
     for i in itens:
         cont[i["secao"]][0] += 1
-        cont[i["secao"]][1] += i.get("status") == "falha"
+        cont[i["secao"]][1] += i.get("status") in ("falha", "indisponivel")
     partes = []
     for s in sorted(cont):
         n, falhas = cont[s]
@@ -47,7 +47,7 @@ def gerar(linhas, caminho="PROGRESS.md"):
     def resumo(itens):
         total = len(itens)
         migr = sum(1 for i in itens if i.get("status") == "migrado")
-        falhas = sum(1 for i in itens if i.get("status") == "falha")
+        falhas = sum(1 for i in itens if i.get("status") in ("falha", "indisponivel"))
         materias = sum(int(i.get("materias") or 0) for i in itens if i.get("status") == "migrado")
         tamanho = sum(int(i.get("bytes") or 0) for i in itens)
         return total, migr, falhas, materias, tamanho
@@ -62,6 +62,7 @@ def gerar(linhas, caminho="PROGRESS.md"):
         "A porcentagem é `arquivos migrados / arquivos mapeados`, onde cada arquivo é um .zip de XML da",
         "Imprensa Nacional: um dia e uma seção no [INLABS](https://inlabs.in.gov.br), ou um mês e uma seção na",
         "[Base de Dados de Publicações do DOU](https://www.in.gov.br/acesso-a-informacao/dados-abertos/base-de-dados).",
+        "\"Com falha\" inclui os dias que saíram do INLABS (ele guarda só ~4 meses) antes de serem baixados.",
         "",
         "## Total",
         "",
