@@ -1,9 +1,9 @@
 """Linha de comando do dou.md.
 
     python -m dou_md mapear [--de AAAA-MM] [--ate AAAA-MM]
-    python -m dou_md migrar [--mes AAAA-MM ...] [--pendentes N] [--publicar] [--janela 12]
+    python -m dou_md migrar [--mes AAAA-MM ...] [--pendentes N] [--publicar] [--janela 1]
     python -m dou_md progresso
-    python -m dou_md podar [--janela 12]
+    python -m dou_md podar [--janela 1]
     python -m dou_md converter <zip|pasta|xml> <saida>
 """
 import argparse
@@ -182,11 +182,11 @@ def main(argv=None):
     s.add_argument("--pendentes", type=int, default=1, help="quantos pendentes migrar (sem --mes)")
     s.add_argument("--forcar", action="store_true", help="migra de novo mesmo se já migrado")
     s.add_argument("--publicar", action="store_true", help="publica o .zip de Markdown nas Releases")
-    s.add_argument("--janela", type=int, default=12, help="meses mantidos em dados/")
+    s.add_argument("--janela", type=int, default=1, help="meses mantidos em dados/ (1 = só o mês atual)")
     s.set_defaults(f=cmd_migrar)
     s = sub.add_parser("progresso", help="regera o PROGRESS.md"); s.set_defaults(f=cmd_progresso)
     s = sub.add_parser("podar", help="remove de dados/ meses fora da janela")
-    s.add_argument("--janela", type=int, default=12); s.set_defaults(f=cmd_podar)
+    s.add_argument("--janela", type=int, default=1); s.set_defaults(f=cmd_podar)
     s = sub.add_parser("converter", help="converte um zip/pasta/xml local")
     s.add_argument("origem"); s.add_argument("saida"); s.set_defaults(f=cmd_converter)
     args = p.parse_args(argv)
