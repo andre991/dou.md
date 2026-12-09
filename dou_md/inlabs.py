@@ -7,7 +7,6 @@ cabeçalho "origem" que o próprio script oficial envia para identificar acesso 
 
 Credenciais vêm das variáveis de ambiente INLABS_EMAIL e INLABS_SENHA (secrets do GitHub).
 """
-import calendar
 import http.cookiejar
 import os
 import re
@@ -87,26 +86,42 @@ def extrair_arquivos(html, d):
     return itens
 
 
+RE_DATA = re.compile(r"""href=["']\?p=(\d{4}-\d{2}-\d{2})["']""")
+_datas = None
+
+
+def datas_disponiveis():
+    """Datas que o INLABS oferece hoje (ele guarda só os últimos meses)."""
+    global _datas
+    if _datas is None:
+        status, final, corpo = _get(f"{URL}/index.php")
+        html = corpo.decode("utf-8", "replace")
+        if status != 200 or "acessar.php" in final or 'name="password"' in html:
+            raise RuntimeError(f"não foi possível abrir a lista de datas do INLABS (HTTP {status})")
+        _datas = sorted({date.fromisoformat(t) for t in RE_DATA.findall(html)})
+        if not _datas:
+            raise RuntimeError("a página do INLABS não listou nenhuma data (formato mudou?)")
+    return _datas
+
+
 def listar_mes(ano, mes):
-    """Lista os .zip de XML de cada dia do mês (até hoje)."""
-    hoje = date.today()
-    itens, dias_uteis = [], 0
-    for dia in range(1, calendar.monthrange(ano, mes)[1] + 1):
-        d = date(ano, mes, dia)
-        if d > hoje:
-            break
-        if d.weekday() < 5:
-            dias_uteis += 1
+    """Lista os .zip de XML de cada dia do mês que o INLABS ainda oferece."""
+    dias = [d for d in datas_disponiveis() if (d.year, d.month) == (ano, mes)]
+    if not dias:
+        print(f"  {ano}-{mes:02d}: fora do período do INLABS "
+              f"({datas_disponiveis()[0]} a {datas_disponiveis()[-1]})")
+    itens = []
+    for d in dias:
         status, final, corpo = _get(url_dia(d))
         if status == 404:
             continue
         html = corpo.decode("utf-8", "replace")
         if "acessar.php" in final or 'name="password"' in html:
             raise RuntimeError("o INLABS pediu login de novo (sessão recusada)")
-        itens.extend(extrair_arquivos(html, d))
-    if not itens and dias_uteis >= 3:
-        # Mês com dias úteis e nenhum arquivo: o INLABS não tem esse período ou a página mudou.
-        raise RuntimeError(f"INLABS não listou nenhum arquivo para {ano}-{mes:02d}")
+        achados = extrair_arquivos(html, d)
+        if not achados:
+            print(f"  {d}: nenhum .zip na página do dia")
+        itens.extend(achados)
     return itens
 
 

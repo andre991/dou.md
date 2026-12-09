@@ -80,7 +80,7 @@ jobs:
         with:
           name: pagina-base-de-dados
           path: pagina.html
-      - name: Julho/2026 pelo INLABS (mapear e converter, sem publicar)
+      - name: Setembro/2026 pelo INLABS (mapear e converter, sem publicar)
         if: always()
         env:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
@@ -89,10 +89,11 @@ jobs:
           if [ -z "$INLABS_EMAIL" ] || [ -z "$INLABS_SENHA" ]; then
             echo "Secrets INLABS_EMAIL/INLABS_SENHA ainda não cadastrados: pulando."; exit 0
           fi
-          PYTHONPATH=. python scripts/sonda_inlabs.py 2026-12-08 2026-07-01 || true
-          python -m dou_md mapear --de 2026-07 --ate 2026-07
+          python -m dou_md mapear --de 2026-09 --ate 2026-09
           echo "Arquivos mapeados: $(($(wc -l < estado/inventario.csv) - 1))"
-          python -m dou_md migrar --mes 2026-07 --janela 999
+          python -m dou_md migrar --mes 2026-09 --janela 999
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
-          find dados -name '*.md' | head -3 | xargs -I{} sh -c 'echo "=== {}"; head -c 2500 "{}"; echo'
+          echo "--- por seção:"; find dados -name '*.md' | awk -F/ '{print $5}' | sort | uniq -c
+          echo "--- maiores e menores:"; find dados -name '*.md' -printf '%s %p\n' | sort -n | sed -n '1,3p;$p'
+          find dados -name '*.md' | shuf -n 3 --random-source=/dev/zero | xargs -I{} sh -c 'echo "=== {}"; head -c 2500 "{}"; echo'
           cat PROGRESS.md
