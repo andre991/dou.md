@@ -35,7 +35,13 @@ jobs:
             grep -oiE '.{0,160}\.zip.{0,60}' pagina.html | head -5 || true
             grep -oiE '<select[^>]*>|<option[^>]*>[^<]{0,20}' pagina.html | head -15 || true
           done
-          curl -sSL -A "dou.md/0.1" "$B" -o pagina.html || true
+          curl -sSL -A "dou.md/0.1" "$B?ano=2026&mes=Agosto" -o pagina.html || true
+          echo "--- links (documents/download/zip/xml):"
+          grep -oiE '(href|src|data-[a-z-]+|action)="[^"]*(document|download|\.zip|xml|S0[0-9])[^"]*"' pagina.html | sort -u | head -60 || true
+          echo "--- selects/forms:"
+          grep -oiE '<(form|select|input)[^>]*>' pagina.html | head -30 || true
+          echo "--- texto perto de Seção/Agosto/zip:"
+          sed -e 's/<[^>]*>/ /g' pagina.html | tr -s ' \n' ' ' | grep -oiE '.{0,120}(S0[123][0-9]{6}|se..o 1|agosto 2026|\.zip).{0,120}' | head -20 || true
       - name: Lista de edições do portal de pesquisa (amostra)
         if: always()
         run: |
