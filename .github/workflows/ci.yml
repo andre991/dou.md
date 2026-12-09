@@ -44,8 +44,28 @@ jobs:
           grep -oiE '["'"'"'](https?://[^"'"'"' ]*|/[^"'"'"' ]*)(api|json|graphql|documents|dados-abertos|base-de-dados)[^"'"'"' ]*["'"'"']' pagina.html | sort -u | head -60 || true
           echo "--- texto visível (amostra):"
           sed -e 's/<script[^>]*>.*<\/script>//g' -e 's/<[^>]*>/ /g' pagina.html | tr -s ' \n' ' ' | grep -oiE '.{0,200}(base de dados|dados abertos|xml|se..o).{0,200}' | head -10 || true
-          for U in "https://www.in.gov.br/page-data/acesso-a-informacao/dados-abertos/base-de-dados/page-data.json" "https://www.in.gov.br/page-data/sq/d/" ; do
-            echo "== $U"; curl -sSL -A "dou.md/0.1" -w "\nHTTP %{http_code}, %{size_download} bytes\n" "$U" | head -c 3000; echo
+          echo "--- window.__data: trechos com dados-abertos/base-de-dados/zip/xml"
+          python3 - <<'PY' || true
+          import re
+          h = open("pagina.html", encoding="utf-8", errors="replace").read()
+          i = h.find("window.__data")
+          print("posição", i, "tamanho restante", len(h) - i)
+          d = h[i:]
+          for t in ["base-de-dados", "dados-abertos", ".zip", "xml", "@id", "title"]:
+              ms = [m.start() for m in re.finditer(re.escape(t), d)][:4]
+              print("##", t, len(re.findall(re.escape(t), d)))
+              for m in ms:
+                  print("   ", d[max(0, m - 150):m + 150].replace("\n", " "))
+          PY
+          for U in \
+            "https://www.in.gov.br/imprensanacional/++api++/pt-br/acesso-a-informacao/dados-abertos/base-de-dados" \
+            "https://www.in.gov.br/imprensanacional/++api++/pt-br/acesso-a-informacao/dados-abertos" \
+            "https://www.gov.br/imprensanacional/++api++/pt-br/acesso-a-informacao/dados-abertos/base-de-dados" \
+            "https://www.gov.br/imprensanacional/pt-br/acesso-a-informacao/dados-abertos/base-de-dados" ; do
+            echo "== $U"
+            curl -sSL -A "dou.md/0.1" -H "Accept: application/json" -o api.out -w "HTTP %{http_code}, %{size_download} bytes, %{content_type}\n" "$U" || true
+            head -c 2500 api.out; echo
+            grep -oiE '"[^"]*(\.zip|base-de-dados/[^"]*)"' api.out | sort -u | head -40 || true
           done
       - name: Lista de edições do portal de pesquisa (amostra)
         if: always()
