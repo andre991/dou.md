@@ -19,6 +19,10 @@ jobs:
   # Teste com dados reais: mapeia e converte um mês da fonte, sem publicar nada.
   sonda:
     runs-on: ubuntu-latest
+    # O INLABS aceita uma sessão por conta: só uma sonda por vez (a mais nova cancela a anterior).
+    concurrency:
+      group: sonda-${{ github.ref }}
+      cancel-in-progress: true
     if: github.event_name == 'pull_request'
     steps:
       - uses: actions/checkout@v4

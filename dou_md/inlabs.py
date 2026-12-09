@@ -50,6 +50,23 @@ def _sessao():
     return op
 
 
+def _pediu_login(final, corpo):
+    return "acessar.php" in final or b'name="password"' in corpo[:20000]
+
+
+def _get_logado(url, timeout=120):
+    """GET que refaz o login uma vez se a sessão caiu (o INLABS aceita uma sessão por conta)."""
+    global _opener
+    status, final, corpo = _get(url, timeout=timeout)
+    if _pediu_login(final, corpo):
+        _opener = None
+        time.sleep(5)
+        status, final, corpo = _get(url, timeout=timeout)
+        if _pediu_login(final, corpo):
+            raise RuntimeError("o INLABS pediu login de novo (sessão recusada)")
+    return status, final, corpo
+
+
 def _get(url, tentativas=4, timeout=120):
     erro = None
     for i in range(tentativas):
@@ -94,9 +111,9 @@ def datas_disponiveis():
     """Datas que o INLABS oferece hoje (ele guarda só os últimos meses)."""
     global _datas
     if _datas is None:
-        status, final, corpo = _get(f"{URL}/index.php")
+        status, final, corpo = _get_logado(f"{URL}/index.php")
         html = corpo.decode("utf-8", "replace")
-        if status != 200 or "acessar.php" in final or 'name="password"' in html:
+        if status != 200:
             raise RuntimeError(f"não foi possível abrir a lista de datas do INLABS (HTTP {status})")
         _datas = sorted({date.fromisoformat(t) for t in RE_DATA.findall(html)})
         if not _datas:
@@ -112,12 +129,10 @@ def listar_mes(ano, mes):
               f"({datas_disponiveis()[0]} a {datas_disponiveis()[-1]})")
     itens = []
     for d in dias:
-        status, final, corpo = _get(url_dia(d))
+        status, final, corpo = _get_logado(url_dia(d))
         if status == 404:
             continue
         html = corpo.decode("utf-8", "replace")
-        if "acessar.php" in final or 'name="password"' in html:
-            raise RuntimeError("o INLABS pediu login de novo (sessão recusada)")
         achados = extrair_arquivos(html, d)
         if not achados:
             print(f"  {d}: nenhum .zip na página do dia")
@@ -126,7 +141,7 @@ def listar_mes(ano, mes):
 
 
 def baixar(url, destino):
-    status, final, corpo = _get(url, timeout=600)
+    status, final, corpo = _get_logado(url, timeout=600)
     if status != 200 or not corpo.startswith(b"PK"):
         raise RuntimeError(f"download do INLABS falhou (HTTP {status}, {len(corpo)} bytes): {url}")
     with open(destino, "wb") as f:
