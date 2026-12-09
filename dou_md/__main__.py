@@ -105,6 +105,12 @@ def migrar_item(linha, publicar, janela):
         if ok == 0:
             with zipfile.ZipFile(zip_path) as z:
                 nomes = z.namelist()
+            if nomes and not falhas and not any(n.lower().endswith(".xml") for n in nomes):
+                # Ex.: suplemento DO1A, que vem só com as páginas escaneadas (.jpg), sem texto.
+                linha.update({"status": "migrado", "materias": 0, "falhas": 0,
+                              "migrado_em": inventario.agora()})
+                print(f"  {linha['arquivo']}: sem XML ({len(nomes)} imagens), nada a converter")
+                return 0, 0
             raise RuntimeError(f"nenhuma matéria convertida ({falhas} falhas); o .zip tem "
                                f"{len(nomes)} arquivo(s): {', '.join(nomes[:8])}")
         if publicar:
