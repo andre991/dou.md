@@ -36,12 +36,17 @@ jobs:
             grep -oiE '<select[^>]*>|<option[^>]*>[^<]{0,20}' pagina.html | head -15 || true
           done
           curl -sSL -A "dou.md/0.1" "$B?ano=2026&mes=Agosto" -o pagina.html || true
-          echo "--- links (documents/download/zip/xml):"
-          grep -oiE '(href|src|data-[a-z-]+|action)="[^"]*(document|download|\.zip|xml|S0[0-9])[^"]*"' pagina.html | sort -u | head -60 || true
-          echo "--- selects/forms:"
-          grep -oiE '<(form|select|input)[^>]*>' pagina.html | head -30 || true
-          echo "--- texto perto de Seção/Agosto/zip:"
-          sed -e 's/<[^>]*>/ /g' pagina.html | tr -s ' \n' ' ' | grep -oiE '.{0,120}(S0[123][0-9]{6}|se..o 1|agosto 2026|\.zip).{0,120}' | head -20 || true
+          echo "--- marcadores de framework:"
+          grep -oiE '__NEXT_DATA__|___gatsby|__NUXT__|window\.__[A-Z_]+|data-reactroot|id="root"|id="app"' pagina.html | sort | uniq -c || true
+          echo "--- scripts:"
+          grep -oiE '<script[^>]*src="[^"]*"' pagina.html | sort -u | head -30 || true
+          echo "--- URLs com api/json/graphql/documents/dados:"
+          grep -oiE '["'"'"'](https?://[^"'"'"' ]*|/[^"'"'"' ]*)(api|json|graphql|documents|dados-abertos|base-de-dados)[^"'"'"' ]*["'"'"']' pagina.html | sort -u | head -60 || true
+          echo "--- texto visível (amostra):"
+          sed -e 's/<script[^>]*>.*<\/script>//g' -e 's/<[^>]*>/ /g' pagina.html | tr -s ' \n' ' ' | grep -oiE '.{0,200}(base de dados|dados abertos|xml|se..o).{0,200}' | head -10 || true
+          for U in "https://www.in.gov.br/page-data/acesso-a-informacao/dados-abertos/base-de-dados/page-data.json" "https://www.in.gov.br/page-data/sq/d/" ; do
+            echo "== $U"; curl -sSL -A "dou.md/0.1" -w "\nHTTP %{http_code}, %{size_download} bytes\n" "$U" | head -c 3000; echo
+          done
       - name: Lista de edições do portal de pesquisa (amostra)
         if: always()
         run: |
