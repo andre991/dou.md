@@ -1,0 +1,26 @@
+---
+id: "52560639"
+id_materia: "24720193"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "277"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Campo Mourão"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=277"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 09/12/2026
+
+> **Órgão:** Prefeituras › Estado do Paraná › Prefeitura Municipal de Campo Mourão
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 148/2026
+
+OBJETO: LOCAÇÃO DE CONCENTRADORES DE OXIGÊNIO PARA A SECRETARIA MUNICIPAL DE SAÚDE - SESAU. CRITÉRIO DE JULGAMENTO: Menor preço. TIPO DE CONTRATO: Registro de Preços. PRAZO FINAL PARA RECEBIMENTO DAS PROPOSTAS E DOS DOCUMENTOS DE HABILITAÇÃO: até às 8h59min do dia 06 de janeiro de 2027. DATA E HORÁRIO DE ABERTURA DA SESSÃO PÚBLICA: 9h do dia 06 de janeiro de 2027. LOCAL PARA OBTENÇÃO DO INSTRUMENTO CONVOCATÓRIO: Portal da Transparência do Município no site https://campomourao.atende.net/subportal/licita, no menu Licitações Gerais, e https://www.portaldecompraspublicas.com.br/, a partir do primeiro dia útil após a publicação deste aviso. VALOR MÁXIMO DA CONTRATAÇÃO: R$ 403.920,00
+
+Luis Fernando Buosi
+
+Pregoeiro

@@ -1,0 +1,30 @@
+---
+id: "52564760"
+id_materia: "24727620"
+titulo: "EDITAL 1.384, DE 2 DE DEZEMBRO DE 2026"
+tipo: "Edital"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "136"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro Multidisciplinar UFRJ-Macaé"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=136"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 09/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Rio de Janeiro › Centro Multidisciplinar UFRJ-Macaé
+
+## EDITAL 1.384, DE 2 DE DEZEMBRO DE 2026
+
+## PROCESSO SELETIVO SIMPLIFICADO SELEÇÃO AO CURSO DE MESTRADO - TURMA 2027-1
+
+A Coordenadora do Programa de Pós-Graduação em Produtos Bioativos e Biociências do Centro Multidisciplinar de Macaé da Universidade Federal do Rio de Janeiro, nos termos das Resoluções 302/2024 do CEPG/ UFRJ e de acordo com o Regulamento do Programa, torna público que estarão abertas, de 02/02/2027 a 04/02/2027, as inscrições para a seleção ao curso de Mestrado em Produtos Bioativos e Biociências, turma 2026-2, que será conduzida pela Comissão Julgadora conforme as normas descritas neste edital.
+
+Inscrições: 02/02/2027 a 04/02/2027
+
+O edital está disponível na íntegra no Boletim da UFRJ (https://sei.ufrj.br/publicacoes) e no endereço eletrônico: https://ppgprodbio.macae.ufrj.br
+
+Michelle Frazão Muzitano
+
+Coordenadora

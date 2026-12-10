@@ -1,0 +1,20 @@
+---
+id: "52561650"
+id_materia: "24726158"
+titulo: "EXTRATO DE APOSTILAMENTO"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "275"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=275"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 09/12/2026
+
+> **Órgão:** Prefeituras › Estado do Pará › Prefeitura Municipal de Tucumã
+
+## EXTRATO DE APOSTILAMENTO
+
+Espécie: TERMO DE APOSTILAMENTO Nº. 001/2026 AO CONTRATO Nº 20260561. Origem: PREGÃO ELETRÔNICO SRP nº 9/2026-051FME. Objeto: CONTRATAÇÃO DE SERVIÇOS COMUNS DE PRESTAÇÃO CONTÍNUA DE FORNECIMENTO DE ACESSO À INTERNET, COM INSTALAÇÃO, ATIVAÇÃO, CONFIGURAÇÃO, MANUTENÇÃO, SUPORTE TÉCNICO E DISPONIBILIZAÇÃO DOS EQUIPAMENTOS NECESSÁRIOS EM REGIME DE COMODATO., CONTRATANTE: FUNDO MUN. DE MEIO AMBIENTE, TURISMO E INDUSTRIA - CNPJ nº 27.185.397/0001-90 e a CONTRATADA: FIBRA ONDA MAIS LTDA, CNPJ nº 14.429.925/0001-67. Com base no art. 136, caput da Lei Federal nº 14.133/21, de 1º de Abril de 2021, realiza-se o presente Apostilamento nº 001/2026, cujo objetivo é a retificação do disposto na CLÁUSULA QUINTA - PREÇO, prevista no instrumento inicial: RETIFICAÇÃO DA CLÁUSULA QUINTA - PREÇO: "Onde se lê: O valor mensal da contratação. Leia-se: O valor total da contratação". Data da Assinatura: 03 de Dezembro de 2026. Tucumã - PA, 08 de Dezembro de 2026. HAMILTON PACHECO DA SILVA, Secretário Municipal de Meio Ambiente, Turismo e Indústria.

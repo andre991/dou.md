@@ -1,0 +1,24 @@
+---
+id: "52580715"
+id_materia: "24729918"
+titulo: "PORTARIA Nº 279, DE  7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "25"
+orgao: "Ministério da Educação/Universidade Federal da Bahia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=25"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal da Bahia
+
+## PORTARIA Nº 279, DE 7 DE DEZEMBRO DE 2026
+
+O REITOR DA UNIVERSIDADE FEDERAL DA BAHIA, no uso de suas atribuições legais e estatutárias, tendo em vista o disposto no Art. 106 da Lei n. 15.367/2026, no inciso III do Art. 31 e no § 1º do Art. 40 do Estatuto desta Universidade, resolve:
+
+Nomear LÍLIAN TEIXEIRA DE SOUSA, Professora do Magistério Superior, matrícula SIAPE n. 1544686, para exercer o cargo de Vice-Diretora da do Instituto de Letras da Universidade Federal da Bahia, com mandato de 04 (quatro) anos, contados a partir da data da posse.
+
+João Carlos Salles Pires da Silva

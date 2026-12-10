@@ -1,0 +1,20 @@
+---
+id: "52558541"
+id_materia: "24713768"
+titulo: "EXTRATO DE CREDENCIAMENTO"
+tipo: "Extrato de Credenciamento"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "226"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária em Tocantins/Diretoria do Foro/Secretaria Administrativa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=226"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Credenciamento — DOU 09/12/2026
+
+> **Órgão:** Poder Judiciário › Justiça Federal › 1ª Região › Seção Judiciária em Tocantins › Diretoria do Foro › Secretaria Administrativa
+
+## EXTRATO DE CREDENCIAMENTO
+
+ESPÉCIE: Extrato do Termo de Credenciamento N. 26251819, PAe/SEI n. 0002450-22.2024.4.01.8014- JFTO, celebrado entre a União Federal, através da Seção Judiciária do Tocantins, e o INSTITUTO SINAI SERVIÇOS MÉDICOS S.A , Pessoa Jurídica, CNPJ n. 53.043.714/0001-43, OBJETO: prestação de serviços médicos. DATA DE ASSINATURA: 03/12/2026 Fundamentação Legal: Lei n. 14.133/21, art.74, item IV e Regulamento Geral do PRÓ-SOCIAL. Vigência: Vigorará pelo tempo que for conveniente as partes, a partir da data de assinatura do Termo de Credenciamento. Programa de Trabalho: 214285. Elemento de despesa: 339039. Nota de empenho: 2026NE000017, emitida em 16/01/2026, no valor inicial de R$ 1.000.000,00 (um milhão de reais), destinados a cobertura de despesas para todos os credenciados, pessoa jurídica, prestadores de serviço na área de saúde, da Seção Judiciária do Tocantins. ASSINAM O INSTRUMENTO: pela Seção Judiciária do Tocantins o Diretor do Núcleo de Gestão de Pessoas da SJTO, Harley Caixeta Sixas e pelo credenciado, Antonio Fragoso Borges Filho.

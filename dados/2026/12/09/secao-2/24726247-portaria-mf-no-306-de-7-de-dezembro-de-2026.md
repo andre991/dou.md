@@ -1,0 +1,24 @@
+---
+id: "52562193"
+id_materia: "24726247"
+titulo: "PORTARIA MF Nº 306, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "25"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=25"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Fazenda › Gabinete do Ministro
+
+## PORTARIA MF Nº 306, DE 7 DE DEZEMBRO DE 2026
+
+O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o artigo 87, parágrafo único, inciso IV, da Constituição Federal, em conformidade com o disposto no artigo 2º, inciso I, alínea "a", do Decreto nº 11.123, de 7 de julho de 2022, com fundamento no artigo 134 e artigo 132, inciso IV, da Lei nº 8.112, de 11 de dezembro de 1990, e tendo em vista o que consta do Processo Administrativo Disciplinar nº 14044.720235/2020-71, resolve:
+
+Cassar a Aposentadoria de PAULO NEY LAURENTINO, à época dos fatos, Analista-Tributário da Receita Federal do Brasil, matrícula SIAPE nº 1537907, por ato de improbidade administrativa, com restrição de retorno ao serviço público federal pelo período de oito anos, nos termos do art. 1º, inciso I, alínea "o", da Lei Complementar nº 64, de 18 de maio de 1990, combinado com o art. 5º, inciso II, da Lei nº 8.112, de 11 de dezembro de 1990, conforme orienta a Orientação Normativa nº 86, de 5 de julho de 2024.
+
+DARIO CARVANELLI DURIGAN

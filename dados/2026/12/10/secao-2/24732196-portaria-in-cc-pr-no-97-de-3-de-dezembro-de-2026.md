@@ -1,0 +1,26 @@
+---
+id: "52583540"
+id_materia: "24732196"
+titulo: "PORTARIA IN/CC/PR Nº 97, DE 3 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "1"
+orgao: "Presidência da República/Casa Civil/Imprensa Nacional"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=1"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Presidência da República › Casa Civil › Imprensa Nacional
+
+## PORTARIA IN/CC/PR Nº 97, DE 3 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA IMPRENSA NACIONAL, no uso da competência que lhe foi delegada pelo artigo 2º, inciso VI, combinado com §2º, inciso I, da Portaria CC/PR nº 725, de 23 de julho de 2025, do Ministro de Estado da Casa Civil da Presidência da República, resolve:
+
+DESIGNAR
+
+WESLEY FERREIRA GOMES para exercer o encargo de substituto eventual da função de Coordenador-Geral, código FCE 1.13, na Coordenação-Geral de Administração da Imprensa Nacional da Casa Civil da Presidência da República, nos afastamentos, impedimentos legais ou regulamentares do titular e na vacância do cargo, no período de 04 de janeiro de 2027 a 08 de janeiro de 2027.
+
+AFONSO OLIVEIRA DE ALMEIDA

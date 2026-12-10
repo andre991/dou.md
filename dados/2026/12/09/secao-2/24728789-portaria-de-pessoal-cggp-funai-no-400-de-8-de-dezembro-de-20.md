@@ -1,0 +1,28 @@
+---
+id: "52567547"
+id_materia: "24728789"
+titulo: "Portaria de Pessoal CGGP/FUNAI Nº 400, de 8 de dezembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "48"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=48"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério dos Povos Indígenas › Fundação Nacional dos Povos Indígenas
+
+## Portaria de Pessoal CGGP/FUNAI Nº 400, de 8 de dezembro de 2026
+
+A COORDENADORA-GERAL DE GESTÃO DE PESSOAS DA FUNDAÇÃO NACIONAL DOS POVOS INDÍGENAS - FUNAI, no uso das atribuições que lhe confere o Regimento Interno da Fundação e demais normas aplicáveis, e considerando o que consta no Processo nº 08744.000109/2025-11, resolve:
+
+Art. 1º Conceder pensão por morte a Rita de Cassia Rodrigues Neves, na condição de filha do ex-servidor João de Souza Neves, matrícula Siape nº 0443455, ocupante do cargo de Auxiliar de Serviços Gerais - NI-S-II, integrante do Quadro de Pessoal da Fundação Nacional dos Povos Indígenas - Funai, lotado na Coordenação-Geral de Gestão de Pessoas da Diretoria de Administração e Gestão, com efeitos financeiros a partir da publicação do ato.
+
+Art. 2º A concessão de que trata o art. 1º fundamenta-se no art. 217, inciso IV, alínea "b", e art. 222, inciso III da Lei nº 8.112, de 11 de dezembro de 1990, com as alterações promovidas pela Lei nº 13.135, de 17 de junho de 2015, observadas as disposições da Emenda Constitucional nº 103, de 12 de novembro de 2019, e da Lei nº 13.846, de 18 de junho de 2019.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+POLLIANA FIGUEIROA LIEBICH

@@ -1,0 +1,30 @@
+---
+id: "52561791"
+id_materia: "24726193"
+titulo: "DESPACHO DE 7 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "104"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 09/12/2026
+
+> **Órgão:** Ministério da Fazenda › Gabinete do Ministro
+
+## DESPACHO DE 7 DE DEZEMBRO DE 2026
+
+Processo nº 17944.005927/2026-26
+
+Interessado: Município de Passo Fundo - RS.
+
+Assunto: Contratos de garantia e de contragarantia, ambos referentes a Contrato de Financiamento a ser celebrado entre o Município de Passo Fundo - RS e a Caixa Econômica Federal, no valor de R$ 52.000.000,00 (cinquenta e dois milhões de reais), que se destinam a investimentos em despesas de capital, no âmbito do Programa de Financiamento à Infraestrutura e ao Saneamento - FINISA, nos termos da Resolução do Conselho Monetário Nacional - CMN nº 4.995, de 24 de março de 2022.
+
+Tendo em vista as manifestações da Secretaria do Tesouro Nacional e da Procuradoria-Geral da Fazenda Nacional, nos termos do art. 97, do Decreto nº 93.872, de 23 de dezembro de 1986, e com fundamento no art. 1º, inciso II, da Lei nº 10.552, de 13 de novembro de 2002, autorizo a concessão da garantia da União, ressalvada a necessidade de verificação, pela Procuradoria-Geral da Fazenda Nacional, do disposto no art. 2º, § 6º, incisos II e III, da Portaria Normativa MF nº 500, de 2 de junho de 2023, além da formalização do respectivo contrato de contragarantia.
+
+DARIO CARNEVALLI DURIGAN
+
+Ministro

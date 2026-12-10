@@ -1,0 +1,36 @@
+---
+id: "52590723"
+id_materia: "24735062"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/BHE/MG Nº 74, De 9 de DEZEMBRO DE 2026"
+tipo: "Ato Declaratório"
+secao: "DO1"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "96"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Alfândega da Receita Federal do Brasil em Belo Horizonte"
+ementa: "Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Ato Declaratório — DOU 10/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Secretaria-Adjunta › Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal › Alfândega da Receita Federal do Brasil em Belo Horizonte
+
+## ATO DECLARATÓRIO EXECUTIVO ALF/BHE/MG Nº 74, De 9 de DEZEMBRO DE 2026
+
+Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro
+
+O Delegado da Alfândega da Receita Federal do Brasil em Belo Horizonte, uso da atribuição que lhe confere o parágrafo 3º do artigo 810 do Decreto nº 6.759, de 5 de fevereiro de 2009, alterado pelo Decreto nº 7.213, de 15 de junho de 2010, declara:
+
+Art. 1º Inclusão no Cadastro de Ajudante de Despachante Aduaneiro do REGISTRO da seguinte pessoa:
+
+|  |  |  |
+|---|---|---|
+| NOME DO INTERESSADO | Nº do CPF | Nº DO PROCESSO |
+| GISLAINE MACEDO EVARISTO | ***.763.***-** | 13031.511933/2026-50 |
+
+Art. 2º O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudantes Despachantes Aduaneiros.
+
+Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
+
+FLÁVIO COELHO MACHADO

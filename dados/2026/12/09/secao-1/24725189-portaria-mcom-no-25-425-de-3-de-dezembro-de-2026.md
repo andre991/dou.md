@@ -1,0 +1,32 @@
+---
+id: "52559139"
+id_materia: "24725189"
+titulo: "PORTARIA MCOM Nº 25.425, DE 3 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "9"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=9"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério das Comunicações › Gabinete do Ministro
+
+## PORTARIA MCOM Nº 25.425, DE 3 DE DEZEMBRO DE 2026
+
+O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observado o disposto no Decreto nº 5.371, de 17 de fevereiro de 2005, e nos arts. 476 a 496 da Portaria de Consolidação nº 1, de 2 de junho de 2023, bem como o que consta do Processo nº 53115.010502/2026-65, resolve:
+
+Art. 1º Fica outorgada autorização à SOCIEDADE RÁDIO EMISSORA PARANAENSE S.A., pessoa jurídica inscrita no CNPJ sob o nº 76.494.806/0001-45, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, com utilização do canal de rede exclusivo 42 (quarenta e dois), em caráter primário e com tecnologia digital, no Município de Quitandinha, Estado do Paraná.
+
+Art. 2º A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da SOCIEDADE RÁDIO EMISSORA PARANAENSE S.A., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 76.494.806/0001-45, cuja outorga foi renovada por meio do Decreto nº 12.460, de 21/05/2025, publicado no Diário Oficial da União de 22 de maio de 2025, para execução do serviço no Município de Curitiba, Estado do Paraná.
+
+Art. 3º A partir da publicação desta Portaria, o autorizatário deve obter a autorização de uso de radiofrequência junto à Anatel e solicitar o licenciamento da estação nos prazos estabelecidos no art. 24 do Anexo ao Decreto nº 5.371, de 2005.
+
+Art. 4º A execução dos serviços autorizados deve ter início no prazo estabelecido no parágrafo único do art. 24 do Anexo ao Decreto nº 5.371, de 2005.
+
+Art. 5º Esta Portaria entra em vigor na data de sua publicação.
+
+FREDERICO DE SIQUEIRA FILHO

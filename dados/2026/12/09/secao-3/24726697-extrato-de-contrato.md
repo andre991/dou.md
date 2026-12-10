@@ -1,0 +1,20 @@
+---
+id: "52563101"
+id_materia: "24726697"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "138"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 09/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal Rural do Rio de Janeiro › Pró-Reitoria de Administração › Departamento de Licitações › Secretaria Administrativa
+
+## EXTRATO DE CONTRATO
+
+Proc. Adm.: 23083.066701/2025-09. Espécie: Contrato nº 33/2026, firmado entre a Universidade Federal Rural do Rio de Janeiro (UFRRJ), CNPJ nº 29.427.465/0001-05, a Fundação de Apoio à Pesquisa Científica e Tecnológica da UFRRJ-FAPUR. Objeto: "Desenvolvimento de atividades de ensino, pesquisa e extensão no Laboratório de Inspeção Higiênico-Sanitária e Tecnológica de Produtos de Origem Animal (LIPOA-UFRRJ). Vigência: 60 (sessenta) meses. Valor inicial estimado: R$ 2.433.981,96. Base legal: Lei nº 8.958/1994, Decreto nº 8.240/2014, Decreto nº 8.241/2014, Decreto nº 7.423/2010. Assinado em 07/12/2026.

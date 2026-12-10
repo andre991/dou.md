@@ -1,0 +1,20 @@
+---
+id: "52569289"
+id_materia: "24725913"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "156"
+orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=156"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 09/12/2026
+
+> **Órgão:** Ministério da Igualdade Racial › Gabinete da Ministra
+
+## EXTRATO DE TERMO ADITIVO
+
+Espécie: Termo Aditivo de Alteração da Vigência Nº 000001/2026, assinado em 01/12/2026, ao Instrumento código 976730. Convenentes: Concedente: MINISTÉRIO DA IGUALDADE RACIAL, Unidade Gestora: 810008. Convenente: CENTRO DE INTEGRACAO DE REDES SOCIAIS E CULTURAS LOCAIS - CIRANDAR, CNPJ nº 10545681000127. Alteração da Vigência. Valor Total: R$ 274.989,00, Valor de Contrapartida: R$ 0,00, Vigência: 01/12/2026 a 01/08/2027. Data de Assinatura do Instrumento: 01/12/2025. Signatários: Concedente: RACHEL BARROS DE OLIVEIRA, CPF nº ***.876.927-**, Convenente: MARCIA HELENA KOBOLDT CAVALCANTE, CPF nº ***.274.560-**.

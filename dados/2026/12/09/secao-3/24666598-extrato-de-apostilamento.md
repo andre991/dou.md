@@ -1,0 +1,20 @@
+---
+id: "52558695"
+id_materia: "24666598"
+titulo: "EXTRATO DE APOSTILAMENTO"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "232"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Rio de Janeiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=232"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 09/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Regional de Engenharia e Agronomia do Rio de Janeiro
+
+## EXTRATO DE APOSTILAMENTO
+
+Espécie: 2º Termo de apostilamento ao contrato nº 1.041/2023. Processo: 2023400196. Contratante: Crea-RJ. Contratada: 3D Administradora Ltda. CNPJ: 28.087.013/0001-69. Objeto: registrar o reajuste do valor do aluguel mediante a aplicação do índice IGP-M, conforme previsto na Cláusula Sexta do Contrato, que resultou no percentual de 2,7565% sobre os preços vigentes, com efeitos a contar do período referente a agosto de 2026. Valor mensal: R$1.812,20. Empenho: 1853/2026. Rubrica Orçamentária: 6.2.2.1.1.01.04.04.027. Data da assinatura: 09/10/2026. Fundamento Legal: Lei nº 8.666/1993. Ficam mantidas todas as demais cláusulas do contrato ora acordadas.

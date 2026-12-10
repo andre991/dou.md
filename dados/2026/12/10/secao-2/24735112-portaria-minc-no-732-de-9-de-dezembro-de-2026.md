@@ -1,0 +1,26 @@
+---
+id: "52590738"
+id_materia: "24735112"
+titulo: "PORTARIA MINC Nº 732, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "8"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=8"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Cultura › Gabinete do Ministro
+
+## PORTARIA MINC Nº 732, DE 9 DE DEZEMBRO DE 2026
+
+A MINISTRA DE ESTADO DA CULTURA, no uso de suas atribuições e tendo em vista o disposto no art. 6º, inciso II, do Decreto nº 9.794, de 14 de maio de 2019, e no Decreto nº 11.336, de 1º de janeiro de 2023, resolve:
+
+Art. 1º Dispensar CLEISEMERY CAMPOS DA COSTA da função de Coordenadora, código FCE 1.10, da Coordenação de Apoio à Articulação Federativa, da Diretoria do Sistema Nacional de Cultura da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, a contar de 28 de novembro de 2026.
+
+Art. 2º Esta Portaria entra em vigor na data da sua publicação.
+
+MARGARETH MENEZES DA PURIFICAÇÃO

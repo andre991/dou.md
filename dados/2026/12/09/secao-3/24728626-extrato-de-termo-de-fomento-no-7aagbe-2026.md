@@ -1,0 +1,20 @@
+---
+id: "52567235"
+id_materia: "24728626"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAGBE/2026"
+tipo: "Extrato de Termo de Fomento"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "99"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo de Fomento — DOU 09/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO DE FOMENTO Nº 7AAGBE/2026
+
+ESPÉCIE: Termo de Fomento Nº 7AAGBE/2026, Nº Processo: 71000.014549/2026-77, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME, CNPJ/MF Nº 05.526.783/0001-65, Convenente: ASSOCIAÇÃO COMUNIDADE VIDA NOVA, CNPJ/MF Nº 80.790.199/0001-38, Objeto: "Custeio de recursos destinados à implantação e execução do Projeto Fortalecendo Vidas e Construindo Caminhos, com a finalidade de assegurar a qualidade, a continuidade e a eficiência dos serviços prestados aos usuários atendidos.". Valor Total: R$ 100.000,00 (cem mil reais). Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 100.000,00 (cem mil reais). Créditos Orçamentários: Num Empenho: 2026NE000792, PTRES: 268138, Fonte Recurso: 1000, ND: 33.50.41, Vigência: 08/12/2026 a 08/12/2027. Data de Assinatura: 08/12/2026. Signatários: Concedente: SÂMIO FALCÃO MENDES. Convenente: EDILEI ROSA SILVA.

@@ -1,0 +1,20 @@
+---
+id: "52558779"
+id_materia: "24725074"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "5"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Leite"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=5"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 09/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Empresa Brasileira de Pesquisa Agropecuária › Embrapa Gado de Leite
+
+## EXTRATO DE CONTRATO
+
+Espécie: Cessão de Direitos Autorais Obra "Análise de Sentimentos de Consumidores de Produtos Lácteos a partir de Machine Learning"; Partes: Embrapa Gado de Leite (CNPJ: 00.348.003/0013-54) e Caio Assis de Lima (CPF: 156. ***.***-23); Laura Destro Rodrigues (CPF: 471. ***.***-76); Kennya Beatriz Siqueira (CPF: 040. ***.***-59); Objeto: Transferência de direitos patrimoniais; Fundamento Legal: Lei no 9.610/98; Vigência: indeterminada; Código da Unidade Gestora: 135015; Data de assinatura: 11/02/2026; Signatários: José Luiz Bellini Leite, Chefe-geral Embrapa Gado de Leite; Rui da Silva Verneque, Chefe adjunto de Transferência de Tecnologia da Embrapa Gado de Leite e Caio Assis de Lima; Laura Destro Rodrigues; Kennya Beatriz Siqueira.

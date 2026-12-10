@@ -1,0 +1,26 @@
+---
+id: "52585781"
+id_materia: "24733262"
+titulo: "PORTARIA SFA-SP/SE/MAPA Nº 378, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "6"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de São Paulo"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=6"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado de São Paulo
+
+## PORTARIA SFA-SP/SE/MAPA Nº 378, DE 9 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE FEDERAL DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no uso das atribuições que lhe confere os Arts. 40 e 49 do Anexo I do Decreto nº 12.642, de 1º de outubro de 2025 e tendo em vista o disposto no art. 11, § 4º, no art. 23 e no art. 24 todos da Emenda Constitucional nº 103, de 12 de novembro de 2019, no art. 217, inciso I, art. 219, inciso I e no art. 222, inciso VII, alínea "b", item 6, da Lei nº 8.112, de 11 de dezembro de 1990, e o que consta do Processo nº 21052.096566/2026-31, resolve:
+
+Art. 1º Conceder pensão vitalícia a WANDA LUCIA DE CALAIS LAMAS na qualidade de viúva do servidor inativo deste Ministério, MILTON DA SILVA LAMAS ocupante do cargo Agente de Inspeção Sanitária e Industrial de Produtos de Origem Animal, falecido em 24 de novembro de 2026.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+ESTANISLAU STECK

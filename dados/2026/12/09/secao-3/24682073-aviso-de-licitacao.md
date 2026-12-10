@@ -1,0 +1,28 @@
+---
+id: "52560522"
+id_materia: "24682073"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "260"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=260"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 09/12/2026
+
+> **Órgão:** Prefeituras › Estado de Mato Grosso › PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 60/2026
+
+O Município de Guarantã do Norte/MT, representado pela Prefeitura Municipal, torna público para conhecimento dos interessados, que realizará a licitação na modalidade Pregão Eletrônico nº 60/2026, cujo objeto é o REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE SERVIÇOS DE HOSPEDAGEM, PARA ATENDER AS DEMANDAS DAS SECRETARIAS MUNICIPAIS DE GUARANTÃ DO NORTE/MT. Onde ocorrerá para todos os efeitos jurídicos legais, na página da Bolsa de Licitações e Leilões (www.bll.org.br),com abertura de disputa prevista para o dia 15/12/2026 às 09h00min (horário de Brasília). O edital encontra-se disponível no endereço eletrônico www.guarantadonorte.mt.gov.br, podendo ser retirado também na página eletrônica da Bolsa de Licitações e Leilões (www.bll.org.br) onde se realizará a licitação.
+
+Guarantã do Norte/MT, 30 de novembro de 2026.
+
+Yasmin Rodrigues de Menezes
+
+Pregoeira

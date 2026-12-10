@@ -1,0 +1,24 @@
+---
+id: "52567529"
+id_materia: "24728770"
+titulo: "DESPACHO Nº 4.698, DE 7 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "150"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=150"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 09/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica
+
+## DESPACHO Nº 4.698, DE 7 DE DEZEMBRO DE 2026
+
+A SUPERINTENDENTE ADJUNTA DE CONCESSÕES, PERMISSÕES E AUTORIZAÇÕES DOS SERVIÇOS DE ENERGIA ELÉTRICA SUBSTITUTA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso das suas atribuições regimentais delegadas pelo art. 1º, inciso XLIII da Portaria nº 6.827, de 4 de maio de 2023, na Resolução Normativa nº 875, de 10 de março de 2020, e o que consta do Processo nº 48500.905946/2014-61, decide:
+
+(i) revogar, a pedido, o Despacho nº 1.498, de 7 de junho de 2016, que conferiu o Registro da Adequabilidade do Sumário Executivo - DRS da PCH Figueirão, com 9.000 kW de Potência Instalada, cadastrada sob o Código Único de Empreendimentos de Geração - CEG: PCH.PH.MS.035758-8.01, localizada no rio Jauru, integrante da sub-bacia 66, nos municípios de Coxim, Figueirão e Alcinópolis, estado de Mato Grosso do Sul, de titularidade da empresa Juruena Energia S.A., inscrita no CNPJ nº 07.283.842/0001-47; (ii) revogar o Despacho nº 4.536, de 21 de novembro de 2014, que concedeu o registro ativo para a PCH Figueirão; e (iii) disponibilizar o aproveitamento hidrelétrico Figueirão, aprovado pelo Despacho nº 3.950, de 26 de setembro de 2014, para solicitação de Despacho de Registro de Intenção à Outorga de Autorização - DRI por parte de qualquer interessado, nos termos da Resolução Normativa nº 875, de 2020.
+
+PAOLA BEMBOM GARCIA TORRES

@@ -1,0 +1,24 @@
+---
+id: "52582531"
+id_materia: "24731750"
+titulo: "PORTARIA Nº 13.800, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "30"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pessoal"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=30"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Rio de Janeiro › Pró-Reitoria de Pessoal
+
+## PORTARIA Nº 13.800, DE 9 DE DEZEMBRO DE 2026
+
+A PRÓ-REITORA DE PESSOAL - PR4, no uso de suas atribuições delegadas pelo Magnífico Reitor da Universidade Federal do Rio de Janeiro, através da Portaria 9.397, de 28 de agosto de 2025, publicada no Diário Oficial da União nº 164, de 29 de agosto de 2025 e considerando o disposto no Processo n.º 23079.243664/2026-09, resolve:
+
+Conceder pensão a Nelza Alvim de Castro, mãe do ex-servidor Lauro Jose Alvim Barbosa de Castro, matrícula SIAPE nº 037,Técnico em Enfermagem , Classe: D, Padrão : 019, com fundamento na Emenda Constitucional nº 41/2003, c/c o art. 2º, inciso I , da Lei nº 10.887/2004 e art. 217, inciso V , e art. 222, VII, alínea "b", item "6" da Lei nº 8.112/1990, conforme redação conferida pela Lei nº 13.135/2015 e pela Portaria ME Nº 424, de 29/12/2020, observado também o art. 3º, §1º da Emenda Constitucional 103/2019, a partir de 23/06/2026, data do óbito, com fundamento no art. 219, inciso I da Lei 8112/1990, conforme redação dada pela Lei nº 13.846/2019.
+
+Neuza Luzia Pinto

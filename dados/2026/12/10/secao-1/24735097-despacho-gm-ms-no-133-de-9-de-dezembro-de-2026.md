@@ -1,0 +1,30 @@
+---
+id: "52590753"
+id_materia: "24735097"
+titulo: "Despacho GM/MS Nº 133, DE 9 DE dezembro DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "149"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=149"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 10/12/2026
+
+> **Órgão:** Ministério da Saúde › Gabinete do Ministro
+
+## Despacho GM/MS Nº 133, DE 9 DE dezembro DE 2026
+
+Processo nº 25000.127620/2024-00.
+
+Interessado: Associação Beneficente São Camilo, CNPJ nº 19.719.103/0001-34.
+
+Assunto: Recurso administrativo interposto em face de decisão de indeferimento de Certificado de Entidade Beneficente de Assistência Social em Saúde (CEBAS).
+
+Decisão: À vista do que consta dos autos, adoto como razões os fundamentos de mérito e de fato apresentados na Nota Técnica nº 297/2026-CGCER/DCEBAS/SAES/MS para CONCEDER o prazo de 30 (trinta) dias para que a entidade interessada possa apresentar novas considerações e fazer juntada de documentos com vistas a sanar impropriedades identificadas pela autoridade julgadora nas razões do Indeferimento do Requerimento de Renovação conforme estabelece o § 2º, do artigo 39 da Lei Complementar nº 187, de 16 de dezembro de 2021.
+
+ALEXANDRE ROCHA SANTOS PADILHA
+
+Ministro

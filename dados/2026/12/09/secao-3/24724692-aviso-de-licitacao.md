@@ -1,0 +1,30 @@
+---
+id: "52571871"
+id_materia: "24724692"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "152"
+orgao: "Ministério da Fazenda/Secretaria Executiva/Subsecretaria de Gestão, Tecnologia da Informação e Orçamento"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=152"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 09/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Executiva › Subsecretaria de Gestão, Tecnologia da Informação e Orçamento
+
+## AVISO DE LICITAÇÃO
+
+Modalidade: Pregão 103/2026 / Número do processo: 10951.005658/2026-60 / Objeto: Aquisição de microcomputador do tipo notebook e microcomputador do tipo desktop, nos termos especificados no Edital e seus anexos.
+
+Data de início de recebimento de propostas: 09/12/2026, 08:00. Forma de apresentação: Eletrônica
+
+Data de Abertura: 21/12/2026, 08:59
+
+Endereço eletrônico do Edital: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17062605001032026
+
+IDENES CESAR TOLEDO DA SILVA
+
+Técnico

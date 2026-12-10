@@ -1,0 +1,30 @@
+---
+id: "52570779"
+id_materia: "24726552"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "107"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Belo Jardim"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=107"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 09/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco › Campus Belo Jardim
+
+## AVISO DE LICITAÇÃO
+
+Modalidade: Pregão 46/2026 / Número do processo: 23297.014441/2026-90 / Objeto: Contratação de empresa especializada na implantação de uma subestação elétrica aérea de 300 kVA.
+
+Data de início de recebimento de propostas: 09/12/2026, 08:00. Forma de apresentação: Eletrônica
+
+Data de Abertura: 23/12/2026, 09:00
+
+Endereço eletrônico do Edital: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15847805000462026
+
+EDUARDO SOARES MONTEIRO
+
+Agente de contratação

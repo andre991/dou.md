@@ -1,0 +1,22 @@
+---
+id: "52557845"
+id_materia: "24722122"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+tipo: "Extrato da Ata"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "251"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pires Ferreira"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=251"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato da Ata — DOU 09/12/2026
+
+> **Órgão:** Prefeituras › Estado do Ceará › Prefeitura Municipal de Pires Ferreira
+
+## EXTRATO DE REGISTRO DE PREÇOS
+
+PMPF.01.150626.PESRP.SAF
+
+Título: AVISO DE REGISTRO DE PREÇOS - Registro: Ata de Registro de Preços Nº PMPF.20260412.01 PESRP.SAF - Processo Originário: PMPF.01.150626.PESRP.SAF - Objeto: Registro de preços para futura e eventual aquisição de Equipamentos Permanentes de Informática, Áudio e Vídeo, Eletrodomésticos, Mobiliário, Refrigeração, Condicionamento de Ar, Escritório e Brinquedos destinados a atender as Diversas Secretarias Municipais de Pires Ferreira/CE. - Contratantes: Secretaria Municipal de Administração e Finanças; Secretaria Municipal da Educação; Secretaria Municipal de Saúde; Secretaria Municipal da Assistência Social; Secretaria Municipal de Infraestrutura; Secretaria Municipal de Cultura, Turismo, Juventude; Secretaria Municipal de Agricultura; Secretaria Municipal de Esportes; Secretaria Municipal de Transporte e mobilidade urbana; Secretaria Municipal da Mulher - Beneficiária 1: J. ESTACIO DE OLIVEIRA COMERCIO E SERVICOS LTDA, CNPJ/MF: 13.463.803/0001-24, valor: R$ 574.089,53 (quinhentos e setenta e quatro mil e oitenta e nove reais e cinquenta e três centavos) - Beneficiária 2: INFORSISTEM COMERCIO E SERVICOS LTDA, CNPJ/MF: 00.563.949/0001-08, valor: R$ 106.000,00 (cento e seis mil reais).- Beneficiária 3: C M L DE ABREU LTDA, CNPJ/MF: 42.574.042/0001-86, valor: R$ 1.310.820,51 (um milhão, trezentos e dez mil, oitocentos e vinte reais e cinquenta e um centavos)- Beneficiária 4: PROFISSA DISTRIBUIDORA LTDA, CNPJ/MF: 20.365.863/0001-70, valor: R$ 1.952.250,21 (um milhão, novecentos e cinquenta e dois mil, duzentos e cinquenta reais e vinte e um centavos).- Data da Ata de Registro de Preços: 04/12/2026 - Vigência: 1 (um) ano da divulgação no PNCP - Fundamentação Legal: Lei Federal no 14.133/21; - Signatários: Ana Paula Evangelista; JOSÉ ESTÁCIO DE OLIVEIRA; (Signatário 1); MARIA JOSE DIAS DE ALMEIDA; (Signatário 2); CRISTIANNE LIMA DE ABREU; (Signatário 3); DAVI FERNANDES SOARES; (Signatário 4).

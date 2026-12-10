@@ -1,0 +1,28 @@
+---
+id: "52571229"
+id_materia: "24728383"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 550005"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "99"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Coordenação-Geral de Licitações e Contratos"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 09/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Subsecretaria de Assuntos Administrativos › Coordenação-Geral de Licitações e Contratos
+
+## EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 550005
+
+Número do Contrato: 44/2022.
+
+Nº Processo: 71000.055749/2022-56.
+
+Dispensa. Nº 36/2022. Contratante: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME. Contratado: 42.422.253/0001-01 - EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA S.A. - DATAPREV. Objeto: Prorrogar o prazo da vigência do Contrato nº 44/2022, por 12 meses, contemplando-se, nesta ocasião, o período de 06/12/2026 a 05/12/2027, nos termos do art. 57, II, da Lei n.º 8.666, de 1993, com possibilidade de encerramento antecipado a critério da Administração.
+
+A contratada deverá regularizar sua situação no cadastro informativo de créditos não quitados do setor público federal (CADIN) no prazo máximo de 60 (sessenta) dias após assinatura do presente termo aditivo, sob pena de imediata rescisão antecipada do contrato.. Vigência: 06/12/2026 a 05/12/2027. Valor Total Atualizado do Contrato: R$ 4.229.108,08. Data de Assinatura: 04/12/2026.
+
+(COMPRASNET 4.0 - 04/12/2026).

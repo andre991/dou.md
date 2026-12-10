@@ -1,0 +1,24 @@
+---
+id: "52580234"
+id_materia: "24718753"
+titulo: "PORTARIA DG N° 1.908, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "56"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Diretoria-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=56"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério Público da União › Ministério Público do Trabalho › Procuradoria-Geral › Diretoria-Geral
+
+## PORTARIA DG N° 1.908, DE 4 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DO MINISTÉRIO PÚBLICO DO TRABALHO SUBSTITUTO, no uso da competência que lhe foi atribuída pelo artigo 266 da Portaria PGT/MPT n° 1.162, de 07 de agosto de 2025, alterada pela Portaria PGT/MPT n° 599, de 29 de abril de 2026, publicada no BSE/MPT n° 77/2026, de 30 de abril de 2026, e considerando o que consta no PGEA/MPT n° 20.02.0400.0001543/2026-69, resolve:
+
+Art. 1° Nomear MARIA EDUARDA OLIVEIRA CHARÃO, bacharela em Direito, para o cargo em comissão de Chefe da Assessoria Jurídica do 1° Ofício Geral da Procuradoria do Trabalho no Município de Uruguaiana, código CC-4, da Procuradoria Regional do Trabalho da 4ª Região/RS.
+
+DIÓGENES DANTAS LÉLIS

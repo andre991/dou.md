@@ -1,0 +1,30 @@
+---
+id: "52563188"
+id_materia: "24726826"
+titulo: "PORTARIA CGAUT/SUSEP nº 291, de 8 De DEZEMBRO de 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "118"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Fazenda › Superintendência de Seguros Privados › Diretoria de Organização de Mercado e Regulação de Conduta › Coordenação-Geral de Autorizações
+
+## PORTARIA CGAUT/SUSEP nº 291, de 8 De DEZEMBRO de 2026
+
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no artigo I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.651582/2026-40, resolve:
+
+Art.1º Ficam homologadas as seguintes deliberações tomadas pela única acionista de SANCOR SEGUROS DO BRASIL S.A., CNPJ nº 17.643.407/0001-30, com sede na cidade de Maringá - PR, na assembleia geral extraordinária realizada em 2 de setembro de 2026:
+
+I - redução do capital social em R$242.643.007,00, alterando-o para R$172.941.993,00, dividido em 172.941.993 ações ordinárias, nominativas e com valor nominal de R$ 1,00 cada; e
+
+II - reforma e consolidação do estatuto social.
+
+Art. 2º Esta portaria entra em vigor na data de sua publicação.
+
+MAUREL ALEXIS WEICHERT

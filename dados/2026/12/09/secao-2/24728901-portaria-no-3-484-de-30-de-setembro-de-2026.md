@@ -1,0 +1,28 @@
+---
+id: "52567829"
+id_materia: "24728901"
+titulo: "PORTARIA Nº 3.484, DE 30 DE SETEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "52"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=52"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Saúde › Fundação Nacional de Saúde
+
+## PORTARIA Nº 3.484, DE 30 DE SETEMBRO DE 2026
+
+A PRESIDENTE EM EXERCÍCIO DA FUNDAÇÃO NACIONAL DE SAÚDE - FUNASA, no uso das atribuições que lhe confere o inciso VIII, do artigo 18, do Anexo I, do Decreto nº 11.223, de 5 de outubro de 2022, publicado no Diário Oficial da União de 6 de outubro de 2022, que aprovou o Estatuto da Funasa, com base nos termos do art. 5º, inciso VIII, art. 23, inciso III e art. 41, §§ 2º e 3º, da Lei nº 13.709, de 15 de agosto de 2018 e na Instrução Normativa SGD/ME nº 117, de 19 de novembro de 2020, resolve:
+
+Art. 1º Fica designada a servidora PAULA CRISTINA DA SILVA GODOY, matrícula Siape 1795189, para o exercício da função de Encarregado pelo Tratamento de Dados Pessoais e atuar como canal de comunicação entre o Controlador, os Titulares dos Dados e a Agência Nacional de Proteção de Dados - ANPD.
+
+Art. 2º Fica revogada a Portaria nº 1.294, de 23 de abril de 2026.
+
+Art. 3º Esta portaria entra em vigor na data de sua publicação.
+
+ROSEANA MARIA BARBOSA MEIRA

@@ -1,0 +1,28 @@
+---
+id: "52562172"
+id_materia: "24726240"
+titulo: "RETIFICAÇÃO"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "121"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=121"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Secretaria Nacional de Proteção e Defesa Civil
+
+## RETIFICAÇÃO
+
+Na Portaria SEDEC/MIDR nº 4333, DE 02 DE DEZEMBRO DE 2026, publicada no Diário Oficial da União em 08/12/2026 | Edição: 230 | Seção: 1 | Página: 115.
+
+na Epígrafe onde se lê:
+
+PORTARIA Nº 4333, DE 02 DE DEZEMBRO DE 2026.
+
+Leia- se:
+
+PORTARIA Nº 4356, DE 02 DE DEZEMBRO DE 2026.

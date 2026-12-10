@@ -1,0 +1,20 @@
+---
+id: "52565273"
+id_materia: "24727901"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+tipo: "Extrato de Doação"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "160"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/10ª Superintendência Regional - Palmas/TO"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=160"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Doação — DOU 09/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba › 10ª Superintendência Regional - Palmas › TO
+
+## EXTRATO DE TERMO DE DOAÇÃO
+
+PROCESSO Nº 59506.000663/2026-23-e ESPÉCIE Termo de Doação nº 10.0285.00/2026 que fazem entre si a Companhia de Desenvolvimento dos Vales Do São Francisco e do Parnaíba - CODEVASF e Prefeitura Municipal de Barra do Ouro/TO. DO OBJETO: 1.1. A CODEVASF, por este instrumento, realiza a doação do bem relacionado abaixo para a Prefeitura Municipal de Barra do Ouro/TO, pertencente ao acervo patrimonial da Codevasf, avaliado no valor total de R$ 523.369,00 (quinhentos e vinte e três mil e trezentos e sessenta e nove reais). a) 1 (um) Caminhão - cabine simples, carroceria Basculante. Tombamento: 407.637-7. DATA DA ASSINATURA: 07/12/2026. Cesar Felix Fragoso - Superintendente da 10ª Superintendência Regional - Tocantins/TO - CODEVASF.

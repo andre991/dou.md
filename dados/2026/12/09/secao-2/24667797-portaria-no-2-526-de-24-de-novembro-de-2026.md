@@ -1,0 +1,24 @@
+---
+id: "52557212"
+id_materia: "24667797"
+titulo: "PORTARIA nº 2.526, de 24 de novembro de 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "65"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=65"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 4ª Região › Presidência
+
+## PORTARIA nº 2.526, de 24 de novembro de 2026
+
+O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 4ª REGIÃO, no uso de suas atribuições, e considerando o que consta no PA nº 7652/2026, resolve:
+
+DESIGNAR, a contar da publicação, a servidora GRAZIELA DOBERSTEIN XAVIER (70831), Técnica Judiciária, Área Administrativa, para exercer, em substituição, o cargo em comissão de SECRETÁRIA SEÇÃO DISSÍDIOS-CJ3, da Secretaria da 2ª Seção de Dissídios Individuais, nos impedimentos legais da titular.
+
+ALEXANDRE CORRÊA DA CRUZ

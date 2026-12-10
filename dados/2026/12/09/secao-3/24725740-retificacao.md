@@ -1,0 +1,20 @@
+---
+id: "52568808"
+id_materia: "24725740"
+titulo: "RETIFICAÇÃO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "164"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=164"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 09/12/2026
+
+> **Órgão:** Ministério do Meio Ambiente e Mudança do Clima › Secretaria Executiva › Departamento de Gestão de Fundos e de Recursos Externos
+
+## RETIFICAÇÃO
+
+No Extrato de Instrumento, publicado no DOU de 01/12/2026, Seção 3, referente ao INSTRUMENTO código 7AAJMA, onde se lê: Responsável pelo Convenente: GILMAR CLEMENTINO DA SILVA, CPF nº ***.964.961-**, leia-se: Responsável pelo Convenente: TAMYRES SOARES RODRIGUES, CPF nº ***.814.411-**.

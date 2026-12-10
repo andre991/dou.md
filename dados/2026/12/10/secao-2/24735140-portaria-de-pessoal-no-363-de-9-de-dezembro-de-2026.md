@@ -1,0 +1,26 @@
+---
+id: "52590816"
+id_materia: "24735140"
+titulo: "PORTARIA DE PESSOAL Nº 363, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "52"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Gabinete do Diretor-Geral"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=52"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério dos Transportes › Agência Nacional de Transportes Terrestres › Gabinete do Diretor-Geral
+
+## PORTARIA DE PESSOAL Nº 363, DE 9 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT, no uso das atribuições que lhe confere o art. 12 do Regimento Interno, e tendo em vista o disposto no art. 38 da Lei nº 8.112, de 11 de dezembro de 1990, e no que consta do processo nº 50500.064746/2025-45, resolve:
+
+Art. 1º Designar a servidora Maria Madalena Ferreira de Souza, SIAPE nº 1160731, para exercer o encargo de substituta eventual da Função Comissionada Executiva de Chefe de Gabinete, FCE 1.16, do Gabinete do Diretor-Geral - Gab-DG desta Agência, no período de 11 a 18 de dezembro de 2026, sem prejuízo das respectivas atribuições.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+GUILHERME THEO SAMPAIO

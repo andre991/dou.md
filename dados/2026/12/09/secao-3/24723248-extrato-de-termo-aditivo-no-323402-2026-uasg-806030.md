@@ -1,0 +1,20 @@
+---
+id: "52562791"
+id_materia: "24723248"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 323402/2026 - UASG 806030"
+tipo: "Extrato de Termo de Parceria"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "154"
+orgao: "Ministério da Fazenda/Serviço Federal de Processamento de Dados"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=154"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo de Parceria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Fazenda › Serviço Federal de Processamento de Dados
+
+## EXTRATO DE TERMO ADITIVO Nº 323402/2026 - UASG 806030
+
+Contrato RG Nº 108388/2021. Processo: 01525/2021. PARCERIA Nº: 01525/2021. Contratante: SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO). CNPJ da Contratada: 65.599.953/0001-63 - CAPGEMINI BRASIL S.A. Objeto: Termo Declaratório de encerramento de Parceria. Vigência:02/12/2026 a 29/12/2026. Data da Assinatura: 01/12/2026.

@@ -1,0 +1,28 @@
+---
+id: "52558604"
+id_materia: "24720302"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "288"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Governador Jorge Teixeira"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=288"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 09/12/2026
+
+> **Órgão:** Prefeituras › Estado de Rondônia › Prefeitura Municipal de Governador Jorge Teixeira
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 46/2026
+
+Objeto: Registro de Preços para aquisição de bicicletas para atender a SEMED. Processo 1757/2026. Valor R$ 268.059,50. Data para cadastro de proposta: a partir das 10h, dia 08/12/2026. Fim de cadastro de propostas dia 22/12/2026, às 9h59min. Sessão de disputa, 22/12/2026, às 10h, horário de Brasília-DF, local www.licitanet.com.br.O edital através site www.governadorjorgeteixeira.ro.gov.br, através do Email. cpl@governadorjorgeteixeira.ro.gov.br ou na SUPEL, Av Pedras Brancas, 939, Centro, de segunda à sexta-feira 07h30min às 13h30min, exceto feriados, informações, tel. (69) 3524-1283.
+
+Governador Jorge Teixeira - RO, 7 de dezembro de 2026.
+
+Maxson Batista Santos
+
+Pregoeiro

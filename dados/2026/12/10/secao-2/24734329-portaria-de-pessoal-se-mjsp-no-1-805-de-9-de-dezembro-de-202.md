@@ -1,0 +1,24 @@
+---
+id: "52588409"
+id_materia: "24734329"
+titulo: "PORTARIA DE PESSOAL SE/MJSP Nº 1.805, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "42"
+orgao: "Ministério da Justiça/Secretaria Executiva"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=42"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Justiça › Secretaria Executiva
+
+## PORTARIA DE PESSOAL SE/MJSP Nº 1.805, DE 9 DE DEZEMBRO DE 2026
+
+O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA JUSTIÇA, no uso da competência que lhe foi subdelegada pelo art. 3º, inciso I, da Portaria nº 665, de 24 de junho de 2024, do Ministério da Justiça e Segurança Pública, resolve:
+
+Designar a Delegada de Polícia Federal TATIANA ALVES TORRES para exercer a função de Coordenador-Geral de Saúde da Diretoria de Gestão de Pessoas da Polícia Federal, código FCE 1.13.
+
+ADEMAR BORGES DE SOUSA FILHO

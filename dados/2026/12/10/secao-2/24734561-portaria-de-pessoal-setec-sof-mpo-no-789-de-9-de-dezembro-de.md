@@ -1,0 +1,24 @@
+---
+id: "52589008"
+id_materia: "24734561"
+titulo: "PORTARIA DE PESSOAL SETEC/SOF/MPO Nº 789, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "47"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Tecnologia e Desenvolvimento Institucional"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=47"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério do Planejamento e Orçamento › Secretaria de Orçamento Federal › Subsecretaria de Tecnologia e Desenvolvimento Institucional
+
+## PORTARIA DE PESSOAL SETEC/SOF/MPO Nº 789, DE 9 DE DEZEMBRO DE 2026
+
+O SUBSECRETÁRIO DE TECNOLOGIA E DESENVOLVIMENTO INSTITUCIONAL SUBSTITUTO, da Secretaria de Orçamento Federal, do Ministério do Planejamento e Orçamento, no uso das atribuições que lhe foram conferidas pelo art. 2º, inciso I, alínea "d", e pelo art. 3º da Portaria SOF/MPO Nº 62, de 3 de junho de 2025, e considerando o que consta no Processo SEI nº 10080.001845/2026-71, resolve:
+
+Designar a servidora RENATA DE CASTRO GONÇALVES, Analista de Planejamento e Orçamento, matrícula SIAPE nº 1215752, para exercer o encargo de substituta eventual da Função Comissionada Executiva de Coordenador-Geral, código FCE 1.13, da Coordenação-Geral de Assuntos Legislativos e Informação Cidadã, da Secretaria de Orçamento Federal, do Ministério do Planejamento e Orçamento, nos afastamentos e impedimentos legais do titular e na vacância da função.
+
+FELIPE CESAR ARAUJO DA SILVA

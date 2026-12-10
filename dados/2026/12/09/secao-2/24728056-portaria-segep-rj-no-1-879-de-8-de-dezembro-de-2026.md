@@ -1,0 +1,24 @@
+---
+id: "52565570"
+id_materia: "24728056"
+titulo: "PORTARIA SEGEP/RJ Nº 1.879, DE 8 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "52"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Rio de Janeiro/Serviço de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=52"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 09/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria Executiva › Subsecretaria de Assuntos Administrativos › Superintendência do Ministério da Saúde no Rio de Janeiro › Serviço de Gestão de Pessoas
+
+## PORTARIA SEGEP/RJ Nº 1.879, DE 8 DE DEZEMBRO DE 2026
+
+A CHEFE DO SERVIÇO DE GESTÃO DE PESSOAS DA SUPERINTENDÊNCIA DO MINISTÉRIO DA SAÚDE NO RIO DE JANEIRO, no uso de suas atribuições legais que lhe foram atribuídas pela PORTARIA DE PESSOAL SE/MS Nº 94, de 01 DE fevereiro DE 2024, publicada no DOU nº 25, de 5 de fevereiro de 2024, Seção 2, página 68, e considerando o disposto no Decreto nº 11.798, de 28 de novembro de 2023, que aprovou a Estrutura Regimental do Ministério da Saúde, e tendo em vista o que consta no processo nº 25001.015816/2026-04, resolve:
+
+Conceder Pensão ao filho menor MARIA CECILIA ABREU SILVA, com fundamento nos artigos 217, inciso IV, alínea a, 218 e 222, inciso IV, da Lei nº 8.112/90, na redação dada pela Lei nº 13.135 de 17/06/2015, combinado com o da Portaria SGP/SEDGG/ME Nº 4645 de 24/05/2022 eem face do falecimento ocorrido em 20.09.2026, do(a) ex-servidor(a) MARCIO DOS SANTOS SILVA, Matrícula SIAPE nº 1426629, no cargo de Agente de combate as endemias, Nível Auxiliar, Classe "S", Padrão "V", Ativo Permanente do Quadro de Pessoal deste Ministério, sendo a pensão calculada nos termos do artigo 23 e 24 da Emenda Constitucional nº 103, de 13/11/2019, cabendo a beneficiária a cota-parte de 1/3, a contar da data do óbito.
+
+LUCILENA RODRIGUES GIESTEIRA

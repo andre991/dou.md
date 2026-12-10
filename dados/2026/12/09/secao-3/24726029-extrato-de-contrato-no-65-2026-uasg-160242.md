@@ -1,0 +1,28 @@
+---
+id: "52569972"
+id_materia: "24726029"
+titulo: "EXTRATO DE CONTRATO Nº 65/2026 - UASG 160242"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "89"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar/Base Administrativa do Complexo de Saúde do Rio de Janeiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=89"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 09/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar do Leste › 1ª Região Militar › Base Administrativa do Complexo de Saúde do Rio de Janeiro
+
+## EXTRATO DE CONTRATO Nº 65/2026 - UASG 160242
+
+Nº Processo: 65475.002564/2023-41.
+
+Pregão Nº 90014/2024. Contratante: BASE ADM DO COMPLEXO DE SAUDE DO RJ.
+
+Contratado: 31.618.034/0001-78 - MP COMERCIO DE MATERIAIS MEDICOS E HOSPITALARES LTDA. Objeto: 1.1. O objeto do presente instrumento é a aquisição de material médico-hospitalar e cirúrgico da categoria cânulas, sondas e máscaras, conforme solicitação do hospital central do exército (hce)..
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 16/11/2026 a 16/11/2026. Valor Total: R$ 64.261,60. Data de Assinatura: 12/11/2026.
+
+(COMPRASNET 4.0 - 08/12/2026).

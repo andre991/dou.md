@@ -1,0 +1,30 @@
+---
+id: "52580651"
+id_materia: "24731062"
+titulo: "PORTARIA-DCEM/DGP/C Ex Nº 176, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "12"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal/Diretoria de Controle de Efetivos e  Movimentações"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=12"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 10/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Departamento-Geral do Pessoal › Diretoria de Controle de Efetivos e  Movimentações
+
+## PORTARIA-DCEM/DGP/C Ex Nº 176, DE 4 DE DEZEMBRO DE 2026
+
+O CHEFE DO DEPARTAMENTO-GERAL DO PESSOAL, considerando o disposto na alínea "b" do inciso II combinado com o parágrafo 1º, ambos do Art 2º da Portaria do Comandante do Exército nº 1.250, de 9 de setembro de 2015, que estabelece a competência para execução de atos relativos às movimentações de oficiais e praças do Exército e dá outras providências, resolve:
+
+1 - EXONERAR,
+
+por necessidade do serviço, ex officio, o Cap Art (0219767449) MARCELO SILVEIRA BARLETTA, do cargo de Comandante da 5ª Bateria de Artilharia Antiaérea Leve (5ª Bia AAAe L), com sede no município de Osasco-SP; e
+
+2 - NOMEAR,
+
+por necessidade do serviço, ex officio, o Cap Art (0219767449) MARCELO SILVEIRA BARLETTA, para o cargo de Comandante da 5ª Bateria de Artilharia Antiaérea Aeromóvel (5ª Bia AAAe Amv), com sede no município de Osasco-SP.
+
+Gen. Ex. LUIZ FERNANDO ESTORILHO BAGANHA

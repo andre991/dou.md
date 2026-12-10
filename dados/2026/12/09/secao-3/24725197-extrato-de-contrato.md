@@ -1,0 +1,20 @@
+---
+id: "52559172"
+id_materia: "24725197"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "138"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 09/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal Rural do Rio de Janeiro › Pró-Reitoria de Administração › Departamento de Licitações › Secretaria Administrativa
+
+## EXTRATO DE CONTRATO
+
+Proc. Adm.: 23083.050100/2026-57. Espécie: Contrato nº 30/2026, firmado entre a Universidade Federal Rural do Rio de Janeiro (UFRRJ), CNPJ nº 29.427.465/0001-05 e a Fundação de Apoio à Pesquisa Científica e Tecnológica da UFRRJ-FAPUR. Objeto: "RIO ESPORTE". Vigência: 15 (quinze) meses. Valor inicial: R$ 372.746,81. Base legal: Lei nº 8.958/1994, Decreto nº 8.240/2014, Decreto nº 8.241/2014, Decreto n° 7.423/2010. Assinado em 02/12/2026.

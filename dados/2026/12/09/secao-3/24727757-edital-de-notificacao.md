@@ -1,0 +1,24 @@
+---
+id: "52565000"
+id_materia: "24727757"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+tipo: "Edital de Notificação"
+secao: "DO3"
+data_publicacao: "2026-12-09"
+edicao: "231"
+pagina: "215"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva/Diretoria de Prestação de Contas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital de Notificação — DOU 09/12/2026
+
+> **Órgão:** Ministério do Trabalho e Emprego › Secretaria Executiva › Diretoria de Prestação de Contas
+
+## EDITAL DE NOTIFICAÇÃO
+
+A DIRETORA DE PRESTAÇÃO DE CONTAS NOTIFICA o Sr. Wilson Pereira dos Santos CPF XXX.013.701-XX, que se encontra em lugar incerto e não sabido, cujo Ofício SEI Nº 25976/2025/MTE foi devolvido ao remetente após tentativa de comunicação via postal, para informar sobre o arquivamento provisório do processo nº 46069.001431/2006-01 (Siafi nº 560436) no Banco de Arquivamento por Prescrição do Tribunal de Contas da União (BAP-TCU). Nos termos do § 4º, do artigo 9º, da IN TCU nº 98/2024, destacamos que esse arquivamento não impede a futura instauração de processo de Tomada de Contas Especial ou a sua reabertura, não vincula a decisão do TCU quanto ao arquivamento definitivo e não gera aos responsáveis arrolados nenhum direito. Aos legitimados, será assegurada vista dos autos do processo, a ser solicitada pelo telefone (61) 2021-5252 ou pelo e-mail: dpc@trabalho.gov.br.
+
+Monique Mercante Moura
+
+Diretora de Prestação de Contas
