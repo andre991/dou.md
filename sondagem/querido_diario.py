@@ -1,0 +1,74 @@
+"""Sonda a API do Querido Diário (avaliação, não faz parte do pipeline)."""
+import json, os, time, urllib.request, urllib.parse, collections
+
+API = "https://api.queridodiario.ok.org.br"
+OUT = "saida"
+os.makedirs(OUT, exist_ok=True)
+
+def get(path, **params):
+    url = API + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "avaliacao-md/0.1"}), timeout=60) as r:
+                return json.load(r)
+        except Exception as e:
+            print("erro", url, e); time.sleep(3 * (i + 1))
+    return None
+
+def save(name, obj):
+    with open(f"{OUT}/{name}", "w") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+
+cities = get("/cities", levenshtein_distance=0)
+save("cities.json", cities)
+cs = (cities or {}).get("cities", [])
+disp = [c for c in cs if c.get("availability_date")]
+print("municipios listados:", len(cs), "com availability_date:", len(disp))
+uf = collections.Counter(c.get("state_code") for c in disp)
+print("por UF:", dict(sorted(uf.items())))
+anos = collections.Counter((c.get("availability_date") or "")[:4] for c in disp)
+print("inicio da cobertura por ano:", dict(sorted(anos.items())))
+pops = [c for c in disp if c.get("territory_name") in ("São Paulo","Rio de Janeiro","Belo Horizonte","Salvador","Fortaleza","Manaus","Curitiba","Recife","Porto Alegre","Goiânia","Belém","Brasília","Campinas","Natal")]
+print("capitais/grandes cobertas:", [(c["territory_name"], c["state_code"], c["availability_date"]) for c in pops])
+
+tot = get("/gazettes", size=1)
+save("gazettes_total.json", tot)
+print("total de edições:", (tot or {}).get("total_gazettes"))
+for ano in range(2015, 2027):
+    r = get("/gazettes", published_since=f"{ano}-01-01", published_until=f"{ano}-12-31", size=1)
+    print("ano", ano, (r or {}).get("total_gazettes")); time.sleep(1)
+ult = get("/gazettes", published_since="2026-11-01", published_until="2026-11-30", size=1)
+print("nov/2026:", (ult or {}).get("total_gazettes"))
+ult = get("/gazettes", published_since="2026-12-01", size=5, sort_by="descending_date")
+save("recentes.json", ult)
+
+# amostra: 6 municípios variados, últimas edições, baixar texto
+amostra = ["3550308", "3304557", "2927408", "4106902", "2700706", "3509502"]
+for tid in amostra:
+    r = get("/gazettes", territory_ids=tid, size=3, sort_by="descending_date")
+    save(f"gazettes_{tid}.json", r)
+    for g in (r or {}).get("gazettes", [])[:2]:
+        print(tid, g.get("territory_name"), g.get("date"), g.get("edition"), g.get("is_extra_edition"), g.get("url"), g.get("txt_url"))
+        t = g.get("txt_url")
+        if t:
+            try:
+                with urllib.request.urlopen(t, timeout=120) as resp:
+                    txt = resp.read()
+                fn = f"{OUT}/txt_{tid}_{g.get('date')}_{g.get('edition') or 'x'}.txt"
+                open(fn, "wb").write(txt)
+                print("   txt bytes:", len(txt))
+            except Exception as e:
+                print("   txt erro", e)
+    time.sleep(1)
+
+# endpoints extras
+for p in ["/docs", "/openapi.json", "/aggregates/SP", "/cities/3550308"]:
+    r = None
+    try:
+        with urllib.request.urlopen(API + p, timeout=60) as resp:
+            b = resp.read(); r = len(b)
+            if p.endswith(".json"): open(f"{OUT}/openapi.json", "wb").write(b)
+            if p.startswith("/aggregates") or p.startswith("/cities/"): open(f"{OUT}/{p.strip('/').replace('/','_')}.json", "wb").write(b)
+    except Exception as e:
+        r = str(e)
+    print("endpoint", p, r)
