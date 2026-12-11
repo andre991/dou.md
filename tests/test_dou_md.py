@@ -9,7 +9,8 @@ FIX = Path(__file__).parent / "fixtures"
 def test_converte_materia():
     rel, md = converter.converter_article((FIX / "exemplo.xml").read_bytes())
     assert rel.as_posix() == "2026/11/27/secao-1/98765432-portaria-mf-no-123-de-26-de-novembro-de-2026.md"
-    assert md.startswith("---\nid: \"12345678\"")
+    assert md.startswith('---\nid: "dou:12345678"\nfonte: "dou"\ncategoria: "ato"\ntipo: "Portaria"')
+    assert 'id_xml: "12345678"' in md and 'data: "2026-11-27"' in md
     assert 'data_publicacao: "2026-11-27"' in md
     assert "O **MINISTRO DE ESTADO DA FAZENDA**" in md
     assert "| A | R$ 10,00 |" in md
@@ -90,3 +91,33 @@ def test_partes_com_mesmo_id_materia_nao_se_sobrescrevem(tmp_path):
     ok, falhas, _ = converter.converter_origem(pasta, tmp_path / "md")
     assert (ok, falhas) == (2, 0)
     assert len(list((tmp_path / "md").rglob("*.md"))) == 2
+
+
+def test_normalizar_formato_antigo(tmp_path):
+    from dou_md.normalizar import normalizar
+    antigo = (
+        '---\nid: "52505115"\nid_materia: "24712173"\ntitulo: "Portaria MPO 536"\ntipo: "Portaria"\n'
+        'secao: "DO1E"\ndata_publicacao: "2026-12-03"\nedicao: "227-C"\npagina: "60"\n'
+        'orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"\nurl_pdf: "http://x"\n'
+        'fonte: "Imprensa Nacional - Diário Oficial da União"\n---\n# Portaria — DOU 03/12/2026\n'
+    )
+    arq = tmp_path / "2026" / "12" / "03" / "secao-1-extra" / "24712173-portaria.md"
+    arq.parent.mkdir(parents=True)
+    arq.write_text(antigo, encoding="utf-8")
+    assert normalizar(tmp_path) == (1, 1)
+    novo = arq.read_text(encoding="utf-8")
+    assert novo.startswith('---\nid: "dou:52505115"\nfonte: "dou"\ncategoria: "ato"\ntipo: "Portaria"')
+    assert 'id_xml: "52505115"' in novo and 'data: "2026-12-03"' in novo and 'url: "http://x"' in novo
+    assert novo.endswith("---\n# Portaria — DOU 03/12/2026\n")
+    assert normalizar(tmp_path) == (1, 0)
+
+
+def test_partes_com_mesmo_nome_usam_id_xml(tmp_path):
+    xml = (FIX / "exemplo.xml").read_bytes()
+    pasta = tmp_path / "xml"
+    pasta.mkdir()
+    (pasta / "a.xml").write_bytes(xml)
+    (pasta / "b.xml").write_bytes(xml.replace(b'id="12345678"', b'id="12345679"'))
+    converter.converter_origem(pasta, tmp_path / "md")
+    nomes = sorted(p.name for p in (tmp_path / "md").rglob("*.md"))
+    assert all(n.endswith(("-12345678.md", "-12345679.md")) for n in nomes), nomes
