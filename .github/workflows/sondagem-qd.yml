@@ -9,11 +9,21 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: diagnostico TLS
+        run: |
+          for h in api.queridodiario.ok.org.br queridodiario.ok.org.br docs.queridodiario.ok.org.br; do
+            echo "== $h"; getent hosts $h || true
+            curl -sS -m 20 -o /dev/null -w "%{http_code} %{ssl_verify_result}\n" https://$h/ || true
+            echo | timeout 15 openssl s_client -connect $h:443 -servername $h 2>&1 | grep -E "Protocol|Cipher|subject|issuer|alert|error" | head -5 || true
+          done
+          curl -sS -m 30 "https://queridodiario.ok.org.br/api/gazettes?size=1" | head -c 500 || true; echo
+          curl -sS -m 30 "https://queridodiario.ok.org.br/" | grep -oE 'https?://[a-z.]*queridodiario[a-z./-]*' | sort -u | head || true
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: cd sondagem && python querido_diario.py | tee saida/log.txt
-      - run: |
-          curl -sL https://raw.githubusercontent.com/okfn-brasil/querido-diario/main/LICENSE.md -o sondagem/saida/LICENSE-raspadores.md || true
-          curl -sI https://queridodiario.ok.org.br/ | head -5 || true
+      - run: cd sondagem && mkdir -p saida && PYTHONUNBUFFERED=1 python querido_diario.py 2>&1 | tee saida/log.txt
+        env:
+          QD_API: ${{ vars.QD_API }}
+      - run: curl -sL https://raw.githubusercontent.com/okfn-brasil/querido-diario/main/LICENSE.md -o sondagem/saida/LICENSE-raspadores.md || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with: {name: sondagem, path: sondagem/saida}

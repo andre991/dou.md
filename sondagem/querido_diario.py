@@ -1,15 +1,28 @@
 """Sonda a API do Querido Diário (avaliação, não faz parte do pipeline)."""
 import json, os, time, urllib.request, urllib.parse, collections
 
-API = "https://api.queridodiario.ok.org.br"
+import ssl, sys
+CTX = ssl.create_default_context()
+try:
+    CTX.set_ciphers("DEFAULT:@SECLEVEL=1")
+except Exception: pass
+API = None
+for cand in ["https://api.queridodiario.ok.org.br", "https://queridodiario.ok.org.br/api"]:
+    try:
+        with urllib.request.urlopen(cand + "/gazettes?size=1", timeout=30, context=CTX) as r:
+            json.load(r); API = cand; break
+    except Exception as e:
+        print("candidato falhou", cand, e)
+print("API usada:", API)
+if not API: sys.exit(0)
 OUT = "saida"
 os.makedirs(OUT, exist_ok=True)
 
 def get(path, **params):
     url = API + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
-    for i in range(4):
+    for i in range(2):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "avaliacao-md/0.1"}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "avaliacao-md/0.1"}), timeout=60, context=CTX) as r:
                 return json.load(r)
         except Exception as e:
             print("erro", url, e); time.sleep(3 * (i + 1))
@@ -52,7 +65,7 @@ for tid in amostra:
         t = g.get("txt_url")
         if t:
             try:
-                with urllib.request.urlopen(t, timeout=120) as resp:
+                with urllib.request.urlopen(t, timeout=120, context=CTX) as resp:
                     txt = resp.read()
                 fn = f"{OUT}/txt_{tid}_{g.get('date')}_{g.get('edition') or 'x'}.txt"
                 open(fn, "wb").write(txt)
@@ -65,7 +78,7 @@ for tid in amostra:
 for p in ["/docs", "/openapi.json", "/aggregates/SP", "/cities/3550308"]:
     r = None
     try:
-        with urllib.request.urlopen(API + p, timeout=60) as resp:
+        with urllib.request.urlopen(API + p, timeout=60, context=CTX) as resp:
             b = resp.read(); r = len(b)
             if p.endswith(".json"): open(f"{OUT}/openapi.json", "wb").write(b)
             if p.startswith("/aggregates") or p.startswith("/cities/"): open(f"{OUT}/{p.strip('/').replace('/','_')}.json", "wb").write(b)
