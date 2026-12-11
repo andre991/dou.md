@@ -30,18 +30,24 @@ anteriores dependem da volta da Base de Dados; quando ela voltar, o mapeamento o
 
 ```markdown
 ---
-id: "12345678"
-id_materia: "98765432"
-titulo: "PORTARIA MF Nº 123, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:12345678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MF Nº 123, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-11-27"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+resumo: "Dispõe sobre ..."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?..."
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "12345678"
+id_materia: "98765432"
 secao: "DO1"
 data_publicacao: "2026-11-27"
 edicao: "226"
 pagina: "45"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 ementa: "Dispõe sobre ..."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?..."
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 27/11/2026
 
@@ -51,6 +57,13 @@ fonte: "Imprensa Nacional - Diário Oficial da União"
 
 Texto da matéria, com negrito e tabelas em Markdown.
 ```
+
+O frontmatter segue o formato comum dos repositórios de documentos oficiais (`dou.md`, `bcb.md`, `cvm.md`): primeiro os
+campos comuns (`id`, `fonte`, `categoria`, `tipo`, `titulo`, `data`, `orgao`, `resumo`, `url`, `fonte_nome`), sempre com os
+mesmos nomes e na mesma ordem em todas as fontes; depois os campos próprios do DOU. O `id` é `dou:` mais o id do XML
+(guardado também em `id_xml`). O DOU não diz se um ato está vigente nem traz o número separado, por isso `situacao` e
+`numero` não aparecem. Arquivos das Releases publicados antes de dez/2026 estão no formato antigo; para convertê-los
+depois de extrair: `python -m dou_md.normalizar pasta/`.
 
 Seções: `secao-1` (atos normativos), `secao-2` (atos de pessoal), `secao-3` (contratos, editais e avisos) e
 as edições extras (`secao-1-extra` etc.). Suplementos que vêm só com páginas escaneadas (ex.: DO1A, em `.jpg`)
@@ -76,6 +89,7 @@ python -m dou_md mapear --de 2026-09 --ate 2026-09   # mapeia um mês
 python -m dou_md migrar --mes 2026-09 --janela 999   # baixa e converte (sem tirar de dados/)
 python -m dou_md progresso                           # regera o PROGRESS.md
 python -m dou_md converter arquivo.zip saida/        # converte um .zip local
+python -m dou_md.normalizar dados                    # leva o frontmatter ao formato comum
 python -m pytest -q                                  # testes
 ```
 

@@ -1,7 +1,8 @@
 # dou.md
 
 > Diário Oficial da União (Brasil) em Markdown: um arquivo .md por matéria, com frontmatter YAML
-> (id_materia, titulo, tipo, secao, data_publicacao, edicao, pagina, orgao, ementa, url_pdf).
+> no formato comum dos repositórios dou.md, bcb.md e cvm.md (id, fonte, categoria, tipo, titulo, data, orgao,
+> resumo, url, fonte_nome) seguido dos campos do DOU (id_xml, id_materia, secao, data_publicacao, edicao, pagina, ementa, url_pdf).
 
 - Mês atual: dados/AAAA/MM/DD/<secao>/<idMateria>-<titulo>.md
 - Histórico completo: GitHub Releases "dou-AAAA-MM", um .zip de Markdown por dia e seção (INLABS) ou por seção (Base de Dados)

@@ -34,6 +34,8 @@ jobs:
         run: python -m dou_md migrar --mes "$ANTERIOR" --mes "$ATUAL" --publicar
       - name: Podar meses fora da janela
         run: python -m dou_md podar
+      - name: Frontmatter no formato comum (converte arquivos antigos que ainda estejam em dados/)
+        run: python -m dou_md.normalizar dados
       - name: Commit
         run: |
           git config user.name "dou-md-bot"; git config user.email "dou-md-bot@users.noreply.github.com"
