@@ -1,0 +1,28 @@
+---
+id: "52578127"
+id_materia: "24720602"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "245"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Ribeiro Gonçalves"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=245"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado do Piauí › Prefeitura Municipal de Ribeiro Gonçalves
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 29/2026
+
+A P.M. de Ribeiro Gonçalves (PI), torna público, que o exmo. sr. prefeito municipal determinou a instalação de proc. Licit. na mod. pregão Eletrônico, Objeto: AQUISIÇÃO DE MATERIAIS PREMOLDADOS PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE RIBEIRO GONÇALVES-PI DE ACORDO COM AS ESPECIFICAÇÕES, E ANEXO I. Os recursos: Recursos do orçamento geral do Municipio de Ribeiro Gonçalves - PI. A data e horario da abertura das propostas serão dia 22 de dezembro de 2026. Hora da Abertura: 10h:00min horas. A sessão publica será www.portaldecompraspublicas.com.br. Licitação: menor preço Por preço unitário. O Edital está disponibilizado, porta, transparência no endereço, Licitações Web-TCE-PI, e Prefeitura municipal de Ribeiro Gonçalves (PI), de 08h00min às 13h00min.
+
+Ribeiro Gonçalves/PI, 7 de dezembro de 2026.
+
+Sayonara Gonçalves da Silva
+
+Pregoeira

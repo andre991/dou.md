@@ -1,0 +1,32 @@
+---
+id: "52603159"
+id_materia: "24735439"
+titulo: "PORTARIA DIORE/SUSEP Nº 181, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO1"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "128"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério da Fazenda › Superintendência de Seguros Privados › Diretoria de Organização de Mercado e Regulação de Conduta
+
+## PORTARIA DIORE/SUSEP Nº 181, DE 9 DE DEZEMBRO DE 2026
+
+O DIRETOR DA DIRETORIA DE ORGANIZAÇÃO DE MERCADO E REGULAÇÃO DE CONDUTA - DIORE, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do art. 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do art. 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.617079/2026-65, resolve:
+
+Art. 1º Ficam homologadas a eleição de administradores e o estatuto social de ARIEL SOCIEDADE SEGURADORA DE PROPÓSITO ESPECÍFICO S.A., CNPJ nº 65.322.329/0001-14, com sede na cidade de Barueri - SP, conforme deliberado na assembleia geral extraordinária realizada em 14 de agosto de 2026.
+
+Art. 2º Conceder à ARIEL SOCIEDADE SEGURADORA DE PROPÓSITO ESPECÍFICO S.A. autorização para emitir Letra de Risco de Seguro, no segmento S4, em todo o território nacional.
+
+Art. 3º Ratificar que o capital social de ARIEL SOCIEDADE SEGURADORA DE PROPÓSITO ESPECÍFICO S.A. é de R$ 1.300.000,00, divididos em 1.300.000,00 ações ordinárias, nominativas e sem valor nominal.
+
+Art. 4º Ratificar que o controle acionário indireto e a ingerência efetiva nos negócios de ARIEL SOCIEDADE SEGURADORA DE PROPÓSITO ESPECÍFICO S.A. serão exercidos pelo Sr. Paulo Eduardo de Freitas Botti, CPF nº ***.919.338-**, com participação acionária qualificada indireta do Sr. Rodrigo de Souza Lobo Botti, CPF nº ***.267.318-**.
+
+Art. 5º Esta Portaria entra em vigor na data de sua publicação.
+
+CARLOS ROBERTO ALVES DE QUEIROZ

@@ -1,0 +1,28 @@
+---
+id: "52621935"
+id_materia: "24736112"
+titulo: "EXTRATO DE CONTRATO Nº 1736/2026 - UASG 16049"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "22"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Escritório Regional da Operação Carro-Pipa da 10ª Região Militar"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=22"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 11/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar do Nordeste › 10ª Região Militar › Escritório Regional da Operação Carro-Pipa da 10ª Região Militar
+
+## EXTRATO DE CONTRATO Nº 1736/2026 - UASG 16049
+
+Nº Processo: 64305.033801/2024-95.
+
+Inexigibilidade Nº 944/2026. Contratante: CMDO DA 10ª RM - ER OP C PIPA/10ª RM.
+
+Contratado: 35.504.472/0001-66 - D CARLOS DOS SANTOS LTDA. Objeto: Serviços de coleta, transporte e distribuição de água potável em veículo apropriado (carro-pipa).
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 74 - Inciso: IV. Vigência: 01/09/2026 a 28/02/2027. Valor Total: R$ 174.000,00. Data de Assinatura: 26/08/2026.
+
+(COMPRASNET 4.0 - 10/12/2026).

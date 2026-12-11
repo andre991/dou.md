@@ -1,0 +1,26 @@
+---
+id: "52603654"
+id_materia: "24735524"
+titulo: "PORTARIA SEGEP-MA Nº 404, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "59"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Maranhão/Serviço de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=59"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria Executiva › Subsecretaria de Assuntos Administrativos › Superintendência do Ministério da Saúde no Maranhão › Serviço de Gestão de Pessoas
+
+## PORTARIA SEGEP-MA Nº 404, DE 9 DE DEZEMBRO DE 2026
+
+CHEFE DO SERVIÇO DE GESTÃO DE PESSOAS DA SUPERINTENDÊNCIA DO MINISTÉRIO DA SAÚDE NO MARANHÃO, no uso das atribuições que lhe foram conferidas pela PT/SAA/MS Nº 1.804, de 1º.10.2013, publicada no DOU Nº192, de 03.10.2013, e PT/GAB/SE nº 579 de 26.06.2023, publicada no DOU nº134, de 17.07.2023, tendo em vista o que consta no processo abaixo especificado, resolve:
+
+Art. 1º Conceder pensão por morte a REINALDO ELESBÃO DE JESUS SANTOS, cônjuge da ex-servidora ISABEL MARIA LEITE SANTOS, matriculas 1027964/550215, Agente Administrativo, Nível Intermediário, Classe "S", Padrão V do Quadro de Pessoal deste Ministério da Saúde, falecida em 12.11.2026, com fundamento nos art.215 e 217, inciso I e Art. 219, Inciso I, da Lei 8.112/90 e Art. 35 da Portaria SGP/SEDGG/ME n.º 4645, de 24.05.2022.
+
+Art. 2º Os efeitos desta portaria entram em vigor em 12 de novembro de 2026 data do óbito. (Processo n.º 25014.001676/2026-30).
+
+CARLOS HENRIQUE PINHEIRO

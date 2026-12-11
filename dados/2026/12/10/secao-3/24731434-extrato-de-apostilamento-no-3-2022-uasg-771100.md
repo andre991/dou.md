@@ -1,0 +1,28 @@
+---
+id: "52592631"
+id_materia: "24731434"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2022 - UASG 771100"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "31"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Controle de Inventário/Base de Abastecimento da Marinha no Rio de Janeiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=31"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 10/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Secretaria-Geral › Diretoria de Abastecimento › Centro de Controle de Inventário › Base de Abastecimento da Marinha no Rio de Janeiro
+
+## EXTRATO DE APOSTILAMENTO Nº 3/2022 - UASG 771100
+
+Número do Contrato: 81/2022.
+
+Nº Processo: 63343.002481/2022-41.
+
+Contratante: BASE DE ABASTEC. DA MARINHA NO RIO DE JANEIRO. Contratado: 29.223.336/0001-03 - JAC TRANSPORTES E SERVICOS LTDA. Objeto: Pelo presente termo de apostilamento, em conformidade com o parágrafo 8º, do artigo 65 da lei no 8.666/1993 e cláusula sexta (reajuste) do acordo inicial e conforme cálculo de índice financeiro fica reajustado o valor avençado com base no ipca/ibge acumulado no período de 12
+
+meses, cuja variação é de 4,68% referente ao mês de outubro/2025, atualizando-se: o subitem 1.3 da cláusula primeira (objeto), o subitem 3.1 da cláusula terceira (preço), o subitem 4.1 da cláusula quarta (dotação orçamentária) e o subitem 7.2 da cláusula sétima (garantia) do acordo inicial.. Vigência: 21/12/2022 a 21/12/2026. Valor Total Atualizado do Contrato: R$ 795.768,59. Data de Assinatura: 08/12/2026.
+
+(COMPRASNET 4.0 - 08/12/2026).

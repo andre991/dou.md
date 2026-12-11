@@ -1,0 +1,28 @@
+---
+id: "52621971"
+id_materia: "24737198"
+titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 160299"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "21"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=21"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 11/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar do Leste
+
+## EXTRATO DE CONTRATO Nº 10/2026 - UASG 160299
+
+Nº Processo: 64325000971202617.
+
+Pregão Nº 90002/2026. Contratante: COMANDO DO COMANDO MILITAR DO LESTE.
+
+Contratado: 09.248.466/0001-85 - CASA BLANKA CONSTRUTORA E INCORPORADORA LTDA. Objeto: Serviços realizados na companhia de comando do cml.
+
+Fundamento Legal: LEI 14.133/2021. Vigência: 24/11/2026 a 23/11/2027. Valor Total: R$ 99.949,38. Data de Assinatura: 24/11/2026.
+
+(COMPRASNET 4.0 - 10/12/2026).

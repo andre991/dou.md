@@ -1,0 +1,34 @@
+---
+id: "52577858"
+id_materia: "24729787"
+titulo: "EXTRATO DE CONTRATO Nº 20260560"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "224"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Dom Eliseu"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=224"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado do Pará › Prefeitura Municipal de Dom Eliseu
+
+## EXTRATO DE CONTRATO Nº 20260560
+
+Publicado no quadro de avisos da PREFEITURA MUNICIPAL DE DOM ELISEU no dia 27 de Novembro de 2026.
+
+ORIGEM:PREGÃO ELETRÔNICO SRP Nº 028 2025-PMDE
+
+CONTRATANTE: FUNDO MUNICIPAL DE EDUCAÇÃO, CNPJ: 22.453.776/0001-08
+
+CONTRATADA(O): AUTO POSTO ITINGA II LTDA., CNPJ: 01.286.739/0001-74
+
+OBJETO: CONSTITUIÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE COMBUSTÍVEIS (GASOLINA COMUM, DIESEL COMUM E S10) VISANDO SUPRIR AS NECESSIDADES BÁSICAS DA FROTA MUNICIPAL DA PREFEITURA, SECRETARIAS E FUNDOS MUNICIPAIS, DESTINADOS A ATENDER OS PROGRAMAS E DEMAIS ATIVIDADES PRECIPUAS DA PREFEITURA MUNICIPAL DE DOM ELISEU-PA, DE FORMA PARCELADA, CONFORME CONDIÇÕES, ESPECIFICAÇÕES E QUANTIDADES ESTIMADAS DESCRITAS NO TERMO DE REFERÊNCIA EM ANEXO I DO EDITAL.
+
+VALOR TOTAL: R$ 474.150,00 (quatrocentos e setenta e quatro mil, cento e cinquenta reais)
+
+VIGÊNCIA: 27 de Novembro de 2026 a 31 de Dezembro de 2026
+
+DATA DA ASSINATURA: 27 de Novembro de 2026

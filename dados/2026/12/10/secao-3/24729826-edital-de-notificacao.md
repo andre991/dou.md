@@ -1,0 +1,24 @@
+---
+id: "52577870"
+id_materia: "24729826"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+tipo: "Edital de Notificação"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "151"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva/Diretoria de Prestação de Contas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=151"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital de Notificação — DOU 10/12/2026
+
+> **Órgão:** Ministério do Trabalho e Emprego › Secretaria Executiva › Diretoria de Prestação de Contas
+
+## EDITAL DE NOTIFICAÇÃO
+
+A DIRETORA DE PRESTAÇÃO DE CONTAS NOTIFICA o Sr. João da Costa Bezerra Filho CPF XXX.883.290-XX, que se encontra em lugar incerto e não sabido, cujo Ofício SEI Nº 63539/2026/MTE foi devolvido ao remetente após tentativa de comunicação via postal, para informar sobre o arquivamento provisório do processo 46069.001150/2006-41 relacionado ao Convênio Plurianual Único MTE/SPPE/Codefat nº 002/2006 (Siafi 558444) no Banco de Arquivamento por Prescrição do Tribunal de Contas da União (BAP-TCU). Nos termos do § 4º, do artigo 9º, da IN TCU nº 98/2024, destacamos que esse arquivamento não impede a futura instauração de processo de Tomada de Contas Especial ou a sua reabertura, não vincula a decisão do TCU quanto ao arquivamento definitivo e não gera aos responsáveis arrolados nenhum direito. Aos legitimados, será assegurada vista dos autos do processo, a ser solicitada pelo telefone (61) 2021-5252 ou pelo e-mail: dpc@trabalho.gov.br.
+
+Monique Mercante Moura
+
+Diretora de Prestação de Contas

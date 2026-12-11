@@ -1,0 +1,28 @@
+---
+id: "52588043"
+id_materia: "24730826"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "236"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São Bento"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=236"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado da Paraíba › Prefeitura Municipal de São Bento
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 78/2026
+
+Torna público que fará realizar através do Pregoeiro Oficial e Equipe de Apoio, sediada na Praça Tiradentes, 52 - Centro - São Bento - PB, por meio do site http://www.portaldecompraspublicas.com.br, licitação modalidade Pregão Eletrônico, do tipo menor preço, visando formar Sistema de Registro de Preços objetivando contratações futuras, para: Registro De Preços Para Contratação De Empresa Especializada Na Prestação De Serviços De Guincho/Reboque Para Atender À Demanda Da Frota Do Município, Conforme Termo De Referência E Especificações. Abertura da sessão pública: 09:00 horas do dia 24 de Dezembro de 2026. Início da fase de lances: para ocorrer nessa mesma sessão pública. Referência: horário de Brasília - DF. Recursos: previstos no orçamento vigente. Fundamento legal: Lei Federal nº 14.133/21; Lei Complementar nº 123/06; Decreto Federal nº 11.462/23; Instrução Normativa nº 73 SEGES/ME/22; e legislação pertinente, consideradas as alterações posteriores das referidas normas. Informações: das 07:00 Às 13:00 horas dos dias úteis, no endereço supracitado. E-mail: pregaosb@gmail.com. Edital: www.saobento.pb.gov.br; www.tce.pb.gov.br; http://www.portaldecompraspublicas.com.br; www.gov.br/pncp.
+
+São Bento - PB, 7 de Dezembro de 2026.
+
+VLADIMIR FERREIRA LÚCIO DA SILVA
+
+Pregoeiro

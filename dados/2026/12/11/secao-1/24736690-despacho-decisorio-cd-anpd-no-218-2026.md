@@ -1,0 +1,38 @@
+---
+id: "52603639"
+id_materia: "24736690"
+titulo: "DESPACHO DECISÓRIO CD/ANPD Nº 218/2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "143"
+orgao: "Ministério da Justiça/Agência Nacional de Proteção de Dados"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 11/12/2026
+
+> **Órgão:** Ministério da Justiça › Agência Nacional de Proteção de Dados
+
+## DESPACHO DECISÓRIO CD/ANPD Nº 218/2026
+
+O CONSELHO DIRETOR DA AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS - ANPD., no uso das atribuições legais e regulamentares previstas no art. 55-C, inciso I, da Lei nº 13.709, de 14 de agosto de 2018 e no art. 3º, parágrafo único, do Anexo I do Decreto nº 12.881, de 18 de março de 2026, tendo em vista o disposto no art. 4º do Regimento Interno da ANPD (aprovado pela Portaria nº 01, de 08 de março de 2021), o previsto no art. 34 da Lei nº 15.211, de 17 de setembro de 2025, no art. 2º do Decreto nº 12.622, de 17 de setembro de 2025, e considerando o disposto no art. 49 do Decreto nº 12.880, de 18 de março de 2026, bem como na análise técnica constante no documento "Matéria para Apreciação do Conselho Diretor" (SEI 0259383), e na decisão proferida no âmbito do Processo SEI nº 00261.004719/2025-13, resolve:.
+
+I. alterar as datas dos seguintes itens do cronograma de implantação de soluções de aferição de idade, aprovado pelo Despacho Decisório CD/ANPD nº 35/2026 (SEI 0259137) e determinar a publicação do cronograma atualizado no sítio eletrônico da ANPD:
+
+a) item 2 da Etapa II, referente ao "Período de adaptação e monitoramento de implantação de soluções de aferição de idade", que passa a indicar, na coluna "Data": "Até 17 de março de 2027";
+
+b) item 1 da Etapa III, referente às "Ações de fiscalização, conforme previsto no Mapa de Temas Prioritários", que passa a indicar, na coluna "Data": "A partir de 18 de março de 2027".
+
+LORENA GIUBERTI COUTINHO
+
+Diretora
+
+MIRIAM WIMMER
+
+Diretora
+
+IAGÊ ZENDRON MIOLA
+
+Diretor-Presidente Interino

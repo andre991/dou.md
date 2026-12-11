@@ -1,0 +1,34 @@
+---
+id: "52621386"
+id_materia: "24744250"
+titulo: "aviso de licitação"
+tipo: "Aviso de Licitação-Concorrência"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "213"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=213"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Concorrência — DOU 11/12/2026
+
+> **Órgão:** Prefeituras › Estado do Amapá › Prefeitura Municipal de Pedra Branca do Amapari
+
+## aviso de licitação
+
+## Concorrência Eletrônica nº 11/2026
+
+Menor Preço - 011/2026
+
+Nº PROCESSO ADM. 20.626/2026 - SEINC/PMPBA
+
+Extrato de processo gerado automaticamente pelo Portal de Compras Públicas, torna público para conhecimento dos interessados que o órgão Prefeitura Municipal de Pedra Branca do Amapari, de acordo com a regulamentação especificada em edital, realizará Concorrência sendo conduzido por Francineia Alves Pantoja, Agente de Contratação e tendo como autoridade Marcelo Pantoja dos Santos. Data de publicação do processo: 10/12/2026 - Data início das propostas: 16/12/2026 - 08:00 - Data final das propostas: 07/01/2027 - 08:00 - Data de abertura das propostas: 07/01/2027 - 09:00 - Tipo de Julgamento: Menor Preço - Valor total do processo: R$ 2.236.239,79 - OBJETO DO PROCESSO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE UMA UNIDADE BÁSICA DE SAÚDE-(UBS)PORTE1, NO MUNICÍPIO DE PEDRA BRANCA DOAMAPARI/AP. - Link público do processo:
+
+https://www.portaldecompraspublicas.com.br/processos/AP/Prefeitura-Municipal-de-Pedra-Branca-do-Amapari-4644/CPMP-011-2026-2026-531593
+
+Pedra Branca do Amapari, 10 de dezembro de 2026
+
+Francineia Alves Pantoja
+
+Agente de Contratação

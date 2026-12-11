@@ -1,0 +1,28 @@
+---
+id: "52618675"
+id_materia: "24744414"
+titulo: "PORTARIA PROGEP N° 920, DE 8 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "32"
+orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia/Pró-Reitoria de Gestão de Pessoal"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=32"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Recôncavo da Bahia › Pró-Reitoria de Gestão de Pessoal
+
+## PORTARIA PROGEP N° 920, DE 8 DE DEZEMBRO DE 2026
+
+A PRÓ-REITORA DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso da competência delegada através da Portaria GABI-UFRB nº 852, de 26 de agosto de 2026 , considerando o que consta no Processo nº 23007.024627/2026-56, resolve:
+
+Art. 1º Dispensar o servidor YURI CAIRES RAMOS, ocupante do cargo de Professor do Magistério Superior, SIAPE nº 2328940, SIAPECAD nº 02087198, lotado no(a) Centro de Ciências, Agrárias, Ambientais e Biológicas, como substituto da função de Coordenador de Curso, FUC - 01, do(a) Coordenação do Bacharelado em
+
+Engenharia Agronômica, UORG-743, de acordo com o art. 35 da Lei nº 8.112/90.
+
+Art. 2º Efeitos a partir de 27 de novembro de 2026.
+
+FLÁVIA SABINA DA SILVA SOUZA

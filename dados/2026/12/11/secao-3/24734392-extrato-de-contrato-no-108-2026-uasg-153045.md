@@ -1,0 +1,28 @@
+---
+id: "52622751"
+id_materia: "24734392"
+titulo: "EXTRATO DE CONTRATO Nº 108/2026 - UASG 153045"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "79"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=79"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 11/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Ceará › Pró-Reitoria de Planejamento e Administração
+
+## EXTRATO DE CONTRATO Nº 108/2026 - UASG 153045
+
+Nº Processo: 23067.047386/2026-91.
+
+Dispensa Nº 269/2026. Contratante: UNIVERSIDADE FEDERAL DO CEARA.
+
+Contratado: 31.302.808/0001-57 - FUNDACAO DE APOIO A CULTURA, A PESQUISA E AO DESENVOLVIMENTO INSTITUCIONAL, CIEN. Objeto: Prestação de suporte administrativo e financeiro da fundação de apoio nos termos do art. 1º da lei nº 8.958/1994 c.c. Parágrafo único do art. 1º do decreto nº 7.423/2010 e, subsidiariamente, do art. 75, xv, da lei nº 14.133/2021, na execução do projeto institucional denominado: Plano de cultura da UFC 2025-2030.
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: XV. Vigência: 08/12/2026 a 08/04/2027. Valor Total: R$ 600.000,00. Data de Assinatura: 08/12/2026.
+
+(COMPRASNET 4.0 - 09/12/2026).

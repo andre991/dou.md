@@ -1,0 +1,22 @@
+---
+id: "52607543"
+id_materia: "24736439"
+titulo: "DESPACHO DE 10 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "51"
+orgao: "Ministério de Minas e Energia/Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=51"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 11/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A.
+
+## DESPACHO DE 10 DE DEZEMBRO DE 2026
+
+O DIRETOR-PRESIDENTE DA EMPRESA BRASILEIRA DE PARTICIPAÇÕES EM ENERGIA NUCLEAR E BINACIONAL S.A. - ENBPar, no exercício da competência subdelegada pela Portaria n.º 665/GM/MME, de 14 de julho de 2022, publicada no Diário Oficial da União de 18 de julho de 2022, e em conformidade com o artigo 1.º do Decreto n.º 91.800, de 18 de outubro de 1985, e arts. 7º e 8º do Decreto nº 10.193, de 27 de dezembro de 2019. AUTORIZA o afastamento do país do Presidente da Indústrias Nucleares do Brasil S.A., Sr. TOMÁS ANTÔNIO ALBUQUERQUE DE PAULA PESSOA FILHO, para cumprimento de missão institucional à sede do Grupo Orano, localizada em Châtillon, França, no período de 13 a 17 de dezembro de 2026, incluindo trânsito, com ônus para a INB.
+
+MARLOS COSTA DE ANDRADE

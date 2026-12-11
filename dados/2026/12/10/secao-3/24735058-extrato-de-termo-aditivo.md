@@ -1,0 +1,20 @@
+---
+id: "52594155"
+id_materia: "24735058"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "150"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Rio de Janeiro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=150"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 10/12/2026
+
+> **Órgão:** Ministério da Saúde › Fundação Nacional de Saúde › Superintendência Estadual no Rio de Janeiro
+
+## EXTRATO DE TERMO ADITIVO
+
+Espécie: Termo Aditivo de Alteração da Vigência Nº 000004/2026, assinado em 04/12/2026, ao Instrumento código 931152. Convenentes: Concedente: FUNDACAO NACIONAL DE SAUDE, Unidade Gestora: 255019. Convenente: MUNICIPIO DE ITAOCARA, CNPJ nº 28615557000156. Prorrogação do prazo de vigência do instrumento por mais 12 (doze) meses. Valor Total: R$ 159.749,50, Valor de Contrapartida: R$ 0,00, Vigência: 16/12/2026 a 16/12/2027. Data de Assinatura do Instrumento: 30/06/2022. Signatários: Concedente: ROBSON MAIA LIMA, CPF nº ***.470.737-**, Convenente: HERIBERTO PEREIRA DE OLIVEIRA, CPF nº ***.942.027-**.

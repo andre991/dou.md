@@ -1,0 +1,28 @@
+---
+id: "52586033"
+id_materia: "24733372"
+titulo: "EXTRATO DE TERMO DE DELIBERAÇÃO"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "146"
+orgao: "Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=146"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 10/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria de Ciência, Tecnologia e Inovação em Saúde
+
+## EXTRATO DE TERMO DE DELIBERAÇÃO
+
+ESPÉCIE: TERMO DE DELIBERAÇÃO DO COMITÊ DELIBERATIVO (CD) REFERENTE À INTERNALIZAÇÃO DA TECNOLOGIA DA PARCERIA PARA O DESENVOLVIMENTO PRODUTIVO (PDP) DO PRODUTO LEFLUNOMIDA.
+
+OBJETO: Deliberação pela comprovação da internalização da tecnologia da Parceria para o Desenvolvimento Produtivo (PDP) do produto Leflunomida, celebrada por meio do Termo de Compromisso nº 09/2011, entre o Ministério da Saúde e o Laboratório Farmacêutico da Marinha (LFM), tendo como parceiro privado a empresa Cristália Produtos Químicos Farmacêuticos Ltda.
+
+FUNDAMENTO LEGAL: Decreto nº 11.714, de 26 de setembro de 2023, e art. 52 do Anexo CX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017.
+
+SIGNATÁRIOS: Eduardo Jorge Valadares Oliveira, Luis Felipe Giesteira, Andrea Brito Latge e Gabriela Maretto Figueiredo.
+
+DATA ASSINATURA: 23/11/2026.

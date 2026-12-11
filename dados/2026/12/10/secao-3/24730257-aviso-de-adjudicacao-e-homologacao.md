@@ -1,0 +1,28 @@
+---
+id: "52586691"
+id_materia: "24730257"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+tipo: "Aviso de Homologação e Adjudicação"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "247"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=247"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Homologação e Adjudicação — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado do Rio Grande do Norte › Prefeitura Municipal de Mossoró
+
+## AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO
+
+## Pregão Eletrônico Nº 10/2026 SMS
+
+Processo Administrativo 21.005280/2026-81. Objeto: Aquisição de fardamentos e equipamentos de proteção individual (EPIs) destinados aos profissionais de saúde da Secretaria Municipal de Saúde, visando garantir a padronização, identificação funcional, segurança e organização para o desempenho de suas atividades no Município de Mossoró, bem como a aquisição de aventais hospitalares destinados ao atendimento dos usuários das unidades de saúde, assegurando privacidade, conforto e adequação durante os procedimentos realizados. Adjudicado e Homologado por DAMÁSIO LUCAS REZENDE LEITE- Gestor(a) do FUNDO MUNICIPAL DE SAÚDE em 07/12/2026. Valor Global: R$ 345.859,52 (trezentos e quarenta e cinco mil e oitocentos e cinquenta e nove reais e cinquenta e dois centavos). Empresas: MAIS CONSTRUIR COMERCIO E SERVICOS LTDA (CNPJ: 24.563.754/0001-18) lote 05 - com valor de R$ 15.190,00 (quinze mil e cento e noventa reais); NALINHA CONFECCOES E TECNOLOGIA TEXTIL LTDA (CNPJ: 43.434.965/0001-03) lote 02 - com valor de R$ 25.850,00 (vinte e cinco mil e oitocentos e cinquenta reais); RIOLLI&LIMA UNIFORMES (CNPJ: 50.583.738/0001-05) lote 01 - com valor de R$ 279.594,52 (duzentos e setenta e nove mil e quinhentos e noventa e quatro reais e cinquenta e dois centavos); RVDA COMERCIO E SERVICOS LTDA (CNPJ: 41.830.614/0001-88) lote 03 e 04 - com valor de R$ 25.225,00 (vinte e cinco mil e duzentos e vinte e cinco reais).
+
+Mossoró-RN, 7 de dezembro de 2026.
+
+DAMÁSIO LUCAS REZENDE LEITE
+
+Gestor(a) da FUNDO MUNICIPAL DE SAÚDE

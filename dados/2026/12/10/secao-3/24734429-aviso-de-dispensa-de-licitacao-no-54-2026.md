@@ -1,0 +1,28 @@
+---
+id: "52589329"
+id_materia: "24734429"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO nº 54/2026"
+tipo: "Aviso"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "259"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Pitangueiras"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=259"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado de São Paulo › Prefeitura Municipal de Pitangueiras
+
+## AVISO DE DISPENSA DE LICITAÇÃO nº 54/2026
+
+Tipo: Menor valor por item
+
+Acha-se aberto no Município de Pitangueiras, estado de São Paulo, a DISPENSA DE LICITAÇÃO nº 054/2026, tipo menor valor por item, que tem como objeto a Aquisição de playground (área externa), destinado à escola municipal José Foresti. PLATAFORMA DE LICITAÇÕES DA LICITAR DIGITAL (www.licitardigital.com.br). Data do início do prazo para envio da proposta eletrônica: 11 de dezembro de 2026. Data e hora do início da disputa: 16 de dezembro de 2026, às 09h00. Duração da disputa: 02 horas. Local e horário para retirada do Edital: Departamento de Licitações da Prefeitura Municipal de Pitangueiras, sito à Rua Rio de Janeiro nº. 100, Centro, das 08h00min às 17h00min, através do site oficial do Município de Pitangueiras/SP www.pitangueiras.sp.gov.br, bem como através do site www.licitardigital.com.br.
+
+Pitangueiras, 9 de dezembro de 2026.
+
+Dimas Tadeu Bolzan
+
+Prefeito

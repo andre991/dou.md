@@ -1,0 +1,28 @@
+---
+id: "52583132"
+id_materia: "24731526"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "246"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Macaíba"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=246"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado do Rio Grande do Norte › Prefeitura Municipal de Macaíba
+
+## AVISO DE LICITAÇÃO
+
+## Pregão Eletrônico
+
+O Agente de Contratação do Município de Macaíba/RN, no uso de suas atribuições legais, torna público que está aberta licitação na modalidade Pregão Eletrônico, do tipo Menor Preço, Processo Licitatório nº. 41/2026, cujo objeto é o REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE MEDICAMENTOS SUJEITOS A CONTROLE ESPECIAL (PORTARIA SVS/MS Nº 344/1998 E ATUALIZAÇÕES), PERTENCENTES À RELAÇÃO MUNICIPAL DE MEDICAMENTOS ESSENCIAIS (REMUME) E À ASSISTÊNCIA FARMACÊUTICA EM SAÚDE MENTAL, DESTINADOS AO ABASTECIMENTO DA REDE DE ATENÇÃO PSICOSSOCIAL (RAPS) E DAS UNIDADES BÁSICAS DE SAÚDE (UBS) DO MUNICÍPIO DE MACAÍBA/RN. A sessão pública dar-se-á no dia 14/12/2026 às 09h00min, através do endereço eletrônico: https://www.portaldecompraspublicas.com.br, Id do Processo: 529492. O Edital e seus Anexos estarão disponíveis através dos sites: https://www.macaiba.rn.gov.br/servicos/licitacoes, endereço eletrônico: https://www.portaldecompraspublicas.com.br.
+
+Macaíba/RN, 2 de dezembro de 2026.
+
+Paulo Herbeth da Silva Medeiros
+
+Agente de Contratação

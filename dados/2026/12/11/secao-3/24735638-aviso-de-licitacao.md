@@ -1,0 +1,30 @@
+---
+id: "52620318"
+id_materia: "24735638"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "20"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/2º Grupamento de Engenharia/5º Batalhão de Engenharia de Construção"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=20"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 11/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando do Exército › Comando Militar da Amazônia › 2º Grupamento de Engenharia › 5º Batalhão de Engenharia de Construção
+
+## AVISO DE LICITAÇÃO
+
+Modalidade: Pregão 61/2027 / Número do processo: 64043.006123/2026-88 / Objeto: Aquisição de equipamentos e artefatos utilizados em Oficina Mecânica.
+
+Data de início de recebimento de propostas: 11/12/2026, 09:00. Forma de apresentação: Eletrônica
+
+Data de Abertura: 23/12/2026, 10:30
+
+Endereço eletrônico do Edital: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16034805000612027
+
+HELIO ALVES DE ARAUJO
+
+Pregoeiro

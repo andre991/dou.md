@@ -1,0 +1,24 @@
+---
+id: "52604806"
+id_materia: "24736419"
+titulo: "ATO TRT5 Nº 590, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Ato"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "77"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 5ª Região/Presidência"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=77"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Ato — DOU 11/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 5ª Região › Presidência
+
+## ATO TRT5 Nº 590, DE 4 DE DEZEMBRO DE 2026
+
+A PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA QUINTA REGIÃO, no uso de suas atribuições legais e regimentais, estabelecidas no inciso XI do artigo 47 do Regimento Interno do TRT5; em conformidade com a Constituição Federal; com base na Lei nº 8.112/1990; e, de acordo com o Proad nº 6711/2023, resolve:
+
+TORNAR SEM EFEITO, em virtude de pedido de reposicionamento, a nomeação da candidata CLAUDIA MARIA DO NASCIMENTO, classificada em 56º lugar da lista específica para candidatos negros, para o cargo de Técnico Judiciário/Área Administrativa, conforme solicitação enviada nos termos do Edital nº 01/2022 do Concurso Público deste Tribunal, realizado em 2022, homologado e prorrogado mediante as Resoluções Administrativas TRT5 nº 029/2023 e 012/2025, publicadas no Diário Oficial da União em 09/05/2023 e 20/03/2025, respectivamente.
+
+IVANA MÉRCIA NILO DE MAGALDI

@@ -1,0 +1,20 @@
+---
+id: "52578688"
+id_materia: "24729848"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "6"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Cerrados"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=6"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 10/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Empresa Brasileira de Pesquisa Agropecuária › Embrapa Cerrados
+
+## EXTRATO DE TERMO ADITIVO
+
+Espécie: Termo Aditivo nº 02 ao Convênio de Cooperação Técnica e Financeira - SAIC nº 22300.23/0088-9-02; Partes: Embrapa e a Fundação Artur Bernardes - FUNARBE; Objeto: Prorrogação do prazo de vigência até 31/12/2027; Data de assinatura: 08/12/2026; Signatários: Jorge Enoch Furquim Werneck Lima e Herler Dutra da Silva Oliveira, pela Embrapa Cerrados e Olinto Liparini Pereira, pela FUNARBE.

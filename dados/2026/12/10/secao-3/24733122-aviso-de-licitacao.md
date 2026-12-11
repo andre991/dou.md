@@ -1,0 +1,26 @@
+---
+id: "52585601"
+id_materia: "24733122"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Edital"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "216"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE JEQUITIBÁ"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=216"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado de Minas Gerais › PREFEITURA MUNICIPAL DE JEQUITIBÁ
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 33/2026
+
+O município de Jequitibá/MG torna público aos interessados que no dia 22/12/2026 (terça-feira) as 09:00 horas, acontecerá sessão pública de licitação do processo licitatório nº 130/2026 - Pregão Eletrônico nº 33/2026 "REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO". A íntegra do edital, com todas as exigências, condições e especificações estabelecidas para o processo licitatório, está à disposição dos interessados no setor de licitações da Prefeitura Municipal de jequitibá/MG, situada na Avenida Raimundo Ribeiro da Silva, nº 145 - Centro - Jequitibá/MG, ou no site oficial do município: www.jequitiba.mg.gov.br ou ainda no site de licitações Licitar Digital: www.licitardigital.com.br. Leis Federais 14.133/2021.Mais informações poderão ser obtidas através dos telefones (31) 2233 0100 - (31) 3717-6222.
+
+WILIAM W. LOPES DE ALMEIDA
+
+Agente de Contratação

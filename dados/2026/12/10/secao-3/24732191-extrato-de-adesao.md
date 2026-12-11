@@ -1,0 +1,20 @@
+---
+id: "52583429"
+id_materia: "24732191"
+titulo: "EXTRATO DE ADESÃO"
+tipo: "Extrato de Adesão"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "121"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Ceará"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=121"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Adesão — DOU 10/12/2026
+
+> **Órgão:** Ministério da Justiça › Polícia Rodoviária Federal › Superintendência Regional no Ceará
+
+## EXTRATO DE ADESÃO
+
+Espécie: Acordo de Adesão nº 09/2026/SPRF-CE, tendo como aderente o MUNICÍPIO DE ORÓS/CE, inscrito no CNPJ sob o nº 07.670.821/0001-84. OBJETO: Aderir, enquanto partícipe, ao Acordo de Cooperação Nº 2/2025/DG, celebrado entre a Polícia Rodoviária Federal - PRF e a Confederação Nacional de Municípios - CNM, Processo SEI PRF nº 08650.036450/2025-54, subentendida, no que couber, a aplicação das disposições contidas no aludido Pacto e respectivo Plano de Trabalho, sem prejuízo às demais disposições contidas neste instrumento. DATA DA ASSINATURA: 26/11/2026. Processo Administrativo: Sei!PRF nº 08653.003647/2026-68. VIGÊNCIA: 60 (sessenta) meses a partir da sua assinatura eletrônica, podendo ser prorrogado, mediante a celebração de aditivo, limitado ao prazo de vigência do Acordo de Cooperação Nº 2/2025/DG, celebrado entre a Polícia Rodoviária Federal - PRF e a Confederação Nacional de Municípios - CNM, no âmbito do processo SEI PRF nº 08650.036450/2025-54. SIGNATÁRIO: Sra. TEREZA CRISTINA ALVES PEQUENO, Prefeita de Orós/CE.

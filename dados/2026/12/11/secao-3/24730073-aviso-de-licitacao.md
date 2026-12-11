@@ -1,0 +1,26 @@
+---
+id: "52606891"
+id_materia: "24730073"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "212"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=212"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 11/12/2026
+
+> **Órgão:** Prefeituras › Estado de Alagoas › PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 28/2026
+
+Tipo: Menor Preço - Objeto: Contratação de instituição financeira para prestação dos serviços de processamento e gerenciamento de folha de pagamento - Data/Horário: 05 de janeiro de 2027 às 10:00hs (dez horas - horário de Brasília) - O edital encontra-se disponível no site http07/www.bnc.org.br, http://www.jequiadapraia.al.gov.br, na sede da CPL, situada na Praça José Pacheco, s/nº - Centro - CEP: 57.244-000, das 08 às 14 horas em dias úteis, e mediante solicitação enviada ao e-mail cpl.jequiadapraia.al@gmail.com.
+
+José Fabiano da Silva Santos
+
+Pregoeiro

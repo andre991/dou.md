@@ -1,0 +1,26 @@
+---
+id: "52604398"
+id_materia: "24736619"
+titulo: "PORTARIA SE/MTE Nº 2.245, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "64"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=64"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério do Trabalho e Emprego › Secretaria Executiva
+
+## PORTARIA SE/MTE Nº 2.245, DE 9 DE DEZEMBRO DE 2026
+
+O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DO TRABALHO E EMPREGO, no uso da competência que lhe foi subdelegada pelo art. 15 da Portaria MTE nº 635, de 16 de março de 2023 e, tendo em vista o disposto na Lei nº 15.367, de 30 de março de 2026, no Decreto nº 13.051, de 3 de julho de 2026, e observados os critérios e procedimentos estabelecidos pela Portaria MGI Nº 5.617, de 8 de julho de 2026, bem como o constante no Processo SEI nº 19955.204805/2026-17, resolve:
+
+Art. 1º Conceder a Gratificação Temporária de Execução e Apoio a Atividades Técnicas e Administrativas - GTATA, nível intermediário, à servidora MONIQUE ADRIANA GOMES, matrícula nº 1701035, Agente Administrativo, em exercício na Coordenação de Processos Sancionadores da Corregedoria.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+FRANCISCO MACENA DA SILVA

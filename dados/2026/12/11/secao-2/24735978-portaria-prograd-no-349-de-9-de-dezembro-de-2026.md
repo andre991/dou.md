@@ -1,0 +1,26 @@
+---
+id: "52604539"
+id_materia: "24735978"
+titulo: "PORTARIA PROGRAD Nº 349, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "27"
+orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Graduação"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=27"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal de Alagoas › Pró-Reitoria de Graduação
+
+## PORTARIA PROGRAD Nº 349, DE 9 DE DEZEMBRO DE 2026
+
+O PRÓ-REITOR DE GRADUAÇÃO EM EXERCÍCIO DA UNIVERSIDADE FEDERAL DE ALAGOAS, no uso das atribuições que lhe confere o artigo 1º da Portaria nº 630, de 23 de junho de 2020, tendo em vista o que consta no Processo nº 23065.022983/2026-23, resolve:
+
+Art. 1º Dispensar, a partir de 2 de julho de 2026, MÁRCIO FERREIRA DA SILVA, Professor(a) do Magistério Superior, matrícula SIAPE nº 2331141, da função de Coordenador do Curso de Graduação em Letras Português (Licenciatura) (Código FCC-01), do Campus do Sertão.
+
+Art. 2º Esta portaria entra em vigor na data de sua publicação.
+
+VINICIUS MANZONI VIEIRA

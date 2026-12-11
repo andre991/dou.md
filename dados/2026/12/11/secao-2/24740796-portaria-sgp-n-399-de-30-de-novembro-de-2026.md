@@ -1,0 +1,24 @@
+---
+id: "52610321"
+id_materia: "24740796"
+titulo: "PORTARIA SGP N° 399, DE 30 DE NOVEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "71"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça/Diretoria-Geral/Secretaria de Gestão de Pessoas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=71"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Poder Judiciário › Conselho Nacional de Justiça › Diretoria-Geral › Secretaria de Gestão de Pessoas
+
+## PORTARIA SGP N° 399, DE 30 DE NOVEMBRO DE 2026
+
+A SECRETÁRIA DE GESTÃO DE PESSOAS EM EXERCÍCIO NO CONSELHO NACIONAL DE JUSTIÇA, nos termos do caput do art. 38 da Lei nº 8.112/90 e do inciso V do art. 1º da Portaria Diretoria-Geral nº 107/2024, e considerando o contido no Processo SEI nº 25139/2026, resolve:
+
+DESIGNAR ANTONIO CLAUDIO BULHÕES E SILVA, Técnico Judiciária, Área Administrativa, do quadro de pessoal deste Conselho, como substituto do Chefe da Seção de Engenharia e Manutenção Predial, nível FC-6, no período de 30/11 a 04/12/2026.
+
+Lucy Arakaki Felix Bertoni

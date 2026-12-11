@@ -1,0 +1,24 @@
+---
+id: "52582231"
+id_materia: "24731505"
+titulo: "EDITAL PROEN/DES Nº 159, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Edital"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "51"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Pró-Reitoria de Ensino/Departamento de Seleção"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=51"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Edital — DOU 10/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense › Pró-Reitoria de Ensino › Departamento de Seleção
+
+## EDITAL PROEN/DES Nº 159, DE 9 DE DEZEMBRO DE 2026
+
+O IFSul, através do Departamento de Seleção, torna público que estarão abertas, na cidade de Sapiranga/RS, inscrições para o processo seletivo destinado à contratação de PROFESSOR SUBSTITUTO para o eixo tecnológico/área determinada a seguir, nos termos do disposto na Lei nº 8.745, de 09 de dezembro de 1993 e suas alterações. LETRAS/INGLÊS. VAGAS: (01) uma. O Edital completo está disponível na página do IFSul, http://concursos.ifsul.edu.br.
+
+Fabíola Mattos Pereira
+
+Pró-reitora de Ensino

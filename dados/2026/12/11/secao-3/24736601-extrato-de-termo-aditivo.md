@@ -1,0 +1,20 @@
+---
+id: "52619910"
+id_materia: "24736601"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "170"
+orgao: "Ministério do Trabalho e Emprego"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=170"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 11/12/2026
+
+> **Órgão:** Ministério do Trabalho e Emprego
+
+## EXTRATO DE TERMO ADITIVO
+
+Espécie: Termo Aditivo de Alteração da Vigência Nº 000001/2026, assinado em 09/12/2026, ao Instrumento código 986861. Convenentes: Concedente: MINISTERIO DO TRABALHO E EMPREGO, Unidade Gestora: 380908. Convenente: INSTITUTO AFROAMERICA, CNPJ nº 28536295000134. Trata-se de proposta de alteração de vigência do Termo de Fomento nº 01049/2025, pactuado entre o Ministério do Trabalho e Emprego, por meio da Secretaria Nacional de Qualificação, Emprego e Juventude. Valor Total: R$ 1.440.000,00, Valor de Contrapartida: R$ 0,00, Vigência: 09/12/2026 a 16/12/2027. Data de Assinatura do Instrumento: 16/12/2025. Signatários: Concedente: CECILIA MONTEIRO DE OLIVEIRA, CPF nº ***.648.901-**, Convenente: AMIR BARRETO BASTOS DE OLIVEIRA, CPF nº ***.088.795-**.

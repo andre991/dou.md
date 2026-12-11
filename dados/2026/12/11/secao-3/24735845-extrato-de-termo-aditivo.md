@@ -1,0 +1,20 @@
+---
+id: "52622865"
+id_materia: "24735845"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "167"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Ceará"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 11/12/2026
+
+> **Órgão:** Ministério da Saúde › Fundação Nacional de Saúde › Superintendência Estadual no Ceará
+
+## EXTRATO DE TERMO ADITIVO
+
+Espécie: Termo Aditivo de Alteração da Vigência Nº 000004/2026, assinado em 10/12/2026, ao Instrumento código 905806. Convenentes: Concedente: FUNDACAO NACIONAL DE SAUDE, Unidade Gestora: 255006. Convenente: MUNICIPIO DE TEJUCUOCA, CNPJ nº 23489834000108. SOLICITAÇÃO DE PRORROGAÇÃO DE VIGÊNCIA DO CONVÊNIO Nº 01113/2020 - INSTRUMENTO 905806. Valor Total: R$ 174.025,00, Valor de Contrapartida: R$ 32.240,00, Vigência: 31/12/2026 a 31/12/2027. Data de Assinatura do Instrumento: 31/12/2020. Signatários: Concedente: LUIZ VINICIUS DE HOLANDA BEZERRA, CPF nº ***.533.607-**, Convenente: JOSE ANTUNIZIO DE BRITO, CPF nº ***.160.183-**.

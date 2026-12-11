@@ -1,0 +1,34 @@
+---
+id: "52609655"
+id_materia: "24739286"
+titulo: "PORTARIA Nº 437, DE 4 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "50"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=50"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Diretoria Colegiada
+
+## PORTARIA Nº 437, DE 4 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso de suas atribuições que lhe confere o inciso XIII do art. 6º do Regimento Interno da ANEEL, de acordo com deliberação da Diretoria e o que consta do Processo nº 48500.035098/2026-59, resolve:
+
+Art. 1º Designar o Especialista em Regulação Tarcísio Valente Lima como Coordenador Substituto de Inovação e Engajamento no Mercado da Superintendência de Inovação e Transição Energética - STE, pelo período de 4 a 22/1/2027.
+
+Art. 2º Alterar os itens 3 e 4 do Anexo XXI da Portaria nº 194, de 22 de junho de 2026, publicada no D.O. de 29.06.2026, seção 2, p. 62, v. 67, nº 119 e o retificado no D.O. de 06.07.2026, que passa a vigorar com a seguinte redação:
+
+|  |  |  |  |  |
+|---|---|---|---|---|
+| Nº | Cargo | Código | Titular | Substituto(a) |
+| 3 | Coordenador de Inovação e Engajamento no Mercado | FCE 1.10 | Márcio Venício Pilar Alcântara | VAGO |
+| 4 | Coordenador(a) Adjunto (a) de Inovação e Engajamento no Mercado | FCE 1.05 | VAGO | - |
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO

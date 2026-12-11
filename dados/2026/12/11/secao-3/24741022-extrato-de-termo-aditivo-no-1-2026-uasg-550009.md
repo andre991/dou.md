@@ -1,0 +1,26 @@
+---
+id: "52621482"
+id_materia: "24741022"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 550009"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "35"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=35"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 11/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 550009
+
+Número do Contrato: 185/2025.
+
+Nº Processo: 71000.097664/2025-98.
+
+Inexigibilidade. Nº 6/2025. Contratante: DEPARTAMENTO DE APOIO A COMUNID. TERAPEUTICAS. Contratado: 02.988.080/0001-60 - ASSOCIACAO AMIGOS DA VIDA - ARARAQUARA -. Objeto: O presente termo aditivo tem por objeto a prorrogação do prazo de vigência do contrato por mais 12 (doze) meses, a partir de 09/12/2026 até 08/12/2027.. Vigência: 09/12/2026 a 08/12/2027. Valor Total Atualizado do Contrato: R$ 253.201,68. Data de Assinatura: 03/12/2026.
+
+(COMPRASNET 4.0 - 03/12/2026).

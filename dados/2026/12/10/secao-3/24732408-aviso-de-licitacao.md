@@ -1,0 +1,30 @@
+---
+id: "52584585"
+id_materia: "24732408"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "243"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Batalha"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=243"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 10/12/2026
+
+> **Órgão:** Prefeituras › Estado do Piauí › Prefeitura Municipal de Batalha
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 22/2026
+
+Processo Administrativo nº 77/2026
+
+O Município de Batalha/PI, localizada na Praça da Matriz, nº 141, Centro, Batalha/PI, torna público que no dia 29 dezembro de 2026, às 09h:20min, realizará licitação na modalidade Pregão Eletrônico, por Registro de Preço, do tipo menor preço tendo por objeto a Contratação de empresa especializada em engenharia para a execução, sob demanda, de serviços de manutenção preventiva e corretiva, adequação e melhoria da infraestrutura elétrica predial e dos sistemas de iluminação pública em espaços públicos do Município de Batalha-PI, nos termos da Lei Federal nº 14.133/2021. Edital e seus anexos estão à disposição dos interessados no endereço supra e disponível no sítio do Tribunal de Contas do Estado do Piauí-Licitações Web e ainda no site https://www.comprasbatalha.com.br/ e e-mail: cpl.batalha@gmail.com.
+
+Batalha/PI, 9 de dezembro de 2026.
+
+Juliana Sales Machado
+
+Secretaria Municipal de Administração e Finanças

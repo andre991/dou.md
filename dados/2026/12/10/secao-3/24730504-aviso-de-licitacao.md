@@ -1,0 +1,30 @@
+---
+id: "52593147"
+id_materia: "24730504"
+titulo: "AVISO DE LICITAÇÃO"
+tipo: "Aviso de Licitação-Pregão"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "69"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=69"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Aviso de Licitação-Pregão — DOU 10/12/2026
+
+> **Órgão:** Ministério da Educação › Empresa Brasileira de Serviços Hospitalares › Filial Hospital de Clínicas de Uberlândia
+
+## AVISO DE LICITAÇÃO
+
+Modalidade: Pregão 146/2026 / Número do processo: 23860.029614/2026-96 / Objeto: VIDRARIAS DE LABORATÓRIO
+
+Data de início de recebimento de propostas: 10/12/2026, 08:00. Forma de apresentação: Eletrônica
+
+Data de Abertura: 06/01/2027, 08:30
+
+Endereço eletrônico do Edital: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15665405001462026
+
+JANAINA FERNANDES CARDOSO
+
+Agente de contratação

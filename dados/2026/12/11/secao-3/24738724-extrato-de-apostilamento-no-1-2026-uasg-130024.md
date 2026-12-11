@@ -1,0 +1,26 @@
+---
+id: "52622238"
+id_materia: "24738724"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 130024"
+tipo: "Extrato de Apostilamento"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "2"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado da Paraíba"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=2"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Apostilamento — DOU 11/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado da Paraíba
+
+## EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 130024
+
+Número do Contrato: 2/2025.
+
+Nº Processo: 21032.000661/2024-13.
+
+Contratante: SUPERINT.DE AGRICULTURA E PECUARIA - SFA/PB. Contratado: 51.993.664/0001-30 - B & A TERCEIRIZACAO E SERVICOS LTDA. Objeto: O presente termo de apostilamento tem como escopo promover a repactuação dos valores contratuais, conforme cláusula sétima do contrato original, mediante convenção coletiva de trabalho 2026/2026, nº pb000032/2026, do sindicato das empresas de asseio e conservação do estado da paraíba - seac-pb e o sindicato dos trabalhadores nas empresas prestadoras de serviços gerais da paraíba, para o grupo i, categoria copeiro, registrada em 03/02/2026, com vigência de 01/01/2026 a 31/12/2026 e decreto municipal de joão pessoa-pb, nº 11.224, de 23/01/2026.. Vigência: 11/07/2025 a 11/07/2030. Valor Total Atualizado do Contrato: R$ 241.657,80. Data de Assinatura: 10/12/2026.
+
+(COMPRASNET 4.0 - 10/12/2026).

@@ -1,0 +1,22 @@
+---
+id: "52576222"
+id_materia: "24729699"
+titulo: "EXTRATO DE CONTRATO"
+tipo: "Extrato"
+secao: "DO3"
+data_publicacao: "2026-12-10"
+edicao: "232"
+pagina: "138"
+orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=138"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato — DOU 10/12/2026
+
+> **Órgão:** Ministério da Pesca e Aquicultura › Gabinete do Ministro
+
+## EXTRATO DE CONTRATO
+
+CONTRATO DE CESSÃO DE USO Nº 160/2026
+
+Espécie: Contrato de interesse econômico de cessão de uso de águas de domínio da União para fins de aquicultura. Objeto: Cessão de uso do imóvel localizado no reservatório da UHE Furnas, no município de Campos Gerais, estado de Minas Gerais. Cedente: União, por meio do Ministério da Pesca e Aquicultura, neste ato representado pelo Ministro Rivetla Edipo Araujo Cruz. Cessionário: Danizio *** Gomes, inscrito no CPF sob o nº ***.068.936-**. Processo de Cessão: 00361.003633/2012-12. Área Aquícola: nº 2.501. Data da Assinatura: 08/12/2026. Vigência: de 08/12/2026 a 08/12/2046. RIVETLA EDIPO ARAUJO CRUZ

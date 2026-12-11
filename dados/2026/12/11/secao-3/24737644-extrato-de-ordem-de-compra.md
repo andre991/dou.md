@@ -1,0 +1,24 @@
+---
+id: "52611769"
+id_materia: "24737644"
+titulo: "EXTRATO DE ORDEM DE COMPRA"
+tipo: "Extrato de Ordem de Compra"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "143"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria Executiva/Presidência/Assessoria de Secretaria Executiva"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=143"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Ordem de Compra — DOU 11/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Empresa Brasileira de Infraestrutura Aeroportuária › Diretoria Executiva › Presidência › Assessoria de Secretaria Executiva
+
+## EXTRATO DE ORDEM DE COMPRA
+
+DLS Nº 019/RJAD/SBRJ/2026 - SBRJ-SMS-2026/00023
+
+Contratada: EVOLUÇÃO VET EQUIPAMENTOS VETERINÁRIOS - aquisição de caixas de transporte animal para uso dos bombeiros do Aeroporto Santos Dumont SBRJ. valor global: R$ 3.630,00
+
+Autoridade Competente ROBERTO DE OLIVEIRA DUTTON DA SILVA- Gerente II. Disponível em: http://licitacao.infraero.gov.br/licitacao/servlet/PesquisaLicitacao?idLicitacao=178451 Evandro Bezerra de Melo Coordenador RJAD.

@@ -1,0 +1,26 @@
+---
+id: "52621905"
+id_materia: "24735545"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154704"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "74"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus São João do Piauí"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=74"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 11/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia do Piauí › Campus São João do Piauí
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154704
+
+Número do Contrato: 6/2026.
+
+Nº Processo: 23186.000046/2026-41.
+
+Pregão. Nº 90017/2026. Contratante: INST. FED. PIAUI/CAMPUS SAO JOAO DO PIAUI. Contratado: 40.331.529/0001-02 - FAZSEG PARTICIPACOES LTDA. Objeto: Reduzir da jornada semanal de trabalho de 44 (quarenta e quatro) para 40 (quarenta) horas, sem prejuízo da remuneração, com fundamento no art. 4º do decreto nº 12.174, de 11 de setembro de 2024, e na instrução normativa SEGES/MGI nº 190, de 5 de dezembro de 2024, com as alterações da Instrução Normativa SEGES/MGI nº 148, de 13 de abril de 2026. Vigência: 09/12/2026 a 01/10/2028. Valor Total Atualizado do Contrato: R$ 99.719,04. Data de Assinatura: 09/12/2026.
+
+(COMPRASNET 4.0 - 09/12/2026).

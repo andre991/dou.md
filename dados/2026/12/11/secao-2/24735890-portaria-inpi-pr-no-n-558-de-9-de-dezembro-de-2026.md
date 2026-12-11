@@ -1,0 +1,24 @@
+---
+id: "52604380"
+id_materia: "24735890"
+titulo: "PORTARIA INPI/PR Nº N° 558, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Portaria"
+secao: "DO2"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "17"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=17"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Portaria — DOU 11/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento, Indústria, Comércio e Serviços › Instituto Nacional da Propriedade Industrial
+
+## PORTARIA INPI/PR Nº N° 558, DE 9 DE DEZEMBRO DE 2026
+
+O PRESIDENTE DO INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL - INPI, no uso da competência que lhe foi delegada pelo disposto nos arts. 12 e 15 da Portaria ME nº 7.081, de 09 de agosto de 2022, considerando o disposto no Decreto nº 11.207, de 26 de setembro de 2022, alterado pelo Decreto 12.803, de 26 de dezembro de 2025, e tendo em vista o contido no Processo SEI nº 52402.040974/2026-44, resolve:
+
+Dispensar FERNANDA DE MATOS SEPULVEDA, matrícula SIAPE nº 1742411, do encargo de substituta de "Coordenador-Geral", código FCE 1.13, da Coordenação-Geral de Gestão Estratégica de Pessoas, da Diretoria de Administração, deste Instituto.
+
+JÚLIO CÉSAR CASTELO BRANCO REIS MOREIRA

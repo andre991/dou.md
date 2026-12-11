@@ -1,0 +1,34 @@
+---
+id: "52601880"
+id_materia: "24735434"
+titulo: "EXTRATO DE TERMO ADITIVO"
+tipo: "Extrato de Termo Aditivo"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "146"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=146"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Termo Aditivo — DOU 11/12/2026
+
+> **Órgão:** Ministério da Saúde › Gabinete do Ministro
+
+## EXTRATO DE TERMO ADITIVO
+
+4º TERMO ADITIVO DE PRORROGAÇÃO DE VIGÊNCIA DO CONVÊNIO Nº. 943882/2023
+
+CONVENENTES: Celebram entre si a União Federal, através do Ministério da Saúde - C.N.P.J. nº 00.530.493/0001-71, e o(a) ENTIDADE
+
+INSTITUTO DE GESTAO ESTRATEGICA DE SAUDE DO DISTRITO FEDERAL - IGESDF/DF - C.N.P.J. nº 28.481.233/0001-72.
+
+PROCESSO: 25000.085697/2023-14.
+
+OBJETO: Prorrogar a vigência deste Convênio por mais 365 (trezentos e sessenta e cinco) dias.
+
+DATA DE ASSINATURA: 09/12/2026.
+
+VIGÊNCIA: Entrará em vigor a partir de sua assinatura até 11/12/2027.
+
+SIGNATÁRIO: ALEXANDRE ROCHA SANTOS PADILHA, MINISTRO DE ESTADO DA SAÚDE - C.P.F. nº ***.926.798-**.

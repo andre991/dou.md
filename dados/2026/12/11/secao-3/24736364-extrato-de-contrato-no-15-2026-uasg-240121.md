@@ -1,0 +1,28 @@
+---
+id: "52621119"
+id_materia: "24736364"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 240121"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "8"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Brasileiro de Informação em Ciência e Tecnologia"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=8"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 11/12/2026
+
+> **Órgão:** Ministério da Ciência, Tecnologia e Inovação › Instituto Brasileiro de Informação em Ciência e Tecnologia
+
+## EXTRATO DE CONTRATO Nº 15/2026 - UASG 240121
+
+Nº Processo: 01302.000907/2026-84.
+
+Dispensa Nº 123/2026. Contratante: INST.BRAS.DE INFORM. EM CIENCIA E TECNOLOGIA.
+
+Contratado: 18.720.938/0001-41 - FUNDACAO DE DESENVOLVIMENTO DA PESQUISA. Objeto: Contratação da fundação de desenvolvimento da pesquisa - fundep com a finalidade de dar apoio à gestão administrativa e financeira ao projeto "pdu em ação: rumo ao futuro da informação em ct&i"..
+
+Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: XV. Vigência: 09/12/2026 a 09/12/2028. Valor Total: R$ 400.000,00. Data de Assinatura: 09/12/2026.
+
+(COMPRASNET 4.0 - 10/12/2026).

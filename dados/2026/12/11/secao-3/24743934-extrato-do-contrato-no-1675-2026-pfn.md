@@ -1,0 +1,22 @@
+---
+id: "52613764"
+id_materia: "24743934"
+titulo: "EXTRATO DO CONTRATO Nº 1675/2026/PFN"
+tipo: "Extrato de Contrato"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "107"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=107"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Contrato — DOU 11/12/2026
+
+> **Órgão:** Ministério da Fazenda › Procuradoria-Geral da Fazenda Nacional
+
+## EXTRATO DO CONTRATO Nº 1675/2026/PFN
+
+DE GARANTIA
+
+ESPÉCIE: Contrato nº 1675/2026/PFN de Garantia. PARTES: A União e o Banco do Brasil S.A., relativo ao Contrato de Financiamento nº 40/00069-9, firmado entre o Município de Novo Hamburgo/RS e o Banco do Brasil, destinados a investimentos em infraestrutura, obras civis, eficiência energética, iluminação pública, educação, saúde, segurança pública, mobilidade urbana, cultura, modernização de gestão e agricultura, aquisição de máquinas, equipamentos e veículos novos, sistemas de videomonitoramento nas áreas de infraestrutura viária, aquisição de áreas de terra e pagamento de indenizações a título de desapropriação. INTERVENIENTE: O Município de Novo Hamburgo/RS. VALOR: R$ $ 85.000.000,00 (oitenta e cinco milhões de reais). PROCESSO SEI Nº 17944.006289/2025-80. DATA DA CELEBRAÇÃO: 02 de dezembro de 2026. REPRESENTANTES: Pela União, a Procuradora da Fazenda Nacional, ANA RACHEL FREITAS DA SILVA; pelo Município, o Sr. Prefeito, GUSTAVO DIOGO FINCK; pelo Banco do Brasil, o Sr. Gerente Geral, LERONARDO BILIBIO RIVIERA.

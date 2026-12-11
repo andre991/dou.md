@@ -1,0 +1,20 @@
+---
+id: "52621941"
+id_materia: "24737139"
+titulo: "EXTRATO DE CONVÊNIO"
+tipo: "Extrato de Convênio"
+secao: "DO3"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "130"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais/Diretoria de Políticas Penitenciárias/Coordenação-Geral de Gestão de Instrumentos de Repasse/Coordenação de Acompanhamento e Fiscalização de Instrumentos de Repasse/Divisão de Acompanhamento e Fiscalização de instrumentos de Repasse"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=130"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Extrato de Convênio — DOU 11/12/2026
+
+> **Órgão:** Ministério da Justiça › Secretaria Nacional de Políticas Penais › Diretoria de Políticas Penitenciárias › Coordenação-Geral de Gestão de Instrumentos de Repasse › Coordenação de Acompanhamento e Fiscalização de Instrumentos de Repasse › Divisão de Acompanhamento e Fiscalização de instrumentos de Repasse
+
+## EXTRATO DE CONVÊNIO
+
+Espécie: Convênio Código 7AAIPZ, Nº Processo: 08016025980202633, Concedente: MINISTERIO DA JUSTICA E SEGURANCA PUBLICA, Convenente: SECRETARIA DE ESTADO DA ADMINISTRACAO PENITENCIARIA - SEAP CNPJ nº 33863335000192, Objeto: Aparelhamento e fortalecimento da Ouvidoria de Serviços Penais do Estado do Rio Grande do Norte., Valor Total: R$ 200.200,21, Valor de Contrapartida: R$ 200,21, Valor a ser transferido ou descentralizado por exercício: 2027 - R$ 200.000,00, Crédito Orçamentário: Num Empenho: 2026NE000542, Valor: R$ 200.000,00, PTRES: 248357, Fonte Recurso: 1052000149, ND: 443042, Vigência: 02/12/2026 a 02/06/2028, Data de Assinatura: 02/12/2026, Signatários: Concedente: ENRIQUE RICARDO LEWANDOWSKI CPF nº ***.234.718-**, Convenente: HELTON EDI XAVIER DA SILVA CPF nº ***.929.154-**.

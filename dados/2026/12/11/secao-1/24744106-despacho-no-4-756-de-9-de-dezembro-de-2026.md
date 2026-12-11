@@ -1,0 +1,24 @@
+---
+id: "52614544"
+id_materia: "24744106"
+titulo: "DESPACHO Nº 4.756, DE 9 DE DEZEMBRO DE 2026"
+tipo: "Despacho"
+secao: "DO1"
+data_publicacao: "2026-12-11"
+edicao: "233"
+pagina: "161"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Regulação dos Serviços de Geração e do Mercado de Energia Elétrica"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=161"
+fonte: "Imprensa Nacional - Diário Oficial da União"
+---
+# Despacho — DOU 11/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Superintendência de Regulação dos Serviços de Geração e do Mercado de Energia Elétrica
+
+## DESPACHO Nº 4.756, DE 9 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE DE REGULAÇÃO DOS SERVIÇOS DE GERAÇÃO E DO MERCADO DE ENERGIA ELÉTRICA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso das atribuições conferidas pelo art. 1º, inciso XXI, da Portaria ANEEL nº 6.824, de 4 de maio de 2023, considerando o disposto na Lei nº 10.848, de 15 de março de 2004, no Decreto nº 5.163, de 30 de julho de 2004, na Resolução Normativa nº 1.009, de 22 de março de 2022, no Submódulo 11.1 do PRORET e o que consta do Processo nº 48500.028978/2026-79, decide:
+
+(i) aprovar o Contrato de Comercialização de Energia a partir de Licitação Pública - CCELP celebrado entre a compradora COOPERATIVA DE DISTRIBUIÇÃO DE ENERGIA TEUTÔNIA - CERTEL ENERGIA, CNPJ nº 09.257.558/0001-21, e a vendedora TRIA COMERCIALIZADORA DE ENERGIA S.A., CNPJ nº 46.494.301/0001-10, em decorrência do resultado do processo licitatório correspondente ao "LEILÃO DE COMPRA DE ENERGIA ELÉTRICA - 002/2026", abrangendo o período de suprimento de 01/11/2026 a 31/12/2026; e (ii) estabelecer que as cláusulas que afetem o preço, o prazo, os montantes, a suspensão de fornecimento e a resolução do contrato possuem a sua eficácia dependente de prévia e discricionária manifestação da ANEEL, no âmbito do procedimento de aprovação.
+
+FELIPE ALVES CALABRIA
