@@ -1,15 +1,20 @@
 ---
-id: "52607038"
-id_materia: "24731314"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52607038"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Centrais de Abastecimento de Minas Gerais S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607038"
+id_materia: "24731314"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "31"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Centrais de Abastecimento de Minas Gerais S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

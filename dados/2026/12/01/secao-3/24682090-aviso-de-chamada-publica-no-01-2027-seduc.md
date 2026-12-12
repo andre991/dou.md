@@ -1,15 +1,20 @@
 ---
-id: "52423775"
-id_materia: "24682090"
-titulo: "Aviso de Chamada Pública Nº 01-2027-SEDUC"
+id: "dou:52423775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 01-2027-SEDUC"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Farias Brito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423775"
+id_materia: "24682090"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "171"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Farias Brito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

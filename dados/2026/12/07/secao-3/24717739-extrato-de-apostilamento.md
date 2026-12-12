@@ -1,15 +1,20 @@
 ---
-id: "52523099"
-id_materia: "24717739"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52523099"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Justiça Federal/2ª Região/Seção Judiciária do Rio de Janeiro/Diretoria do Foro/Secretaria-Geral/Subsecretaria de Contratações e Material"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523099"
+id_materia: "24717739"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "155"
-orgao: "Poder Judiciário/Justiça Federal/2ª Região/Seção Judiciária do Rio de Janeiro/Diretoria do Foro/Secretaria-Geral/Subsecretaria de Contratações e Material"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

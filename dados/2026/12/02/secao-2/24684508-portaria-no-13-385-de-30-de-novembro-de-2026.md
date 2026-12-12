@@ -1,15 +1,20 @@
 ---
-id: "52436660"
-id_materia: "24684508"
-titulo: "PORTARIA Nº 13.385, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52436660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 13.385, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436660"
+id_materia: "24684508"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

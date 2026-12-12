@@ -1,15 +1,20 @@
 ---
-id: "52447861"
-id_materia: "24689653"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52447861"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Riacho das Almas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447861"
+id_materia: "24689653"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "294"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Riacho das Almas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 02/12/2026
 

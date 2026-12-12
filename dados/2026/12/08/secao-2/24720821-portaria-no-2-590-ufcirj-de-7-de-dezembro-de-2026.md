@@ -1,15 +1,20 @@
 ---
-id: "52540108"
-id_materia: "24720821"
-titulo: "PORTARIA Nº 2.590/UFCIRJ, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52540108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.590/UFCIRJ, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540108"
+id_materia: "24720821"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "13"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

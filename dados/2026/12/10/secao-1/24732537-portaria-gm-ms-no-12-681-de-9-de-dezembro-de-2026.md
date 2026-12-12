@@ -1,16 +1,22 @@
 ---
-id: "52584416"
-id_materia: "24732537"
-titulo: "Portaria GM/ms Nº 12.681, DE 9 de DEZEMBRO DE 2026"
+id: "dou:52584416"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.681, DE 9 de DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Altera a Portaria GM/MS nº 11.179, de 12 de maio de 2026, para aperfeiçoar os mecanismos de identificação, registro e processamento da produção vinculada ao Programa Agora Tem Especialistas, no âmbito do Componente Créditos Financeiros, modalidade Terapia Renal Substitutiva - TRS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584416"
+id_materia: "24732537"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "129"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Altera a Portaria GM/MS nº 11.179, de 12 de maio de 2026, para aperfeiçoar os mecanismos de identificação, registro e processamento da produção vinculada ao Programa Agora Tem Especialistas, no âmbito do Componente Créditos Financeiros, modalidade Terapia Renal Substitutiva - TRS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

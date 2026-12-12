@@ -1,15 +1,20 @@
 ---
-id: "52420963"
-id_materia: "24681367"
-titulo: "DELIBERAÇÃO Nº 13, dE 26 de outubro de 2026"
+id: "dou:52420963"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 13, dE 26 de outubro de 2026"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Recife"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420963"
+id_materia: "24681367"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "196"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Recife"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 01/12/2026
 

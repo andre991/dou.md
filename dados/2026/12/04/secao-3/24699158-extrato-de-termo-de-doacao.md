@@ -1,15 +1,20 @@
 ---
-id: "52491587"
-id_materia: "24699158"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52491587"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491587"
+id_materia: "24699158"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 04/12/2026
 

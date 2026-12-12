@@ -1,16 +1,22 @@
 ---
-id: "52603084"
-id_materia: "24735240"
-titulo: "PORTARIA MTUR Nº 41, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTUR Nº 41, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Turismo/Gabinete do Ministro"
+resumo: "Revoga atos normativos inferiores a decreto do Ministério do Turismo, para os fins do disposto no Decreto nº 12.002, de 22 de abril de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603084"
+id_materia: "24735240"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "199"
-orgao: "Ministério do Turismo/Gabinete do Ministro"
 ementa: "Revoga atos normativos inferiores a decreto do Ministério do Turismo, para os fins do disposto no Decreto nº 12.002, de 22 de abril de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

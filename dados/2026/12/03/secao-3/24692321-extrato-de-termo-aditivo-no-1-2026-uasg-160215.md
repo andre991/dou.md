@@ -1,15 +1,20 @@
 ---
-id: "52482257"
-id_materia: "24692321"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160215"
+id: "dou:52482257"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160215"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482257"
+id_materia: "24692321"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52421392"
-id_materia: "24681632"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 10/2026"
+id: "dou:52421392"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 10/2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Divisão de Exército/10ª Brigada de Infantaria Motorizada/72º Batalhão de Infantaria de Caatinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421392"
+id_materia: "24681632"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Divisão de Exército/10ª Brigada de Infantaria Motorizada/72º Batalhão de Infantaria de Caatinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

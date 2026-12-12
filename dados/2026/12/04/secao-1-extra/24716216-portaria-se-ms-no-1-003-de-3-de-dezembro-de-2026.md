@@ -1,16 +1,22 @@
 ---
-id: "52520703"
-id_materia: "24716216"
-titulo: "PORTARIA SE/MS Nº 1.003, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52520703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MS Nº 1.003, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+resumo: "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520703"
+id_materia: "24716216"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-A"
 pagina: "5"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 ementa: "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

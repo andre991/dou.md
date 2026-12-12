@@ -1,15 +1,20 @@
 ---
-id: "52546077"
-id_materia: "24724038"
-titulo: "PORTARIA SEMF - SRSUL/INSS Nº 26, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546077"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEMF - SRSUL/INSS Nº 26, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sul/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoas/Setor de Movimentação e Gestão Funcional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546077"
+id_materia: "24724038"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "44"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sul/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoas/Setor de Movimentação e Gestão Funcional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

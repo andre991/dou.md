@@ -1,15 +1,20 @@
 ---
-id: "52612324"
-id_materia: "24742746"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52612324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612324"
+id_materia: "24742746"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "187"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

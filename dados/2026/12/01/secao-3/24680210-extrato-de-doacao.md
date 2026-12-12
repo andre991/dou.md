@@ -1,15 +1,20 @@
 ---
-id: "52417680"
-id_materia: "24680210"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52417680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Nacional de Inclusão Socioprodutiva, Artesanato e Microempreendedor Individual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417680"
+id_materia: "24680210"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "85"
-orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Nacional de Inclusão Socioprodutiva, Artesanato e Microempreendedor Individual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52581607"
-id_materia: "24730194"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52581607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581607"
+id_materia: "24730194"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 10/12/2026
 

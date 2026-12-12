@@ -1,16 +1,22 @@
 ---
-id: "52470536"
-id_materia: "24695004"
-titulo: "RESOLUÇÃO Nº 159/CSMPM, de 12 de novembro de 2026"
+id: "dou:52470536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 159/CSMPM, de 12 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar"
+resumo: "Altera a Resolução nº 63/CSMPM, de 13 de dezembro de 2010, que aprovou o Regulamento da Ordem do Mérito Ministério Público Militar."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470536"
+id_materia: "24695004"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar"
 ementa: "Altera a Resolução nº 63/CSMPM, de 13 de dezembro de 2010, que aprovou o Regulamento da Ordem do Mérito Ministério Público Militar."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

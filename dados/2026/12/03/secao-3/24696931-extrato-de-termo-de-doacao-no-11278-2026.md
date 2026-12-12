@@ -1,15 +1,20 @@
 ---
-id: "52474863"
-id_materia: "24696931"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 11278/2026"
+id: "dou:52474863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 11278/2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474863"
+id_materia: "24696931"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "177"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52587362"
-id_materia: "24730352"
-titulo: "EXTRATO DE CONTRATOs"
+id: "dou:52587362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATOs"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Igarapava"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587362"
+id_materia: "24730352"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "257"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Igarapava"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

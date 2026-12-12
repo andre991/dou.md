@@ -1,15 +1,20 @@
 ---
-id: "52470007"
-id_materia: "24694749"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52470007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Belém/Unidade Regional de São Luís"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470007"
+id_materia: "24694749"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "169"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Belém/Unidade Regional de São Luís"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 03/12/2026
 

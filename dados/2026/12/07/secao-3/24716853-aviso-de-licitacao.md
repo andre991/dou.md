@@ -1,15 +1,20 @@
 ---
-id: "52528765"
-id_materia: "24716853"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52528765"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Picuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528765"
+id_materia: "24716853"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "42"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Picuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

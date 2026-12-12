@@ -1,15 +1,20 @@
 ---
-id: "52609229"
-id_materia: "24738149"
-titulo: "EXTRATO DE PRORROGAÇÃO"
+id: "dou:52609229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE PRORROGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE ESTÂNCIA TURISTÍCA DE BARRA BONITA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=285"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609229"
+id_materia: "24738149"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "285"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE ESTÂNCIA TURISTÍCA DE BARRA BONITA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=285"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

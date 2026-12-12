@@ -1,15 +1,20 @@
 ---
-id: "52426443"
-id_materia: "24683372"
-titulo: "RESULTADO DE HABILITAÇÃO"
+id: "dou:52426443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE HABILITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL  DE SÃO MIGUEL DO ARAGUAIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426443"
+id_materia: "24683372"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "178"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL  DE SÃO MIGUEL DO ARAGUAIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

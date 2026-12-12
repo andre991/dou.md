@@ -1,15 +1,20 @@
 ---
-id: "52557041"
-id_materia: "24716253"
-titulo: "PORTARIA PR/RS Nº 563, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52557041"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PR/RS Nº 563, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557041"
+id_materia: "24716253"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "56"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

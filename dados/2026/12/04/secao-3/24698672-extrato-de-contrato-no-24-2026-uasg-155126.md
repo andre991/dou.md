@@ -1,15 +1,20 @@
 ---
-id: "52503106"
-id_materia: "24698672"
-titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 155126"
+id: "dou:52503106"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 155126"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503106"
+id_materia: "24698672"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "84"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

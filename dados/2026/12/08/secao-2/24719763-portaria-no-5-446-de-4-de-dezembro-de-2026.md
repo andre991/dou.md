@@ -1,15 +1,20 @@
 ---
-id: "52537969"
-id_materia: "24719763"
-titulo: "PORTARIA Nº 5.446 de 4 de dezembro de 2026"
+id: "dou:52537969"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.446 de 4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537969"
+id_materia: "24719763"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "24"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

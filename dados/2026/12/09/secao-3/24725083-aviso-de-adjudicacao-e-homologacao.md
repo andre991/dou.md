@@ -1,15 +1,20 @@
 ---
-id: "52560588"
-id_materia: "24725083"
-titulo: "aviso DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52560588"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "aviso DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE PARAÍSO DAS ÁGUAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560588"
+id_materia: "24725083"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "261"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE PARAÍSO DAS ÁGUAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 09/12/2026
 

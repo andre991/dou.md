@@ -1,15 +1,20 @@
 ---
-id: "52413040"
-id_materia: "24597321"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52413040"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Curral de Cima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413040"
+id_materia: "24597321"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "205"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Curral de Cima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

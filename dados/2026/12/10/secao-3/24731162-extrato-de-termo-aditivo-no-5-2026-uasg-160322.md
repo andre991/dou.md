@@ -1,15 +1,20 @@
 ---
-id: "52590987"
-id_materia: "24731162"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 160322"
+id: "dou:52590987"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 160322"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar/Hospital Central do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590987"
+id_materia: "24731162"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar/Hospital Central do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

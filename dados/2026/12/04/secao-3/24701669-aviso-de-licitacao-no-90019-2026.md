@@ -1,15 +1,20 @@
 ---
-id: "52496891"
-id_materia: "24701669"
-titulo: "AVISO DE LICITAÇÃO Nº 90019/2026"
+id: "dou:52496891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO Nº 90019/2026"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496891"
+id_materia: "24701669"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

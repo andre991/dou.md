@@ -1,15 +1,20 @@
 ---
-id: "52441137"
-id_materia: "24686380"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52441137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licença"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Betânia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=296"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441137"
+id_materia: "24686380"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "296"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Betânia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=296"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licença — DOU 02/12/2026
 

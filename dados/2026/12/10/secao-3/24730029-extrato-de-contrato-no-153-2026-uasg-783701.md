@@ -1,15 +1,20 @@
 ---
-id: "52593813"
-id_materia: "24730029"
-titulo: "EXTRATO DE CONTRATO Nº 153/2026 - UASG 783701"
+id: "dou:52593813"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 153/2026 - UASG 783701"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Hospital Naval de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593813"
+id_materia: "24730029"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Hospital Naval de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469971"
-id_materia: "24694714"
-titulo: "PORTARIA Nº 9.249/GABR/UFC, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52469971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 9.249/GABR/UFC, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469971"
+id_materia: "24694714"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "20"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

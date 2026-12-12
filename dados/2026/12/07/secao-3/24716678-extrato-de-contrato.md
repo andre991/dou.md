@@ -1,15 +1,20 @@
 ---
-id: "52520694"
-id_materia: "24716678"
-titulo: "EXTRATO de contrato"
+id: "dou:52520694"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO de contrato"
+data: "2026-12-07"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520694"
+id_materia: "24716678"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "92"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

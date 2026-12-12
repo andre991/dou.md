@@ -1,15 +1,20 @@
 ---
-id: "52561800"
-id_materia: "24726196"
-titulo: "PORTARIA IFMG Nº 6.525, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52561800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IFMG Nº 6.525, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Bambuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561800"
+id_materia: "24726196"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "15"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Bambuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

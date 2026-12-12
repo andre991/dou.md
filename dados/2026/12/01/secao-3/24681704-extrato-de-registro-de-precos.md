@@ -1,15 +1,20 @@
 ---
-id: "52421602"
-id_materia: "24681704"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52421602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Cardiologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421602"
+id_materia: "24681704"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "122"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Cardiologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52466248"
-id_materia: "24692458"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52466248"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SÃO CAETANO DE ODIVELAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466248"
+id_materia: "24692458"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "268"
-orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SÃO CAETANO DE ODIVELAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 03/12/2026
 

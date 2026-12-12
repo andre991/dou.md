@@ -1,16 +1,22 @@
 ---
-id: "52496780"
-id_materia: "24701610"
-titulo: "RESOLUÇÃO Nº 87, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52496780"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 87, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Pessoa Idosa/Conselho Nacional dos Direitos do Idoso"
+resumo: "Dispõe sobre o Plano de Aplicação do crédito extraordinário suplementar 2026 do Fundo Nacional do Idoso."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496780"
+id_materia: "24701610"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "9"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Pessoa Idosa/Conselho Nacional dos Direitos do Idoso"
 ementa: "Dispõe sobre o Plano de Aplicação do crédito extraordinário suplementar 2026 do Fundo Nacional do Idoso."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

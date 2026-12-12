@@ -1,15 +1,20 @@
 ---
-id: "52540510"
-id_materia: "24720966"
-titulo: "PORTARIA N° 1.534, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52540510"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.534, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540510"
+id_materia: "24720966"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "45"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

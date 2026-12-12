@@ -1,15 +1,20 @@
 ---
-id: "52560015"
-id_materia: "24721918"
-titulo: "Resultado de JULGAMENTO"
+id: "dou:52560015"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Resultado de JULGAMENTO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Douradina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560015"
+id_materia: "24721918"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "261"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Douradina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

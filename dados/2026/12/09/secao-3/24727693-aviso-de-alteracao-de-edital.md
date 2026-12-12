@@ -1,15 +1,20 @@
 ---
-id: "52568868"
-id_materia: "24727693"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52568868"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Administração e de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568868"
+id_materia: "24727693"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "95"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Administração e de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 09/12/2026
 

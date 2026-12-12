@@ -1,16 +1,22 @@
 ---
-id: "52603633"
-id_materia: "24720174"
-titulo: "RESOLUÇÃO CREMERS Nº 9, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52603633"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREMERS Nº 9, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Sul"
+resumo: "Regulamenta o acesso da Corregedoria aos documentos médicos emitidos na plataforma eletrônica do CREMERS para instrução de procedimentos institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603633"
+id_materia: "24720174"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "219"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Sul"
 ementa: "Regulamenta o acesso da Corregedoria aos documentos médicos emitidos na plataforma eletrônica do CREMERS para instrução de procedimentos institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

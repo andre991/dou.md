@@ -1,15 +1,20 @@
 ---
-id: "52422286"
-id_materia: "24681993"
-titulo: "PORTARIA CGL N° 2.182, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGL N° 2.182, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422286"
+id_materia: "24681993"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "52"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

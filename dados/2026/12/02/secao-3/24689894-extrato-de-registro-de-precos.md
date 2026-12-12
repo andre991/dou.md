@@ -1,15 +1,20 @@
 ---
-id: "52448026"
-id_materia: "24689894"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52448026"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Alvorada/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448026"
+id_materia: "24689894"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "315"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Alvorada/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

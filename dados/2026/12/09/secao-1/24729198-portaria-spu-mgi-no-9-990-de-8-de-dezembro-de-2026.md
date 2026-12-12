@@ -1,15 +1,20 @@
 ---
-id: "52568175"
-id_materia: "24729198"
-titulo: "Portaria SPU/MGI Nº 9.990, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52568175"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.990, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568175"
+id_materia: "24729198"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "118"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

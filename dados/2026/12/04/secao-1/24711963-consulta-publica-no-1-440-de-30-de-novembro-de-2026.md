@@ -1,15 +1,20 @@
 ---
-id: "52504614"
-id_materia: "24711963"
-titulo: "Consulta Pública nº 1.440, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52504614"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "Consulta Pública nº 1.440, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Alimentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504614"
+id_materia: "24711963"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "90"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Alimentos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 04/12/2026
 

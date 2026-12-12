@@ -1,16 +1,22 @@
 ---
-id: "52545612"
-id_materia: "24723931"
-titulo: "Portaria SPU/MGI Nº 9.815, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52545612"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.815, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Doação com encargo ao Departamento Nacional de Infraestrutura de Transportes - DNIT de imóvel de propriedade da União, com área de terreno de 26.286,95 m² e benfeitorias com 810,81 m², situado na Rodovia BR 158, Lote de Terras nº 139-B-REM, Gleba nº 1, 3ª parte, da Colônia Mourão, no Município de Campo Mourão, Estado do Paraná."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545612"
+id_materia: "24723931"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "105"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Doação com encargo ao Departamento Nacional de Infraestrutura de Transportes - DNIT de imóvel de propriedade da União, com área de terreno de 26.286,95 m² e benfeitorias com 810,81 m², situado na Rodovia BR 158, Lote de Terras nº 139-B-REM, Gleba nº 1, 3ª parte, da Colônia Mourão, no Município de Campo Mourão, Estado do Paraná."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

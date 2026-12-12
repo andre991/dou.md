@@ -1,15 +1,20 @@
 ---
-id: "52613242"
-id_materia: "24743627"
-titulo: "resultado de julgamento"
+id: "dou:52613242"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "resultado de julgamento"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Aparecida do Rio Doce"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613242"
+id_materia: "24743627"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "231"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Aparecida do Rio Doce"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

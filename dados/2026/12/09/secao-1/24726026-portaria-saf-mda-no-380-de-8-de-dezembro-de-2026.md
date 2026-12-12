@@ -1,16 +1,22 @@
 ---
-id: "52561434"
-id_materia: "24726026"
-titulo: "Portaria SAF/MDA nº 380, de 8 de dezembro de 2026"
+id: "dou:52561434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAF/MDA nº 380, de 8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia"
+resumo: "Informa o percentual do bônus de desconto, referente ao PGPAF, a ser concedido no pagamento de parcelas ou na liquidação das operações de crédito rural do Pronaf, para produtos que tiveram preço de mercado inferior ao preço de garantia."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561434"
+id_materia: "24726026"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "75"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia"
 ementa: "Informa o percentual do bônus de desconto, referente ao PGPAF, a ser concedido no pagamento de parcelas ou na liquidação das operações de crédito rural do Pronaf, para produtos que tiveram preço de mercado inferior ao preço de garantia."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

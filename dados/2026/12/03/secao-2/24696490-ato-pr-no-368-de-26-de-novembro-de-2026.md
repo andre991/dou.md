@@ -1,15 +1,20 @@
 ---
-id: "52473723"
-id_materia: "24696490"
-titulo: "ATO PR Nº 368, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52473723"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO PR Nº 368, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473723"
+id_materia: "24696490"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "55"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

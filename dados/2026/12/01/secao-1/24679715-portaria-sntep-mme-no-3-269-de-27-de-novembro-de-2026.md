@@ -1,15 +1,20 @@
 ---
-id: "52416256"
-id_materia: "24679715"
-titulo: "Portaria SNTEP/MME Nº 3.269, DE 27 DE novembro DE 2026"
+id: "dou:52416256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SNTEP/MME Nº 3.269, DE 27 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416256"
+id_materia: "24679715"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "150"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

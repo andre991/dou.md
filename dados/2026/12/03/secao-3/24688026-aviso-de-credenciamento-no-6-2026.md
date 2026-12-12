@@ -1,15 +1,20 @@
 ---
-id: "52463760"
-id_materia: "24688026"
-titulo: "AVISO DE CREDENCIAMENTO Nº 6/2026"
+id: "dou:52463760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO Nº 6/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aracatu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463760"
+id_materia: "24688026"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "227"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aracatu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52470725"
-id_materia: "24695176"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52470725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Nova Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470725"
+id_materia: "24695176"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Nova Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

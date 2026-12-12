@@ -1,15 +1,20 @@
 ---
-id: "52587632"
-id_materia: "24733657"
-titulo: "Extrato DE CONTRATO"
+id: "dou:52587632"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aurora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587632"
+id_materia: "24733657"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aurora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

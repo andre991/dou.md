@@ -1,15 +1,20 @@
 ---
-id: "52476711"
-id_materia: "24697170"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52476711"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476711"
+id_materia: "24697170"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "145"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 03/12/2026
 

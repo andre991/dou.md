@@ -1,15 +1,20 @@
 ---
-id: "52602910"
-id_materia: "24736156"
-titulo: "Portaria nº 4.403, de 9 de dezembro de 2026"
+id: "dou:52602910"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.403, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602910"
+id_materia: "24736156"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "131"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

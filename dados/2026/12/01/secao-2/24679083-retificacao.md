@@ -1,15 +1,20 @@
 ---
-id: "52412857"
-id_materia: "24679083"
-titulo: "RETIFICAÇÃO"
+id: "dou:52412857"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52412857"
+id_materia: "24679083"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "44"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

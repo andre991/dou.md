@@ -1,15 +1,20 @@
 ---
-id: "52449254"
-id_materia: "24690499"
-titulo: "Edital de Intimação nº 852/2026"
+id: "dou:52449254"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "Edital de Intimação nº 852/2026"
+data: "2026-12-02"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados de Goiás, Mato Grosso, Mato Grosso do Sul e Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449254"
+id_materia: "24690499"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "16"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados de Goiás, Mato Grosso, Mato Grosso do Sul e Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 02/12/2026
 

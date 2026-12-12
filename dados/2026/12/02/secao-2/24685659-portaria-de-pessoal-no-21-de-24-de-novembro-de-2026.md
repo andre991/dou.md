@@ -1,15 +1,20 @@
 ---
-id: "52438307"
-id_materia: "24685659"
-titulo: "PORTARIA DE PESSOAL Nº 21, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52438307"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 21, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438307"
+id_materia: "24685659"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "14"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

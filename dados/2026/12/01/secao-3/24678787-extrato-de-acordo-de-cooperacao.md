@@ -1,15 +1,20 @@
 ---
-id: "52412950"
-id_materia: "24678787"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52412950"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE CONTRATOS/Seção de Gestão de Contratos de Locação e Aquisição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52412950"
+id_materia: "24678787"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "145"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE CONTRATOS/Seção de Gestão de Contratos de Locação e Aquisição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 01/12/2026
 

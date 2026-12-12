@@ -1,15 +1,20 @@
 ---
-id: "52482974"
-id_materia: "24691578"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52482974"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus São Vicente do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482974"
+id_materia: "24691578"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "49"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus São Vicente do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

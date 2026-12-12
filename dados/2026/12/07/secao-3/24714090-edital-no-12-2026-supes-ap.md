@@ -1,15 +1,20 @@
 ---
-id: "52515102"
-id_materia: "24714090"
-titulo: "Edital nº 12/2026 - Supes-AP"
+id: "dou:52515102"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital nº 12/2026 - Supes-AP"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515102"
+id_materia: "24714090"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "110"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

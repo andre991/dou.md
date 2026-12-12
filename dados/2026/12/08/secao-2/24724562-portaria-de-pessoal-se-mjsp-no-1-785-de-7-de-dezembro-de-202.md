@@ -1,15 +1,20 @@
 ---
-id: "52547034"
-id_materia: "24724562"
-titulo: "PORTARIA de Pessoal SE/MJSP Nº 1.785, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA de Pessoal SE/MJSP Nº 1.785, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547034"
+id_materia: "24724562"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "32"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

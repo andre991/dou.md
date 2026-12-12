@@ -1,16 +1,22 @@
 ---
-id: "52515537"
-id_materia: "24714240"
-titulo: "RECOMENDAÇÃO CJF nº 7, DE 1º DE dezembro DE 2026"
+id: "dou:52515537"
+fonte: "dou"
+categoria: "ato"
 tipo: "Recomendação"
+titulo: "RECOMENDAÇÃO CJF nº 7, DE 1º DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
+resumo: "Recomenda os(as) juízes(as) federais com competência criminal a repassarem valores depositados como pagamento de prestações pecuniárias e outros benefícios legais à conta da Defesa Civil do Estado do Rio Grande do Sul para as ações de auxílio e reconstrução do Município de Tupanciretã - RS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515537"
+id_materia: "24714240"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "369"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
 ementa: "Recomenda os(as) juízes(as) federais com competência criminal a repassarem valores depositados como pagamento de prestações pecuniárias e outros benefícios legais à conta da Defesa Civil do Estado do Rio Grande do Sul para as ações de auxílio e reconstrução do Município de Tupanciretã - RS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Recomendação — DOU 07/12/2026
 

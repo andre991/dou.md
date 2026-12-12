@@ -1,15 +1,20 @@
 ---
-id: "52428185"
-id_materia: "24684094"
-titulo: "RETIFICAÇÃO"
+id: "dou:52428185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428185"
+id_materia: "24684094"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

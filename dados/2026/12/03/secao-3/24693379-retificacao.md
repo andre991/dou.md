@@ -1,15 +1,20 @@
 ---
-id: "52467388"
-id_materia: "24693379"
-titulo: "RETIFICAÇÃO"
+id: "dou:52467388"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467388"
+id_materia: "24693379"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "99"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52491602"
-id_materia: "24699125"
-titulo: "EMENDA CONSTITUCIONAL Nº 142"
+id: "dou:52491602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Emenda Constitucional"
+titulo: "EMENDA CONSTITUCIONAL Nº 142"
+data: "2026-12-03"
+orgao: "Atos do Congresso Nacional"
+resumo: "Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139 e 140 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491602"
+id_materia: "24699125"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-A"
 pagina: "1"
-orgao: "Atos do Congresso Nacional"
 ementa: "Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139 e 140 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Emenda Constitucional — DOU 03/12/2026
 

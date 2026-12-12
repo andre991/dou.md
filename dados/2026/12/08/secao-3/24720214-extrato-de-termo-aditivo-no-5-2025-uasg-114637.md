@@ -1,15 +1,20 @@
 ---
-id: "52551103"
-id_materia: "24720214"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2025 - UASG 114637"
+id: "dou:52551103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2025 - UASG 114637"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551103"
+id_materia: "24720214"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "133"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

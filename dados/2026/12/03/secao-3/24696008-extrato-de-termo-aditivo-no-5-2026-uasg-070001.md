@@ -1,15 +1,20 @@
 ---
-id: "52479561"
-id_materia: "24696008"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 070001"
+id: "dou:52479561"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 070001"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479561"
+id_materia: "24696008"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "202"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52547431"
-id_materia: "24724698"
-titulo: "PORTARIA COINF N° 311, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547431"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COINF N° 311, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região/Tribunal Pleno/Presidência/Coordenadoria de Informações Funcionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547431"
+id_materia: "24724698"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "50"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região/Tribunal Pleno/Presidência/Coordenadoria de Informações Funcionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

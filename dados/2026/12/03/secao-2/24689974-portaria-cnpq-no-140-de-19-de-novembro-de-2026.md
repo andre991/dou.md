@@ -1,15 +1,20 @@
 ---
-id: "52463081"
-id_materia: "24689974"
-titulo: "PORTARIA CNPq Nº 140, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52463081"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CNPq Nº 140, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463081"
+id_materia: "24689974"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

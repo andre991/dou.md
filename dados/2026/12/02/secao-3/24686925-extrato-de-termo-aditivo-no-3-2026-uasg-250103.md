@@ -1,15 +1,20 @@
 ---
-id: "52456467"
-id_materia: "24686925"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 250103"
+id: "dou:52456467"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 250103"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal de Ipanema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456467"
+id_materia: "24686925"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "182"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal de Ipanema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

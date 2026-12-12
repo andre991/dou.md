@@ -1,15 +1,20 @@
 ---
-id: "52590548"
-id_materia: "24729662"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52590548"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Monte Azul Paulista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590548"
+id_materia: "24729662"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "259"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Monte Azul Paulista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52490900"
-id_materia: "24698850"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52490900"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490900"
+id_materia: "24698850"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

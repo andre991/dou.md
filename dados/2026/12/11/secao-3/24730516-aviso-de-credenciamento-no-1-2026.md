@@ -1,15 +1,20 @@
 ---
-id: "52606954"
-id_materia: "24730516"
-titulo: "AVISO DE CREDENCIAMENTO Nº 1/2026"
+id: "dou:52606954"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 1/2026"
+data: "2026-12-11"
+orgao: "Ineditoriais/FUNDAÇÃO BENEFICENTE DE PEDREIRA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606954"
+id_materia: "24730516"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "200"
-orgao: "Ineditoriais/FUNDAÇÃO BENEFICENTE DE PEDREIRA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

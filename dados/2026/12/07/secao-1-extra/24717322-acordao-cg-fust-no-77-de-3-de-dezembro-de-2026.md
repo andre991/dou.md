@@ -1,16 +1,22 @@
 ---
-id: "52522015"
-id_materia: "24717322"
-titulo: "ACÓRDÃO CG-FUST Nº 77, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52522015"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACÓRDÃO CG-FUST Nº 77, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Conselho Gestor do Fundo de Universalização dos Serviços de Telecomunicações"
+resumo: "Proposição de Resolução que altera a Resolução CG-Fust nº 5, de 28 de maio de 2024. Autorização da prorrogação dos prazos de atendimento dos estabelecimentos contemplados. Aprovação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522015"
+id_materia: "24717322"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "1"
-orgao: "Ministério das Comunicações/Conselho Gestor do Fundo de Universalização dos Serviços de Telecomunicações"
 ementa: "Proposição de Resolução que altera a Resolução CG-Fust nº 5, de 28 de maio de 2024. Autorização da prorrogação dos prazos de atendimento dos estabelecimentos contemplados. Aprovação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52547781"
-id_materia: "24724851"
-titulo: "PORTARIA SEFIC/MINC Nº 838, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEFIC/MINC Nº 838, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547781"
+id_materia: "24724851"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "81"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

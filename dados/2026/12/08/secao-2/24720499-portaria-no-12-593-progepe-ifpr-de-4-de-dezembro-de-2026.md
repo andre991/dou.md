@@ -1,15 +1,20 @@
 ---
-id: "52539403"
-id_materia: "24720499"
-titulo: "PORTARIA Nº 12.593 PROGEPE/IFPR, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52539403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 12.593 PROGEPE/IFPR, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539403"
+id_materia: "24720499"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "16"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

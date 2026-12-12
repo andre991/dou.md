@@ -1,15 +1,20 @@
 ---
-id: "52576891"
-id_materia: "24729756"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52576891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Planejamento Orçamentário e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576891"
+id_materia: "24729756"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "63"
-orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Planejamento Orçamentário e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

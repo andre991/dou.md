@@ -1,15 +1,20 @@
 ---
-id: "52564796"
-id_materia: "24727673"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52564796"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Centro-Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564796"
+id_materia: "24727673"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "192"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Centro-Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 09/12/2026
 

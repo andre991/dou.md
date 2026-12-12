@@ -1,15 +1,20 @@
 ---
-id: "52536211"
-id_materia: "24696735"
-titulo: "AVISO  DE LICITAÇÃO"
+id: "dou:52536211"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO  DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/Agência Brasileira de Desenvolvimento Indústrial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536211"
+id_materia: "24696735"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "178"
-orgao: "Ineditoriais/Agência Brasileira de Desenvolvimento Indústrial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

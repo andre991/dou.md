@@ -1,16 +1,22 @@
 ---
-id: "52446866"
-id_materia: "24689420"
-titulo: "COMUNICADO Nº 46.404, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.404, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a dezembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446866"
+id_materia: "24689420"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "204"
-orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a dezembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 02/12/2026
 

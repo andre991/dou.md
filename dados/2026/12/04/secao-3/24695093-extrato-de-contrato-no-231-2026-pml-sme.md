@@ -1,15 +1,20 @@
 ---
-id: "52489484"
-id_materia: "24695093"
-titulo: "EXTRATO DE CONTRATO Nº 231/2026-PML/SME"
+id: "dou:52489484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 231/2026-PML/SME"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lages"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489484"
+id_materia: "24695093"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "250"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lages"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52443501"
-id_materia: "24687801"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52443501"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Meio-Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443501"
+id_materia: "24687801"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "10"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Meio-Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

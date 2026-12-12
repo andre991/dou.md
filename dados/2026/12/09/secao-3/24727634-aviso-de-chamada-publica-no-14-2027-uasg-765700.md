@@ -1,15 +1,20 @@
 ---
-id: "52564709"
-id_materia: "24727634"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 14/2027 - UASG 765700"
+id: "dou:52564709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 14/2027 - UASG 765700"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564709"
+id_materia: "24727634"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "95"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 09/12/2026
 

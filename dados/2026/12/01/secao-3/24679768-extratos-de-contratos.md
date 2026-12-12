@@ -1,15 +1,20 @@
 ---
-id: "52416616"
-id_materia: "24679768"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52416616"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim de Piranhas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416616"
+id_materia: "24679768"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "214"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim de Piranhas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

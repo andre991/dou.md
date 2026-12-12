@@ -1,15 +1,20 @@
 ---
-id: "52455555"
-id_materia: "24685572"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 110592"
+id: "dou:52455555"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 110592"
+data: "2026-12-02"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Unidade de Atendimento em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455555"
+id_materia: "24685572"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Unidade de Atendimento em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

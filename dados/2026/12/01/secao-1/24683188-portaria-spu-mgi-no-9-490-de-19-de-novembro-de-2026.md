@@ -1,16 +1,22 @@
 ---
-id: "52425221"
-id_materia: "24683188"
-titulo: "Portaria SPU/MGI Nº 9.490, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52425221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.490, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Transferência de Domínio ao Estado de Roraima de imóvel do propriedade da União, com área de terreno de 20.647,63 m² e área construída de 7.089,38 m², localizado na Av. Glaycon de Paiva, esquina com a Av. Terêncio Lima, com portão de acesso para a Rua Cerejo Cruz, nº 1055, Centro, Boa Vista/RR, destinado à regularização da instalação do 1º Batalhão de Polícia Militar de Roraima (PMRR)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425221"
+id_materia: "24683188"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Transferência de Domínio ao Estado de Roraima de imóvel do propriedade da União, com área de terreno de 20.647,63 m² e área construída de 7.089,38 m², localizado na Av. Glaycon de Paiva, esquina com a Av. Terêncio Lima, com portão de acesso para a Rua Cerejo Cruz, nº 1055, Centro, Boa Vista/RR, destinado à regularização da instalação do 1º Batalhão de Polícia Militar de Roraima (PMRR)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

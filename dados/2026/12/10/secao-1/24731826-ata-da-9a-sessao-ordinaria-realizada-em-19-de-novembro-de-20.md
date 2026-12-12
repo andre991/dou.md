@@ -1,15 +1,20 @@
 ---
-id: "52582802"
-id_materia: "24731826"
-titulo: "ATA DA 9ª SESSÃO ORDINÁRIA realizada em 19 de novembro de 2026"
+id: "dou:52582802"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA DA 9ª SESSÃO ORDINÁRIA realizada em 19 de novembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582802"
+id_materia: "24731826"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "12"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52454613"
-id_materia: "24687864"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 160103"
+id: "dou:52454613"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 160103"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/23ª Brigada de Infantaria de Selva/50º Batalhão de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454613"
+id_materia: "24687864"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "38"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/23ª Brigada de Infantaria de Selva/50º Batalhão de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

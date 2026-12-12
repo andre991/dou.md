@@ -1,15 +1,20 @@
 ---
-id: "52491113"
-id_materia: "24698929"
-titulo: "ATO Nº 1.811, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52491113"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 1.811, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491113"
+id_materia: "24698929"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "69"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

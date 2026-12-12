@@ -1,15 +1,20 @@
 ---
-id: "52604131"
-id_materia: "24736127"
-titulo: "RETIFICAÇÃO"
+id: "dou:52604131"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Gestão de Pessoas e do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604131"
+id_materia: "24736127"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "51"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Gestão de Pessoas e do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

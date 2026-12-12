@@ -1,15 +1,20 @@
 ---
-id: "52427753"
-id_materia: "24683974"
-titulo: "PORTARIA ICMBio Nº 5.377, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52427753"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ICMBio Nº 5.377, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427753"
+id_materia: "24683974"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "57"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52495303"
-id_materia: "24700808"
-titulo: "EDITAL DE 25 DE NOVEMBRO DE 2025"
+id: "dou:52495303"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE 25 DE NOVEMBRO DE 2025"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Centro de Tecnologia e Geociências"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495303"
+id_materia: "24700808"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "76"
-orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Centro de Tecnologia e Geociências"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

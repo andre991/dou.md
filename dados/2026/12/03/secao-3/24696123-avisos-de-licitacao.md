@@ -1,15 +1,20 @@
 ---
-id: "52473042"
-id_materia: "24696123"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52473042"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Araguanã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=300"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473042"
+id_materia: "24696123"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "300"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Araguanã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=300"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

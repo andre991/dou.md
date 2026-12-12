@@ -1,15 +1,20 @@
 ---
-id: "52478331"
-id_materia: "24697639"
-titulo: "EXTRATO DE Acordo de Adesão"
+id: "dou:52478331"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE Acordo de Adesão"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Piauí/Divisão de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478331"
+id_materia: "24697639"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "39"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Piauí/Divisão de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

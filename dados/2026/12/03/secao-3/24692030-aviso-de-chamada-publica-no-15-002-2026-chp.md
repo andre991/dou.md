@@ -1,15 +1,20 @@
 ---
-id: "52465915"
-id_materia: "24692030"
-titulo: "AVISO DE  Chamada Pública Nº 15.002/2026-CHP"
+id: "dou:52465915"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE  Chamada Pública Nº 15.002/2026-CHP"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ICÓ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465915"
+id_materia: "24692030"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "236"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ICÓ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 03/12/2026
 

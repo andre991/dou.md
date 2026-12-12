@@ -1,16 +1,22 @@
 ---
-id: "52559193"
-id_materia: "24725205"
-titulo: "PORTARIA CONJUNTA SGTES/SAES Nº 115, DE 3 DE dezembro DE 2026"
+id: "dou:52559193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Conjunta"
+titulo: "PORTARIA CONJUNTA SGTES/SAES Nº 115, DE 3 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+resumo: "Concede Certificação de Hospital de Ensino - Nível 1 a estabelecimentos hospitalares, para reconhecimento de sua compatibilidade institucional enquanto integração ensino-serviço e ambiente de prática e aprendizagem."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559193"
+id_materia: "24725205"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "192"
-orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
 ementa: "Concede Certificação de Hospital de Ensino - Nível 1 a estabelecimentos hospitalares, para reconhecimento de sua compatibilidade institucional enquanto integração ensino-serviço e ambiente de prática e aprendizagem."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Conjunta — DOU 09/12/2026
 

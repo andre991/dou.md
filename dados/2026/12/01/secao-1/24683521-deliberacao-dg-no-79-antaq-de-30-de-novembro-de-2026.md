@@ -1,15 +1,20 @@
 ---
-id: "52426158"
-id_materia: "24683521"
-titulo: "DELIBERAÇÃO-DG Nº 79-ANTAQ, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426158"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO-DG Nº 79-ANTAQ, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426158"
+id_materia: "24683521"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "191"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 01/12/2026
 

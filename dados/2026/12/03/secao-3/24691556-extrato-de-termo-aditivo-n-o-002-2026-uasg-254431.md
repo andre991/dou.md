@@ -1,15 +1,20 @@
 ---
-id: "52479366"
-id_materia: "24691556"
-titulo: "EXTRATO DE TERMO ADITIVO N.º 002/2026 - UASG 254431"
+id: "dou:52479366"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO N.º 002/2026 - UASG 254431"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Comunicacão e Informação Científica e Tecnológica em Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479366"
+id_materia: "24691556"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "188"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Comunicacão e Informação Científica e Tecnológica em Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

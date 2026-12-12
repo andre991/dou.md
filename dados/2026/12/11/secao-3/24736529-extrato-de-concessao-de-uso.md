@@ -1,15 +1,20 @@
 ---
-id: "52602789"
-id_materia: "24736529"
-titulo: "EXTRATO DE CONCESSÃO DE USO"
+id: "dou:52602789"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Concessão de Uso"
+titulo: "EXTRATO DE CONCESSÃO DE USO"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602789"
+id_materia: "24736529"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "121"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Concessão de Uso — DOU 11/12/2026
 

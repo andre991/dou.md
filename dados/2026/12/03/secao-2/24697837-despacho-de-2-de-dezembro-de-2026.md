@@ -1,15 +1,20 @@
 ---
-id: "52478922"
-id_materia: "24697837"
-titulo: "DESPACHO De 2 de dezembro de 2026"
+id: "dou:52478922"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO De 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Banco Central do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478922"
+id_materia: "24697837"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "47"
-orgao: "Banco Central do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

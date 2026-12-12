@@ -1,15 +1,20 @@
 ---
-id: "52613212"
-id_materia: "24743652"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52613212"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mutunópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613212"
+id_materia: "24743652"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "232"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mutunópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52418128"
-id_materia: "24680370"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52418128"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Centro de Lançamento de Alcântara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418128"
+id_materia: "24680370"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Centro de Lançamento de Alcântara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 01/12/2026
 

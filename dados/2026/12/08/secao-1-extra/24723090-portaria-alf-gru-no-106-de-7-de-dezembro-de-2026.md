@@ -1,16 +1,22 @@
 ---
-id: "52544759"
-id_materia: "24723090"
-titulo: "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52544759"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
+resumo: "Disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544759"
+id_materia: "24723090"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "1"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
 ementa: "Disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

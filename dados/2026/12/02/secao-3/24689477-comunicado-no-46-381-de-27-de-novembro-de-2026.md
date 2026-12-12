@@ -1,16 +1,22 @@
 ---
-id: "52448385"
-id_materia: "24689477"
-titulo: "COMUNICADO Nº 46.381, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52448385"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.381, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
+resumo: "Divulga condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448385"
+id_materia: "24689477"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "203"
-orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
 ementa: "Divulga condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 02/12/2026
 

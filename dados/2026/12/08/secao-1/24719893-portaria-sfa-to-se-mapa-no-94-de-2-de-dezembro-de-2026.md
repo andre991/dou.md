@@ -1,15 +1,20 @@
 ---
-id: "52538194"
-id_materia: "24719893"
-titulo: "PORTARIA SFA-TO/SE/MAPA Nº 94, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52538194"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SFA-TO/SE/MAPA Nº 94, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência Federal de Agricultura e Pecuária do Estado do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538194"
+id_materia: "24719893"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "63"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência Federal de Agricultura e Pecuária do Estado do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

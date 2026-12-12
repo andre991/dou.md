@@ -1,15 +1,20 @@
 ---
-id: "52494853"
-id_materia: "24700704"
-titulo: "ATO Nº 8.594, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52494853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 8.594, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494853"
+id_materia: "24700704"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

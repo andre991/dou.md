@@ -1,15 +1,20 @@
 ---
-id: "52478820"
-id_materia: "24697760"
-titulo: "PORTARIAS PRFN4ª REGIÃO/PGFN/MF DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52478820"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS PRFN4ª REGIÃO/PGFN/MF DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional/Procuradoria Regional da Fazenda Nacional na 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478820"
+id_materia: "24697760"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "30"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional/Procuradoria Regional da Fazenda Nacional na 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

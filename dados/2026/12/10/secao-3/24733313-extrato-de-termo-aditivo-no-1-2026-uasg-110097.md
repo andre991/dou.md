@@ -1,15 +1,20 @@
 ---
-id: "52591422"
-id_materia: "24733313"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110097"
+id: "dou:52591422"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110097"
+data: "2026-12-10"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Superintendência Regional de Administração da 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591422"
+id_materia: "24733313"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Superintendência Regional de Administração da 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550731"
-id_materia: "24721868"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158517"
+id: "dou:52550731"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158517"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550731"
+id_materia: "24721868"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "57"
-orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 08/12/2026
 

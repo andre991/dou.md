@@ -1,15 +1,20 @@
 ---
-id: "52450485"
-id_materia: "24691201"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52450485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BARREIRAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450485"
+id_materia: "24691201"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "240"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BARREIRAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

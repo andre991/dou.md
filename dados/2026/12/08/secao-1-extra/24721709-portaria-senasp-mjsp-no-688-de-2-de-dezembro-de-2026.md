@@ -1,16 +1,22 @@
 ---
-id: "52541920"
-id_materia: "24721709"
-titulo: "Portaria SENASP/MJSP Nº 688, de 2 de dezembro de 2026"
+id: "dou:52541920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SENASP/MJSP Nº 688, de 2 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça/Secretaria Nacional de Segurança Pública"
+resumo: "Institui a Rede Nacional de Unidades Especializadas de Enfrentamento ao Narcotráfico - Renarc."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541920"
+id_materia: "24721709"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "6"
-orgao: "Ministério da Justiça/Secretaria Nacional de Segurança Pública"
 ementa: "Institui a Rede Nacional de Unidades Especializadas de Enfrentamento ao Narcotráfico - Renarc."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

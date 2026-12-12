@@ -1,15 +1,20 @@
 ---
-id: "52489355"
-id_materia: "24698166"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52489355"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489355"
+id_materia: "24698166"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "40"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

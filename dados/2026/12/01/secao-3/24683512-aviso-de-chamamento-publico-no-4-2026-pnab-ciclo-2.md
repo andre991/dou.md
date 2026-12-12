@@ -1,15 +1,20 @@
 ---
-id: "52425956"
-id_materia: "24683512"
-titulo: "aviso de Chamamento Público nº 4/2026 - PNAB Ciclo 2"
+id: "dou:52425956"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de Chamamento Público nº 4/2026 - PNAB Ciclo 2"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Goiatuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425956"
+id_materia: "24683512"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "176"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Goiatuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

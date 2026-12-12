@@ -1,15 +1,20 @@
 ---
-id: "52578781"
-id_materia: "24730329"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52578781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578781"
+id_materia: "24730329"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

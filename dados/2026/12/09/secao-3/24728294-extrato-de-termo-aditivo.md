@@ -1,15 +1,20 @@
 ---
-id: "52571592"
-id_materia: "24728294"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52571592"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Secretaria-Geral/Departamento do Programa Calha Norte - Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571592"
+id_materia: "24728294"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "95"
-orgao: "Ministério da Defesa/Secretaria-Geral/Departamento do Programa Calha Norte - Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

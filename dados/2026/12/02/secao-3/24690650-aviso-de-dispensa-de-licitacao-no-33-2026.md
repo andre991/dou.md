@@ -1,15 +1,20 @@
 ---
-id: "52449668"
-id_materia: "24690650"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 33/2026"
+id: "dou:52449668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 33/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São José de Princesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449668"
+id_materia: "24690650"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "289"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São José de Princesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

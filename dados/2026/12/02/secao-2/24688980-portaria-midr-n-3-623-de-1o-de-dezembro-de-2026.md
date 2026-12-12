@@ -1,15 +1,20 @@
 ---
-id: "52445761"
-id_materia: "24688980"
-titulo: "PORTARIA MIDR N° 3.623, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52445761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MIDR N° 3.623, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva/Gabinete-SE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445761"
+id_materia: "24688980"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "50"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva/Gabinete-SE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

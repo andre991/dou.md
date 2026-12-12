@@ -1,15 +1,20 @@
 ---
-id: "52425239"
-id_materia: "24683231"
-titulo: "PORTARIA Nº 403, DE 29 DE NOVEMBRO DE 2026"
+id: "dou:52425239"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 403, DE 29 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Paraná/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425239"
+id_materia: "24683231"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "85"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Paraná/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

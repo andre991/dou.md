@@ -1,15 +1,20 @@
 ---
-id: "52614079"
-id_materia: "24736906"
-titulo: "Aviso de Homologação"
+id: "dou:52614079"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "Aviso de Homologação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CHÃ DE ALEGRIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614079"
+id_materia: "24736906"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "270"
-orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CHÃ DE ALEGRIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

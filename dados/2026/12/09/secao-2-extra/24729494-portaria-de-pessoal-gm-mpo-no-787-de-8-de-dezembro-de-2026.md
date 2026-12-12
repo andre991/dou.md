@@ -1,15 +1,20 @@
 ---
-id: "52580645"
-id_materia: "24729494"
-titulo: "PORTARIA DE PESSOAL GM/MPO Nº 787, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52580645"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GM/MPO Nº 787, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=604&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580645"
+id_materia: "24729494"
 secao: "DO2E"
 data_publicacao: "2026-12-09"
 edicao: "231-A"
 pagina: "1"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=604&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

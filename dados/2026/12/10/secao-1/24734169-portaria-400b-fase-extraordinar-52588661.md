@@ -1,15 +1,20 @@
 ---
-id: "52588661"
-id_materia: "24734169"
-titulo: "Portaria 400b_ fase extraordinar"
+id: "dou:52588661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria 400b_ fase extraordinar"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588661"
+id_materia: "24734169"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "172"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

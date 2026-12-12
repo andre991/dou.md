@@ -1,15 +1,20 @@
 ---
-id: "52455405"
-id_materia: "24684363"
-titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 160359"
+id: "dou:52455405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 160359"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/Hospital de Guarnição de Alegrete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455405"
+id_materia: "24684363"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "41"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/Hospital de Guarnição de Alegrete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

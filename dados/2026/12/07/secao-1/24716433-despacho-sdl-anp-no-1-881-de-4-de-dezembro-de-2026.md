@@ -1,15 +1,20 @@
 ---
-id: "52520235"
-id_materia: "24716433"
-titulo: "DESPACHO SDL-ANP Nº 1.881, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52520235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO SDL-ANP Nº 1.881, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520235"
+id_materia: "24716433"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "137"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 07/12/2026
 

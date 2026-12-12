@@ -1,16 +1,22 @@
 ---
-id: "52584068"
-id_materia: "24731955"
-titulo: "PORTARIA GM/MPO Nº 549, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584068"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 549, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Previdência Social; e da Defesa; de Transferências a Estados, Distrito Federal e Municípios; e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 7.653.958.715,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584068"
+id_materia: "24731955"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "124"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Previdência Social; e da Defesa; de Transferências a Estados, Distrito Federal e Municípios; e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 7.653.958.715,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

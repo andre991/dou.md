@@ -1,15 +1,20 @@
 ---
-id: "52546443"
-id_materia: "24724295"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52546443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Itapiranga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=194"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546443"
+id_materia: "24724295"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "194"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Itapiranga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=194"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

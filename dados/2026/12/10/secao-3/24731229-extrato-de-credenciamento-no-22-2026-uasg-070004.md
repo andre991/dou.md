@@ -1,15 +1,20 @@
 ---
-id: "52594743"
-id_materia: "24731229"
-titulo: "EXTRATO DE CREDENCIAMENTO Nº 22/2026 - UASG 070004"
+id: "dou:52594743"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Credenciamento"
+titulo: "EXTRATO DE CREDENCIAMENTO Nº 22/2026 - UASG 070004"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594743"
+id_materia: "24731229"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "160"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Credenciamento — DOU 10/12/2026
 

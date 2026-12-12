@@ -1,15 +1,20 @@
 ---
-id: "52438724"
-id_materia: "24685917"
-titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 160491"
+id: "dou:52438724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 160491"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Região Militar/Comissão Regional de Obras / 2ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438724"
+id_materia: "24685917"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "39"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Região Militar/Comissão Regional de Obras / 2ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

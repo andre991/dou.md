@@ -1,15 +1,20 @@
 ---
-id: "52578526"
-id_materia: "24730626"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52578526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Amarante"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578526"
+id_materia: "24730626"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "242"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Amarante"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 10/12/2026
 

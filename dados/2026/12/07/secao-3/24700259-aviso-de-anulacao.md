@@ -1,15 +1,20 @@
 ---
-id: "52518109"
-id_materia: "24700259"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52518109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itabirito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518109"
+id_materia: "24700259"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "213"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itabirito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

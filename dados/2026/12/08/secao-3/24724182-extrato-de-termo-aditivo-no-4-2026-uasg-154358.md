@@ -1,15 +1,20 @@
 ---
-id: "52550407"
-id_materia: "24724182"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 154358"
+id: "dou:52550407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 154358"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Campus Curitiba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550407"
+id_materia: "24724182"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Campus Curitiba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

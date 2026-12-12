@@ -1,15 +1,20 @@
 ---
-id: "52436216"
-id_materia: "24679596"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52436216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE CHAPADÃO DO LAGEADO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=309"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436216"
+id_materia: "24679596"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "309"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE CHAPADÃO DO LAGEADO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=309"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52490819"
-id_materia: "24698504"
-titulo: "EXTRATO DE CONTRATO Nº PJ-058/2026"
+id: "dou:52490819"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº PJ-058/2026"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado de Sergipe/Secretaria de Estado de Infraestrutura/DEPARTAMENTO ESTADUAL DE INFRAESTRUTURA RODOVIÁRIA DE SERGIPE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490819"
+id_materia: "24698504"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "186"
-orgao: "Governo do Estado/Governo do Estado de Sergipe/Secretaria de Estado de Infraestrutura/DEPARTAMENTO ESTADUAL DE INFRAESTRUTURA RODOVIÁRIA DE SERGIPE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

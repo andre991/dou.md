@@ -1,15 +1,20 @@
 ---
-id: "52489073"
-id_materia: "24697908"
-titulo: "PORTARIA DG N° 1.892, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52489073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG N° 1.892, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489073"
+id_materia: "24697908"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "69"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

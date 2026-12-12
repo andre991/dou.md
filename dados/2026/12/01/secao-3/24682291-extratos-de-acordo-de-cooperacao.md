@@ -1,15 +1,20 @@
 ---
-id: "52422923"
-id_materia: "24682291"
-titulo: "EXTRATOS DE ACORDO DE COOPERAÇÃO"
+id: "dou:52422923"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422923"
+id_materia: "24682291"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "98"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

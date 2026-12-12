@@ -1,16 +1,22 @@
 ---
-id: "52603090"
-id_materia: "24720173"
-titulo: "RESOLUÇÃO CREMERS Nº 8, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52603090"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREMERS Nº 8, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Sul"
+resumo: "Estabelece o Processo Administrativo de Investigação de Regularidade de Registro de Pessoa Física no âmbito do Conselho Regional de Medicina do Estado do Rio Grande do Sul - CREMERS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603090"
+id_materia: "24720173"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "217"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Sul"
 ementa: "Estabelece o Processo Administrativo de Investigação de Regularidade de Registro de Pessoa Física no âmbito do Conselho Regional de Medicina do Estado do Rio Grande do Sul - CREMERS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

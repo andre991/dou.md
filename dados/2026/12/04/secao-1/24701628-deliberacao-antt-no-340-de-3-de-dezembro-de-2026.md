@@ -1,15 +1,20 @@
 ---
-id: "52496855"
-id_materia: "24701628"
-titulo: "DELIBERAÇÃO ANTT Nº 340, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52496855"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO ANTT Nº 340, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496855"
+id_materia: "24701628"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "98"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 04/12/2026
 

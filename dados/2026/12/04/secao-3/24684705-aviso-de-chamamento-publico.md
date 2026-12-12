@@ -1,15 +1,20 @@
 ---
-id: "52487579"
-id_materia: "24684705"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+id: "dou:52487579"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Serviço Social da Indústria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487579"
+id_materia: "24684705"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "180"
-orgao: "Ineditoriais/Serviço Social da Indústria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 04/12/2026
 

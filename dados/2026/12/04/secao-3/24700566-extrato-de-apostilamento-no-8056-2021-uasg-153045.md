@@ -1,15 +1,20 @@
 ---
-id: "52503007"
-id_materia: "24700566"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 8056/2021 - UASG 153045"
+id: "dou:52503007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 8056/2021 - UASG 153045"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503007"
+id_materia: "24700566"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "64"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

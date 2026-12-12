@@ -1,15 +1,20 @@
 ---
-id: "52468390"
-id_materia: "24693846"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026"
+id: "dou:52468390"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026"
+data: "2026-12-03"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468390"
+id_materia: "24693846"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "42"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

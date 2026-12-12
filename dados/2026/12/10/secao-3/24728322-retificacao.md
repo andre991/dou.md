@@ -1,15 +1,20 @@
 ---
-id: "52592430"
-id_materia: "24728322"
-titulo: "RETIFICAÇÃO"
+id: "dou:52592430"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração nos Estados de Goiás e Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592430"
+id_materia: "24728322"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "113"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração nos Estados de Goiás e Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

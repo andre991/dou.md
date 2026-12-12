@@ -1,15 +1,20 @@
 ---
-id: "52564739"
-id_materia: "24727639"
-titulo: "EXTRATO DE ADESAO"
+id: "dou:52564739"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESAO"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564739"
+id_materia: "24727639"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "163"
-orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 09/12/2026
 

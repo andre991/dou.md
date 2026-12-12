@@ -1,15 +1,20 @@
 ---
-id: "52488263"
-id_materia: "24674680"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52488263"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria da Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488263"
+id_materia: "24674680"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "184"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria da Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

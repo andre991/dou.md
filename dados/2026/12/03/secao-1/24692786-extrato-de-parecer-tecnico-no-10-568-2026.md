@@ -1,15 +1,20 @@
 ---
-id: "52466110"
-id_materia: "24692786"
-titulo: "EXTRATO DE PARECER TÉCNICO Nº 10.568/2026"
+id: "dou:52466110"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parecer Técnico"
+titulo: "EXTRATO DE PARECER TÉCNICO Nº 10.568/2026"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466110"
+id_materia: "24692786"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "12"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parecer Técnico — DOU 03/12/2026
 

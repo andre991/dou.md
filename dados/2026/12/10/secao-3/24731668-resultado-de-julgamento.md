@@ -1,15 +1,20 @@
 ---
-id: "52582393"
-id_materia: "24731668"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52582393"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/4ª Superintendência Regional - Aracaju/SE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582393"
+id_materia: "24731668"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "116"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/4ª Superintendência Regional - Aracaju/SE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 10/12/2026
 

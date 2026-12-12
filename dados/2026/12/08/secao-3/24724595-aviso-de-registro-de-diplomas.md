@@ -1,15 +1,20 @@
 ---
-id: "52547184"
-id_materia: "24724595"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52547184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547184"
+id_materia: "24724595"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "92"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 08/12/2026
 

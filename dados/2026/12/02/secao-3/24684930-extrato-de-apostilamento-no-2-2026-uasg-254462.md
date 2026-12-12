@@ -1,15 +1,20 @@
 ---
-id: "52453326"
-id_materia: "24684930"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 254462"
+id: "dou:52453326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 254462"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Infraestrutura dos Campi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453326"
+id_materia: "24684930"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "191"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Infraestrutura dos Campi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

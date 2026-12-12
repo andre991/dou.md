@@ -1,15 +1,20 @@
 ---
-id: "52473114"
-id_materia: "24695137"
-titulo: "DECISÃO PLENÁRIA Nº 1.729, DE 24 DE SETEMBRO DE 2026"
+id: "dou:52473114"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO PLENÁRIA Nº 1.729, DE 24 DE SETEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473114"
+id_materia: "24695137"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "322"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

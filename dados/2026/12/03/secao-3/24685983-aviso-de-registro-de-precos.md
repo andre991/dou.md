@@ -1,15 +1,20 @@
 ---
-id: "52463273"
-id_materia: "24685983"
-titulo: "AVISO DE REGISTRO DE PREÇOS"
+id: "dou:52463273"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463273"
+id_materia: "24685983"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "131"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 03/12/2026
 

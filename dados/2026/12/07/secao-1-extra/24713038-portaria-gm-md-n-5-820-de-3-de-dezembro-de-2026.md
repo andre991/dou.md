@@ -1,15 +1,20 @@
 ---
-id: "52512575"
-id_materia: "24713038"
-titulo: "PORTARIA GM-MD N° 5.820, de 3 de dezembro de 2026"
+id: "dou:52512575"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD N° 5.820, de 3 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512575"
+id_materia: "24713038"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "12"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

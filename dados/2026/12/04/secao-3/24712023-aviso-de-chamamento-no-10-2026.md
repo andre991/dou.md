@@ -1,15 +1,20 @@
 ---
-id: "52506025"
-id_materia: "24712023"
-titulo: "aviso DE CHAMAMENTO nº 10/2026"
+id: "dou:52506025"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso DE CHAMAMENTO nº 10/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE DAMOLÂNDIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506025"
+id_materia: "24712023"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "204"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE DAMOLÂNDIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

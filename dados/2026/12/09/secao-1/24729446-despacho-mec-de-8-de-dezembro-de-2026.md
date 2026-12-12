@@ -1,15 +1,20 @@
 ---
-id: "52574859"
-id_materia: "24729446"
-titulo: "DESPACHO MEC  DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52574859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO MEC  DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52574859"
+id_materia: "24729446"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "81"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

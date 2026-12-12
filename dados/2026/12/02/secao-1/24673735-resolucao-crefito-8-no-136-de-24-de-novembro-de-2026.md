@@ -1,16 +1,22 @@
 ---
-id: "52447477"
-id_materia: "24673735"
-titulo: "Resolução CREFITO-8 nº 136, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52447477"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CREFITO-8 nº 136, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA OITAVA REGIÃO"
+resumo: "Institui a Escola de Ética do Conselho Regional de Fisioterapia e Terapia Ocupacional da 8ª Região - CREFITO-8 e revoga a Resolução CREFITO-8 nº 92, de 20 de setembro de 2021."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447477"
+id_materia: "24673735"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "249"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA OITAVA REGIÃO"
 ementa: "Institui a Escola de Ética do Conselho Regional de Fisioterapia e Terapia Ocupacional da 8ª Região - CREFITO-8 e revoga a Resolução CREFITO-8 nº 92, de 20 de setembro de 2021."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52581928"
-id_materia: "24730050"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52581928"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pirpirituba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581928"
+id_materia: "24730050"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "235"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pirpirituba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52438979"
-id_materia: "24684385"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52438979"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE JARINU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=313"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438979"
+id_materia: "24684385"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "313"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE JARINU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=313"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52614526"
-id_materia: "24737105"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52614526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Osasco - SP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614526"
+id_materia: "24737105"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "117"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Osasco - SP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52483406"
-id_materia: "24697066"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52483406"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Fundação Nacional de Artes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483406"
+id_materia: "24697066"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Cultura/Fundação Nacional de Artes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

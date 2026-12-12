@@ -1,15 +1,20 @@
 ---
-id: "52603453"
-id_materia: "24736333"
-titulo: "DECISÃO SUPAS Nº 1.619, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52603453"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUPAS Nº 1.619, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603453"
+id_materia: "24736333"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "198"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

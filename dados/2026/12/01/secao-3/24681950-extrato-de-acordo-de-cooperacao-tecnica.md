@@ -1,15 +1,20 @@
 ---
-id: "52422106"
-id_materia: "24681950"
-titulo: "EXTRATO DE   ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52422106"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE   ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422106"
+id_materia: "24681950"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "91"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 01/12/2026
 

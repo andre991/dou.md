@@ -1,15 +1,20 @@
 ---
-id: "52426665"
-id_materia: "24683712"
-titulo: "PORTARIA CGAU/AGU Nº 203, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGAU/AGU Nº 203, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Advocacia-Geral da União/Corregedoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426665"
+id_materia: "24683712"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "4"
-orgao: "Presidência da República/Advocacia-Geral da União/Corregedoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

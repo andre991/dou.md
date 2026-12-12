@@ -1,15 +1,20 @@
 ---
-id: "52538629"
-id_materia: "24720084"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52538629"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria de Ciência e Tecnologia para o Desenvolvimento Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538629"
+id_materia: "24720084"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria de Ciência e Tecnologia para o Desenvolvimento Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Fomento — DOU 08/12/2026
 

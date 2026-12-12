@@ -1,15 +1,20 @@
 ---
-id: "52494508"
-id_materia: "24700292"
-titulo: "EDITAL ENAP Nº 341, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52494508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL ENAP Nº 341, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494508"
+id_materia: "24700292"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "109"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 04/12/2026
 

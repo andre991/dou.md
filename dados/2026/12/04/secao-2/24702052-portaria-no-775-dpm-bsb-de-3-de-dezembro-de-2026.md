@@ -1,15 +1,20 @@
 ---
-id: "52497749"
-id_materia: "24702052"
-titulo: "PORTARIA Nº 775/DPM-BSB, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52497749"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 775/DPM-BSB, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Vice-Diretor DPM-BSB"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497749"
+id_materia: "24702052"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Vice-Diretor DPM-BSB"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

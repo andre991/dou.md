@@ -1,15 +1,20 @@
 ---
-id: "52604779"
-id_materia: "24737175"
-titulo: "PORTARIA DGP/PF Nº 4.694, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604779"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF Nº 4.694, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604779"
+id_materia: "24737175"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "45"
-orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

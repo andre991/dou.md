@@ -1,15 +1,20 @@
 ---
-id: "52512566"
-id_materia: "24713035"
-titulo: "RESOLUÇÃO Nº 10, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52512566"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "RESOLUÇÃO Nº 10, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512566"
+id_materia: "24713035"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "365"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

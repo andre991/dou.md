@@ -1,15 +1,20 @@
 ---
-id: "52593960"
-id_materia: "24732613"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52593960"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE FORTUNA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593960"
+id_materia: "24732613"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "206"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE FORTUNA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

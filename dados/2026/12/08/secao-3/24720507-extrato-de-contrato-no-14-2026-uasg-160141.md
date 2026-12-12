@@ -1,15 +1,20 @@
 ---
-id: "52550053"
-id_materia: "24720507"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 160141"
+id: "dou:52550053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 160141"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550053"
+id_materia: "24720507"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "19"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

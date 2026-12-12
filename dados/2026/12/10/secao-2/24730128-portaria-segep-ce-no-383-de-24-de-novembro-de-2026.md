@@ -1,15 +1,20 @@
 ---
-id: "52580375"
-id_materia: "24730128"
-titulo: "PORTARIA SEGEP/CE Nº 383, DE 24 DE novembro DE 2026"
+id: "dou:52580375"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEGEP/CE Nº 383, DE 24 DE novembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Ceará/Serviço de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580375"
+id_materia: "24730128"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "50"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Ceará/Serviço de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

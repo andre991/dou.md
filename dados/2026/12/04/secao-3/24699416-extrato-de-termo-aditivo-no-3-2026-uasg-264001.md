@@ -1,15 +1,20 @@
 ---
-id: "52507134"
-id_materia: "24699416"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 264001"
+id: "dou:52507134"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 264001"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507134"
+id_materia: "24699416"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

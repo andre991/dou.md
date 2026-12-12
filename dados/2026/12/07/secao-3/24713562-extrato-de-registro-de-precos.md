@@ -1,15 +1,20 @@
 ---
-id: "52515459"
-id_materia: "24713562"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52515459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515459"
+id_materia: "24713562"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "225"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 07/12/2026
 

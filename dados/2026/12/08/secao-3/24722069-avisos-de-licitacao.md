@@ -1,15 +1,20 @@
 ---
-id: "52543628"
-id_materia: "24722069"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52543628"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Vera Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543628"
+id_materia: "24722069"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "200"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Vera Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

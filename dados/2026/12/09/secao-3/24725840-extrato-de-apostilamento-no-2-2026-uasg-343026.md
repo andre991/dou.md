@@ -1,15 +1,20 @@
 ---
-id: "52569660"
-id_materia: "24725840"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 343026"
+id: "dou:52569660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 343026"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569660"
+id_materia: "24725840"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "14"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

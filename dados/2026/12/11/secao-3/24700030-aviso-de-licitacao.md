@@ -1,15 +1,20 @@
 ---
-id: "52605499"
-id_materia: "24700030"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52605499"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado de Goiás/SECRETARIA DE ESTADO DA EDUCAÇÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605499"
+id_materia: "24700030"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "209"
-orgao: "Governo do Estado/Governo do Estado de Goiás/SECRETARIA DE ESTADO DA EDUCAÇÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52536822"
-id_materia: "24714174"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52536822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536822"
+id_materia: "24714174"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "222"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

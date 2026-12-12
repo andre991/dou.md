@@ -1,15 +1,20 @@
 ---
-id: "52494322"
-id_materia: "24700413"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52494322"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Santo Augusto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494322"
+id_materia: "24700413"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "52"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Santo Augusto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

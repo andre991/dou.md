@@ -1,15 +1,20 @@
 ---
-id: "52458527"
-id_materia: "24685661"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52458527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458527"
+id_materia: "24685661"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "35"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52537942"
-id_materia: "24719759"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52537942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537942"
+id_materia: "24719759"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "133"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550671"
-id_materia: "24718027"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155900"
+id: "dou:52550671"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155900"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Doutor  Horácio Carlos Penepucci"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550671"
+id_materia: "24718027"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "83"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Doutor  Horácio Carlos Penepucci"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

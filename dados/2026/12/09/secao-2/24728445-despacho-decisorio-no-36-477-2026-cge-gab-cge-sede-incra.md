@@ -1,15 +1,20 @@
 ---
-id: "52566733"
-id_materia: "24728445"
-titulo: "DESPACHO DECISÓRIO Nº 36.477/2026/CGE-GAB/CGE/SEDE/INCRA"
+id: "dou:52566733"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO Nº 36.477/2026/CGE-GAB/CGE/SEDE/INCRA"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Corregedoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566733"
+id_materia: "24728445"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "11"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Corregedoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

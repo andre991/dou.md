@@ -1,15 +1,20 @@
 ---
-id: "52415400"
-id_materia: "24675072"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52415400"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Governador Edison Lobão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415400"
+id_materia: "24675072"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "180"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Governador Edison Lobão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52521423"
-id_materia: "24716971"
-titulo: "EXTRATO DE CESSÃO DE USO"
+id: "dou:52521423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "EXTRATO DE CESSÃO DE USO"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521423"
+id_materia: "24716971"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "67"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 07/12/2026
 

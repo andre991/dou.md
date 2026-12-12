@@ -1,16 +1,22 @@
 ---
-id: "52579348"
-id_materia: "24729660"
-titulo: "PORTARIA MAPA Nº 984, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52579348"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MAPA Nº 984, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
+resumo: "Delega competência aos titulares dos Órgãos Singulares, aos Diretores do Instituto Nacional de Meteorologia e da Comissão Executiva do Plano da Lavoura Cacaueira e ao Subsecretário de Governança das Superintendências para a prática de atos relativos à administração de uso de imóveis da União sob responsabilidade do Ministério da Agricultura e Pecuária."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579348"
+id_materia: "24729660"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
 ementa: "Delega competência aos titulares dos Órgãos Singulares, aos Diretores do Instituto Nacional de Meteorologia e da Comissão Executiva do Plano da Lavoura Cacaueira e ao Subsecretário de Governança das Superintendências para a prática de atos relativos à administração de uso de imóveis da União sob responsabilidade do Ministério da Agricultura e Pecuária."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

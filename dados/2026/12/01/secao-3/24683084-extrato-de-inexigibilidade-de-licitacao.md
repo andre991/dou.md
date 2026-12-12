@@ -1,15 +1,20 @@
 ---
-id: "52427173"
-id_materia: "24683084"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52427173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DO MARANHÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427173"
+id_materia: "24683084"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "149"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DO MARANHÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

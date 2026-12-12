@@ -1,15 +1,20 @@
 ---
-id: "52547971"
-id_materia: "24721496"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 312/2026 - UASG 152711"
+id: "dou:52547971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 312/2026 - UASG 152711"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Natal-Centro Histórico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547971"
+id_materia: "24721496"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "42"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Natal-Centro Histórico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

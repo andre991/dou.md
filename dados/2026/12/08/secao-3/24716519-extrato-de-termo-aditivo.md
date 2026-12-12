@@ -1,15 +1,20 @@
 ---
-id: "52540918"
-id_materia: "24716519"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52540918"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N3 BSB"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540918"
+id_materia: "24716519"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "12"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N3 BSB"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

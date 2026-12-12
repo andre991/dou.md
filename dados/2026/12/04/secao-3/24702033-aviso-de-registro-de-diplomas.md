@@ -1,15 +1,20 @@
 ---
-id: "52501907"
-id_materia: "24702033"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52501907"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/EXC EDUCACIONAL LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501907"
+id_materia: "24702033"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "178"
-orgao: "Ineditoriais/EXC EDUCACIONAL LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

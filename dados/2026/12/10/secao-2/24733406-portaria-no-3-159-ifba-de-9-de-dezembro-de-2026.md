@@ -1,15 +1,20 @@
 ---
-id: "52586213"
-id_materia: "24733406"
-titulo: "PORTARIA Nº 3.159/IFBA, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52586213"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.159/IFBA, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Administração e Pagamento/REI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586213"
+id_materia: "24733406"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "17"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Administração e Pagamento/REI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

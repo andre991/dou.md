@@ -1,15 +1,20 @@
 ---
-id: "52603726"
-id_materia: "24736884"
-titulo: "PORTARIA Nº 4.592/GAB/REI/IFPI, de 9 de dezembro de 2026"
+id: "dou:52603726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.592/GAB/REI/IFPI, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603726"
+id_materia: "24736884"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "23"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

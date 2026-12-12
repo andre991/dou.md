@@ -1,15 +1,20 @@
 ---
-id: "52476630"
-id_materia: "24696079"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52476630"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Porto de Móz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=266"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476630"
+id_materia: "24696079"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "266"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Porto de Móz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=266"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

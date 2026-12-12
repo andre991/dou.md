@@ -1,16 +1,22 @@
 ---
-id: "52560468"
-id_materia: "24725707"
-titulo: "RESOLUÇÃO GECEX Nº 998, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52560468"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 998, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Altera o Anexo IX da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão de produtos na Lista de Elevações Tarifárias por Razões de Desequilíbrios Comerciais Derivados da Conjuntura Econômica Internacional."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560468"
+id_materia: "24725707"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "5"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Altera o Anexo IX da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão de produtos na Lista de Elevações Tarifárias por Razões de Desequilíbrios Comerciais Derivados da Conjuntura Econômica Internacional."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

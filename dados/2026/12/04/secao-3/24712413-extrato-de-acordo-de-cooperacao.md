@@ -1,15 +1,20 @@
 ---
-id: "52506217"
-id_materia: "24712413"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52506217"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-04"
+orgao: "Presidência da República/Secretaria de Comunicação Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506217"
+id_materia: "24712413"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Secretaria de Comunicação Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 04/12/2026
 

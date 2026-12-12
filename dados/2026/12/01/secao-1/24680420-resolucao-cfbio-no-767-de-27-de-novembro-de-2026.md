@@ -1,16 +1,22 @@
 ---
-id: "52418662"
-id_materia: "24680420"
-titulo: "RESOLUÇÃO CFBIO Nº 767, de 27 DE NOVEMBRO DE 2026"
+id: "dou:52418662"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFBIO Nº 767, de 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Biologia"
+resumo: "Dispõe sobre a intervenção administrativa, de caráter temporário e saneador, no âmbito do Conselho Regional de Biologia da 1ª Região - CRBio-01."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418662"
+id_materia: "24680420"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "215"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Biologia"
 ementa: "Dispõe sobre a intervenção administrativa, de caráter temporário e saneador, no âmbito do Conselho Regional de Biologia da 1ª Região - CRBio-01."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

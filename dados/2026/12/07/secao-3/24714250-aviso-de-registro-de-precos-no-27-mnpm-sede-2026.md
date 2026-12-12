@@ -1,15 +1,20 @@
 ---
-id: "52522261"
-id_materia: "24714250"
-titulo: "AVISO DE REGISTRO DE PREÇOS nº 27/MNPM/SEDE/2026"
+id: "dou:52522261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE REGISTRO DE PREÇOS nº 27/MNPM/SEDE/2026"
+data: "2026-12-07"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria Executiva/Diretoria de Operações/Superintendência de Manutenção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522261"
+id_materia: "24714250"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "126"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria Executiva/Diretoria de Operações/Superintendência de Manutenção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 07/12/2026
 

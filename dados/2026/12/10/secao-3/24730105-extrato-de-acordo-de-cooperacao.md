@@ -1,15 +1,20 @@
 ---
-id: "52577579"
-id_materia: "24730105"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52577579"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria de Política Agrícola e Informações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577579"
+id_materia: "24730105"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "34"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria de Política Agrícola e Informações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 10/12/2026
 

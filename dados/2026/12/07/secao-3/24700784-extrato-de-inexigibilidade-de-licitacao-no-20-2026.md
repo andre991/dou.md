@@ -1,15 +1,20 @@
 ---
-id: "52510432"
-id_materia: "24700784"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 20/2026"
+id: "dou:52510432"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 20/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patrocínio do Muriaé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510432"
+id_materia: "24700784"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "216"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patrocínio do Muriaé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

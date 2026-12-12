@@ -1,15 +1,20 @@
 ---
-id: "52604296"
-id_materia: "24735783"
-titulo: "PORTARIA DE PESSOAL IBAMA Nº 2.556, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL IBAMA Nº 2.556, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604296"
+id_materia: "24735783"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "48"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

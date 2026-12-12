@@ -1,15 +1,20 @@
 ---
-id: "52438376"
-id_materia: "24685703"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52438376"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Subdiretoria de Apoio Administrativo/Grupamento de Apoio de Canoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438376"
+id_materia: "24685703"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "34"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Subdiretoria de Apoio Administrativo/Grupamento de Apoio de Canoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 02/12/2026
 

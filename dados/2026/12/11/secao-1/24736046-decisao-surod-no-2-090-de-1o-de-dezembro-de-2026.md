@@ -1,15 +1,20 @@
 ---
-id: "52603459"
-id_materia: "24736046"
-titulo: "DECISÃO SUROD Nº 2.090, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52603459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.090, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=194"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603459"
+id_materia: "24736046"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "194"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=194"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

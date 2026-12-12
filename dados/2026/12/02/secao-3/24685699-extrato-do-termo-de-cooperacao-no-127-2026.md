@@ -1,15 +1,20 @@
 ---
-id: "52438334"
-id_materia: "24685699"
-titulo: "Extrato do Termo de Cooperação nº  127/2026"
+id: "dou:52438334"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato do Termo de Cooperação nº  127/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438334"
+id_materia: "24685699"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "97"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

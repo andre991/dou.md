@@ -1,15 +1,20 @@
 ---
-id: "52418905"
-id_materia: "24669212"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52418905"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418905"
+id_materia: "24669212"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "16"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

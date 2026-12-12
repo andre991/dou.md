@@ -1,16 +1,22 @@
 ---
-id: "52556478"
-id_materia: "24724966"
-titulo: "LEI Nº 15.577, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556478"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.577, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Legislativo"
+resumo: "Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural (CPR); autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos; e revoga a Medida Provisória nº 1.376, de 15 de julho de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556478"
+id_materia: "24724966"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "2"
-orgao: "Atos do Poder Legislativo"
 ementa: "Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural (CPR); autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos; e revoga a Medida Provisória nº 1.376, de 15 de julho de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 08/12/2026
 

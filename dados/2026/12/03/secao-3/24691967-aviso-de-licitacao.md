@@ -1,15 +1,20 @@
 ---
-id: "52464934"
-id_materia: "24691967"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52464934"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464934"
+id_materia: "24691967"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "162"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

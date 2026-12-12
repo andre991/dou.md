@@ -1,15 +1,20 @@
 ---
-id: "52527173"
-id_materia: "24716422"
-titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 155570"
+id: "dou:52527173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 155570"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Frederico Westphalen"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527173"
+id_materia: "24716422"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "37"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Frederico Westphalen"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

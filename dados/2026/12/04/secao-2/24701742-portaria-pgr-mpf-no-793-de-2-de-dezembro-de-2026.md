@@ -1,15 +1,20 @@
 ---
-id: "52497083"
-id_materia: "24701742"
-titulo: "PORTARIA PGR/MPF Nº 793, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52497083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGR/MPF Nº 793, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497083"
+id_materia: "24701742"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "66"
-orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

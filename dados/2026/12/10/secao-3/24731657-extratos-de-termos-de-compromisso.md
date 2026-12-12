@@ -1,15 +1,20 @@
 ---
-id: "52582670"
-id_materia: "24731657"
-titulo: "EXTRATOS DE TERMOS DE COMPROMISSO"
+id: "dou:52582670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATOS DE TERMOS DE COMPROMISSO"
+data: "2026-12-10"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Desenvolvimento da Política de Financiamento ao Esporte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582670"
+id_materia: "24731657"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "99"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Desenvolvimento da Política de Financiamento ao Esporte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 10/12/2026
 

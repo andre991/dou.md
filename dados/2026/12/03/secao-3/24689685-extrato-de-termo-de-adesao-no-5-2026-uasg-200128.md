@@ -1,15 +1,20 @@
 ---
-id: "52481126"
-id_materia: "24689685"
-titulo: "EXTRATO DE TERMO DE ADESãO Nº 5/2026 - UASG 200128"
+id: "dou:52481126"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESãO Nº 5/2026 - UASG 200128"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481126"
+id_materia: "24689685"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 03/12/2026
 

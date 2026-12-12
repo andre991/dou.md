@@ -1,15 +1,20 @@
 ---
-id: "52563538"
-id_materia: "24722581"
-titulo: "Aviso de Licitação"
+id: "dou:52563538"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "Aviso de Licitação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563538"
+id_materia: "24722581"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "264"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 09/12/2026
 

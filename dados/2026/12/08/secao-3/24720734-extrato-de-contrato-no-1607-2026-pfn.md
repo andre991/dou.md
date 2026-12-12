@@ -1,15 +1,20 @@
 ---
-id: "52540000"
-id_materia: "24720734"
-titulo: "EXTRATO DE CONTRATO Nº 1607/2026/PFN"
+id: "dou:52540000"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 1607/2026/PFN"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540000"
+id_materia: "24720734"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "95"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

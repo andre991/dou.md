@@ -1,15 +1,20 @@
 ---
-id: "52603573"
-id_materia: "24735478"
-titulo: "Despacho dE 7 de dezembro de 2026"
+id: "dou:52603573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho dE 7 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603573"
+id_materia: "24735478"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "190"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

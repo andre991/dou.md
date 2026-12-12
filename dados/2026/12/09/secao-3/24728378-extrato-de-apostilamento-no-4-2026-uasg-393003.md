@@ -1,15 +1,20 @@
 ---
-id: "52568958"
-id_materia: "24728378"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 393003"
+id: "dou:52568958"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 393003"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568958"
+id_materia: "24728378"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "216"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

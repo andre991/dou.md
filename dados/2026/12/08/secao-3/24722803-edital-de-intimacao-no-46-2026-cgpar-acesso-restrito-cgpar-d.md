@@ -1,15 +1,20 @@
 ---
-id: "52544030"
-id_materia: "24722803"
-titulo: "EDITAL DE INTIMAÇÃO Nº 46/2026/CGPAR-ACESSO RESTRITO/CGPAR/DIREP/SIPRI"
+id: "dou:52544030"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO Nº 46/2026/CGPAR-ACESSO RESTRITO/CGPAR/DIREP/SIPRI"
+data: "2026-12-08"
+orgao: "Controladoria-Geral da União/Secretaria de Integridade Privada/Diretoria de Responsabilização de Entes Privados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544030"
+id_materia: "24722803"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "163"
-orgao: "Controladoria-Geral da União/Secretaria de Integridade Privada/Diretoria de Responsabilização de Entes Privados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 08/12/2026
 

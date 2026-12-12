@@ -1,15 +1,20 @@
 ---
-id: "52470284"
-id_materia: "24694415"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52470284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Itamarati"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470284"
+id_materia: "24694415"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "226"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Itamarati"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

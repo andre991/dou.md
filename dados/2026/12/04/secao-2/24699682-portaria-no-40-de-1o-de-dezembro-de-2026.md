@@ -1,15 +1,20 @@
 ---
-id: "52493064"
-id_materia: "24699682"
-titulo: "PORTARIA Nº 40, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52493064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 40, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493064"
+id_materia: "24699682"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "13"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52436666"
-id_materia: "24684528"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52436666"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436666"
+id_materia: "24684528"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52418848"
-id_materia: "24680587"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52418848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária no Rio Grande do Norte/Diretoria do Foro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418848"
+id_materia: "24680587"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "147"
-orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária no Rio Grande do Norte/Diretoria do Foro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

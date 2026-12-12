@@ -1,15 +1,20 @@
 ---
-id: "52423010"
-id_materia: "24682325"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52423010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423010"
+id_materia: "24682325"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 01/12/2026
 

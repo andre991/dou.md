@@ -1,15 +1,20 @@
 ---
-id: "52515249"
-id_materia: "24713262"
-titulo: "Aviso DE Licitação"
+id: "dou:52515249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso DE Licitação"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de José de Freitas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515249"
+id_materia: "24713262"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "241"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de José de Freitas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 07/12/2026
 

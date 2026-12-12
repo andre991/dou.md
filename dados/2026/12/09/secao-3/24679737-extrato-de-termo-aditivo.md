@@ -1,15 +1,20 @@
 ---
-id: "52558583"
-id_materia: "24679737"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52558583"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558583"
+id_materia: "24679737"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "228"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

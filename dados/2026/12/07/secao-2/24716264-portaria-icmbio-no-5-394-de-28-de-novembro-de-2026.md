@@ -1,15 +1,20 @@
 ---
-id: "52520046"
-id_materia: "24716264"
-titulo: "PORTARIA ICMBIO Nº 5.394, DE 28 DE NOVEMBRO DE 2026"
+id: "dou:52520046"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ICMBIO Nº 5.394, DE 28 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520046"
+id_materia: "24716264"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "55"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

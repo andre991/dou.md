@@ -1,16 +1,22 @@
 ---
-id: "52471590"
-id_materia: "24695587"
-titulo: "PORTARIA SERMOP/MPA Nº 863, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471590"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 863, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Revoga a Portaria n° 757, de 26 de Agosto de 2026, da Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura, que suspendeu a Autorização de Pesca da embarcação RONI , inscrita no Registro Geral da Atividade Pesqueira n° SC-0034674-V5."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471590"
+id_materia: "24695587"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "176"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Revoga a Portaria n° 757, de 26 de Agosto de 2026, da Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura, que suspendeu a Autorização de Pesca da embarcação RONI , inscrita no Registro Geral da Atividade Pesqueira n° SC-0034674-V5."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

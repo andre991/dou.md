@@ -1,15 +1,20 @@
 ---
-id: "52444083"
-id_materia: "24687740"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52444083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Olhos DÁgua"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444083"
+id_materia: "24687740"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "273"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Olhos DÁgua"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52421125"
-id_materia: "24680610"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 365/SEMADS/GAB/ASSEJUR/2026"
+id: "dou:52421125"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 365/SEMADS/GAB/ASSEJUR/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421125"
+id_materia: "24680610"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "222"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 01/12/2026
 

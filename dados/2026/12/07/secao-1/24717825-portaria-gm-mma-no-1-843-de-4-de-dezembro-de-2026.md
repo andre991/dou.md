@@ -1,16 +1,22 @@
 ---
-id: "52523369"
-id_materia: "24717825"
-titulo: "PORTARIA GM/MMA Nº 1.843, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52523369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MMA Nº 1.843, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
+resumo: "Habilita a A GENTE RECICLA SOLUÇÃO EM RECICLAGEM S.A. como entidade gestora de sistemas de logística reversa de embalagens em geral."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=123"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523369"
+id_materia: "24717825"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "123"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
 ementa: "Habilita a A GENTE RECICLA SOLUÇÃO EM RECICLAGEM S.A. como entidade gestora de sistemas de logística reversa de embalagens em geral."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=123"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

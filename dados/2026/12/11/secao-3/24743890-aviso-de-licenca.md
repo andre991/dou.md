@@ -1,15 +1,20 @@
 ---
-id: "52614661"
-id_materia: "24743890"
-titulo: "AVISO DE LICENÇA"
+id: "dou:52614661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICENÇA"
+data: "2026-12-11"
+orgao: "Ineditoriais/Serviço Social da Indústria/DEPARTAMENTO REGIONAL DO MARANHÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614661"
+id_materia: "24743890"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "203"
-orgao: "Ineditoriais/Serviço Social da Indústria/DEPARTAMENTO REGIONAL DO MARANHÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

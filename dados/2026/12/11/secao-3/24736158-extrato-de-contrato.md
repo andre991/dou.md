@@ -1,15 +1,20 @@
 ---
-id: "52601364"
-id_materia: "24736158"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52601364"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601364"
+id_materia: "24736158"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "89"
-orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

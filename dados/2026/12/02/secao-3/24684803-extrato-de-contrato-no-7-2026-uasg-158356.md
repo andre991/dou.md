@@ -1,15 +1,20 @@
 ---
-id: "52457949"
-id_materia: "24684803"
-titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 158356"
+id: "dou:52457949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 158356"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Picos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457949"
+id_materia: "24684803"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "80"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Picos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

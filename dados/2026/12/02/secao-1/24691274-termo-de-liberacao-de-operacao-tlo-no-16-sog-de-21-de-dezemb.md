@@ -1,15 +1,20 @@
 ---
-id: "52450765"
-id_materia: "24691274"
-titulo: "TERMO DE LIBERAÇÃO DE OPERAÇÃO - TLO Nº 16-SOG, DE 21 DE DEZEMBRO DE 2026"
+id: "dou:52450765"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Liberação de Operação"
+titulo: "TERMO DE LIBERAÇÃO DE OPERAÇÃO - TLO Nº 16-SOG, DE 21 DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450765"
+id_materia: "24691274"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "160"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Liberação de Operação — DOU 02/12/2026
 

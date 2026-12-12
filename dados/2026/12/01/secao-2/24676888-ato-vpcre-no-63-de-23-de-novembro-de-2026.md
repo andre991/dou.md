@@ -1,15 +1,20 @@
 ---
-id: "52414279"
-id_materia: "24676888"
-titulo: "ATO VPCRE Nº 63, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52414279"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO VPCRE Nº 63, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Vice-Presidência e Corregedoria Regional Eleitoral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414279"
+id_materia: "24676888"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "86"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Vice-Presidência e Corregedoria Regional Eleitoral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

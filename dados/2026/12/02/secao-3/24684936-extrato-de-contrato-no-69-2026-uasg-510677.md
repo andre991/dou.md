@@ -1,15 +1,20 @@
 ---
-id: "52455990"
-id_materia: "24684936"
-titulo: "EXTRATO DE CONTRATO Nº 69/2026 - UASG 510677"
+id: "dou:52455990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 69/2026 - UASG 510677"
+data: "2026-12-02"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Nordeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455990"
+id_materia: "24684936"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "177"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Nordeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52511377"
-id_materia: "24696771"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52511377"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-07"
+orgao: "Ineditoriais/Faculdade Educamais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511377"
+id_materia: "24696771"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "172"
-orgao: "Ineditoriais/Faculdade Educamais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52441653"
-id_materia: "24686831"
-titulo: "PORTARIA GDG Nº 239, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52441653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GDG Nº 239, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Supremo Tribunal Federal/Secretaria do Tribunal/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441653"
+id_materia: "24686831"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "68"
-orgao: "Poder Judiciário/Supremo Tribunal Federal/Secretaria do Tribunal/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

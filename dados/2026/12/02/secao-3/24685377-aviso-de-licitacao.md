@@ -1,15 +1,20 @@
 ---
-id: "52437848"
-id_materia: "24685377"
-titulo: "AVISO de licitação"
+id: "dou:52437848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO de licitação"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria de Operações e Abastecimento/Superintendência de Operações Comerciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437848"
+id_materia: "24685377"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "57"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria de Operações e Abastecimento/Superintendência de Operações Comerciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

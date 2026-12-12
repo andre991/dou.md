@@ -1,15 +1,20 @@
 ---
-id: "52469293"
-id_materia: "24689555"
-titulo: "EXTRATOS DE  TERMO DE AUTORIZAÇÃO DE USO"
+id: "dou:52469293"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Uso"
+titulo: "EXTRATOS DE  TERMO DE AUTORIZAÇÃO DE USO"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469293"
+id_materia: "24689555"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "213"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Uso — DOU 03/12/2026
 

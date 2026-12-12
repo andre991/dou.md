@@ -1,15 +1,20 @@
 ---
-id: "52493511"
-id_materia: "24699838"
-titulo: "PORTARIA SUDENE N° 188, DE 27 DE OUTUBRO DE 2026"
+id: "dou:52493511"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUDENE N° 188, DE 27 DE OUTUBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493511"
+id_materia: "24699838"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "54"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

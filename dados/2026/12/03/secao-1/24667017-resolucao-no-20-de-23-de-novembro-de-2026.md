@@ -1,16 +1,22 @@
 ---
-id: "52462760"
-id_materia: "24667017"
-titulo: "Resolução Nº 20, DE 23 DE novembro DE 2026"
+id: "dou:52462760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução Nº 20, DE 23 DE novembro DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Psicologia"
+resumo: "Aprova a 3ª Reformulação Orçamentária do Conselho Regional de Psicologia da 8ª Região (CRP-8/PR) para o exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=325"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462760"
+id_materia: "24667017"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "325"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Psicologia"
 ementa: "Aprova a 3ª Reformulação Orçamentária do Conselho Regional de Psicologia da 8ª Região (CRP-8/PR) para o exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=325"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

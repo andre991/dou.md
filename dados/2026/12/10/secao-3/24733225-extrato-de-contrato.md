@@ -1,15 +1,20 @@
 ---
-id: "52585721"
-id_materia: "24733225"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52585721"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE AMÉRICA DOURADA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585721"
+id_materia: "24733225"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "190"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE AMÉRICA DOURADA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

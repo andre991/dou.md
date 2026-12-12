@@ -1,15 +1,20 @@
 ---
-id: "52469179"
-id_materia: "24694333"
-titulo: "PORTARIA  DAP/DGP/C Ex Nº 1.050, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52469179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  DAP/DGP/C Ex Nº 1.050, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal/Diretoria de Assistência ao Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469179"
+id_materia: "24694333"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "6"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal/Diretoria de Assistência ao Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

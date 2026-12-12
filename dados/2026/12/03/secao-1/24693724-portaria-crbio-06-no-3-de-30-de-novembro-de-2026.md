@@ -1,16 +1,22 @@
 ---
-id: "52468555"
-id_materia: "24693724"
-titulo: "PORTARIA CRBio-06 Nº 3, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52468555"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRBio-06 Nº 3, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Biologia da 6ª Região"
+resumo: "Fixa os percentuais de desconto para o pagamento integral, em cota única, das anuidades de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=326"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468555"
+id_materia: "24693724"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "326"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Biologia da 6ª Região"
 ementa: "Fixa os percentuais de desconto para o pagamento integral, em cota única, das anuidades de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=326"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52419406"
-id_materia: "24679852"
-titulo: "PORTARIA Nº 772, DE 12 DE NOVEMBRO DE 2026"
+id: "dou:52419406"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 772, DE 12 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Biologia da 3ª Região"
+resumo: "Dispõe sobre descontos aplicados nas anuidades para pessoas físicas e jurídicas no exercício de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419406"
+id_materia: "24679852"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Biologia da 3ª Região"
 ementa: "Dispõe sobre descontos aplicados nas anuidades para pessoas físicas e jurídicas no exercício de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

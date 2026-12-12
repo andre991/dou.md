@@ -1,16 +1,22 @@
 ---
-id: "52556484"
-id_materia: "24725016"
-titulo: "LEI Nº 15.574, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.574, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Legislativo"
+resumo: "Altera a Lei nº 9.393, de 19 de dezembro de 1996, para considerar como efetivamente utilizada a área dos imóveis rurais que estejam comprovadamente situados em área de ocorrência de calamidade pública da qual resulte frustração de safras ou destruição de pastagens, para efeitos de Imposto sobre a Propriedade Territorial Rural (ITR)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556484"
+id_materia: "24725016"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Altera a Lei nº 9.393, de 19 de dezembro de 1996, para considerar como efetivamente utilizada a área dos imóveis rurais que estejam comprovadamente situados em área de ocorrência de calamidade pública da qual resulte frustração de safras ou destruição de pastagens, para efeitos de Imposto sobre a Propriedade Territorial Rural (ITR)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 08/12/2026
 

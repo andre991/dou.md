@@ -1,15 +1,20 @@
 ---
-id: "52456338"
-id_materia: "24686008"
-titulo: "EXTRATO DE CONTRATO Nº 132/2026 - UASG 158122"
+id: "dou:52456338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 132/2026 - UASG 158122"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Betim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456338"
+id_materia: "24686008"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "74"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Betim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

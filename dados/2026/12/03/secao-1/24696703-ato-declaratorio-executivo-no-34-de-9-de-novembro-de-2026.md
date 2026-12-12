@@ -1,16 +1,22 @@
 ---
-id: "52474284"
-id_materia: "24696703"
-titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 34, DE  9 DE NOVEMBRO DE 2026"
+id: "dou:52474284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 34, DE  9 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Alfândega da Receita Federal do Brasil em Recife"
+resumo: "Inclusão no Registro de Ajudantes de Despachantes Aduaneiros."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474284"
+id_materia: "24696703"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "145"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Alfândega da Receita Federal do Brasil em Recife"
 ementa: "Inclusão no Registro de Ajudantes de Despachantes Aduaneiros."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

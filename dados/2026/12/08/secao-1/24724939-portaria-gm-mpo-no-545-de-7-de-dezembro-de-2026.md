@@ -1,16 +1,22 @@
 ---
-id: "52555698"
-id_materia: "24724939"
-titulo: "PORTARIA GM/MPO Nº 545, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52555698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 545, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Educação; da Justiça e Segurança Pública; de Minas e Energia; e da Saúde, crédito suplementar no valor de R$ 2.061.980.237,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52555698"
+id_materia: "24724939"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "137"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Educação; da Justiça e Segurança Pública; de Minas e Energia; e da Saúde, crédito suplementar no valor de R$ 2.061.980.237,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52466125"
-id_materia: "24692800"
-titulo: "EXTRATO DE ATA DA REUNIÃO ORDINÁRIA Nº 565, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52466125"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE ATA DA REUNIÃO ORDINÁRIA Nº 565, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre/Conselho de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466125"
+id_materia: "24692800"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "131"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre/Conselho de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 03/12/2026
 

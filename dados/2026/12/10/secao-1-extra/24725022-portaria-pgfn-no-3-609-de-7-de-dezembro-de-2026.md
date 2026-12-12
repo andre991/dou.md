@@ -1,16 +1,22 @@
 ---
-id: "52556750"
-id_materia: "24725022"
-titulo: "PORTARIA PGFN Nº 3.609, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556750"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGFN Nº 3.609, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
+resumo: "Altera a Portaria PGFN nº 6.480, de 6 de março de 2020, que disciplina o Processo Simplificado de Seleção - PSS no âmbito da Procuradoria-Geral da Fazenda Nacional."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556750"
+id_materia: "24725022"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "10"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
 ementa: "Altera a Portaria PGFN nº 6.480, de 6 de março de 2020, que disciplina o Processo Simplificado de Seleção - PSS no âmbito da Procuradoria-Geral da Fazenda Nacional."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

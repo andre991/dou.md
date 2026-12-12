@@ -1,15 +1,20 @@
 ---
-id: "52607828"
-id_materia: "24727215"
-titulo: "AVISO DE  REGISTRO DE DIPLOMA"
+id: "dou:52607828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Regulamentar"
+titulo: "AVISO DE  REGISTRO DE DIPLOMA"
+data: "2026-12-11"
+orgao: "Ineditoriais/CENTRO DE ESTUDOS DE ADMINISTRAÇÃO E MARKETING CEAM LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607828"
+id_materia: "24727215"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "198"
-orgao: "Ineditoriais/CENTRO DE ESTUDOS DE ADMINISTRAÇÃO E MARKETING CEAM LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Regulamentar — DOU 11/12/2026
 

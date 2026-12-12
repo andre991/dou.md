@@ -1,16 +1,22 @@
 ---
-id: "52471575"
-id_materia: "24695606"
-titulo: "RESOLUÇÃO GECEX Nº 996, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471575"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 996, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Altera os Anexos V e VI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão de produtos na Lista de Exceções à Tarifa Externa Comum e na Lista de Exceções de Bens de Informática e Telecomunicações e Bens de Capital."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471575"
+id_materia: "24695606"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "10"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Altera os Anexos V e VI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão de produtos na Lista de Exceções à Tarifa Externa Comum e na Lista de Exceções de Bens de Informática e Telecomunicações e Bens de Capital."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

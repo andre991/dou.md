@@ -1,15 +1,20 @@
 ---
-id: "52543205"
-id_materia: "24722460"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52543205"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica Presidente Vargas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543205"
+id_materia: "24722460"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica Presidente Vargas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 08/12/2026
 

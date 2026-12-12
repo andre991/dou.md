@@ -1,15 +1,20 @@
 ---
-id: "52465150"
-id_materia: "24692038"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52465150"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Protocolo de Intenção"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria do Patrimônio Histórico e Documentação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465150"
+id_materia: "24692038"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "37"
-orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria do Patrimônio Histórico e Documentação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Protocolo de Intenção — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52613551"
-id_materia: "24736101"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52613551"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São Mamede"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613551"
+id_materia: "24736101"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "266"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São Mamede"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416235"
-id_materia: "24679730"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52416235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Mandioca e Fruticultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416235"
+id_materia: "24679730"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Mandioca e Fruticultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607936"
-id_materia: "24738288"
-titulo: "EXTRATO DO TERMO DE CREDENCIAMENTO Nº 223/2026"
+id: "dou:52607936"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO TERMO DE CREDENCIAMENTO Nº 223/2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Programa de Saúde e Assistência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607936"
+id_materia: "24738288"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "177"
-orgao: "Ministério Público da União/Programa de Saúde e Assistência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

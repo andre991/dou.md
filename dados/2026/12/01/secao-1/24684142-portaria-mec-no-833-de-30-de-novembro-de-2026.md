@@ -1,16 +1,22 @@
 ---
-id: "52430831"
-id_materia: "24684142"
-titulo: "PORTARIA MEC Nº 833, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52430831"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 833, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Institui a Rede Nacional dos Centros de Formação das Secretarias de Educação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430831"
+id_materia: "24684142"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "122"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Institui a Rede Nacional dos Centros de Formação das Secretarias de Educação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

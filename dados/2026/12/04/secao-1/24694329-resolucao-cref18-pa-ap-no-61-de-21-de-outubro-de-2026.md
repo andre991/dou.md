@@ -1,16 +1,22 @@
 ---
-id: "52489970"
-id_materia: "24694329"
-titulo: "RESOLUÇÃO CREF18/PA-AP Nº 61, DE 21 DE OUTUBRO DE 2026"
+id: "dou:52489970"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF18/PA-AP Nº 61, DE 21 DE OUTUBRO DE 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA da 18ª Região"
+resumo: "Dispõe sobre o credenciamento, a nomeação, a atuação, os deveres, os impedimentos e a verba indenizatória do Defensor Dativo nos Processos Ético-Disciplinares - PED e nos Processos Administrativos de Responsabilização da Pessoa Jurídica - PAR/PJ que tramitam no Conselho Regional de Educação Física da 18ª Região - CREF18/PA-AP."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489970"
+id_materia: "24694329"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "156"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA da 18ª Região"
 ementa: "Dispõe sobre o credenciamento, a nomeação, a atuação, os deveres, os impedimentos e a verba indenizatória do Defensor Dativo nos Processos Ético-Disciplinares - PED e nos Processos Administrativos de Responsabilização da Pessoa Jurídica - PAR/PJ que tramitam no Conselho Regional de Educação Física da 18ª Região - CREF18/PA-AP."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

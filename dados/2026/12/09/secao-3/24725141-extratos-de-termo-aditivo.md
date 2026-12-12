@@ -1,15 +1,20 @@
 ---
-id: "52564745"
-id_materia: "24725141"
-titulo: "EXTRATOS DE TERMO ADITIVO"
+id: "dou:52564745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=269"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564745"
+id_materia: "24725141"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "269"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=269"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52547917"
-id_materia: "24719930"
-titulo: "EXTRATO DE CONTRATO Nº 26/2026 - UASG 160086"
+id: "dou:52547917"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 26/2026 - UASG 160086"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante/Divisão Administrativa/Seção de Aquisição e Prestação de Serviços"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547917"
+id_materia: "24719930"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "15"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante/Divisão Administrativa/Seção de Aquisição e Prestação de Serviços"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

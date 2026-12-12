@@ -1,15 +1,20 @@
 ---
-id: "52590007"
-id_materia: "24734887"
-titulo: "EXTRATO DE Cooperação Técnica Internacional"
+id: "dou:52590007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE Cooperação Técnica Internacional"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590007"
+id_materia: "24734887"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "35"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

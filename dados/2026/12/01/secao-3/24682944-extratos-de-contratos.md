@@ -1,15 +1,20 @@
 ---
-id: "52427336"
-id_materia: "24682944"
-titulo: "ExtratoS de ContratoS"
+id: "dou:52427336"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "ExtratoS de ContratoS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Simões"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427336"
+id_materia: "24682944"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "213"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Simões"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

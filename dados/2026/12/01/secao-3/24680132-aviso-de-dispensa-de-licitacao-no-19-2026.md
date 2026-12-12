@@ -1,15 +1,20 @@
 ---
-id: "52421179"
-id_materia: "24680132"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 19/2026"
+id: "dou:52421179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 19/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421179"
+id_materia: "24680132"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "195"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52494799"
-id_materia: "24700668"
-titulo: "Edital  Nº 4 - NR-DPU-PB/DAD NR DPU PB, DE 2 DE dezembro DE 2026"
+id: "dou:52494799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital  Nº 4 - NR-DPU-PB/DAD NR DPU PB, DE 2 DE dezembro DE 2026"
+data: "2026-12-04"
+orgao: "Defensoria Pública da União/Defensoria Pública da União em João Pessoa-PB"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494799"
+id_materia: "24700668"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "154"
-orgao: "Defensoria Pública da União/Defensoria Pública da União em João Pessoa-PB"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

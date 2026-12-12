@@ -1,16 +1,22 @@
 ---
-id: "52556786"
-id_materia: "24722713"
-titulo: "DECISÃO COREN-DF Nº 200, DE 13 DE OUTUBRO DE 2026"
+id: "dou:52556786"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO COREN-DF Nº 200, DE 13 DE OUTUBRO DE 2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Distrito Federal"
+resumo: "Dispõe sobre os valores das taxas e serviços prestados pelo Coren-DF para o exercício de 2027"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556786"
+id_materia: "24722713"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "210"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Distrito Federal"
 ementa: "Dispõe sobre os valores das taxas e serviços prestados pelo Coren-DF para o exercício de 2027"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

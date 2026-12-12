@@ -1,15 +1,20 @@
 ---
-id: "52445172"
-id_materia: "24688053"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52445172"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Vera Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445172"
+id_materia: "24688053"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "247"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Vera Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 02/12/2026
 

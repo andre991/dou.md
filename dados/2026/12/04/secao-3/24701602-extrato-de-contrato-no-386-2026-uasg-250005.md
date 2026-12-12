@@ -1,15 +1,20 @@
 ---
-id: "52504458"
-id_materia: "24701602"
-titulo: "EXTRATO DE CONTRATO Nº 386/2026 - UASG 250005"
+id: "dou:52504458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 386/2026 - UASG 250005"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504458"
+id_materia: "24701602"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "135"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

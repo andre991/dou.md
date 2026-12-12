@@ -1,15 +1,20 @@
 ---
-id: "52568550"
-id_materia: "24729404"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52568550"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-09"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS EMPREGADOS EM ENTIDADES CULTURAIS, RECREATIVAS, DE ASSISTÊNCIA SOCIAL, DE ORIENTAÇÃO E FORMAÇÃO PROFISSIONAL NO ESTADO DE SERGIPE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568550"
+id_materia: "24729404"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "236"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS EMPREGADOS EM ENTIDADES CULTURAIS, RECREATIVAS, DE ASSISTÊNCIA SOCIAL, DE ORIENTAÇÃO E FORMAÇÃO PROFISSIONAL NO ESTADO DE SERGIPE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

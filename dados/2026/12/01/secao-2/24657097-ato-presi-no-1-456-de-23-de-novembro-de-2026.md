@@ -1,15 +1,20 @@
 ---
-id: "52414096"
-id_materia: "24657097"
-titulo: "Ato Presi nº 1.456, de 23 de Novembro de 2026"
+id: "dou:52414096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato Presi nº 1.456, de 23 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414096"
+id_materia: "24657097"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "83"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

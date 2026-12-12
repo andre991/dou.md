@@ -1,16 +1,22 @@
 ---
-id: "52612051"
-id_materia: "24743106"
-titulo: "PORTARIA GM-MD N° 5.915, de 9 de dezembro de 2026"
+id: "dou:52612051"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD N° 5.915, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+resumo: "Altera o anexo da Portaria nº 1.345/MD, de 28 de maio de 2014."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612051"
+id_materia: "24743106"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "22"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 ementa: "Altera o anexo da Portaria nº 1.345/MD, de 28 de maio de 2014."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

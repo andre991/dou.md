@@ -1,15 +1,20 @@
 ---
-id: "52549852"
-id_materia: "24719728"
-titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 765701"
+id: "dou:52549852"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 765701"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro de Perícias Médicas/Hospital Central da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549852"
+id_materia: "24719728"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro de Perícias Médicas/Hospital Central da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

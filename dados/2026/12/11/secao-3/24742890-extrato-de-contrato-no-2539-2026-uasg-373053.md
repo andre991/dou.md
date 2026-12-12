@@ -1,15 +1,20 @@
 ---
-id: "52619326"
-id_materia: "24742890"
-titulo: "EXTRATO DE CONTRATO Nº 2539/2026 - UASG 373053"
+id: "dou:52619326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 2539/2026 - UASG 373053"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619326"
+id_materia: "24742890"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

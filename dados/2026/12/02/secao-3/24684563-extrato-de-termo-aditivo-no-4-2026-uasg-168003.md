@@ -1,15 +1,20 @@
 ---
-id: "52453053"
-id_materia: "24684563"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 168003"
+id: "dou:52453053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 168003"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Unidade Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453053"
+id_materia: "24684563"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "46"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Unidade Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

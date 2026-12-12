@@ -1,15 +1,20 @@
 ---
-id: "52513634"
-id_materia: "24713408"
-titulo: "PORTARIA Nº 160-SSEÇ BENEF. INAT/PENS - SVP CMDO 12ª RM,"
+id: "dou:52513634"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 160-SSEÇ BENEF. INAT/PENS - SVP CMDO 12ª RM,"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/12ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513634"
+id_materia: "24713408"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "14"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/12ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

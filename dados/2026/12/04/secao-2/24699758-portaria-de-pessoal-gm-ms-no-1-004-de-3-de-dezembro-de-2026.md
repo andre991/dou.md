@@ -1,15 +1,20 @@
 ---
-id: "52493220"
-id_materia: "24699758"
-titulo: "PORTARIA DE PESSOAL GM/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52493220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GM/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493220"
+id_materia: "24699758"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

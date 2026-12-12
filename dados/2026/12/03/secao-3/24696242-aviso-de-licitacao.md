@@ -1,15 +1,20 @@
 ---
-id: "52473699"
-id_materia: "24696242"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52473699"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ARINOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473699"
+id_materia: "24696242"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "250"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ARINOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

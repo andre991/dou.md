@@ -1,15 +1,20 @@
 ---
-id: "52498587"
-id_materia: "24702340"
-titulo: "EDITAL Nº 17/DIPS/PROGRAD/2026"
+id: "dou:52498587"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL Nº 17/DIPS/PROGRAD/2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Graduação/Diretoria de Processos Seletivos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498587"
+id_materia: "24702340"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "73"
-orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Graduação/Diretoria de Processos Seletivos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

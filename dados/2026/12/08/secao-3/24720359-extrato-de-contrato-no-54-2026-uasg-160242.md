@@ -1,15 +1,20 @@
 ---
-id: "52549942"
-id_materia: "24720359"
-titulo: "EXTRATO DE CONTRATO Nº 54/2026 - UASG 160242"
+id: "dou:52549942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 54/2026 - UASG 160242"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar/Base Administrativa do Complexo de Saúde do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549942"
+id_materia: "24720359"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "16"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar/Base Administrativa do Complexo de Saúde do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

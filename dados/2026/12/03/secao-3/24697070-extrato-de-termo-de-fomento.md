@@ -1,15 +1,20 @@
 ---
-id: "52481675"
-id_materia: "24697070"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52481675"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481675"
+id_materia: "24697070"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

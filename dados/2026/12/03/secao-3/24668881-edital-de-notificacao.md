@@ -1,15 +1,20 @@
 ---
-id: "52464034"
-id_materia: "24668881"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52464034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464034"
+id_materia: "24668881"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "131"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

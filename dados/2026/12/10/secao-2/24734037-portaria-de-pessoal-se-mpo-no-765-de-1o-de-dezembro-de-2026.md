@@ -1,15 +1,20 @@
 ---
-id: "52587683"
-id_materia: "24734037"
-titulo: "PORTARIA DE PESSOAL SE/MPO Nº 765, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52587683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/MPO Nº 765, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587683"
+id_materia: "24734037"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "47"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

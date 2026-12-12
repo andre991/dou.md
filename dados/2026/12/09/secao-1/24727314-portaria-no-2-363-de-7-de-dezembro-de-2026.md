@@ -1,16 +1,22 @@
 ---
-id: "52563850"
-id_materia: "24727314"
-titulo: "PORTARIA Nº 2.363, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52563850"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.363, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Retifica a área e a capacidade do Projeto de Assentamento Nossa Senhora Aparecida, código PGT PR0407000, localizado no município de Mariluz, no estado do Paraná."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563850"
+id_materia: "24727314"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "76"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Retifica a área e a capacidade do Projeto de Assentamento Nossa Senhora Aparecida, código PGT PR0407000, localizado no município de Mariluz, no estado do Paraná."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

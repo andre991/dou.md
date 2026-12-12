@@ -1,15 +1,20 @@
 ---
-id: "52501953"
-id_materia: "24701509"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52501953"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501953"
+id_materia: "24701509"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "188"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

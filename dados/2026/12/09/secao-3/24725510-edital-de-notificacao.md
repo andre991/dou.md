@@ -1,15 +1,20 @@
 ---
-id: "52560024"
-id_materia: "24725510"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52560024"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio dos Afonsos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560024"
+id_materia: "24725510"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "86"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio dos Afonsos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

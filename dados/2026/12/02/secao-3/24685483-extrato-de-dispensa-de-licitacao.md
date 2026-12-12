@@ -1,15 +1,20 @@
 ---
-id: "52438034"
-id_materia: "24685483"
-titulo: "extrato DE DISPENSA DE LICITAÇÃO"
+id: "dou:52438034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "extrato DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438034"
+id_materia: "24685483"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "57"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52571871"
-id_materia: "24724692"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52571871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Secretaria Executiva/Subsecretaria de Gestão, Tecnologia da Informação e Orçamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571871"
+id_materia: "24724692"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "152"
-orgao: "Ministério da Fazenda/Secretaria Executiva/Subsecretaria de Gestão, Tecnologia da Informação e Orçamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52429835"
-id_materia: "24683244"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 512006"
+id: "dou:52429835"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 512006"
+data: "2026-12-01"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Orçamento, Finanças e Logística/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429835"
+id_materia: "24683244"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "120"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Orçamento, Finanças e Logística/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52472517"
-id_materia: "24696022"
-titulo: "PORTARIA Nº 2.657, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52472517"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.657, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472517"
+id_materia: "24696022"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "27"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

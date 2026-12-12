@@ -1,15 +1,20 @@
 ---
-id: "52430066"
-id_materia: "24679770"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 10/2024 - UASG 158969"
+id: "dou:52430066"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 10/2024 - UASG 158969"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Acopiara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430066"
+id_materia: "24679770"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "34"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Acopiara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

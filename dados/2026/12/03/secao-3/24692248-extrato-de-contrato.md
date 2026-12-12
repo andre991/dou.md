@@ -1,15 +1,20 @@
 ---
-id: "52465543"
-id_materia: "24692248"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52465543"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465543"
+id_materia: "24692248"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "147"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

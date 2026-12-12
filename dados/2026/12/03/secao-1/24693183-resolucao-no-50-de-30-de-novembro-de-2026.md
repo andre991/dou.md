@@ -1,16 +1,22 @@
 ---
-id: "52466830"
-id_materia: "24693183"
-titulo: "RESOLUÇÃO Nº 50, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52466830"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 50, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
+resumo: "Aprova o calendário de reuniões ordinárias do ano de 2027 do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466830"
+id_materia: "24693183"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "167"
-orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
 ementa: "Aprova o calendário de reuniões ordinárias do ano de 2027 do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

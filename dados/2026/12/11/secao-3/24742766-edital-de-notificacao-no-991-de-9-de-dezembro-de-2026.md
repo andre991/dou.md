@@ -1,15 +1,20 @@
 ---
-id: "52611073"
-id_materia: "24742766"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 991, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52611073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 991, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611073"
+id_materia: "24742766"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "165"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

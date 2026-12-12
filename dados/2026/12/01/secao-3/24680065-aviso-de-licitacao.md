@@ -1,15 +1,20 @@
 ---
-id: "52420396"
-id_materia: "24680065"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52420396"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Ourinhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420396"
+id_materia: "24680065"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "228"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Ourinhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

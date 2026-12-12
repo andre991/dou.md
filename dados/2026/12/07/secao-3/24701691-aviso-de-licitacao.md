@@ -1,15 +1,20 @@
 ---
-id: "52511515"
-id_materia: "24701691"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52511515"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caetés"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511515"
+id_materia: "24701691"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "234"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caetés"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 07/12/2026
 

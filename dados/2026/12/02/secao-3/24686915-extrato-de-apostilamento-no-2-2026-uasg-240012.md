@@ -1,15 +1,20 @@
 ---
-id: "52454754"
-id_materia: "24686915"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 240012"
+id: "dou:52454754"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 240012"
+data: "2026-12-02"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Cerimonial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454754"
+id_materia: "24686915"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "179"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Cerimonial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

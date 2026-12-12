@@ -1,15 +1,20 @@
 ---
-id: "52602891"
-id_materia: "24735533"
-titulo: "Extrato de Doação"
+id: "dou:52602891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "Extrato de Doação"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602891"
+id_materia: "24735533"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 11/12/2026
 

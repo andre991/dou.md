@@ -1,15 +1,20 @@
 ---
-id: "52609145"
-id_materia: "24738462"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52609145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Vicentina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609145"
+id_materia: "24738462"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "240"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Vicentina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 11/12/2026
 

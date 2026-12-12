@@ -1,15 +1,20 @@
 ---
-id: "52493226"
-id_materia: "24699420"
-titulo: "EXTRATO DE APOSTILAMENTO - UASG 238014"
+id: "dou:52493226"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO - UASG 238014"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=108"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493226"
+id_materia: "24699420"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "108"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=108"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

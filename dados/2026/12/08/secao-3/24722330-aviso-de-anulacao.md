@@ -1,15 +1,20 @@
 ---
-id: "52544237"
-id_materia: "24722330"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52544237"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Canarana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544237"
+id_materia: "24722330"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "211"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Canarana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 08/12/2026
 

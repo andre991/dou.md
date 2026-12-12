@@ -1,15 +1,20 @@
 ---
-id: "52423571"
-id_materia: "24682553"
-titulo: "extrato de acordo de cooperação"
+id: "dou:52423571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "extrato de acordo de cooperação"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423571"
+id_materia: "24682553"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

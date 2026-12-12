@@ -1,15 +1,20 @@
 ---
-id: "52581925"
-id_materia: "24727377"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52581925"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Campo Formoso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581925"
+id_materia: "24727377"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "191"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Campo Formoso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

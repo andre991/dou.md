@@ -1,15 +1,20 @@
 ---
-id: "52550413"
-id_materia: "24720622"
-titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 157363"
+id: "dou:52550413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 157363"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Uruguaiana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550413"
+id_materia: "24720622"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "39"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Uruguaiana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

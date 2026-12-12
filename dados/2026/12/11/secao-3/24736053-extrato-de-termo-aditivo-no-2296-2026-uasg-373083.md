@@ -1,15 +1,20 @@
 ---
-id: "52618726"
-id_materia: "24736053"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2296/2026 - UASG 373083"
+id: "dou:52618726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2296/2026 - UASG 373083"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa/Coordenação-Geral de Administração e Serviços Gerais/Divisão de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618726"
+id_materia: "24736053"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa/Coordenação-Geral de Administração e Serviços Gerais/Divisão de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

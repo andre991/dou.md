@@ -1,15 +1,20 @@
 ---
-id: "52498764"
-id_materia: "24702443"
-titulo: "PORTARIA PRSC Nº 812, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52498764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRSC Nº 812, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498764"
+id_materia: "24702443"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "69"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

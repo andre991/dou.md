@@ -1,15 +1,20 @@
 ---
-id: "52496678"
-id_materia: "24686112"
-titulo: "AVISO DE RATIFICAÇÃO"
+id: "dou:52496678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adjudicação"
+titulo: "AVISO DE RATIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Campina Grande/FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496678"
+id_materia: "24686112"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "232"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Campina Grande/FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adjudicação — DOU 04/12/2026
 

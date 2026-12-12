@@ -1,15 +1,20 @@
 ---
-id: "52513949"
-id_materia: "24713574"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52513949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513949"
+id_materia: "24713574"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "142"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 07/12/2026
 

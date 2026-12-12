@@ -1,15 +1,20 @@
 ---
-id: "52585838"
-id_materia: "24733293"
-titulo: "Portaria de Pessoal MAPA  nº 14, de 7 de dezembro de 2026"
+id: "dou:52585838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal MAPA  nº 14, de 7 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585838"
+id_materia: "24733293"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

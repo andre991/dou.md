@@ -1,15 +1,20 @@
 ---
-id: "52489031"
-id_materia: "24671945"
-titulo: "Portaria COREN-PR Nº 1.958, DE 26 DE novembro DE 2026"
+id: "dou:52489031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria COREN-PR Nº 1.958, DE 26 DE novembro DE 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489031"
+id_materia: "24671945"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "78"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

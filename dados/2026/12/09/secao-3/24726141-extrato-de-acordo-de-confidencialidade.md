@@ -1,15 +1,20 @@
 ---
-id: "52561770"
-id_materia: "24726141"
-titulo: "EXTRATO DE ACORDO DE CONFIDENCIALIDADE"
+id: "dou:52561770"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Confidencialidade"
+titulo: "EXTRATO DE ACORDO DE CONFIDENCIALIDADE"
+data: "2026-12-09"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agroenergia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561770"
+id_materia: "24726141"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agroenergia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Confidencialidade — DOU 09/12/2026
 

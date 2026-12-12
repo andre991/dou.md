@@ -1,15 +1,20 @@
 ---
-id: "52430816"
-id_materia: "24680888"
-titulo: "AVISO DE licitação"
+id: "dou:52430816"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CORONEL BICACO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430816"
+id_materia: "24680888"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "216"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CORONEL BICACO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

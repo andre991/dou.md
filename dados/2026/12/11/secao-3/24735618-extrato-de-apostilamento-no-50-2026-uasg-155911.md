@@ -1,15 +1,20 @@
 ---
-id: "52620503"
-id_materia: "24735618"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 50/2026 - UASG 155911"
+id: "dou:52620503"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 50/2026 - UASG 155911"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620503"
+id_materia: "24735618"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "93"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

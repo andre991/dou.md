@@ -1,15 +1,20 @@
 ---
-id: "52611721"
-id_materia: "24743039"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52611721"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611721"
+id_materia: "24743039"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "106"
-orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

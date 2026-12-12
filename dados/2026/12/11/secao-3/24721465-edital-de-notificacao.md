@@ -1,15 +1,20 @@
 ---
-id: "52600050"
-id_materia: "24721465"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52600050"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600050"
+id_materia: "24721465"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "141"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

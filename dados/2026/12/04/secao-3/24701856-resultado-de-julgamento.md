@@ -1,15 +1,20 @@
 ---
-id: "52497317"
-id_materia: "24701856"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52497317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Cerrados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497317"
+id_materia: "24701856"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Cerrados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430045"
-id_materia: "24682668"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 193104"
+id: "dou:52430045"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 193104"
+data: "2026-12-01"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430045"
+id_materia: "24682668"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "100"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52483547"
-id_materia: "24694179"
-titulo: "EXTRATO DE CONTRATO Nº 95/2026 - UASG 158122"
+id: "dou:52483547"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 95/2026 - UASG 158122"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483547"
+id_materia: "24694179"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "76"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

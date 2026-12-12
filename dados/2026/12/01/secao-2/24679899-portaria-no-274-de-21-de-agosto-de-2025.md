@@ -1,15 +1,20 @@
 ---
-id: "52416890"
-id_materia: "24679899"
-titulo: "PORTARIA Nº 274, DE 21 DE AGOSTO DE 2025"
+id: "dou:52416890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 274, DE 21 DE AGOSTO DE 2025"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Roraima/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416890"
+id_materia: "24679899"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "86"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Roraima/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

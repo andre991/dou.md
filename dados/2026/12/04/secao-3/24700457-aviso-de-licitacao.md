@@ -1,15 +1,20 @@
 ---
-id: "52497954"
-id_materia: "24700457"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52497954"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Vigia de Nazaré/FUNDO MUNICIPAL DE SAUDE DE VIGIA DE NAZARE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497954"
+id_materia: "24700457"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "230"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Vigia de Nazaré/FUNDO MUNICIPAL DE SAUDE DE VIGIA DE NAZARE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

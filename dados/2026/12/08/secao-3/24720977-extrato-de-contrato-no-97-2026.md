@@ -1,15 +1,20 @@
 ---
-id: "52543964"
-id_materia: "24720977"
-titulo: "EXTRATO DE CONTRATO Nº 97/2026"
+id: "dou:52543964"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 97/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SANTANA DA PONTE PENSA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543964"
+id_materia: "24720977"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "243"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SANTANA DA PONTE PENSA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52566920"
-id_materia: "24728457"
-titulo: "DESPACHO  DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52566920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO  DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566920"
+id_materia: "24728457"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "23"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

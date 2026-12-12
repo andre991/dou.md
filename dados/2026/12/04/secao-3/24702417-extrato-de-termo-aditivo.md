@@ -1,15 +1,20 @@
 ---
-id: "52498704"
-id_materia: "24702417"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52498704"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária do Distrito Federal/Diretoria do Foro/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498704"
+id_materia: "24702417"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "158"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária do Distrito Federal/Diretoria do Foro/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

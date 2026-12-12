@@ -1,15 +1,20 @@
 ---
-id: "52441289"
-id_materia: "24685726"
-titulo: "Aviso de Licitação"
+id: "dou:52441289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CAPITÃO ANDRADE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441289"
+id_materia: "24685726"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "268"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CAPITÃO ANDRADE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

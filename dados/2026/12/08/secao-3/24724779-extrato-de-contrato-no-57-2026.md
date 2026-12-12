@@ -1,15 +1,20 @@
 ---
-id: "52547670"
-id_materia: "24724779"
-titulo: "EXTRATO DE CONTRATO Nº 57/2026"
+id: "dou:52547670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO Nº 57/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Populina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547670"
+id_materia: "24724779"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "243"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Populina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

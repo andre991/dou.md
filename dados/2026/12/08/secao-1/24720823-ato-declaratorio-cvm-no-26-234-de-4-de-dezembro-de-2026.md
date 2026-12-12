@@ -1,15 +1,20 @@
 ---
-id: "52540162"
-id_materia: "24720823"
-titulo: "ATO DECLARATÓRIO CVM Nº 26.234, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52540162"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO CVM Nº 26.234, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Normas Contábeis e de Auditoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540162"
+id_materia: "24720823"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Normas Contábeis e de Auditoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

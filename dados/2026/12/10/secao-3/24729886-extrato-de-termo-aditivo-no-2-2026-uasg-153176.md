@@ -1,15 +1,20 @@
 ---
-id: "52593942"
-id_materia: "24729886"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153176"
+id: "dou:52593942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153176"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Cornélio Procópio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593942"
+id_materia: "24729886"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Cornélio Procópio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

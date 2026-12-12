@@ -1,15 +1,20 @@
 ---
-id: "52429682"
-id_materia: "24680045"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155913"
+id: "dou:52429682"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155913"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Polydoro Ernani de São Thiago"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429682"
+id_materia: "24680045"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "75"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Polydoro Ernani de São Thiago"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

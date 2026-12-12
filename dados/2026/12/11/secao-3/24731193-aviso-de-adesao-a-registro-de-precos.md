@@ -1,15 +1,20 @@
 ---
-id: "52598002"
-id_materia: "24731193"
-titulo: "aviso de ADESÃO A  REGISTRO DE PREÇOS"
+id: "dou:52598002"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "aviso de ADESÃO A  REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Granito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598002"
+id_materia: "24731193"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "270"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Granito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52587500"
-id_materia: "24734001"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52587500"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587500"
+id_materia: "24734001"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

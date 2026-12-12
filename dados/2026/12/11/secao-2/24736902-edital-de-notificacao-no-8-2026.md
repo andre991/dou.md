@@ -1,15 +1,20 @@
 ---
-id: "52604536"
-id_materia: "24736902"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 8/2026"
+id: "dou:52604536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 8/2026"
+data: "2026-12-11"
+orgao: "Editais e Avisos/Ministério da Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604536"
+id_materia: "24736902"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "80"
-orgao: "Editais e Avisos/Ministério da Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

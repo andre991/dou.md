@@ -1,15 +1,20 @@
 ---
-id: "52430108"
-id_materia: "24679971"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52430108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430108"
+id_materia: "24679971"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

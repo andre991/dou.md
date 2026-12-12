@@ -1,15 +1,20 @@
 ---
-id: "52416845"
-id_materia: "24679884"
-titulo: "EXTRATO DE EXTINÇÃO"
+id: "dou:52416845"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE EXTINÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416845"
+id_materia: "24679884"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

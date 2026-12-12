@@ -1,15 +1,20 @@
 ---
-id: "52428893"
-id_materia: "24683452"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 393016"
+id: "dou:52428893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 393016"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Pará/Serviço 1-SRE-PA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428893"
+id_materia: "24683452"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "135"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Pará/Serviço 1-SRE-PA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

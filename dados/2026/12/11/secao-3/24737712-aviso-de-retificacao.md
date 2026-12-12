@@ -1,15 +1,20 @@
 ---
-id: "52606981"
-id_materia: "24737712"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52606981"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606981"
+id_materia: "24737712"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

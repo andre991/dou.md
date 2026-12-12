@@ -1,15 +1,20 @@
 ---
-id: "52565342"
-id_materia: "24727969"
-titulo: "EDITAL Nº 52 - ANTAQ, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 52 - ANTAQ, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565342"
+id_materia: "24727969"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "205"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

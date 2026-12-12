@@ -1,15 +1,20 @@
 ---
-id: "52491434"
-id_materia: "24699090"
-titulo: "PORTARIA DGP/PF N° 4.521, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52491434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF N° 4.521, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Cadastro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491434"
+id_materia: "24699090"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "55"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Cadastro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

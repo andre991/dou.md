@@ -1,15 +1,20 @@
 ---
-id: "52593048"
-id_materia: "24730670"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 510180"
+id: "dou:52593048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 510180"
+data: "2026-12-10"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sudeste II"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593048"
+id_materia: "24730670"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "141"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sudeste II"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

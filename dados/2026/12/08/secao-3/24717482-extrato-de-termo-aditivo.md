@@ -1,15 +1,20 @@
 ---
-id: "52536912"
-id_materia: "24717482"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52536912"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional do Sudeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536912"
+id_materia: "24717482"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "27"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional do Sudeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

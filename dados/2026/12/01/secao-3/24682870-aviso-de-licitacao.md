@@ -1,15 +1,20 @@
 ---
-id: "52424405"
-id_materia: "24682870"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52424405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424405"
+id_materia: "24682870"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "93"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

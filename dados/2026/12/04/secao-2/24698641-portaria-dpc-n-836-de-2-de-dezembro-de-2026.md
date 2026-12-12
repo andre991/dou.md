@@ -1,15 +1,20 @@
 ---
-id: "52490504"
-id_materia: "24698641"
-titulo: "PORTARIA DPC N° 836, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52490504"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DPC N° 836, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Portos e Costas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490504"
+id_materia: "24698641"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Portos e Costas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

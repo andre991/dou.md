@@ -1,15 +1,20 @@
 ---
-id: "52468003"
-id_materia: "24693514"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 90021/2026 - 981975"
+id: "dou:52468003"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 90021/2026 - 981975"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Cajazeiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468003"
+id_materia: "24693514"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "272"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Cajazeiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

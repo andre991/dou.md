@@ -1,16 +1,22 @@
 ---
-id: "52443402"
-id_materia: "24685701"
-titulo: "RESOLUÇÃO CRM-PR Nº 258, DE 27 DE OUTUBRO DE 2026"
+id: "dou:52443402"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CRM-PR Nº 258, DE 27 DE OUTUBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Paraná"
+resumo: "Aprova o Regimento Interno do Conselho Regional de Medicina do Paraná."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443402"
+id_materia: "24685701"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "249"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Paraná"
 ementa: "Aprova o Regimento Interno do Conselho Regional de Medicina do Paraná."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

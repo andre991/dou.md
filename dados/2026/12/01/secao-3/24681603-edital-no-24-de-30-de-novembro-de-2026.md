@@ -1,15 +1,20 @@
 ---
-id: "52421413"
-id_materia: "24681603"
-titulo: "EDITAL Nº 24, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52421413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 24, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Linhares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421413"
+id_materia: "24681603"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "34"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Linhares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 01/12/2026
 

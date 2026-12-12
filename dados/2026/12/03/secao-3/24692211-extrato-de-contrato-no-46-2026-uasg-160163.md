@@ -1,15 +1,20 @@
 ---
-id: "52480973"
-id_materia: "24692211"
-titulo: "EXTRATO DE CONTRATO Nº 46/2026 - UASG 160163"
+id: "dou:52480973"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 46/2026 - UASG 160163"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480973"
+id_materia: "24692211"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

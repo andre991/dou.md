@@ -1,15 +1,20 @@
 ---
-id: "52563230"
-id_materia: "24725924"
-titulo: "EXTRATO DE CONTRATO Nº 149/2026 - UASG 988693"
+id: "dou:52563230"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 149/2026 - UASG 988693"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Charqueadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563230"
+id_materia: "24725924"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "284"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Charqueadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52529465"
-id_materia: "24716885"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 343007"
+id: "dou:52529465"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 343007"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529465"
+id_materia: "24716885"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "19"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

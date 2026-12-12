@@ -1,16 +1,22 @@
 ---
-id: "52603324"
-id_materia: "24736429"
-titulo: "PORTARIA SUSEP Nº 8.620, de 4 de dezembro de 2026"
+id: "dou:52603324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUSEP Nº 8.620, de 4 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Altera a Portaria Susep nº 7.683, de 1º de outubro de 2020, que disciplina a concessão de progressão e promoção aos servidores da SUSEP."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603324"
+id_materia: "24736429"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "128"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Altera a Portaria Susep nº 7.683, de 1º de outubro de 2020, que disciplina a concessão de progressão e promoção aos servidores da SUSEP."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

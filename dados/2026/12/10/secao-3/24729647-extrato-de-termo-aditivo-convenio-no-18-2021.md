@@ -1,15 +1,20 @@
 ---
-id: "52577425"
-id_materia: "24729647"
-titulo: "EXTRATO DE TERMO ADITIVO CONVÊNIO Nº 18/2021"
+id: "dou:52577425"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO CONVÊNIO Nº 18/2021"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará/Pró-Reitoria de Administração/Diretoria de Compras, Contratos e Convênios/Divisão de Contratos e Convênios/Coordenadoria de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577425"
+id_materia: "24729647"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará/Pró-Reitoria de Administração/Diretoria de Compras, Contratos e Convênios/Divisão de Contratos e Convênios/Coordenadoria de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

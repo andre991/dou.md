@@ -1,16 +1,22 @@
 ---
-id: "52587947"
-id_materia: "24734121"
-titulo: "RESOLUÇÃO Nº 20, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52587947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 20, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Controladoria-Geral da União/Secretaria de Integridade Pública"
+resumo: "Aprova o Regimento Interno da Rede Nacional de Integridade Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587947"
+id_materia: "24734121"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "166"
-orgao: "Controladoria-Geral da União/Secretaria de Integridade Pública"
 ementa: "Aprova o Regimento Interno da Rede Nacional de Integridade Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

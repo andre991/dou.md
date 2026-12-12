@@ -1,15 +1,20 @@
 ---
-id: "52549351"
-id_materia: "24719152"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 393019"
+id: "dou:52549351"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 393019"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549351"
+id_materia: "24719152"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "158"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

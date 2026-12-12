@@ -1,15 +1,20 @@
 ---
-id: "52473873"
-id_materia: "24669230"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52473873"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ANTONIO DIAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473873"
+id_materia: "24669230"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ANTONIO DIAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 03/12/2026
 

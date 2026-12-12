@@ -1,15 +1,20 @@
 ---
-id: "52498950"
-id_materia: "24700028"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52498950"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Juazeiro do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498950"
+id_materia: "24700028"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "199"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Juazeiro do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

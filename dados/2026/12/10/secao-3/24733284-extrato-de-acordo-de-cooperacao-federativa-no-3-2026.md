@@ -1,15 +1,20 @@
 ---
-id: "52585955"
-id_materia: "24733284"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO FEDERATIVA Nº 3/2026"
+id: "dou:52585955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Federativa"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO FEDERATIVA Nº 3/2026"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Secretaria de Formação Artística e Cultural, Livro e Leitura/Diretoria de Livro, Leitura, Literatura e Bibliotecas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585955"
+id_materia: "24733284"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria de Formação Artística e Cultural, Livro e Leitura/Diretoria de Livro, Leitura, Literatura e Bibliotecas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Federativa — DOU 10/12/2026
 

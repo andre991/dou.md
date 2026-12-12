@@ -1,15 +1,20 @@
 ---
-id: "52442790"
-id_materia: "24687459"
-titulo: "PORTARIA DE PESSOAL MAPA  Nº 64, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52442790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL MAPA  Nº 64, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442790"
+id_materia: "24687459"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

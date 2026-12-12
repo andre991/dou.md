@@ -1,15 +1,20 @@
 ---
-id: "52414120"
-id_materia: "24675217"
-titulo: "ATO Nº 5.452, DE 26 DE NOVEMBRO DE 2026."
+id: "dou:52414120"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 5.452, DE 26 DE NOVEMBRO DE 2026."
+data: "2026-12-01"
+orgao: "Poder Judiciário/Superior Tribunal Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414120"
+id_materia: "24675217"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "83"
-orgao: "Poder Judiciário/Superior Tribunal Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

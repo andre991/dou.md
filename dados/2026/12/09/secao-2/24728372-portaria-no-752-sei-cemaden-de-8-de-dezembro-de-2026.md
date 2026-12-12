@@ -1,15 +1,20 @@
 ---
-id: "52566427"
-id_materia: "24728372"
-titulo: "PORTARIA Nº 752/SEI-CEMADEN, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566427"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 752/SEI-CEMADEN, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566427"
+id_materia: "24728372"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "4"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

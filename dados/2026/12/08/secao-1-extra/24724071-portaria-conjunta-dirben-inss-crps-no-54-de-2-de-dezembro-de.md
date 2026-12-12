@@ -1,16 +1,22 @@
 ---
-id: "52545837"
-id_materia: "24724071"
-titulo: "PORTARIA CONJUNTA DIRBEN-INSS/CRPS Nº 54, DE 2 de DEZEMBRO DE 2026"
+id: "dou:52545837"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Conjunta"
+titulo: "PORTARIA CONJUNTA DIRBEN-INSS/CRPS Nº 54, DE 2 de DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Benefícios"
+resumo: "Disciplina os procedimentos a serem adotados pelo INSS e pelo CRPS nas hipóteses excepcionais de dispensa do cumprimento de decisões recursais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545837"
+id_materia: "24724071"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "8"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Benefícios"
 ementa: "Disciplina os procedimentos a serem adotados pelo INSS e pelo CRPS nas hipóteses excepcionais de dispensa do cumprimento de decisões recursais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Conjunta — DOU 08/12/2026
 

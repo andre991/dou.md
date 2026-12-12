@@ -1,15 +1,20 @@
 ---
-id: "52510384"
-id_materia: "24673438"
-titulo: "PORTARIA Nº 1.273, de 27 de Novembro de 2026"
+id: "dou:52510384"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.273, de 27 de Novembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510384"
+id_materia: "24673438"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "39"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

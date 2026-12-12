@@ -1,16 +1,22 @@
 ---
-id: "52609997"
-id_materia: "24739107"
-titulo: "DECISÃO COFEN Nº 520, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52609997"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO COFEN Nº 520, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
+resumo: "Aprova o Parecer nº 127/2026/Grupo Técnico de Acompanhamento Eleitoral - Eleições Corens 2026, que se manifesta pelo CONHECIMENTO e PROVIMENTO  do recurso interposto pela Chapa 4 - Quadro I para declarar a NULIDADE das Decisões Coren-AP nº 215/2026 e nº 216/2026, pelo restabelecimento da decisão da Comissão Eleitoral do Coren-AP, de 23 de novembro de 2026, que julgou improcedente representação, MANTENDO A CHAPA 4 - \"UM NOVO COREN\", COMO VENCEDORA DO QUADRO I, COM 642 VOTOS, afastada a determinação de proclamação da Chapa 3, no pleito eleitoral do Coren-AP."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609997"
+id_materia: "24739107"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "214"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
 ementa: "Aprova o Parecer nº 127/2026/Grupo Técnico de Acompanhamento Eleitoral - Eleições Corens 2026, que se manifesta pelo CONHECIMENTO e PROVIMENTO  do recurso interposto pela Chapa 4 - Quadro I para declarar a NULIDADE das Decisões Coren-AP nº 215/2026 e nº 216/2026, pelo restabelecimento da decisão da Comissão Eleitoral do Coren-AP, de 23 de novembro de 2026, que julgou improcedente representação, MANTENDO A CHAPA 4 - \"UM NOVO COREN\", COMO VENCEDORA DO QUADRO I, COM 642 VOTOS, afastada a determinação de proclamação da Chapa 3, no pleito eleitoral do Coren-AP."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

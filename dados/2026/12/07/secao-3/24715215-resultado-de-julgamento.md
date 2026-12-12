@@ -1,15 +1,20 @@
 ---
-id: "52526451"
-id_materia: "24715215"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52526451"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Nutricionistas da 11ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526451"
+id_materia: "24715215"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "166"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Nutricionistas da 11ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52428251"
-id_materia: "24684098"
-titulo: "PORTARIA DE PESSOAL Nº 577, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52428251"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 577, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428251"
+id_materia: "24684098"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52571778"
-id_materia: "24725324"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 175/2023 - UASG 170131"
+id: "dou:52571778"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 175/2023 - UASG 170131"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571778"
+id_materia: "24725324"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "155"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 09/12/2026
 

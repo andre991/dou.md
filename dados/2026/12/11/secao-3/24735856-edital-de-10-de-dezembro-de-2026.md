@@ -1,15 +1,20 @@
 ---
-id: "52602696"
-id_materia: "24735856"
-titulo: "EDITAL DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52602696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602696"
+id_materia: "24735856"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "97"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

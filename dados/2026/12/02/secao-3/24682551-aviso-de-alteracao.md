@@ -1,15 +1,20 @@
 ---
-id: "52438838"
-id_materia: "24682551"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52438838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Beberibe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438838"
+id_materia: "24682551"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "248"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Beberibe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

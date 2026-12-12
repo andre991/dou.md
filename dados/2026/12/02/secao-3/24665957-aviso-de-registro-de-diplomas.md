@@ -1,15 +1,20 @@
 ---
-id: "52445508"
-id_materia: "24665957"
-titulo: "AVISO DE  REGISTRO DE DIPLOMAS"
+id: "dou:52445508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE  REGISTRO DE DIPLOMAS"
+data: "2026-12-02"
+orgao: "Ineditoriais/CENTRO DE ENSINO SUPERIOR E DESENVOLVIMENTO LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445508"
+id_materia: "24665957"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "226"
-orgao: "Ineditoriais/CENTRO DE ENSINO SUPERIOR E DESENVOLVIMENTO LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

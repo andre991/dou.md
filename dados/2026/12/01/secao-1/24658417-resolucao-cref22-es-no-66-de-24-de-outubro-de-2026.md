@@ -1,16 +1,22 @@
 ---
-id: "52413349"
-id_materia: "24658417"
-titulo: "Resolução CREF22/ES nº 66, de 24 de outubro de 2026"
+id: "dou:52413349"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CREF22/ES nº 66, de 24 de outubro de 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
+resumo: "Dispõe sobre a publicidade da Proposta Orçamentária do Conselho Regional de Educação Física do Espírito Santo - CREF 22/ES para exercício de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413349"
+id_materia: "24658417"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
 ementa: "Dispõe sobre a publicidade da Proposta Orçamentária do Conselho Regional de Educação Física do Espírito Santo - CREF 22/ES para exercício de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550740"
-id_materia: "24722025"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 30/2026 - UASG 153030"
+id: "dou:52550740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 30/2026 - UASG 153030"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Itajubá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550740"
+id_materia: "24722025"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "58"
-orgao: "Ministério da Educação/Universidade Federal de Itajubá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

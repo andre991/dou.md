@@ -1,15 +1,20 @@
 ---
-id: "52504115"
-id_materia: "24701988"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 393030"
+id: "dou:52504115"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 393030"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504115"
+id_materia: "24701988"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "148"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

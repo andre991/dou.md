@@ -1,15 +1,20 @@
 ---
-id: "52481822"
-id_materia: "24691753"
-titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 158464"
+id: "dou:52481822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 158464"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Recife"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481822"
+id_materia: "24691753"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "80"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Recife"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

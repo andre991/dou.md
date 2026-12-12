@@ -1,15 +1,20 @@
 ---
-id: "52504272"
-id_materia: "24700236"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52504272"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Doutor  Horácio Carlos Penepucci"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504272"
+id_materia: "24700236"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "84"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Doutor  Horácio Carlos Penepucci"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

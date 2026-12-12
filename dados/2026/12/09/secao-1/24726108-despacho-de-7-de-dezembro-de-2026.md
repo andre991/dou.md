@@ -1,15 +1,20 @@
 ---
-id: "52561728"
-id_materia: "24726108"
-titulo: "DESPACHO DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52561728"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561728"
+id_materia: "24726108"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "104"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

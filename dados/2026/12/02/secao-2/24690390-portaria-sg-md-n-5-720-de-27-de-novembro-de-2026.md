@@ -1,15 +1,20 @@
 ---
-id: "52448954"
-id_materia: "24690390"
-titulo: "PORTARIA SG-MD N° 5.720, de 27 de novembro de 2026"
+id: "dou:52448954"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SG-MD N° 5.720, de 27 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448954"
+id_materia: "24690390"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "12"
-orgao: "Ministério da Defesa/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

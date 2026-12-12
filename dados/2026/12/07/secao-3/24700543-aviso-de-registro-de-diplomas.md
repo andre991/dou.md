@@ -1,15 +1,20 @@
 ---
-id: "52511882"
-id_materia: "24700543"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52511882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-07"
+orgao: "Ineditoriais/Instituto Pater de Educação e Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511882"
+id_materia: "24700543"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "173"
-orgao: "Ineditoriais/Instituto Pater de Educação e Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

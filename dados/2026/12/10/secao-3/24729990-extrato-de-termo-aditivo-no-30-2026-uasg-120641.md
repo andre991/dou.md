@@ -1,15 +1,20 @@
 ---
-id: "52594005"
-id_materia: "24729990"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 30/2026 - UASG 120641"
+id: "dou:52594005"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 30/2026 - UASG 120641"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VII Comando Aéreo Regional/Base Aérea de Porto Velho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594005"
+id_materia: "24729990"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VII Comando Aéreo Regional/Base Aérea de Porto Velho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

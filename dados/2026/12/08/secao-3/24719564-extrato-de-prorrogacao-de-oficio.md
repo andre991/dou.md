@@ -1,15 +1,20 @@
 ---
-id: "52537452"
-id_materia: "24719564"
-titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+id: "dou:52537452"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Prorrogação de Ofício"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria Executiva/Diretoria Executiva do Fundo Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537452"
+id_materia: "24719564"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "142"
-orgao: "Ministério da Saúde/Secretaria Executiva/Diretoria Executiva do Fundo Nacional de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Prorrogação de Ofício — DOU 08/12/2026
 

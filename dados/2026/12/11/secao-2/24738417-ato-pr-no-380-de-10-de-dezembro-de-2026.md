@@ -1,15 +1,20 @@
 ---
-id: "52607957"
-id_materia: "24738417"
-titulo: "ATO PR nº 380, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52607957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO PR nº 380, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607957"
+id_materia: "24738417"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

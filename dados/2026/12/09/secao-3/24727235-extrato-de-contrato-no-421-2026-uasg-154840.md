@@ -1,15 +1,20 @@
 ---
-id: "52570683"
-id_materia: "24727235"
-titulo: "EXTRATO DE CONTRATO Nº 421/2026 - UASG 154840"
+id: "dou:52570683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 421/2026 - UASG 154840"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus São Paulo do Potengi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=108"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570683"
+id_materia: "24727235"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "108"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus São Paulo do Potengi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=108"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

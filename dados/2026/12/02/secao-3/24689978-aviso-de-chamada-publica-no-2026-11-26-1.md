@@ -1,15 +1,20 @@
 ---
-id: "52448167"
-id_materia: "24689978"
-titulo: "Aviso de Chamada Pública Nº 2026.11.26.1"
+id: "dou:52448167"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 2026.11.26.1"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Horizonte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448167"
+id_materia: "24689978"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "250"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Horizonte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

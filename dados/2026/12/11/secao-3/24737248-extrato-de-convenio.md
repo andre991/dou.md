@@ -1,15 +1,20 @@
 ---
-id: "52605010"
-id_materia: "24737248"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52605010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Guarapuava"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605010"
+id_materia: "24737248"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "91"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Guarapuava"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

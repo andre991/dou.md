@@ -1,15 +1,20 @@
 ---
-id: "52495899"
-id_materia: "24699799"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52495899"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495899"
+id_materia: "24699799"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "221"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 04/12/2026
 

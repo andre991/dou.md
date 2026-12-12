@@ -1,15 +1,20 @@
 ---
-id: "52429517"
-id_materia: "24681785"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 2/2012 - UASG 070001"
+id: "dou:52429517"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 2/2012 - UASG 070001"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429517"
+id_materia: "24681785"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

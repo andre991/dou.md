@@ -1,15 +1,20 @@
 ---
-id: "52606660"
-id_materia: "24736534"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52606660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Godofredo Viana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606660"
+id_materia: "24736534"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "235"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Godofredo Viana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

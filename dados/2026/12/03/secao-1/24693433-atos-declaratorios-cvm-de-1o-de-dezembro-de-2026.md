@@ -1,15 +1,20 @@
 ---
-id: "52467463"
-id_materia: "24693433"
-titulo: "ATOS DECLARATÓRIOS CVM DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52467463"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATOS DECLARATÓRIOS CVM DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Supervisão de Investidores Institucionais/Gerência de Acompanhamento de Investidores Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467463"
+id_materia: "24693433"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Supervisão de Investidores Institucionais/Gerência de Acompanhamento de Investidores Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

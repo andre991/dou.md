@@ -1,15 +1,20 @@
 ---
-id: "52422686"
-id_materia: "24673456"
-titulo: "EXTRATO De TERMO ADITIVO"
+id: "dou:52422686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO De TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422686"
+id_materia: "24673456"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "164"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

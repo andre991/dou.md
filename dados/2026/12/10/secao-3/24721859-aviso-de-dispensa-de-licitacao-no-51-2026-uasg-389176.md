@@ -1,15 +1,20 @@
 ---
-id: "52581195"
-id_materia: "24721859"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 51/2026 - UASG 389176"
+id: "dou:52581195"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 51/2026 - UASG 389176"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Pernambuco/Comissão Permanente de Licitação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581195"
+id_materia: "24721859"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "172"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Pernambuco/Comissão Permanente de Licitação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

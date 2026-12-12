@@ -1,15 +1,20 @@
 ---
-id: "52478052"
-id_materia: "24697003"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52478052"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/Secretaria Municipal de Saúde e Meio Ambiente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478052"
+id_materia: "24697003"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "261"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/Secretaria Municipal de Saúde e Meio Ambiente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52509737"
-id_materia: "24712594"
-titulo: "LEI Nº 15.564, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509737"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.564, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Atos do Poder Legislativo"
+resumo: "Institui o Dia Nacional da Música Instrumental Hermeto Pascoal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509737"
+id_materia: "24712594"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Institui o Dia Nacional da Música Instrumental Hermeto Pascoal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 04/12/2026
 

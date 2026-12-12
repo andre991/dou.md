@@ -1,15 +1,20 @@
 ---
-id: "52488464"
-id_materia: "24672968"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52488464"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/Associação de Ensino Imperium"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488464"
+id_materia: "24672968"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "176"
-orgao: "Ineditoriais/Associação de Ensino Imperium"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

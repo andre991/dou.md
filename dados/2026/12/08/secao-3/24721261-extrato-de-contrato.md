@@ -1,15 +1,20 @@
 ---
-id: "52541098"
-id_materia: "24721261"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52541098"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541098"
+id_materia: "24721261"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "149"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

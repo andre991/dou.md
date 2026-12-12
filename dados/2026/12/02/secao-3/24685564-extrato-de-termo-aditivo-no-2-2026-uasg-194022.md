@@ -1,15 +1,20 @@
 ---
-id: "52458324"
-id_materia: "24685564"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 194022"
+id: "dou:52458324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 194022"
+data: "2026-12-02"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Museu Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458324"
+id_materia: "24685564"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "176"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Museu Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

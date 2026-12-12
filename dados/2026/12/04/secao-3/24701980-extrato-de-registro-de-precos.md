@@ -1,15 +1,20 @@
 ---
-id: "52497686"
-id_materia: "24701980"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52497686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497686"
+id_materia: "24701980"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "145"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 04/12/2026
 

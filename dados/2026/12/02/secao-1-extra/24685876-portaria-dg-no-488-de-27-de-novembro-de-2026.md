@@ -1,16 +1,22 @@
 ---
-id: "52438571"
-id_materia: "24685876"
-titulo: "PORTARIA DG Nº 488, de  27 DE NOVEMBRO  DE 2026"
+id: "dou:52438571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG Nº 488, de  27 DE NOVEMBRO  DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+resumo: "Processo n° 59402.002247/2026-28"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438571"
+id_materia: "24685876"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "2"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 ementa: "Processo n° 59402.002247/2026-28"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

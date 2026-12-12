@@ -1,15 +1,20 @@
 ---
-id: "52493184"
-id_materia: "24696354"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52493184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Alcantil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493184"
+id_materia: "24696354"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "231"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Alcantil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

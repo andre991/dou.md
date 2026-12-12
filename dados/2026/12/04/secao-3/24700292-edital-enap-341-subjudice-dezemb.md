@@ -1,15 +1,20 @@
 ---
-id: "52494511"
-id_materia: "24700292"
-titulo: "Edital_Enap_341_SubJudice_Dezemb"
+id: "dou:52494511"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "Edital_Enap_341_SubJudice_Dezemb"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494511"
+id_materia: "24700292"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "111"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52547275"
-id_materia: "24724666"
-titulo: "DESPACHO de 7 de dezembro de 2026"
+id: "dou:52547275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547275"
+id_materia: "24724666"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "48"
-orgao: "Banco Central do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

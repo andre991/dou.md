@@ -1,15 +1,20 @@
 ---
-id: "52422073"
-id_materia: "24681929"
-titulo: "ATO DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Legislativo/Câmara dos Deputados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422073"
+id_materia: "24681929"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "77"
-orgao: "Poder Legislativo/Câmara dos Deputados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

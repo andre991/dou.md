@@ -1,15 +1,20 @@
 ---
-id: "52609094"
-id_materia: "24738112"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52609094"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609094"
+id_materia: "24738112"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "185"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

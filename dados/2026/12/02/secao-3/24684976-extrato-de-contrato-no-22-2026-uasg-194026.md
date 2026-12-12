@@ -1,15 +1,20 @@
 ---
-id: "52453602"
-id_materia: "24684976"
-titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 194026"
+id: "dou:52453602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 194026"
+data: "2026-12-02"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Administração Executiva Regional de Guarapuava"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453602"
+id_materia: "24684976"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "176"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Administração Executiva Regional de Guarapuava"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

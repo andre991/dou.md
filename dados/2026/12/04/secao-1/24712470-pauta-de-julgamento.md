@@ -1,15 +1,20 @@
 ---
-id: "52507907"
-id_materia: "24712470"
-titulo: "PAUTA DE JULGAMENTO"
+id: "dou:52507907"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Contencioso Administrativo e Judicial/Centro de Julgamento de Penalidades Aduaneiras/Câmara Recursal 1"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507907"
+id_materia: "24712470"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "63"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Contencioso Administrativo e Judicial/Centro de Julgamento de Penalidades Aduaneiras/Câmara Recursal 1"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 04/12/2026
 

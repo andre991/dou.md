@@ -1,15 +1,20 @@
 ---
-id: "52440112"
-id_materia: "24686303"
-titulo: "PORTARIA DG Nº 487, de  27 de novembro de 2026"
+id: "dou:52440112"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG Nº 487, de  27 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440112"
+id_materia: "24686303"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "2"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

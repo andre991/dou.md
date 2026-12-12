@@ -1,16 +1,22 @@
 ---
-id: "52564439"
-id_materia: "24727506"
-titulo: "PORTARIA SERMOP/MPA Nº 883, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52564439"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 883, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Revoga a Portaria n° 759, de 26 de agosto de 2026, da Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura, que suspendeu a Autorização de Pesca da embarcação AÇORIANA, inscrita no Registro Geral da Atividade Pesqueira n° SC-0016329-7."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564439"
+id_materia: "24727506"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "153"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Revoga a Portaria n° 759, de 26 de agosto de 2026, da Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura, que suspendeu a Autorização de Pesca da embarcação AÇORIANA, inscrita no Registro Geral da Atividade Pesqueira n° SC-0016329-7."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

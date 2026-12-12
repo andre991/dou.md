@@ -1,15 +1,20 @@
 ---
-id: "52469752"
-id_materia: "24688986"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52469752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 TO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469752"
+id_materia: "24688986"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "16"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 TO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

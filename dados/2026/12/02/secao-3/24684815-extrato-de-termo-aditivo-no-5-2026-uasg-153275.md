@@ -1,15 +1,20 @@
 ---
-id: "52456614"
-id_materia: "24684815"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 153275"
+id: "dou:52456614"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 153275"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Escola de Arquitetura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456614"
+id_materia: "24684815"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "95"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Escola de Arquitetura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

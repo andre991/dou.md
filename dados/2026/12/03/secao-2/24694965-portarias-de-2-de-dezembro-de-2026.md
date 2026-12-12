@@ -1,15 +1,20 @@
 ---
-id: "52470482"
-id_materia: "24694965"
-titulo: "PORTARIAS DE 2 de DEZEMBRO DE 2026"
+id: "dou:52470482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 2 de DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470482"
+id_materia: "24694965"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "35"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

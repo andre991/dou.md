@@ -1,15 +1,20 @@
 ---
-id: "52503701"
-id_materia: "24699989"
-titulo: "RETIFICAÇÃO"
+id: "dou:52503701"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503701"
+id_materia: "24699989"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "52"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

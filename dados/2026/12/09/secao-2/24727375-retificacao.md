@@ -1,15 +1,20 @@
 ---
-id: "52563949"
-id_materia: "24727375"
-titulo: "RETIFICAÇÃO"
+id: "dou:52563949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual no Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563949"
+id_materia: "24727375"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "45"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual no Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

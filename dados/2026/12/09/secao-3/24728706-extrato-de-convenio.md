@@ -1,15 +1,20 @@
 ---
-id: "52567442"
-id_materia: "24728706"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52567442"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567442"
+id_materia: "24728706"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "101"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

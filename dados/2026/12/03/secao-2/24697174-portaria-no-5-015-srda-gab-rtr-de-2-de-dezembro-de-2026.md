@@ -1,15 +1,20 @@
 ---
-id: "52476862"
-id_materia: "24697174"
-titulo: "PORTARIA Nº 5.015/SRDA/GAB/RTR, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52476862"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.015/SRDA/GAB/RTR, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476862"
+id_materia: "24697174"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "15"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

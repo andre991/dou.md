@@ -1,15 +1,20 @@
 ---
-id: "52445959"
-id_materia: "24689093"
-titulo: "PORTARIA SG/MPF Nº 1.249, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52445959"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SG/MPF Nº 1.249, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério Público da União/Ministério Público Federal/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445959"
+id_materia: "24689093"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "64"
-orgao: "Ministério Público da União/Ministério Público Federal/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

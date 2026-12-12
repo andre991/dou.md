@@ -1,15 +1,20 @@
 ---
-id: "52421404"
-id_materia: "24681365"
-titulo: "Estatuto do Instituto Federal de"
+id: "dou:52421404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Estatuto do Instituto Federal de"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sertão Paraibano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421404"
+id_materia: "24681365"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "133"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sertão Paraibano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

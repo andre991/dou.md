@@ -1,15 +1,20 @@
 ---
-id: "52492454"
-id_materia: "24680933"
-titulo: "RESULTADO_EI_CONCURSO_2026_ajust"
+id: "dou:52492454"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "RESULTADO_EI_CONCURSO_2026_ajust"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército/Chefia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492454"
+id_materia: "24680933"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "39"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército/Chefia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 04/12/2026
 

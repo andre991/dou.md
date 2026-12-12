@@ -1,16 +1,22 @@
 ---
-id: "52471566"
-id_materia: "24695604"
-titulo: "RESOLUÇÃO GECEX Nº 994, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471566"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 994, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Aplica direito antidumping provisório, por um prazo de até seis meses, às importações brasileiras de tubos de aço carbono sem costura, de condução (line pipe), originárias da Malásia e da Tailândia."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471566"
+id_materia: "24695604"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Aplica direito antidumping provisório, por um prazo de até seis meses, às importações brasileiras de tubos de aço carbono sem costura, de condução (line pipe), originárias da Malásia e da Tailândia."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

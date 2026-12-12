@@ -1,15 +1,20 @@
 ---
-id: "52413799"
-id_materia: "24663991"
-titulo: "ATO PRESI Nº 198, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52413799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO PRESI Nº 198, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413799"
+id_materia: "24663991"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "93"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

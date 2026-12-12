@@ -1,15 +1,20 @@
 ---
-id: "52425371"
-id_materia: "24683224"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52425371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425371"
+id_materia: "24683224"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "183"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52580988"
-id_materia: "24730722"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52580988"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Ineditoriais/Fundação de Ciência, Aplicações e Tecnologia Espaciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580988"
+id_materia: "24730722"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "176"
-orgao: "Ineditoriais/Fundação de Ciência, Aplicações e Tecnologia Espaciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

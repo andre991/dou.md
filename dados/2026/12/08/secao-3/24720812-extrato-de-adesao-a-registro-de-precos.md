@@ -1,15 +1,20 @@
 ---
-id: "52542413"
-id_materia: "24720812"
-titulo: "EXTRATO DE ADESÃO A REGISTRO DE PREÇOS"
+id: "dou:52542413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "EXTRATO DE ADESÃO A REGISTRO DE PREÇOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Governador Jorge Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542413"
+id_materia: "24720812"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "238"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Governador Jorge Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 08/12/2026
 

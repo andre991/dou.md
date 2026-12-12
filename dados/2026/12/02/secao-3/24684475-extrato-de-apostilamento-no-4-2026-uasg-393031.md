@@ -1,15 +1,20 @@
 ---
-id: "52457409"
-id_materia: "24684475"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 393031"
+id: "dou:52457409"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 393031"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457409"
+id_materia: "24684475"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "199"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

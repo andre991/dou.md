@@ -1,15 +1,20 @@
 ---
-id: "52492004"
-id_materia: "24699278"
-titulo: "EXTRATO  DE PARCERIA"
+id: "dou:52492004"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO  DE PARCERIA"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico/Coordenação de Cooperação Técnica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492004"
+id_materia: "24699278"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "145"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico/Coordenação de Cooperação Técnica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 04/12/2026
 

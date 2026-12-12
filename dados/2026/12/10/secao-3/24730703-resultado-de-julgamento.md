@@ -1,15 +1,20 @@
 ---
-id: "52577687"
-id_materia: "24730703"
-titulo: "RESULTADO DE julgamento"
+id: "dou:52577687"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE julgamento"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577687"
+id_materia: "24730703"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "34"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 10/12/2026
 

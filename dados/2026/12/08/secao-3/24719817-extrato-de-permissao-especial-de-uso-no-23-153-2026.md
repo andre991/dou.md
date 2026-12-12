@@ -1,15 +1,20 @@
 ---
-id: "52538092"
-id_materia: "24719817"
-titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 23-153/2026"
+id: "dou:52538092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 23-153/2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538092"
+id_materia: "24719817"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "157"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

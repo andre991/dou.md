@@ -1,15 +1,20 @@
 ---
-id: "52488266"
-id_materia: "24693991"
-titulo: "EXTRATO DE CONTRATOS"
+id: "dou:52488266"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Boa Vista do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488266"
+id_materia: "24693991"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "244"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Boa Vista do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

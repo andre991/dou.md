@@ -1,15 +1,20 @@
 ---
-id: "52474317"
-id_materia: "24696719"
-titulo: "PORTARIA PROGEP-DLCP Nº 379, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52474317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PROGEP-DLCP Nº 379, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474317"
+id_materia: "24696719"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "22"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

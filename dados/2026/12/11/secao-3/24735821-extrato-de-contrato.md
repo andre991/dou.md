@@ -1,15 +1,20 @@
 ---
-id: "52601457"
-id_materia: "24735821"
-titulo: "extrato de Contrato"
+id: "dou:52601457"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "extrato de Contrato"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Leite"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601457"
+id_materia: "24735821"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Leite"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

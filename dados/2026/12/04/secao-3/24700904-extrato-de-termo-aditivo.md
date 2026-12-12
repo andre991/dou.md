@@ -1,15 +1,20 @@
 ---
-id: "52495153"
-id_materia: "24700904"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52495153"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495153"
+id_materia: "24700904"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "63"
-orgao: "Ministério da Educação/Universidade Federal do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

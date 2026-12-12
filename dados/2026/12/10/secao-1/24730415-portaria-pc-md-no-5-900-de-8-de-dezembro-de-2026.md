@@ -1,15 +1,20 @@
 ---
-id: "52579246"
-id_materia: "24730415"
-titulo: "PORTARIA PC-MD Nº 5.900, de 8 de dezembro de 2026"
+id: "dou:52579246"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PC-MD Nº 5.900, de 8 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Assessoria de Inteligência e Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579246"
+id_materia: "24730415"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "74"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Assessoria de Inteligência e Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52541131"
-id_materia: "24721279"
-titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.772, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52541131"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.772, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Cancela o registro referente ao regime de suspensão do IPI para pessoa jurídica preponderantemente exportadora, de que trata o art. 29, § 1º, inciso II, da Lei nº 10.637, de 30 de dezembro de 2002."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541131"
+id_materia: "24721279"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "94"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Cancela o registro referente ao regime de suspensão do IPI para pessoa jurídica preponderantemente exportadora, de que trata o art. 29, § 1º, inciso II, da Lei nº 10.637, de 30 de dezembro de 2002."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

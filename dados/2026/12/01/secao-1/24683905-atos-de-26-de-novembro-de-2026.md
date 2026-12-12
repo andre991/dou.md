@@ -1,15 +1,20 @@
 ---
-id: "52427501"
-id_materia: "24683905"
-titulo: "ATOS DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52427501"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados de Goiás, Mato Grosso, Mato Grosso do Sul e Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427501"
+id_materia: "24683905"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados de Goiás, Mato Grosso, Mato Grosso do Sul e Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52603294"
-id_materia: "24735525"
-titulo: "Portaria Nº 70, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603294"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 70, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
+resumo: "Dispõe sobre o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros para os parceiros ofertantes, no âmbito da Bolsa-Formação - Pronatec, para a oferta de vagas em cursos técnicos articulados com o ensino médio em tempo integral (EM-EPT)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603294"
+id_materia: "24735525"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "71"
-orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
 ementa: "Dispõe sobre o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros para os parceiros ofertantes, no âmbito da Bolsa-Formação - Pronatec, para a oferta de vagas em cursos técnicos articulados com o ensino médio em tempo integral (EM-EPT)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

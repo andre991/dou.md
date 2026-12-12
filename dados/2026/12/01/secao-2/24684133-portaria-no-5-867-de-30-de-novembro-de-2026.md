@@ -1,15 +1,20 @@
 ---
-id: "52428317"
-id_materia: "24684133"
-titulo: "PORTARIA Nº 5.867, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52428317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.867, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428317"
+id_materia: "24684133"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "70"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

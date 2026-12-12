@@ -1,15 +1,20 @@
 ---
-id: "52612306"
-id_materia: "24743122"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52612306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Remanso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612306"
+id_materia: "24743122"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "225"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Remanso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

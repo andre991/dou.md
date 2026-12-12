@@ -1,15 +1,20 @@
 ---
-id: "52545789"
-id_materia: "24724007"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52545789"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545789"
+id_materia: "24724007"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "28"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52426401"
-id_materia: "24683582"
-titulo: "RESOLUÇÃO NORMATIVA DA ANEEL Nº 1.180, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52426401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA DA ANEEL Nº 1.180, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Altera a Resolução Normativa nº 1.067, de 18 de julho de 2023, para compatibilizar a redação dada ao Capítulo II da Resolução Normativa nº 1.029, de 25 de julho de 2022, com as alterações promovidas pelas Resoluções Normativas nº 1.146, de 9 de dezembro de 2025, e nº 1.162, de 2 de junho de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426401"
+id_materia: "24683582"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "185"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Altera a Resolução Normativa nº 1.067, de 18 de julho de 2023, para compatibilizar a redação dada ao Capítulo II da Resolução Normativa nº 1.029, de 25 de julho de 2022, com as alterações promovidas pelas Resoluções Normativas nº 1.146, de 9 de dezembro de 2025, e nº 1.162, de 2 de junho de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

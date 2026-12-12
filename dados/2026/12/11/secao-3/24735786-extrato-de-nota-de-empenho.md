@@ -1,15 +1,20 @@
 ---
-id: "52600215"
-id_materia: "24735786"
-titulo: "EXTRATO DE NOTA DE EMPENHO"
+id: "dou:52600215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600215"
+id_materia: "24735786"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "178"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 11/12/2026
 

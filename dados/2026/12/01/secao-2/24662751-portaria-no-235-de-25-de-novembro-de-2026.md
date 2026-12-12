@@ -1,15 +1,20 @@
 ---
-id: "52414027"
-id_materia: "24662751"
-titulo: "PORTARIA Nº 235, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52414027"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 235, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde na Paraíba/Serviço de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414027"
+id_materia: "24662751"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "67"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde na Paraíba/Serviço de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

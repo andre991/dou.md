@@ -1,15 +1,20 @@
 ---
-id: "52448607"
-id_materia: "24690198"
-titulo: "PORTARIA Nº 1.333, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.333, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gabinete do Diretor-Presidente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448607"
+id_materia: "24690198"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "58"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gabinete do Diretor-Presidente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

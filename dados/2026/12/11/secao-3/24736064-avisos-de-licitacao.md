@@ -1,15 +1,20 @@
 ---
-id: "52602513"
-id_materia: "24736064"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52602513"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602513"
+id_materia: "24736064"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "167"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

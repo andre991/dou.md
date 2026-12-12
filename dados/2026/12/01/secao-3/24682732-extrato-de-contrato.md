@@ -1,15 +1,20 @@
 ---
-id: "52424021"
-id_materia: "24682732"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52424021"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424021"
+id_materia: "24682732"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "115"
-orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

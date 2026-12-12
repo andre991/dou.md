@@ -1,15 +1,20 @@
 ---
-id: "52526043"
-id_materia: "24717618"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52526043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pelotas/SERVIÇO AUTÔNOMO DE SANEAMENTO DE PELOTAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526043"
+id_materia: "24717618"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "248"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pelotas/SERVIÇO AUTÔNOMO DE SANEAMENTO DE PELOTAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

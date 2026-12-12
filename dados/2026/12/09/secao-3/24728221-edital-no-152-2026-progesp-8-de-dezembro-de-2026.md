@@ -1,15 +1,20 @@
 ---
-id: "52565940"
-id_materia: "24728221"
-titulo: "EDITAL Nº 152/2026-PROGESP,  8 de dezembro de 2026"
+id: "dou:52565940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "EDITAL Nº 152/2026-PROGESP,  8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565940"
+id_materia: "24728221"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "135"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 09/12/2026
 

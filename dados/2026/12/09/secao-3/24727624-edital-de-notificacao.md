@@ -1,15 +1,20 @@
 ---
-id: "52564781"
-id_materia: "24727624"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52564781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada/9ª Bateria de Artilharia Antiaérea - Escola"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564781"
+id_materia: "24727624"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "89"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada/9ª Bateria de Artilharia Antiaérea - Escola"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

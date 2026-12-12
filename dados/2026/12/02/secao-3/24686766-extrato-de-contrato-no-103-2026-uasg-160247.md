@@ -1,15 +1,20 @@
 ---
-id: "52457748"
-id_materia: "24686766"
-titulo: "EXTRATO DE CONTRATO Nº 103/2026 - UASG 160247"
+id: "dou:52457748"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 103/2026 - UASG 160247"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/32º Batalhão de Infantaria de Montanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457748"
+id_materia: "24686766"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/32º Batalhão de Infantaria de Montanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

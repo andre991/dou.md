@@ -1,15 +1,20 @@
 ---
-id: "52609412"
-id_materia: "24738690"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52609412"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ourilândia do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609412"
+id_materia: "24738690"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "258"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ourilândia do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

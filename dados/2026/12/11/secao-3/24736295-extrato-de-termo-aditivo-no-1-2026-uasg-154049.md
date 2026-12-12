@@ -1,15 +1,20 @@
 ---
-id: "52620171"
-id_materia: "24736295"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154049"
+id: "dou:52620171"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154049"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620171"
+id_materia: "24736295"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "104"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

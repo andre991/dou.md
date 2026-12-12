@@ -1,15 +1,20 @@
 ---
-id: "52523752"
-id_materia: "24717993"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52523752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Delegacia da Receita Federal do Brasil em Goiânia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523752"
+id_materia: "24717993"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "88"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Delegacia da Receita Federal do Brasil em Goiânia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

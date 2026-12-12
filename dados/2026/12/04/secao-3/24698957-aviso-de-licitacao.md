@@ -1,15 +1,20 @@
 ---
-id: "52495712"
-id_materia: "24698957"
-titulo: "AVISO de licitação"
+id: "dou:52495712"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO de licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE QUITANDINHA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495712"
+id_materia: "24698957"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "236"
-orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE QUITANDINHA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

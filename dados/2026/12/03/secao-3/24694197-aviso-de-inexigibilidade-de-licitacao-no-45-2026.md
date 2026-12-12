@@ -1,15 +1,20 @@
 ---
-id: "52470602"
-id_materia: "24694197"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 45/2026"
+id: "dou:52470602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 45/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Porto União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470602"
+id_materia: "24694197"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "292"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Porto União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 03/12/2026
 

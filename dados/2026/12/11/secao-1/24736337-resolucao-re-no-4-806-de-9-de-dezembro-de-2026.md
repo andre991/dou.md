@@ -1,15 +1,20 @@
 ---
-id: "52603219"
-id_materia: "24736337"
-titulo: "RESOLUÇÃO-RE nº 4.806, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603219"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 4.806, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603219"
+id_materia: "24736337"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "182"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

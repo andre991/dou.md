@@ -1,15 +1,20 @@
 ---
-id: "52418260"
-id_materia: "24680367"
-titulo: "PORTARIA DE PESSOAL DRJ01 Nº 37, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52418260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL DRJ01 Nº 37, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 01"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418260"
+id_materia: "24680367"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "46"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 01"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

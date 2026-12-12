@@ -1,15 +1,20 @@
 ---
-id: "52505184"
-id_materia: "24712173"
-titulo: "Portaria MPO nA 536 de 3 de deze"
+id: "dou:52505184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO nA 536 de 3 de deze"
+data: "2026-12-03"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505184"
+id_materia: "24712173"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "80"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52601025"
-id_materia: "24735614"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52601025"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PRAIA NORTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601025"
+id_materia: "24735614"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "293"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PRAIA NORTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

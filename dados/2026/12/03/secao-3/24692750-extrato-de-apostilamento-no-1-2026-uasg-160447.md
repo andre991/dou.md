@@ -1,15 +1,20 @@
 ---
-id: "52483124"
-id_materia: "24692750"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160447"
+id: "dou:52483124"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160447"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/1º Batalhão Ferroviário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483124"
+id_materia: "24692750"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/1º Batalhão Ferroviário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

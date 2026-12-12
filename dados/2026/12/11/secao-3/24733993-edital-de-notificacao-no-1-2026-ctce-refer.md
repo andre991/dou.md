@@ -1,15 +1,20 @@
 ---
-id: "52607416"
-id_materia: "24733993"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026-CTCE/REFER"
+id: "dou:52607416"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026-CTCE/REFER"
+data: "2026-12-11"
+orgao: "Ineditoriais/Fundação Rede Ferroviária de Seguridade Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607416"
+id_materia: "24733993"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "201"
-orgao: "Ineditoriais/Fundação Rede Ferroviária de Seguridade Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52582985"
-id_materia: "24731963"
-titulo: "AVISO DE  CHAMAMENTO PÚBLICO Nº 106/2026"
+id: "dou:52582985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE  CHAMAMENTO PÚBLICO Nº 106/2026"
+data: "2026-12-10"
+orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582985"
+id_materia: "24731963"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "174"
-orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 10/12/2026
 

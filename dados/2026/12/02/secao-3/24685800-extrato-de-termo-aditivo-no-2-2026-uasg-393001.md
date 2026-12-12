@@ -1,15 +1,20 @@
 ---
-id: "52456011"
-id_materia: "24685800"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 393001"
+id: "dou:52456011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 393001"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos/Gerência de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456011"
+id_materia: "24685800"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "193"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos/Gerência de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52529856"
-id_materia: "24717367"
-titulo: "EXTRATO DE CONTRATO Nº 2026NE000057 - UASG 789321"
+id: "dou:52529856"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE CONTRATO Nº 2026NE000057 - UASG 789321"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/8º Distrito Naval/Capitania Fluvial do Tietê-Paraná/Delegacia Fluvial de Presidente Epitácio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529856"
+id_materia: "24717367"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/8º Distrito Naval/Capitania Fluvial do Tietê-Paraná/Delegacia Fluvial de Presidente Epitácio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 07/12/2026
 

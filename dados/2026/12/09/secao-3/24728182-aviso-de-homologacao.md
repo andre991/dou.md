@@ -1,15 +1,20 @@
 ---
-id: "52567871"
-id_materia: "24728182"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52567871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CARAÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567871"
+id_materia: "24728182"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "284"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CARAÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 09/12/2026
 

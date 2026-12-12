@@ -1,15 +1,20 @@
 ---
-id: "52418698"
-id_materia: "24674908"
-titulo: "EXTRATO DE CONTRATO Nº 216/2026 - SEDUC"
+id: "dou:52418698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 216/2026 - SEDUC"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PIRIPIRI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418698"
+id_materia: "24674908"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "212"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PIRIPIRI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

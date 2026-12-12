@@ -1,15 +1,20 @@
 ---
-id: "52548421"
-id_materia: "24720120"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 160069"
+id: "dou:52548421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 160069"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico/Centro de Obtenções do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548421"
+id_materia: "24720120"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "15"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico/Centro de Obtenções do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

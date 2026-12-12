@@ -1,15 +1,20 @@
 ---
-id: "52564610"
-id_materia: "24727597"
-titulo: "EDITAL Nº 2.824, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52564610"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL Nº 2.824, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Editais e Avisos/Ministério da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564610"
+id_materia: "24727597"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "67"
-orgao: "Editais e Avisos/Ministério da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

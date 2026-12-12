@@ -1,15 +1,20 @@
 ---
-id: "52414760"
-id_materia: "24679464"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52414760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Protocolo de Intenção"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Santa Helena/Diretoria de Relações Empresariais e Comunitárias-SH"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414760"
+id_materia: "24679464"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Santa Helena/Diretoria de Relações Empresariais e Comunitárias-SH"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Protocolo de Intenção — DOU 01/12/2026
 

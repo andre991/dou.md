@@ -1,15 +1,20 @@
 ---
-id: "52464670"
-id_materia: "24691858"
-titulo: "PORTARIA Nº 1.892, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52464670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.892, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal do ABC/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464670"
+id_materia: "24691858"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "27"
-orgao: "Ministério da Educação/Fundação Universidade Federal do ABC/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

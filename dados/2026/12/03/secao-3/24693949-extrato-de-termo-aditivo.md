@@ -1,15 +1,20 @@
 ---
-id: "52468504"
-id_materia: "24693949"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52468504"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468504"
+id_materia: "24693949"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "156"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52535956"
-id_materia: "24697720"
-titulo: "PORTARIA CRP/6 Nº 325, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52535956"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRP/6 Nº 325, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 6ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535956"
+id_materia: "24697720"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "53"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 6ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

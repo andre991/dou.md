@@ -1,15 +1,20 @@
 ---
-id: "52447162"
-id_materia: "24689596"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52447162"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Compras e Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447162"
+id_materia: "24689596"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "211"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Compras e Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

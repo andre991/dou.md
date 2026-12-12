@@ -1,15 +1,20 @@
 ---
-id: "52491305"
-id_materia: "24698956"
-titulo: "RETIFICAÇÃO"
+id: "dou:52491305"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491305"
+id_materia: "24698956"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "76"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

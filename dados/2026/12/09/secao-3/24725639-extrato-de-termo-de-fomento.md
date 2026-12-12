@@ -1,15 +1,20 @@
 ---
-id: "52569174"
-id_materia: "24725639"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52569174"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-09"
+orgao: "Ministério da Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569174"
+id_materia: "24725639"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "13"
-orgao: "Ministério da Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

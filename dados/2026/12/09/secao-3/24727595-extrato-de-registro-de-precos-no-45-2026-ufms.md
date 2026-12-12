@@ -1,15 +1,20 @@
 ---
-id: "52564577"
-id_materia: "24727595"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 45/2026-UFMS"
+id: "dou:52564577"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 45/2026-UFMS"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564577"
+id_materia: "24727595"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "148"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 09/12/2026
 

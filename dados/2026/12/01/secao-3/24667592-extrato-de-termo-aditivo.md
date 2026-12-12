@@ -1,15 +1,20 @@
 ---
-id: "52420621"
-id_materia: "24667592"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52420621"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420621"
+id_materia: "24667592"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "227"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52424909"
-id_materia: "24682961"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52424909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itumirim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424909"
+id_materia: "24682961"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "190"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itumirim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 01/12/2026
 

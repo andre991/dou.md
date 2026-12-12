@@ -1,15 +1,20 @@
 ---
-id: "52437584"
-id_materia: "24685207"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52437584"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437584"
+id_materia: "24685207"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "162"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

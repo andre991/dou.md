@@ -1,15 +1,20 @@
 ---
-id: "52415394"
-id_materia: "24674478"
-titulo: "RESULTADO de julgamento"
+id: "dou:52415394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO de julgamento"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado do Ceará/Casa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415394"
+id_materia: "24674478"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "159"
-orgao: "Governo do Estado/Governo do Estado do Ceará/Casa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 01/12/2026
 

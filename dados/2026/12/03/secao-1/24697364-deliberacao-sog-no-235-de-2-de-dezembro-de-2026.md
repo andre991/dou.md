@@ -1,15 +1,20 @@
 ---
-id: "52477461"
-id_materia: "24697364"
-titulo: "DELIBERAÇÃO-SOG Nº 235, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52477461"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO-SOG Nº 235, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477461"
+id_materia: "24697364"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "177"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607693"
-id_materia: "24738162"
-titulo: "DESPACHO de 10 de dezembro de 2026"
+id: "dou:52607693"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607693"
+id_materia: "24738162"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "50"
-orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

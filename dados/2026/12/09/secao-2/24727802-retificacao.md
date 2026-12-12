@@ -1,15 +1,20 @@
 ---
-id: "52565087"
-id_materia: "24727802"
-titulo: "RETIFICAÇÃO"
+id: "dou:52565087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565087"
+id_materia: "24727802"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "8"
-orgao: "Ministério da Cultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

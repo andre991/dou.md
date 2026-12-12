@@ -1,15 +1,20 @@
 ---
-id: "52524025"
-id_materia: "24718135"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO FEDERATIVA"
+id: "dou:52524025"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Federativa"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO FEDERATIVA"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Secretaria de Articulação Federativa e Comitês de Cultura/Diretoria do Sistema Nacional de Cultura/Coordenação-Geral do Sistema Nacional de Cultura/Coordenação de Institucionalização do Sistema Nacional de Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524025"
+id_materia: "24718135"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "18"
-orgao: "Ministério da Cultura/Secretaria de Articulação Federativa e Comitês de Cultura/Diretoria do Sistema Nacional de Cultura/Coordenação-Geral do Sistema Nacional de Cultura/Coordenação de Institucionalização do Sistema Nacional de Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Federativa — DOU 07/12/2026
 

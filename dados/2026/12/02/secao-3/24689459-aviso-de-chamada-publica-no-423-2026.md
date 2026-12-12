@@ -1,15 +1,20 @@
 ---
-id: "52447000"
-id_materia: "24689459"
-titulo: "AVISO DE CHAMADA PÚBLICA  nº 423/2026"
+id: "dou:52447000"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMADA PÚBLICA  nº 423/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Campus Blumenau/Diretoria de Administração e Planejamento/Coordenação de Compras, Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447000"
+id_materia: "24689459"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "67"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Campus Blumenau/Diretoria de Administração e Planejamento/Coordenação de Compras, Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

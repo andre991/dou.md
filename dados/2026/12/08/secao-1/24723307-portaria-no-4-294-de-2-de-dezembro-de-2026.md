@@ -1,16 +1,22 @@
 ---
-id: "52545087"
-id_materia: "24723307"
-titulo: "Portaria nº 4.294, de 2 de dezembro de 2026"
+id: "dou:52545087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.294, de 2 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza o empenho e a transferência de recursos ao município de Casca/RS, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545087"
+id_materia: "24723307"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "113"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Autoriza o empenho e a transferência de recursos ao município de Casca/RS, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52585985"
-id_materia: "24733347"
-titulo: "PORTARIAS DE PESSOAL DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52585985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE PESSOAL DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585985"
+id_materia: "24733347"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

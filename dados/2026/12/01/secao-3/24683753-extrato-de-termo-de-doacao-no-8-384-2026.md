@@ -1,15 +1,20 @@
 ---
-id: "52426942"
-id_materia: "24683753"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 8.384/2026"
+id: "dou:52426942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 8.384/2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426942"
+id_materia: "24683753"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "125"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 01/12/2026
 

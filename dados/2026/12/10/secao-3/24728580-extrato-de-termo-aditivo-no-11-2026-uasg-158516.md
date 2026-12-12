@@ -1,15 +1,20 @@
 ---
-id: "52593708"
-id_materia: "24728580"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 11/2026 - UASG 158516"
+id: "dou:52593708"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 11/2026 - UASG 158516"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593708"
+id_materia: "24728580"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "49"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

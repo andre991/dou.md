@@ -1,15 +1,20 @@
 ---
-id: "52421440"
-id_materia: "24681604"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52421440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421440"
+id_materia: "24681604"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

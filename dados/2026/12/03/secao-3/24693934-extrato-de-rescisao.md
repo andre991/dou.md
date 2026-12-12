@@ -1,15 +1,20 @@
 ---
-id: "52469029"
-id_materia: "24693934"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52469029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Governador Jorge Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469029"
+id_materia: "24693934"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "289"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Governador Jorge Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 03/12/2026
 

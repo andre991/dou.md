@@ -1,15 +1,20 @@
 ---
-id: "52541626"
-id_materia: "24720726"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52541626"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541626"
+id_materia: "24720726"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "176"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

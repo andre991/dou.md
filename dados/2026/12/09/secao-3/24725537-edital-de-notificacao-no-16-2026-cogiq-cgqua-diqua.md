@@ -1,15 +1,20 @@
 ---
-id: "52560063"
-id_materia: "24725537"
-titulo: "Edital de Notificação nº 16/2026 - Cogiq/CGQua/Diqua"
+id: "dou:52560063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Notificação nº 16/2026 - Cogiq/CGQua/Diqua"
+data: "2026-12-09"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560063"
+id_materia: "24725537"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "164"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

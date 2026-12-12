@@ -1,15 +1,20 @@
 ---
-id: "52469584"
-id_materia: "24694549"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52469584"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Colinas do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469584"
+id_materia: "24694549"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "89"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Colinas do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 03/12/2026
 

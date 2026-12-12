@@ -1,15 +1,20 @@
 ---
-id: "52520967"
-id_materia: "24716480"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52520967"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE MANEJOS DOS RESÍDUOS SÓLIDOS DA SERRA DA IBIAPABA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520967"
+id_materia: "24716480"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "175"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE MANEJOS DOS RESÍDUOS SÓLIDOS DA SERRA DA IBIAPABA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52474110"
-id_materia: "24696639"
-titulo: "DECISÃO N° 70, de 5 de novembro de 2026"
+id: "dou:52474110"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO N° 70, de 5 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Pernambuco"
+resumo: "Referência: PGEA n. 1.26.000.002509/2025-91"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474110"
+id_materia: "24696639"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Pernambuco"
 ementa: "Referência: PGEA n. 1.26.000.002509/2025-91"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52622286"
-id_materia: "24736212"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 160045"
+id: "dou:52622286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 160045"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622286"
+id_materia: "24736212"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

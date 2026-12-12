@@ -1,15 +1,20 @@
 ---
-id: "52517368"
-id_materia: "24715173"
-titulo: "Portaria  Nº 1.169, de 30  DE NOVEMBRO  DE 2026"
+id: "dou:52517368"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria  Nº 1.169, de 30  DE NOVEMBRO  DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais/Divisão de Defesa Agropecuária/Serviço de Fiscalização de Insumos e Saúde Animal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517368"
+id_materia: "24715173"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "12"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais/Divisão de Defesa Agropecuária/Serviço de Fiscalização de Insumos e Saúde Animal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

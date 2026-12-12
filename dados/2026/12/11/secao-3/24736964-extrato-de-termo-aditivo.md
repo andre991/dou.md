@@ -1,15 +1,20 @@
 ---
-id: "52601781"
-id_materia: "24736964"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52601781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Benefícios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601781"
+id_materia: "24736964"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "145"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Benefícios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

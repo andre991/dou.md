@@ -1,15 +1,20 @@
 ---
-id: "52587512"
-id_materia: "24734002"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+id: "dou:52587512"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587512"
+id_materia: "24734002"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "148"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

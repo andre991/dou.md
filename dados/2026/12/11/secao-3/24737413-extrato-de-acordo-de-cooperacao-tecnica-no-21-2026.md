@@ -1,15 +1,20 @@
 ---
-id: "52606558"
-id_materia: "24737413"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 21/2026"
+id: "dou:52606558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 21/2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606558"
+id_materia: "24737413"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "182"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 11/12/2026
 

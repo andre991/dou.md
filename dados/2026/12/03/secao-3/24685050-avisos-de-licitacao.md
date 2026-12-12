@@ -1,15 +1,20 @@
 ---
-id: "52474776"
-id_materia: "24685050"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52474776"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Estado de Pernambuco/SECRETARIA DE RECURSOS HIDRICOS E DE SANEAMENTO/Companhia Pernambucana de Saneamento-COMPESA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474776"
+id_materia: "24685050"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "223"
-orgao: "Governo do Estado/Governo do Estado de Pernambuco/SECRETARIA DE RECURSOS HIDRICOS E DE SANEAMENTO/Companhia Pernambucana de Saneamento-COMPESA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

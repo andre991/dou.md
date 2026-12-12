@@ -1,15 +1,20 @@
 ---
-id: "52559007"
-id_materia: "24725107"
-titulo: "DESPACHO DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52559007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Coordenação-Geral de Gestão de Parcerias e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559007"
+id_materia: "24725107"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "134"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Coordenação-Geral de Gestão de Parcerias e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

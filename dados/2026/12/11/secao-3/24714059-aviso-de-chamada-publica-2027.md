@@ -1,15 +1,20 @@
 ---
-id: "52611718"
-id_materia: "24714059"
-titulo: "AVISO DE CHAMADA PÚBLICA 2027"
+id: "dou:52611718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA 2027"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado de Goiás/SECRETARIA DE ESTADO DA EDUCAÇÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611718"
+id_materia: "24714059"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "208"
-orgao: "Governo do Estado/Governo do Estado de Goiás/SECRETARIA DE ESTADO DA EDUCAÇÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52479024"
-id_materia: "24692194"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 139/2026 - UASG 193099"
+id: "dou:52479024"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 139/2026 - UASG 193099"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479024"
+id_materia: "24692194"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "156"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

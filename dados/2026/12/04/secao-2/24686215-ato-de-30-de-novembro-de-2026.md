@@ -1,15 +1,20 @@
 ---
-id: "52489118"
-id_materia: "24686215"
-titulo: "ATO de 30 de novembro de 2026"
+id: "dou:52489118"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO de 30 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Poder Legislativo/Câmara dos Deputados/Presidêcia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489118"
+id_materia: "24686215"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "70"
-orgao: "Poder Legislativo/Câmara dos Deputados/Presidêcia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

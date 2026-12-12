@@ -1,15 +1,20 @@
 ---
-id: "52578322"
-id_materia: "24730456"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52578322"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE BATURITÉ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578322"
+id_materia: "24730456"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE BATURITÉ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

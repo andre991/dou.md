@@ -1,15 +1,20 @@
 ---
-id: "52456032"
-id_materia: "24684548"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 193111"
+id: "dou:52456032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 193111"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456032"
+id_materia: "24684548"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "164"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

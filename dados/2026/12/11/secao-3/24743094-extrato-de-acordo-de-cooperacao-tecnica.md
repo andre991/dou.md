@@ -1,15 +1,20 @@
 ---
-id: "52611877"
-id_materia: "24743094"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52611877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Fundação Casa de Rui Barbosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611877"
+id_materia: "24743094"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério da Cultura/Fundação Casa de Rui Barbosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 11/12/2026
 

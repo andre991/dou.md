@@ -1,15 +1,20 @@
 ---
-id: "52546488"
-id_materia: "24724212"
-titulo: "EXTRATO  DE APOSTILAMENTO"
+id: "dou:52546488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO  DE APOSTILAMENTO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Arapiraca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546488"
+id_materia: "24724212"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "192"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Arapiraca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

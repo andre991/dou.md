@@ -1,15 +1,20 @@
 ---
-id: "52570524"
-id_materia: "24727357"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 155901"
+id: "dou:52570524"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 155901"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HU BRASIL - Filial Hospital Escola da UFPel"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570524"
+id_materia: "24727357"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "145"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HU BRASIL - Filial Hospital Escola da UFPel"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

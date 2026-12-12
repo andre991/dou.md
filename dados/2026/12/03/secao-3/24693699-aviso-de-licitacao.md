@@ -1,15 +1,20 @@
 ---
-id: "52468534"
-id_materia: "24693699"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52468534"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pilões"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468534"
+id_materia: "24693699"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "274"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pilões"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 03/12/2026
 

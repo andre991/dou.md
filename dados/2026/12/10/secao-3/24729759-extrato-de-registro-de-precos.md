@@ -1,15 +1,20 @@
 ---
-id: "52581973"
-id_materia: "24729759"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52581973"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581973"
+id_materia: "24729759"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "229"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52559886"
-id_materia: "24725456"
-titulo: "Extrato de Contrato"
+id: "dou:52559886"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-09"
+orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559886"
+id_materia: "24725456"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "2"
-orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

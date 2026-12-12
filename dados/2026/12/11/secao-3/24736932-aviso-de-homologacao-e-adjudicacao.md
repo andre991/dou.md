@@ -1,15 +1,20 @@
 ---
-id: "52605220"
-id_materia: "24736932"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52605220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605220"
+id_materia: "24736932"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "262"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

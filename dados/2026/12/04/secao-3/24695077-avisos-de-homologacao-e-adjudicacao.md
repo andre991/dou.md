@@ -1,15 +1,20 @@
 ---
-id: "52498740"
-id_materia: "24695077"
-titulo: "AVISOS DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52498740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISOS DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari/Fundo Municipal de Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498740"
+id_materia: "24695077"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "190"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari/Fundo Municipal de Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 04/12/2026
 

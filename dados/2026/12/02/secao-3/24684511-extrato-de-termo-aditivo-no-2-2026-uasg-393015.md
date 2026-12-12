@@ -1,15 +1,20 @@
 ---
-id: "52454670"
-id_materia: "24684511"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 393015"
+id: "dou:52454670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 393015"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454670"
+id_materia: "24684511"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "202"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

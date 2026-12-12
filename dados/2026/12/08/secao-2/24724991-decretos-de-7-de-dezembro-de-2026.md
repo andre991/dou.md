@@ -1,15 +1,20 @@
 ---
-id: "52556427"
-id_materia: "24724991"
-titulo: "DECRETOS DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556427"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto de Pessoal"
+titulo: "DECRETOS DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Executivo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556427"
+id_materia: "24724991"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto de Pessoal — DOU 08/12/2026
 

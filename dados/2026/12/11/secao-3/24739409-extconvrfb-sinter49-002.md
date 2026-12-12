@@ -1,15 +1,20 @@
 ---
-id: "52610255"
-id_materia: "24739409"
-titulo: "EXTCONVRFB SINTER49_002"
+id: "dou:52610255"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTCONVRFB SINTER49_002"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610255"
+id_materia: "24739409"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "109"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

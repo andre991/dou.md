@@ -1,15 +1,20 @@
 ---
-id: "52421821"
-id_materia: "24681814"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52421821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421821"
+id_materia: "24681814"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 01/12/2026
 

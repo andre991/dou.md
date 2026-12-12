@@ -1,15 +1,20 @@
 ---
-id: "52600629"
-id_materia: "24736164"
-titulo: "EXTRATO DE ACORDO DE PARCERIA Nº 11/2026"
+id: "dou:52600629"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA Nº 11/2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Administração/Diretoria de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600629"
+id_materia: "24736164"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Administração/Diretoria de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 11/12/2026
 

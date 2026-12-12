@@ -1,15 +1,20 @@
 ---
-id: "52495782"
-id_materia: "24701244"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52495782"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço de Cadastro e Licitações - MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495782"
+id_materia: "24701244"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "149"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço de Cadastro e Licitações - MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 04/12/2026
 

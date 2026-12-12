@@ -1,15 +1,20 @@
 ---
-id: "52442838"
-id_materia: "24687508"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52442838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Traumatologia e Ortopedia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442838"
+id_materia: "24687508"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "183"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Traumatologia e Ortopedia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 02/12/2026
 

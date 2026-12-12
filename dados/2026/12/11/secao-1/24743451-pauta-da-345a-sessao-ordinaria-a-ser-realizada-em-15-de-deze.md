@@ -1,15 +1,20 @@
 ---
-id: "52612705"
-id_materia: "24743451"
-titulo: "PAUTA DA 345ª SESSÃO ORDINÁRIA  A SER REALIZADA EM 15 de dezembro de 2026"
+id: "dou:52612705"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DA 345ª SESSÃO ORDINÁRIA  A SER REALIZADA EM 15 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612705"
+id_materia: "24743451"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "210"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 11/12/2026
 

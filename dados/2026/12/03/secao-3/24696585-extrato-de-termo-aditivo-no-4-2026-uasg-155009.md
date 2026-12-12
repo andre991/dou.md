@@ -1,15 +1,20 @@
 ---
-id: "52479360"
-id_materia: "24696585"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 155009"
+id: "dou:52479360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 155009"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479360"
+id_materia: "24696585"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "112"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

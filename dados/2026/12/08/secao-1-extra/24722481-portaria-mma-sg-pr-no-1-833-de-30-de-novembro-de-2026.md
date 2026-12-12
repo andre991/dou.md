@@ -1,16 +1,22 @@
 ---
-id: "52543307"
-id_materia: "24722481"
-titulo: "PORTARIA MMA/SG-PR Nº 1.833, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52543307"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MMA/SG-PR Nº 1.833, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
+resumo: "Institui o Comitê Gestor do Fundo Nacional da Reciclagem Popular."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543307"
+id_materia: "24722481"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "7"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
 ementa: "Institui o Comitê Gestor do Fundo Nacional da Reciclagem Popular."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

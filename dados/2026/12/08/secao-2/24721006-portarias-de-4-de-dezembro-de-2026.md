@@ -1,15 +1,20 @@
 ---
-id: "52540672"
-id_materia: "24721006"
-titulo: "Portarias de  4 de dezembro de 2026"
+id: "dou:52540672"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias de  4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540672"
+id_materia: "24721006"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "49"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

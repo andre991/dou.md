@@ -1,16 +1,22 @@
 ---
-id: "52589915"
-id_materia: "24734896"
-titulo: "PORTARIA Nº 8, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589915"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 8, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
+resumo: "Apurar a responsabilidade civil e a reparação do dano ambiental decorrente da ocupação irregular da denominada Chácara Angelina, SMLN Trecho 2, Serrinha do Paranoá, Lago Norte/DF, em gleba pública da Terracap inserida na APA do Planalto Central, na APA do Lago Paranoá e no Parque Distrital da Serrinha."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589915"
+id_materia: "24734896"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "168"
-orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
 ementa: "Apurar a responsabilidade civil e a reparação do dano ambiental decorrente da ocupação irregular da denominada Chácara Angelina, SMLN Trecho 2, Serrinha do Paranoá, Lago Norte/DF, em gleba pública da Terracap inserida na APA do Planalto Central, na APA do Lago Paranoá e no Parque Distrital da Serrinha."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

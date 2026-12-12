@@ -1,15 +1,20 @@
 ---
-id: "52454046"
-id_materia: "24684709"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 153035"
+id: "dou:52454046"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 153035"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos/Divisão de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454046"
+id_materia: "24684709"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "105"
-orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos/Divisão de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

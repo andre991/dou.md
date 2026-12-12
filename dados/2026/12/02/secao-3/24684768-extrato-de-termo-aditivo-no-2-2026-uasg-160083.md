@@ -1,15 +1,20 @@
 ---
-id: "52457199"
-id_materia: "24684768"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160083"
+id: "dou:52457199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160083"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Secretaria-Geral/Gráfica do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457199"
+id_materia: "24684768"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "45"
-orgao: "Ministério da Defesa/Comando do Exército/Secretaria-Geral/Gráfica do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

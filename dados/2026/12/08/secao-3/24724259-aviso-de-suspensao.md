@@ -1,15 +1,20 @@
 ---
-id: "52546680"
-id_materia: "24724259"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52546680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Aripuanã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546680"
+id_materia: "24724259"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "211"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Aripuanã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 08/12/2026
 

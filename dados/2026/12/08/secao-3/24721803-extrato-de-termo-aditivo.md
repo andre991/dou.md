@@ -1,15 +1,20 @@
 ---
-id: "52542056"
-id_materia: "24721803"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52542056"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542056"
+id_materia: "24721803"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "85"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

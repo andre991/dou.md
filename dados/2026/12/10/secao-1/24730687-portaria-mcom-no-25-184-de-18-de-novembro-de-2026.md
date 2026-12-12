@@ -1,15 +1,20 @@
 ---
-id: "52579228"
-id_materia: "24730687"
-titulo: "PORTARIA MCOM Nº 25.184, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52579228"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 25.184, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579228"
+id_materia: "24730687"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "17"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

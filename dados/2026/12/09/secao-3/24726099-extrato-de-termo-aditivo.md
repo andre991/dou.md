@@ -1,15 +1,20 @@
 ---
-id: "52561617"
-id_materia: "24726099"
-titulo: "EXTRATO de Termo Aditivo"
+id: "dou:52561617"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO de Termo Aditivo"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional no Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561617"
+id_materia: "24726099"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "97"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional no Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

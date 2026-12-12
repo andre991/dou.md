@@ -1,15 +1,20 @@
 ---
-id: "52446773"
-id_materia: "24689433"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52446773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446773"
+id_materia: "24689433"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "140"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

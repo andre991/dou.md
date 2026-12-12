@@ -1,15 +1,20 @@
 ---
-id: "52446101"
-id_materia: "24689139"
-titulo: "PORTARIA GP Nº 1.558, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446101"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GP Nº 1.558, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446101"
+id_materia: "24689139"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "75"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

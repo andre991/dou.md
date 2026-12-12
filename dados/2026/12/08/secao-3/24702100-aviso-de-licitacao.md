@@ -1,15 +1,20 @@
 ---
-id: "52544126"
-id_materia: "24702100"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52544126"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/Fundação Cultural e de Fomento à Pesquisa, Ensino e Extensão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544126"
+id_materia: "24702100"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "180"
-orgao: "Ineditoriais/Fundação Cultural e de Fomento à Pesquisa, Ensino e Extensão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 08/12/2026
 

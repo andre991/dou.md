@@ -1,15 +1,20 @@
 ---
-id: "52602345"
-id_materia: "24722081"
-titulo: "AVISO DE PENALIDADE - CAASE nº 14/2026"
+id: "dou:52602345"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE - CAASE nº 14/2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602345"
+id_materia: "24722081"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "140"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 11/12/2026
 

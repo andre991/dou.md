@@ -1,15 +1,20 @@
 ---
-id: "52488566"
-id_materia: "24693032"
-titulo: "AVISOS DE ADIAMENTO"
+id: "dou:52488566"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISOS DE ADIAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Penalva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488566"
+id_materia: "24693032"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "207"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Penalva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 04/12/2026
 

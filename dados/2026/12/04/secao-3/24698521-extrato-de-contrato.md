@@ -1,15 +1,20 @@
 ---
-id: "52490177"
-id_materia: "24698521"
-titulo: "EXTRATO de contrato"
+id: "dou:52490177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO de contrato"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional de Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490177"
+id_materia: "24698521"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "44"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional de Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

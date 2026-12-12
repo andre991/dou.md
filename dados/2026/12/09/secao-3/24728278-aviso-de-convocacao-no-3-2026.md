@@ -1,15 +1,20 @@
 ---
-id: "52566051"
-id_materia: "24728278"
-titulo: "AVISO DE CONVOCAÇÃO Nº 3/2026"
+id: "dou:52566051"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CONVOCAÇÃO Nº 3/2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566051"
+id_materia: "24728278"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "93"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52528423"
-id_materia: "24714113"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52528423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio do Galeão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528423"
+id_materia: "24714113"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio do Galeão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 07/12/2026
 

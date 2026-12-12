@@ -1,15 +1,20 @@
 ---
-id: "52549249"
-id_materia: "24714004"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52549249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549249"
+id_materia: "24714004"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "44"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52543478"
-id_materia: "24722351"
-titulo: "AVISO DE  CREDENCIAMENTO Nº 5/2026"
+id: "dou:52543478"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE  CREDENCIAMENTO Nº 5/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543478"
+id_materia: "24722351"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "219"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

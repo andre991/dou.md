@@ -1,16 +1,22 @@
 ---
-id: "52471572"
-id_materia: "24695607"
-titulo: "RESOLUÇÃO GECEX Nº 997, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 997, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Atualiza o marco normativo de prevenção e combate à corrupção no sistema de apoio oficial ao crédito à exportação, alinhando-o à Recomendação da OCDE sobre Corrupção e Créditos à Exportação com Apoio Oficial, de 2019; consolida as regras aplicáveis; estende as medidas às operações de seguro de crédito interno amparadas pelo Fundo de Garantia à Exportação - FGE, de que trata a Lei nº 9.818, de 23 de agosto de 1999; e revoga as Resoluções Camex nº 58, de 11 de agosto de 2017, e nº 88, de 10 de novembro de 2017."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471572"
+id_materia: "24695607"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "10"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Atualiza o marco normativo de prevenção e combate à corrupção no sistema de apoio oficial ao crédito à exportação, alinhando-o à Recomendação da OCDE sobre Corrupção e Créditos à Exportação com Apoio Oficial, de 2019; consolida as regras aplicáveis; estende as medidas às operações de seguro de crédito interno amparadas pelo Fundo de Garantia à Exportação - FGE, de que trata a Lei nº 9.818, de 23 de agosto de 1999; e revoga as Resoluções Camex nº 58, de 11 de agosto de 2017, e nº 88, de 10 de novembro de 2017."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52556828"
-id_materia: "24719924"
-titulo: "PORTARIA SFA-SE/MAPA Nº 93, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SFA-SE/MAPA Nº 93, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556828"
+id_materia: "24719924"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

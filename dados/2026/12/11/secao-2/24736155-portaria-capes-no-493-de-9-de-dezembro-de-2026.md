@@ -1,15 +1,20 @@
 ---
-id: "52604290"
-id_materia: "24736155"
-titulo: "PORTARIA CAPES Nº 493, de 9 de DEZEMBRO de 2026"
+id: "dou:52604290"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CAPES Nº 493, de 9 de DEZEMBRO de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604290"
+id_materia: "24736155"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

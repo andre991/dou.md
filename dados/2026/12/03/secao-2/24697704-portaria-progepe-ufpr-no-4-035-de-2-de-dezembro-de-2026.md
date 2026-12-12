@@ -1,15 +1,20 @@
 ---
-id: "52478685"
-id_materia: "24697704"
-titulo: "Portaria PROGEPE/UFPR nº 4.035, de 2 de Dezembro de 2026"
+id: "dou:52478685"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PROGEPE/UFPR nº 4.035, de 2 de Dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478685"
+id_materia: "24697704"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "24"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

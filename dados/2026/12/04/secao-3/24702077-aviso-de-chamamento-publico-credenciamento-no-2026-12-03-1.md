@@ -1,15 +1,20 @@
 ---
-id: "52498284"
-id_materia: "24702077"
-titulo: "Aviso de Chamamento Público/Credenciamento Nº 2026.12.03.1"
+id: "dou:52498284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamamento Público/Credenciamento Nº 2026.12.03.1"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Farias Brito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498284"
+id_materia: "24702077"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "199"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Farias Brito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 04/12/2026
 

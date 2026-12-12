@@ -1,15 +1,20 @@
 ---
-id: "52487840"
-id_materia: "24669928"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52487840"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487840"
+id_materia: "24669928"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "105"
-orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 04/12/2026
 

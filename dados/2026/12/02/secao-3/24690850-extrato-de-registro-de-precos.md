@@ -1,15 +1,20 @@
 ---
-id: "52450366"
-id_materia: "24690850"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52450366"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário Da Microrregião Do Alto Sapucaí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450366"
+id_materia: "24690850"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "227"
-orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário Da Microrregião Do Alto Sapucaí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 02/12/2026
 

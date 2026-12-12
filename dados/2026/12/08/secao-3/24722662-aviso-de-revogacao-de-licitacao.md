@@ -1,15 +1,20 @@
 ---
-id: "52543805"
-id_materia: "24722662"
-titulo: "Aviso de Revogação de Licitação"
+id: "dou:52543805"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "Aviso de Revogação de Licitação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543805"
+id_materia: "24722662"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52452603"
-id_materia: "24686661"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160523"
+id: "dou:52452603"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160523"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Centro de Preparação de Oficiais da Reserva de Belo Horizonte e Colégio Militar de Belo Horizonte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452603"
+id_materia: "24686661"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "44"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Centro de Preparação de Oficiais da Reserva de Belo Horizonte e Colégio Militar de Belo Horizonte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606696"
-id_materia: "24737574"
-titulo: "Portaria GABDPGF DPGU Nº 1.865, DE 10 DE dezembro DE 2026"
+id: "dou:52606696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GABDPGF DPGU Nº 1.865, DE 10 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606696"
+id_materia: "24737574"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "210"
-orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

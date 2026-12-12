@@ -1,15 +1,20 @@
 ---
-id: "52493809"
-id_materia: "24700128"
-titulo: "EXTRATO  DE CONTRATO"
+id: "dou:52493809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO  DE CONTRATO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial/Policlínica Naval Nossa Senhora da Glória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493809"
+id_materia: "24700128"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "41"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial/Policlínica Naval Nossa Senhora da Glória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52584937"
-id_materia: "24732763"
-titulo: "Portaria SAES/MS Nº 5.500, DE 8 DE dezembro DE 2026"
+id: "dou:52584937"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.500, DE 8 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Reconsidera, sub judice, a decisão que cancelou o CEBAS da Santa Casa de Misericórdia de Cruz das Almas, com sede no Cruz das Almas (BA) e torna sem efeito a Portaria SAES/MS nº 1.733, de 16 de maio de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584937"
+id_materia: "24732763"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "153"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Reconsidera, sub judice, a decisão que cancelou o CEBAS da Santa Casa de Misericórdia de Cruz das Almas, com sede no Cruz das Almas (BA) e torna sem efeito a Portaria SAES/MS nº 1.733, de 16 de maio de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

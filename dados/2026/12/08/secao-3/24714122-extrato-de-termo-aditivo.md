@@ -1,15 +1,20 @@
 ---
-id: "52541272"
-id_materia: "24714122"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52541272"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vitória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541272"
+id_materia: "24714122"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "205"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vitória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52589668"
-id_materia: "24734815"
-titulo: "PORTARIA SEORI-MD Nº 5.929, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEORI-MD Nº 5.929, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589668"
+id_materia: "24734815"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

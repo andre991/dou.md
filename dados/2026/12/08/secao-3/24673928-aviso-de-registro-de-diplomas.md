@@ -1,15 +1,20 @@
 ---
-id: "52536762"
-id_materia: "24673928"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52536762"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-08"
+orgao: "Ineditoriais/UNIVERITAS UNG - CENTRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536762"
+id_materia: "24673928"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "185"
-orgao: "Ineditoriais/UNIVERITAS UNG - CENTRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

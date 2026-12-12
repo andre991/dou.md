@@ -1,15 +1,20 @@
 ---
-id: "52492676"
-id_materia: "24699582"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52492676"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Leilão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Desterro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492676"
+id_materia: "24699582"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "232"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Desterro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Leilão — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52561641"
-id_materia: "24726159"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52561641"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=275"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561641"
+id_materia: "24726159"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "275"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=275"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

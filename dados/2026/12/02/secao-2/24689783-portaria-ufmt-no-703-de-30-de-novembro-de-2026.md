@@ -1,15 +1,20 @@
 ---
-id: "52447495"
-id_materia: "24689783"
-titulo: "PORTARIA UFMT Nº 703, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52447495"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA UFMT Nº 703, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447495"
+id_materia: "24689783"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "35"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

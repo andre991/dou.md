@@ -1,16 +1,22 @@
 ---
-id: "52525387"
-id_materia: "24718693"
-titulo: "Portaria GM/MS Nº 12.647, DE 4 DE dezembro DE 2026"
+id: "dou:52525387"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.647, DE 4 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Altera a Portaria de Consolidação GM/MS nº 4, de 28 de setembro de 2017 e a Portaria GM/MS nº 8.041/2025 para modificar a Política Nacional de Doação e Transplantes e definir o Regulamento Técnico do Sistema Nacional de Transplantes."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525387"
+id_materia: "24718693"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "46"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Altera a Portaria de Consolidação GM/MS nº 4, de 28 de setembro de 2017 e a Portaria GM/MS nº 8.041/2025 para modificar a Política Nacional de Doação e Transplantes e definir o Regulamento Técnico do Sistema Nacional de Transplantes."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

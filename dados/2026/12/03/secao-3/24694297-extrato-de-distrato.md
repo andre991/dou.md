@@ -1,15 +1,20 @@
 ---
-id: "52469137"
-id_materia: "24694297"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52469137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Varginha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469137"
+id_materia: "24694297"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "130"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Varginha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 03/12/2026
 

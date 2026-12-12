@@ -1,15 +1,20 @@
 ---
-id: "52606048"
-id_materia: "24736040"
-titulo: "AVISO DE INEXIGIBILIDADE de licitaçãoNº 1003/2026 FMS"
+id: "dou:52606048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE INEXIGIBILIDADE de licitaçãoNº 1003/2026 FMS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Brasil Novo/Fundo Municipal de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606048"
+id_materia: "24736040"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "253"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Brasil Novo/Fundo Municipal de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 11/12/2026
 

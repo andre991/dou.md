@@ -1,15 +1,20 @@
 ---
-id: "52621287"
-id_materia: "24743747"
-titulo: "EXTRATO DE CONTRATO Nº 37/2026 - UASG 784320"
+id: "dou:52621287"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 37/2026 - UASG 784320"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Capitania dos Portos do Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621287"
+id_materia: "24743747"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Capitania dos Portos do Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

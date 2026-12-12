@@ -1,16 +1,22 @@
 ---
-id: "52448044"
-id_materia: "24689533"
-titulo: "RESOLUÇÃO GECEX Nº 988, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52448044"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 988, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Aplica direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de produtos laminados planos a quente, originárias da China."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448044"
+id_materia: "24689533"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "10"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Aplica direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de produtos laminados planos a quente, originárias da China."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

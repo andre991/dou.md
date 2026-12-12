@@ -1,15 +1,20 @@
 ---
-id: "52414637"
-id_materia: "24650678"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52414637"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-01"
+orgao: "Ineditoriais/CENTRO UNIVERSITÁRIO SANTA TEREZINHA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414637"
+id_materia: "24650678"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "156"
-orgao: "Ineditoriais/CENTRO UNIVERSITÁRIO SANTA TEREZINHA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52621218"
-id_materia: "24738027"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 297/2026 - UASG 158369"
+id: "dou:52621218"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 297/2026 - UASG 158369"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Natal-Central"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621218"
+id_materia: "24738027"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "74"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Natal-Central"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

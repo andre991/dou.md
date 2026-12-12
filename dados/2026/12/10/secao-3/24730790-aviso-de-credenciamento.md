@@ -1,15 +1,20 @@
 ---
-id: "52576438"
-id_materia: "24730790"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52576438"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576438"
+id_materia: "24730790"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 10/12/2026
 

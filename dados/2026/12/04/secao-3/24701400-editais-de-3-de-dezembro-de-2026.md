@@ -1,15 +1,20 @@
 ---
-id: "52496318"
-id_materia: "24701400"
-titulo: "EDITAIS  DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52496318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAIS  DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496318"
+id_materia: "24701400"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "47"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 04/12/2026
 

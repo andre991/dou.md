@@ -1,15 +1,20 @@
 ---
-id: "52426395"
-id_materia: "24683618"
-titulo: "DESPACHO Nº 4.464, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52426395"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.464, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426395"
+id_materia: "24683618"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "186"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

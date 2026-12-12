@@ -1,15 +1,20 @@
 ---
-id: "52550092"
-id_materia: "24723165"
-titulo: "EXTRATO DE CONTRATO Nº 560/2026 - UASG 240106"
+id: "dou:52550092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 560/2026 - UASG 240106"
+data: "2026-12-08"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550092"
+id_materia: "24723165"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "8"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

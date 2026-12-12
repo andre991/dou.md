@@ -1,15 +1,20 @@
 ---
-id: "52448801"
-id_materia: "24690256"
-titulo: "DECISÃO SUROD Nº 2.041, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52448801"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.041, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448801"
+id_materia: "24690256"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "172"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

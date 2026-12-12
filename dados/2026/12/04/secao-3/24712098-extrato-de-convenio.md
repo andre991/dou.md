@@ -1,15 +1,20 @@
 ---
-id: "52505551"
-id_materia: "24712098"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52505551"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Ensino de Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505551"
+id_materia: "24712098"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "87"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Ensino de Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

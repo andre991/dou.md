@@ -1,15 +1,20 @@
 ---
-id: "52442415"
-id_materia: "24687258"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52442415"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442415"
+id_materia: "24687258"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "213"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 02/12/2026
 

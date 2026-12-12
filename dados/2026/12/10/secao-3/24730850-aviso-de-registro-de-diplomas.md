@@ -1,15 +1,20 @@
 ---
-id: "52578274"
-id_materia: "24730850"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52578274"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal da Grande Dourados/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578274"
+id_materia: "24730850"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "73"
-orgao: "Ministério da Educação/Fundação Universidade Federal da Grande Dourados/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 10/12/2026
 

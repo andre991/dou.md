@@ -1,16 +1,22 @@
 ---
-id: "52590572"
-id_materia: "24735026"
-titulo: "Portaria GM/MS Nº 12.709, DE 9 DE dezembro DE 2026"
+id: "dou:52590572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.709, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Aparecida de Goiânia (Centro Sul) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Aparecida de Goiânia, no estado de Goiás."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590572"
+id_materia: "24735026"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "138"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Aparecida de Goiânia (Centro Sul) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Aparecida de Goiânia, no estado de Goiás."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

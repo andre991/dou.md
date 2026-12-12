@@ -1,15 +1,20 @@
 ---
-id: "52613092"
-id_materia: "24743367"
-titulo: "Aviso de LICITAÇÃO"
+id: "dou:52613092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de São José do Povo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613092"
+id_materia: "24743367"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "239"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de São José do Povo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

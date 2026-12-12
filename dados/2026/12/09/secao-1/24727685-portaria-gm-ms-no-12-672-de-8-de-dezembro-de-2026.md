@@ -1,16 +1,22 @@
 ---
-id: "52564880"
-id_materia: "24727685"
-titulo: "PORTARIA GM/MS Nº 12.672, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52564880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.672, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564880"
+id_materia: "24727685"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "187"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416112"
-id_materia: "24679627"
-titulo: "EDITAL SEFPG/SRSE-I/INSS Nº 4/2026, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52416112"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL SEFPG/SRSE-I/INSS Nº 4/2026, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Editais e Avisos/Ministério da Previdência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416112"
+id_materia: "24679627"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "101"
-orgao: "Editais e Avisos/Ministério da Previdência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

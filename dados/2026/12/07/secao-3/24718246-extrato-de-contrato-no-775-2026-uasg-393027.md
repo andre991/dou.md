@@ -1,15 +1,20 @@
 ---
-id: "52530060"
-id_materia: "24718246"
-titulo: "EXTRATO DE CONTRATO Nº 775/2026 - UASG 393027"
+id: "dou:52530060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 775/2026 - UASG 393027"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52530060"
+id_materia: "24718246"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "144"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

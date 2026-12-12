@@ -1,15 +1,20 @@
 ---
-id: "52503154"
-id_materia: "24711825"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 100/2026 - UASG 250052"
+id: "dou:52503154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 100/2026 - UASG 250052"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503154"
+id_materia: "24711825"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "136"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

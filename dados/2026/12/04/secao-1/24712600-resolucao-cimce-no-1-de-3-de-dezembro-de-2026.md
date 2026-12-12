@@ -1,16 +1,22 @@
 ---
-id: "52509722"
-id_materia: "24712600"
-titulo: "RESOLUÇÃO CIMCE Nº 1, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509722"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIMCE Nº 1, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Presidência da República/Casa Civil/Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos"
+resumo: "Aprova o Regimento Interno do Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509722"
+id_materia: "24712600"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "4"
-orgao: "Presidência da República/Casa Civil/Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos"
 ementa: "Aprova o Regimento Interno do Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

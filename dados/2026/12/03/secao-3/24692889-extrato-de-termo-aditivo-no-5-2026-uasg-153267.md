@@ -1,15 +1,20 @@
 ---
-id: "52480890"
-id_materia: "24692889"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 153267"
+id: "dou:52480890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 153267"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Administração/Departamento de Manutenção e Operação de Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480890"
+id_materia: "24692889"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "95"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Administração/Departamento de Manutenção e Operação de Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

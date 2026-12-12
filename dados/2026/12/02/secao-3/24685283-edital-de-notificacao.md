@@ -1,15 +1,20 @@
 ---
-id: "52441371"
-id_materia: "24685283"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52441371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441371"
+id_materia: "24685283"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "145"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

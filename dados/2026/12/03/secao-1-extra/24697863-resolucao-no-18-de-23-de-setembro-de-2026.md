@@ -1,16 +1,22 @@
 ---
-id: "52478988"
-id_materia: "24697863"
-titulo: "RESOLUÇÃO Nº 18, DE 23 DE SETEMBRO DE 2026"
+id: "dou:52478988"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 18, DE 23 DE SETEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Comissão Nacional de Biodiversidade"
+resumo: "Institui Grupo de Trabalho para dar continuidade à elaboração da Estratégia Nacional para a Conservação, Restauração, Uso Sustentável e Repartição de Benefícios dos Campos Naturais Brasileiros."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478988"
+id_materia: "24697863"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "17"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Comissão Nacional de Biodiversidade"
 ementa: "Institui Grupo de Trabalho para dar continuidade à elaboração da Estratégia Nacional para a Conservação, Restauração, Uso Sustentável e Repartição de Benefícios dos Campos Naturais Brasileiros."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

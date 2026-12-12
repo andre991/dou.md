@@ -1,15 +1,20 @@
 ---
-id: "52549243"
-id_materia: "24720595"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 26/2025 - UASG 200366"
+id: "dou:52549243"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 26/2025 - UASG 200366"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Paraná/Delegacia de Polícia Federal em Foz do Iguaçu - PR"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549243"
+id_materia: "24720595"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "109"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Paraná/Delegacia de Polícia Federal em Foz do Iguaçu - PR"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 08/12/2026
 

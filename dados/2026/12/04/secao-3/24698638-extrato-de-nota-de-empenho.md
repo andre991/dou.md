@@ -1,15 +1,20 @@
 ---
-id: "52490474"
-id_materia: "24698638"
-titulo: "EXTRATO DE NOTA DE EMPENHO"
+id: "dou:52490474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE NOTA DE EMPENHO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490474"
+id_materia: "24698638"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "157"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 04/12/2026
 

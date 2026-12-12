@@ -1,15 +1,20 @@
 ---
-id: "52451597"
-id_materia: "24691532"
-titulo: "EDITAL Nº 84, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52451597"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 84, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Araioses/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451597"
+id_materia: "24691532"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "71"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Araioses/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

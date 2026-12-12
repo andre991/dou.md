@@ -1,15 +1,20 @@
 ---
-id: "52467727"
-id_materia: "24693419"
-titulo: "EXTRATO DE CONTRATO Nº 171/2026"
+id: "dou:52467727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 171/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Coronel João Sá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467727"
+id_materia: "24693419"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "229"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Coronel João Sá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

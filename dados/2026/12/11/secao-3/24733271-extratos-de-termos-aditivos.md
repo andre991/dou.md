@@ -1,15 +1,20 @@
 ---
-id: "52602465"
-id_materia: "24733271"
-titulo: "EXTRATOs DE TERMOs ADITIVOs"
+id: "dou:52602465"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOs DE TERMOs ADITIVOs"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Sião"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602465"
+id_materia: "24733271"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "246"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Sião"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

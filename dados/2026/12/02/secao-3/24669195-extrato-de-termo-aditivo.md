@@ -1,15 +1,20 @@
 ---
-id: "52441044"
-id_materia: "24669195"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52441044"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441044"
+id_materia: "24669195"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

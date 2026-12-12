@@ -1,15 +1,20 @@
 ---
-id: "52471238"
-id_materia: "24695453"
-titulo: "EDITAL Nº 1181/2026-TCU/SEPROC, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471238"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1181/2026-TCU/SEPROC, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471238"
+id_materia: "24695453"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "201"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

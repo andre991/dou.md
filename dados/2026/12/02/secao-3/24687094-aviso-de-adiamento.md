@@ -1,15 +1,20 @@
 ---
-id: "52442469"
-id_materia: "24687094"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52442469"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Araguaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442469"
+id_materia: "24687094"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "315"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Araguaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 02/12/2026
 

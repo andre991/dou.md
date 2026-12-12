@@ -1,15 +1,20 @@
 ---
-id: "52446680"
-id_materia: "24689379"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES Nº 4/2026"
+id: "dou:52446680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Protocolo de Intenções"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES Nº 4/2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Diretoria de Sistemas de Armas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446680"
+id_materia: "24689379"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "48"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Diretoria de Sistemas de Armas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Protocolo de Intenções — DOU 02/12/2026
 

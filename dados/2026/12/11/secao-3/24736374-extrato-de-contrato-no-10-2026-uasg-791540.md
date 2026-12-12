@@ -1,15 +1,20 @@
 ---
-id: "52621854"
-id_materia: "24736374"
-titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 791540"
+id: "dou:52621854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 791540"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Comando da Força de Submarinos/Base de Submarinos da Ilha da Madeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621854"
+id_materia: "24736374"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Comando da Força de Submarinos/Base de Submarinos da Ilha da Madeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52450638"
-id_materia: "24688464"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52450638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES RURAIS AGRICULTORES E AGRICULTORAS FAMILIARES DE COLATINA, MARILÂNDIA, SÃO DOMINGOS DO NORTE, GOVERNADOR LINDENBERG NO ESTADO DO ESPÍRITO SANTO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450638"
+id_materia: "24688464"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "230"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES RURAIS AGRICULTORES E AGRICULTORAS FAMILIARES DE COLATINA, MARILÂNDIA, SÃO DOMINGOS DO NORTE, GOVERNADOR LINDENBERG NO ESTADO DO ESPÍRITO SANTO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

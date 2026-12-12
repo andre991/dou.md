@@ -1,15 +1,20 @@
 ---
-id: "52560882"
-id_materia: "24725821"
-titulo: "PORTARIA Nº 686 SVP/11, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52560882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 686 SVP/11, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560882"
+id_materia: "24725821"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469740"
-id_materia: "24688984"
-titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 497/2026 SE/AP"
+id: "dou:52469740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 497/2026 SE/AP"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 AP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469740"
+id_materia: "24688984"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "16"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 AP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

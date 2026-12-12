@@ -1,15 +1,20 @@
 ---
-id: "52515771"
-id_materia: "24714341"
-titulo: "ACÓRDÃO Nº 365, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52515771"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACÓRDÃO Nº 365, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515771"
+id_materia: "24714341"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "17"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 07/12/2026
 

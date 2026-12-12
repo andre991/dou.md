@@ -1,15 +1,20 @@
 ---
-id: "52513376"
-id_materia: "24713389"
-titulo: "DESPACHO DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52513376"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria de Reformas Econômicas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513376"
+id_materia: "24713389"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "41"
-orgao: "Ministério da Fazenda/Secretaria de Reformas Econômicas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 07/12/2026
 

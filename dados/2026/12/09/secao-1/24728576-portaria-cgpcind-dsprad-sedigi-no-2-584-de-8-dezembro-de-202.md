@@ -1,15 +1,20 @@
 ---
-id: "52567493"
-id_materia: "24728576"
-titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.584, DE 8 DEZEMBRO DE 2026"
+id: "dou:52567493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.584, DE 8 DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567493"
+id_materia: "24728576"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "131"
-orgao: "Ministério da Justiça/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

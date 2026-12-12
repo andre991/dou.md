@@ -1,15 +1,20 @@
 ---
-id: "52422277"
-id_materia: "24682034"
-titulo: "EDITAL Nº 33/2026/GERH/DIRAD-DIGES/DIGES"
+id: "dou:52422277"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 33/2026/GERH/DIRAD-DIGES/DIGES"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422277"
+id_materia: "24682034"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "186"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

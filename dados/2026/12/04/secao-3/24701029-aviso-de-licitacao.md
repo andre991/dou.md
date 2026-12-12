@@ -1,15 +1,20 @@
 ---
-id: "52496265"
-id_materia: "24701029"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52496265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SUD MENNUCCI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496265"
+id_materia: "24701029"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "255"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SUD MENNUCCI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

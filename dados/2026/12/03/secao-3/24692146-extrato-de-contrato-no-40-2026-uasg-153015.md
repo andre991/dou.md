@@ -1,15 +1,20 @@
 ---
-id: "52481927"
-id_materia: "24692146"
-titulo: "EXTRATO DE CONTRATO Nº 40/2026 - UASG 153015"
+id: "dou:52481927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 40/2026 - UASG 153015"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481927"
+id_materia: "24692146"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "43"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

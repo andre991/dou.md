@@ -1,15 +1,20 @@
 ---
-id: "52451137"
-id_materia: "24672241"
-titulo: "Resolução CRM-AC nº 4, de 12 de novembro de 2026"
+id: "dou:52451137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CRM-AC nº 4, de 12 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451137"
+id_materia: "24672241"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "76"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

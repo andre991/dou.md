@@ -1,15 +1,20 @@
 ---
-id: "52563916"
-id_materia: "24726680"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 6/2026"
+id: "dou:52563916"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 6/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Pedra Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563916"
+id_materia: "24726680"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "284"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Pedra Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 09/12/2026
 

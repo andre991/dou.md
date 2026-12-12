@@ -1,15 +1,20 @@
 ---
-id: "52621194"
-id_materia: "24735249"
-titulo: "EXTRATO DE CONTRATO Nº 5347/2026 - UASG 158347"
+id: "dou:52621194"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 5347/2026 - UASG 158347"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Campos do Jordão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621194"
+id_materia: "24735249"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "76"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Campos do Jordão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

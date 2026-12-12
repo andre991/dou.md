@@ -1,15 +1,20 @@
 ---
-id: "52565988"
-id_materia: "24727771"
-titulo: "DESPACHOS  DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565988"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS  DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565988"
+id_materia: "24727771"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "137"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

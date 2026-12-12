@@ -1,15 +1,20 @@
 ---
-id: "52481114"
-id_materia: "24697301"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 156680"
+id: "dou:52481114"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 156680"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Delta do Parnaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481114"
+id_materia: "24697301"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "92"
-orgao: "Ministério da Educação/Universidade Federal do Delta do Parnaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

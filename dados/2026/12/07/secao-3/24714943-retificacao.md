@@ -1,15 +1,20 @@
 ---
-id: "52517191"
-id_materia: "24714943"
-titulo: "RETIFICAÇÃO"
+id: "dou:52517191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE MARAÃ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517191"
+id_materia: "24714943"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "185"
-orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE MARAÃ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

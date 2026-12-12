@@ -1,15 +1,20 @@
 ---
-id: "52496417"
-id_materia: "24701441"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52496417"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496417"
+id_materia: "24701441"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 04/12/2026
 

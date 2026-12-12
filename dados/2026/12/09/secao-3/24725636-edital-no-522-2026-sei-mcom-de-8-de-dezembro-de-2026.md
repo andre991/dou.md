@@ -1,15 +1,20 @@
 ---
-id: "52560393"
-id_materia: "24725636"
-titulo: "EDITAL Nº 522/2026/SEI-MCOM, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52560393"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL Nº 522/2026/SEI-MCOM, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560393"
+id_materia: "24725636"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "11"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52610710"
-id_materia: "24742640"
-titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 15, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52610710"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 15, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
+resumo: "Dispõe sobre a aprovação pela Secretaria Especial da Receita Federal do Brasil - RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS da documentação técnica da Nota Fiscal de Serviço Eletrônica - NFS-e."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610710"
+id_materia: "24742640"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "118"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
 ementa: "Dispõe sobre a aprovação pela Secretaria Especial da Receita Federal do Brasil - RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS da documentação técnica da Nota Fiscal de Serviço Eletrônica - NFS-e."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

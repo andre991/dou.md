@@ -1,15 +1,20 @@
 ---
-id: "52546173"
-id_materia: "24724150"
-titulo: "EDITAL Nº 41, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 41, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Caxias do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546173"
+id_materia: "24724150"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "43"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Caxias do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

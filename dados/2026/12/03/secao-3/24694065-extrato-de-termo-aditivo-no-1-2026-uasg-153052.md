@@ -1,15 +1,20 @@
 ---
-id: "52482623"
-id_materia: "24694065"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153052"
+id: "dou:52482623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153052"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482623"
+id_materia: "24694065"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "93"
-orgao: "Ministério da Educação/Universidade Federal de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

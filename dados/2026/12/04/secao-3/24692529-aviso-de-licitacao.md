@@ -1,15 +1,20 @@
 ---
-id: "52487951"
-id_materia: "24692529"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52487951"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado de Sergipe/Secretaria de Estado de Infraestrutura/DEPARTAMENTO ESTADUAL DE INFRAESTRUTURA RODOVIÁRIA DE SERGIPE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487951"
+id_materia: "24692529"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "186"
-orgao: "Governo do Estado/Governo do Estado de Sergipe/Secretaria de Estado de Infraestrutura/DEPARTAMENTO ESTADUAL DE INFRAESTRUTURA RODOVIÁRIA DE SERGIPE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52481507"
-id_materia: "24691721"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 393001"
+id: "dou:52481507"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 393001"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos/Gerência de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481507"
+id_materia: "24691721"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "192"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Gestão Administrativa/Gerência de Licitações e Contratos/Gerência de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

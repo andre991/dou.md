@@ -1,15 +1,20 @@
 ---
-id: "52611922"
-id_materia: "24743092"
-titulo: "EXTRATO DE INSTRUMENTO CONTRATUAL"
+id: "dou:52611922"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "EXTRATO DE INSTRUMENTO CONTRATUAL"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611922"
+id_materia: "24743092"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "96"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 11/12/2026
 

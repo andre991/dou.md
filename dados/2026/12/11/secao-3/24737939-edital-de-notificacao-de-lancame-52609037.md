@@ -1,15 +1,20 @@
 ---
-id: "52609037"
-id_materia: "24737939"
-titulo: "EDITAL DE NOTIFICACAO DE LANCAME"
+id: "dou:52609037"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICACAO DE LANCAME"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Agência Nacional do Cinema/Superintendência de Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609037"
+id_materia: "24737939"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "14"
-orgao: "Ministério da Cultura/Agência Nacional do Cinema/Superintendência de Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

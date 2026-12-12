@@ -1,15 +1,20 @@
 ---
-id: "52463426"
-id_materia: "24691709"
-titulo: "Edital Complementar SECADI nº  3/2026"
+id: "dou:52463426"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Edital Complementar SECADI nº  3/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=608&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463426"
+id_materia: "24691709"
 secao: "DO3E"
 data_publicacao: "2026-12-02"
 edicao: "226-A"
 pagina: "1"
-orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=608&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

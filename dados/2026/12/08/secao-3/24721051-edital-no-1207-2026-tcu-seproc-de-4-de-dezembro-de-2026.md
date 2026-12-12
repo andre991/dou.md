@@ -1,15 +1,20 @@
 ---
-id: "52540597"
-id_materia: "24721051"
-titulo: "EDITAL Nº 1207/2026-TCU/SEPROC, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52540597"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1207/2026-TCU/SEPROC, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540597"
+id_materia: "24721051"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "167"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52600863"
-id_materia: "24713609"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52600863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600863"
+id_materia: "24713609"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "118"
-orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

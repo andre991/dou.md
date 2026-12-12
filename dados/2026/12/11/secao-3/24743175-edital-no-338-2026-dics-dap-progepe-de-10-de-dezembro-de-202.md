@@ -1,15 +1,20 @@
 ---
-id: "52612111"
-id_materia: "24743175"
-titulo: "EDITAL Nº 338/2026/DICS/DAP/PROGEPE, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52612111"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 338/2026/DICS/DAP/PROGEPE, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612111"
+id_materia: "24743175"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52423508"
-id_materia: "24670026"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52423508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE PAÇO DO LUMIAR"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423508"
+id_materia: "24670026"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "181"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE PAÇO DO LUMIAR"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 01/12/2026
 

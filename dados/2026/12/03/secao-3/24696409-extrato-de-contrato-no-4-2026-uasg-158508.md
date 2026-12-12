@@ -1,15 +1,20 @@
 ---
-id: "52479342"
-id_materia: "24696409"
-titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 158508"
+id: "dou:52479342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 158508"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Abaetetuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479342"
+id_materia: "24696409"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "77"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Abaetetuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

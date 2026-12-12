@@ -1,15 +1,20 @@
 ---
-id: "52522622"
-id_materia: "24717468"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52522622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/Sindicatos/Sindicato dos Trabalhadores nas Indústrias e Empresas de Linha de Montagem, de Componentes, de Conjuntos Industrializados em Plásticos, Tecidos, Embalagens, Produtos Médicos e Equipamentos Hospitalares, Toldos, Andaimes, Palcos, Camarotes e Arquibancadas do Estado da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522622"
+id_materia: "24717468"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "174"
-orgao: "Ineditoriais/Sindicatos/Sindicato dos Trabalhadores nas Indústrias e Empresas de Linha de Montagem, de Componentes, de Conjuntos Industrializados em Plásticos, Tecidos, Embalagens, Produtos Médicos e Equipamentos Hospitalares, Toldos, Andaimes, Palcos, Camarotes e Arquibancadas do Estado da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 07/12/2026
 

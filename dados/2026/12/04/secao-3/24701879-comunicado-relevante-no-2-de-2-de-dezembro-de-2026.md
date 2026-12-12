@@ -1,15 +1,20 @@
 ---
-id: "52497332"
-id_materia: "24701879"
-titulo: "COMUNICADO RELEVANTE Nº 2, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52497332"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO RELEVANTE Nº 2, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497332"
+id_materia: "24701879"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 04/12/2026
 

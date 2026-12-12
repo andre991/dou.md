@@ -1,15 +1,20 @@
 ---
-id: "52452183"
-id_materia: "24685739"
-titulo: "EXTRATO DE CONTRATO Nº 89/2026 - UASG 257003"
+id: "dou:52452183"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 89/2026 - UASG 257003"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452183"
+id_materia: "24685739"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "186"
-orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

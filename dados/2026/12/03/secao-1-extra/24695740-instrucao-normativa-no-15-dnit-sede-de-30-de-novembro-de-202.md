@@ -1,16 +1,22 @@
 ---
-id: "52472060"
-id_materia: "24695740"
-titulo: "INSTRUÇÃO NORMATIVA Nº 15/DNIT SEDE, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52472060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "INSTRUÇÃO NORMATIVA Nº 15/DNIT SEDE, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Colegiada"
+resumo: "Altera a Instrução Normativa nº 1/DNIT, de 29 de janeiro de 2025, que dispõe sobre as instruções e os procedimentos a serem adotados com vistas a realizar a avaliação técnica e cálculo indenizatório de bens que compõem o patrimônio ferroviário do DNIT, bem como os critérios de valoração da aplicação de recursos públicos ou privados para investimentos em bens reversíveis em contratos de autorização com objetivo de recapacitar, recuperar e modernizar a infraestrutura necessária para a retomada das operações em malha ferroviária federal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472060"
+id_materia: "24695740"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "115"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Colegiada"
 ementa: "Altera a Instrução Normativa nº 1/DNIT, de 29 de janeiro de 2025, que dispõe sobre as instruções e os procedimentos a serem adotados com vistas a realizar a avaliação técnica e cálculo indenizatório de bens que compõem o patrimônio ferroviário do DNIT, bem como os critérios de valoração da aplicação de recursos públicos ou privados para investimentos em bens reversíveis em contratos de autorização com objetivo de recapacitar, recuperar e modernizar a infraestrutura necessária para a retomada das operações em malha ferroviária federal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

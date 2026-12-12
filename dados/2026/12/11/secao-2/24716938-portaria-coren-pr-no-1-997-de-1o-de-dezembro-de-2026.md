@@ -1,15 +1,20 @@
 ---
-id: "52604893"
-id_materia: "24716938"
-titulo: "Portaria COREN-PR Nº 1.997, DE 1º DE dezembro DE 2026"
+id: "dou:52604893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria COREN-PR Nº 1.997, DE 1º DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604893"
+id_materia: "24716938"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "79"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

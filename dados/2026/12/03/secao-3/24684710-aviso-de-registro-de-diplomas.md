@@ -1,15 +1,20 @@
 ---
-id: "52463541"
-id_materia: "24684710"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52463541"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-03"
+orgao: "Ineditoriais/FUNDAÇÃO ARCO ÍRIS DE ARAPUTANGA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463541"
+id_materia: "24684710"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "217"
-orgao: "Ineditoriais/FUNDAÇÃO ARCO ÍRIS DE ARAPUTANGA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 03/12/2026
 

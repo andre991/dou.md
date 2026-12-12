@@ -1,15 +1,20 @@
 ---
-id: "52548478"
-id_materia: "24719931"
-titulo: "EXTRATO DE CONTRATO Nº 47/2026 - UASG 200342"
+id: "dou:52548478"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 47/2026 - UASG 200342"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Administração e Logística/Coordenação-Geral de Tecnologia da Informação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=108"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548478"
+id_materia: "24719931"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "108"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Administração e Logística/Coordenação-Geral de Tecnologia da Informação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=108"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

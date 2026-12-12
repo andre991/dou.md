@@ -1,15 +1,20 @@
 ---
-id: "52592973"
-id_materia: "24729602"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158313"
+id: "dou:52592973"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158313"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592973"
+id_materia: "24729602"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "42"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

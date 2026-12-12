@@ -1,15 +1,20 @@
 ---
-id: "52522111"
-id_materia: "24717245"
-titulo: "PORTARIA TRT6 SGEP nº 165, de 4 de dezembro de 2026"
+id: "dou:52522111"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA TRT6 SGEP nº 165, de 4 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 6ª Região/Presidência/Diretoria-Geral/Secretaria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522111"
+id_materia: "24717245"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "76"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 6ª Região/Presidência/Diretoria-Geral/Secretaria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

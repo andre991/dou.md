@@ -1,15 +1,20 @@
 ---
-id: "52507569"
-id_materia: "24698934"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 320004"
+id: "dou:52507569"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 320004"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507569"
+id_materia: "24698934"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "126"
-orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

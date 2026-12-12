@@ -1,15 +1,20 @@
 ---
-id: "52618627"
-id_materia: "24744308"
-titulo: "Portaria CAMPUSBBC/IFSUDMG nº 351, de 10 de Dezembro de 2026"
+id: "dou:52618627"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria CAMPUSBBC/IFSUDMG nº 351, de 10 de Dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Campus Barbacena"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618627"
+id_materia: "24744308"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "26"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Campus Barbacena"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

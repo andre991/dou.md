@@ -1,15 +1,20 @@
 ---
-id: "52516677"
-id_materia: "24714764"
-titulo: "PORTARIA Nº 3.249, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52516677"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.249, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516677"
+id_materia: "24714764"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "28"
-orgao: "Ministério da Educação/Universidade Federal Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

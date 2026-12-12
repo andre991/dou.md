@@ -1,15 +1,20 @@
 ---
-id: "52537848"
-id_materia: "24701767"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52537848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N1 SPM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537848"
+id_materia: "24701767"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N1 SPM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52507476"
-id_materia: "24694778"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 343032"
+id: "dou:52507476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 343032"
+data: "2026-12-04"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507476"
+id_materia: "24694778"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "16"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

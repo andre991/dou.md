@@ -1,15 +1,20 @@
 ---
-id: "52591404"
-id_materia: "24732435"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52591404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Finanças e Arrecadação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591404"
+id_materia: "24732435"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "130"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Finanças e Arrecadação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 10/12/2026
 

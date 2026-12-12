@@ -1,15 +1,20 @@
 ---
-id: "52448653"
-id_materia: "24690202"
-titulo: "DESPACHO Nº 4.379, de 18 DE novembro de 2026"
+id: "dou:52448653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.379, de 18 DE novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448653"
+id_materia: "24690202"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "150"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

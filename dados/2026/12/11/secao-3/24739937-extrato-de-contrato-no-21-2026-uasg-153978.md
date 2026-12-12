@@ -1,15 +1,20 @@
 ---
-id: "52621311"
-id_materia: "24739937"
-titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 153978"
+id: "dou:52621311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 153978"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621311"
+id_materia: "24739937"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

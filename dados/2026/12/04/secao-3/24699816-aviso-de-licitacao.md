@@ -1,15 +1,20 @@
 ---
-id: "52493709"
-id_materia: "24699816"
-titulo: "AVISO DE licitação"
+id: "dou:52493709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Cruz da Baixa Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493709"
+id_materia: "24699816"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "239"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Cruz da Baixa Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 04/12/2026
 

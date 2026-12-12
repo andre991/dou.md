@@ -1,15 +1,20 @@
 ---
-id: "52447363"
-id_materia: "24689746"
-titulo: "EDITAL PROGEPE Nº 147, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52447363"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL PROGEPE Nº 147, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447363"
+id_materia: "24689746"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "93"
-orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

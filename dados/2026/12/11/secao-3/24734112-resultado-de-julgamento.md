@@ -1,15 +1,20 @@
 ---
-id: "52600962"
-id_materia: "24734112"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52600962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/Base de Administração e Apoio do Comando Militar do Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600962"
+id_materia: "24734112"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/Base de Administração e Apoio do Comando Militar do Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 11/12/2026
 

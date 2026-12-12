@@ -1,15 +1,20 @@
 ---
-id: "52416779"
-id_materia: "24679848"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 197/2026"
+id: "dou:52416779"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 197/2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos/Serviço de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416779"
+id_materia: "24679848"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "133"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos/Serviço de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

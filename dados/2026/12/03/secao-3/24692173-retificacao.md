@@ -1,15 +1,20 @@
 ---
-id: "52480113"
-id_materia: "24692173"
-titulo: "RETIFICAÇÃO"
+id: "dou:52480113"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480113"
+id_materia: "24692173"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

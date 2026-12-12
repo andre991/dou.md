@@ -1,15 +1,20 @@
 ---
-id: "52549609"
-id_materia: "24719965"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 158502"
+id: "dou:52549609"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 158502"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro/Campus Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549609"
+id_materia: "24719965"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "43"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro/Campus Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

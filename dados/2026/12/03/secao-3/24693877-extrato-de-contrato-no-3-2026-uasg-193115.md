@@ -1,15 +1,20 @@
 ---
-id: "52479534"
-id_materia: "24693877"
-titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 193115"
+id: "dou:52479534"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 193115"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479534"
+id_materia: "24693877"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "160"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

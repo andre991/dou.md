@@ -1,15 +1,20 @@
 ---
-id: "52537038"
-id_materia: "24716299"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52537038"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Filomena"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537038"
+id_materia: "24716299"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "229"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Filomena"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 08/12/2026
 

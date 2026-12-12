@@ -1,15 +1,20 @@
 ---
-id: "52520244"
-id_materia: "24716436"
-titulo: "PORTARIA Nº 210, de 4 de DEZEMBRO de 2026"
+id: "dou:52520244"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 210, de 4 de DEZEMBRO de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Gestão Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520244"
+id_materia: "24716436"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "7"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Gestão Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

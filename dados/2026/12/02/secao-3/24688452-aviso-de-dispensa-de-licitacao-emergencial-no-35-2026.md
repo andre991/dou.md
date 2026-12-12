@@ -1,15 +1,20 @@
 ---
-id: "52445196"
-id_materia: "24688452"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO EMERGÊNCIAL Nº 35/2026"
+id: "dou:52445196"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO EMERGÊNCIAL Nº 35/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São Mamede"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445196"
+id_materia: "24688452"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "288"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São Mamede"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 02/12/2026
 

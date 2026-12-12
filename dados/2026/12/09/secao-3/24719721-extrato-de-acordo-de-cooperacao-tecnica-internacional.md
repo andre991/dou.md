@@ -1,15 +1,20 @@
 ---
-id: "52557869"
-id_materia: "24719721"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA INTERNACIONAL"
+id: "dou:52557869"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA INTERNACIONAL"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557869"
+id_materia: "24719721"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "222"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 09/12/2026
 

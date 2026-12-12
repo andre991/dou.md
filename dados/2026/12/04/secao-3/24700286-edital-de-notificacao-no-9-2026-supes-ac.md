@@ -1,15 +1,20 @@
 ---
-id: "52494076"
-id_materia: "24700286"
-titulo: "Edital de Notificação nº 9/2026 - Supes-AC"
+id: "dou:52494076"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Notificação nº 9/2026 - Supes-AC"
+data: "2026-12-04"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494076"
+id_materia: "24700286"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "125"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

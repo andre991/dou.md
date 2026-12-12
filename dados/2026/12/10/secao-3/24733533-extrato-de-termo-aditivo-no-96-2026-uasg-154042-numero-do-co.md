@@ -1,15 +1,20 @@
 ---
-id: "52592769"
-id_materia: "24733533"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 96/2026 - UASG 154042. Número do Contrato: 1/2025.Nº Processo: 23116.001366/2025-61"
+id: "dou:52592769"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 96/2026 - UASG 154042. Número do Contrato: 1/2025.Nº Processo: 23116.001366/2025-61"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592769"
+id_materia: "24733533"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "83"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

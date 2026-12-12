@@ -1,15 +1,20 @@
 ---
-id: "52566239"
-id_materia: "24726625"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52566239"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE PIRATININGA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566239"
+id_materia: "24726625"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "293"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE PIRATININGA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 09/12/2026
 

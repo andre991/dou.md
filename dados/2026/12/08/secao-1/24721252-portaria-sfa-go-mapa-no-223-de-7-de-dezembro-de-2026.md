@@ -1,15 +1,20 @@
 ---
-id: "52541074"
-id_materia: "24721252"
-titulo: "Portaria sfa-go/MAPA nº 223, de 7 de dezembro de 2026"
+id: "dou:52541074"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria sfa-go/MAPA nº 223, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541074"
+id_materia: "24721252"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "62"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52492211"
-id_materia: "24699406"
-titulo: "RESOLUÇÃO CGF Nº 186, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52492211"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CGF Nº 186, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
+resumo: "Altera o Regulamento de Arrecadação das Contribuições para o Funttel, aprovado pela Resolução CGF nº 170, de 2 outubro de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492211"
+id_materia: "24699406"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "1"
-orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
 ementa: "Altera o Regulamento de Arrecadação das Contribuições para o Funttel, aprovado pela Resolução CGF nº 170, de 2 outubro de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

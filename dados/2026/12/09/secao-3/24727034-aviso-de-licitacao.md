@@ -1,15 +1,20 @@
 ---
-id: "52570092"
-id_materia: "24727034"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52570092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal da Lagoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570092"
+id_materia: "24727034"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "209"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal da Lagoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 09/12/2026
 

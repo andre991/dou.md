@@ -1,15 +1,20 @@
 ---
-id: "52589518"
-id_materia: "24734443"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52589518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589518"
+id_materia: "24734443"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "188"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

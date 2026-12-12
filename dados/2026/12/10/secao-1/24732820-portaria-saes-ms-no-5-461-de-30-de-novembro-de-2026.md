@@ -1,16 +1,22 @@
 ---
-id: "52584904"
-id_materia: "24732820"
-titulo: "Portaria SAES/MS Nº 5.461, DE 30 DE novembro DE 2026"
+id: "dou:52584904"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.461, DE 30 DE novembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Indefere a Concessão do CEBAS do Serviço de Obras Sociais de Lambari, com sede em Lambari (MG)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584904"
+id_materia: "24732820"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "151"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Indefere a Concessão do CEBAS do Serviço de Obras Sociais de Lambari, com sede em Lambari (MG)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

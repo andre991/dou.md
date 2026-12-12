@@ -1,15 +1,20 @@
 ---
-id: "52428680"
-id_materia: "24683747"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 153010"
+id: "dou:52428680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 153010"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428680"
+id_materia: "24683747"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

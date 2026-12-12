@@ -1,15 +1,20 @@
 ---
-id: "52493926"
-id_materia: "24694222"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52493926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Rorainópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493926"
+id_materia: "24694222"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "250"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Rorainópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

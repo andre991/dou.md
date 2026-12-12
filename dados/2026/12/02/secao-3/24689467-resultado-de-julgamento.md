@@ -1,15 +1,20 @@
 ---
-id: "52447027"
-id_materia: "24689467"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52447027"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447027"
+id_materia: "24689467"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "200"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52455081"
-id_materia: "24687462"
-titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 160366"
+id: "dou:52455081"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 160366"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/Artilharia Divisionária da 3ª Divisão de Exército/13º Grupo de Artilharia de Campanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455081"
+id_materia: "24687462"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/Artilharia Divisionária da 3ª Divisão de Exército/13º Grupo de Artilharia de Campanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52559658"
-id_materia: "24725392"
-titulo: "ALVARÁ Nº 4.737, DE 21 DE NOVEMBRO DE 2026"
+id: "dou:52559658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Alvará"
+titulo: "ALVARÁ Nº 4.737, DE 21 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559658"
+id_materia: "24725392"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "124"
-orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Alvará — DOU 09/12/2026
 

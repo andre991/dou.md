@@ -1,15 +1,20 @@
 ---
-id: "52454262"
-id_materia: "24685622"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52454262"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454262"
+id_materia: "24685622"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "180"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

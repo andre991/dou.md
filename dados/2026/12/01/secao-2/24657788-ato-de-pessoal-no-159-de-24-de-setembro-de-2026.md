@@ -1,15 +1,20 @@
 ---
-id: "52413595"
-id_materia: "24657788"
-titulo: "ATO DE PESSOAL Nº 159, DE 24 DE SETEMBRO DE 2026"
+id: "dou:52413595"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Concessório"
+titulo: "ATO DE PESSOAL Nº 159, DE 24 DE SETEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413595"
+id_materia: "24657788"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "94"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Concessório — DOU 01/12/2026
 

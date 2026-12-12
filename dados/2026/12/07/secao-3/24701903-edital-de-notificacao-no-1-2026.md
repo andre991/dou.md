@@ -1,15 +1,20 @@
 ---
-id: "52514006"
-id_materia: "24701903"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026"
+id: "dou:52514006"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514006"
+id_materia: "24701903"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "157"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 07/12/2026
 

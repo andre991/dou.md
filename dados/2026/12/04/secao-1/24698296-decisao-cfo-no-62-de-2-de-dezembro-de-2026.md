@@ -1,16 +1,22 @@
 ---
-id: "52498731"
-id_materia: "24698296"
-titulo: "DECISÃO CFO Nº 62, de 2 de dezembro de 2026"
+id: "dou:52498731"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO CFO Nº 62, de 2 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia"
+resumo: "Fixa os valores das anuidades e taxas aplicáveis aos Técnicos em Prótese Dentária, Técnicos em Saúde Bucal, Auxiliares em Prótese Dentária e Auxiliares em Saúde Bucal, para o exercício de 2027, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498731"
+id_materia: "24698296"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "155"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia"
 ementa: "Fixa os valores das anuidades e taxas aplicáveis aos Técnicos em Prótese Dentária, Técnicos em Saúde Bucal, Auxiliares em Prótese Dentária e Auxiliares em Saúde Bucal, para o exercício de 2027, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 04/12/2026
 

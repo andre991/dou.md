@@ -1,15 +1,20 @@
 ---
-id: "52425995"
-id_materia: "24682835"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52425995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Altamira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425995"
+id_materia: "24682835"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "196"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Altamira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

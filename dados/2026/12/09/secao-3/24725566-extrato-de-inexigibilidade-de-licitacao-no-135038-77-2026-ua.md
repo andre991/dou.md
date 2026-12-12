@@ -1,15 +1,20 @@
 ---
-id: "52560153"
-id_materia: "24725566"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 135038-77/2026 - UASG: 135038"
+id: "dou:52560153"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 135038-77/2026 - UASG: 135038"
+data: "2026-12-09"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Recursos Genéticos e Biotecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560153"
+id_materia: "24725566"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Recursos Genéticos e Biotecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 09/12/2026
 

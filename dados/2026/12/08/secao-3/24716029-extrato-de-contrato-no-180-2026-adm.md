@@ -1,15 +1,20 @@
 ---
-id: "52537936"
-id_materia: "24716029"
-titulo: "EXTRATO DE CONTRATO Nº 180/2026/ADM"
+id: "dou:52537936"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 180/2026/ADM"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Alfredo Chaves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537936"
+id_materia: "24716029"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "204"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Alfredo Chaves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52546251"
-id_materia: "24724185"
-titulo: "EDITAL Nº 11, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52546251"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 11, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Centro de Ciências da Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546251"
+id_materia: "24724185"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "87"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Centro de Ciências da Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 08/12/2026
 

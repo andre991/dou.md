@@ -1,16 +1,22 @@
 ---
-id: "52450105"
-id_materia: "24690758"
-titulo: "RESOLUÇÃO NORMATIVA Nº 1.182, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52450105"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA Nº 1.182, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Estabelece o tratamento regulatório para os contratos de geração e comercialização de energia elétrica em decorrência da reforma tributária instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023, e regulamentada pela Lei Complementar nº 214, de 16 de janeiro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450105"
+id_materia: "24690758"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "149"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Estabelece o tratamento regulatório para os contratos de geração e comercialização de energia elétrica em decorrência da reforma tributária instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023, e regulamentada pela Lei Complementar nº 214, de 16 de janeiro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

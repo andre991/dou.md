@@ -1,15 +1,20 @@
 ---
-id: "52513754"
-id_materia: "24713487"
-titulo: "Portaria de Pessoal Funai Nº 1.752, de 26 de novembro de 2026"
+id: "dou:52513754"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal Funai Nº 1.752, de 26 de novembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513754"
+id_materia: "24713487"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "57"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

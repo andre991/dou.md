@@ -1,15 +1,20 @@
 ---
-id: "52611304"
-id_materia: "24742897"
-titulo: "PORTARIA Nº 380, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52611304"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 380, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Assessoria Especial de Defesa da Democracia, Memória e Verdade/Coordenação-Geral da Comissão de Anistia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611304"
+id_materia: "24742897"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "71"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Assessoria Especial de Defesa da Democracia, Memória e Verdade/Coordenação-Geral da Comissão de Anistia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

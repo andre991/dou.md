@@ -1,15 +1,20 @@
 ---
-id: "52584841"
-id_materia: "24732776"
-titulo: "EDITAL Nº  257, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584841"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº  257, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Araçuaí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584841"
+id_materia: "24732776"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "44"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Araçuaí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 10/12/2026
 

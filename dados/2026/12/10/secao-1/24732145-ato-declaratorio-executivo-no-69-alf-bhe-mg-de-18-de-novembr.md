@@ -1,16 +1,22 @@
 ---
-id: "52583381"
-id_materia: "24732145"
-titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 69/ALF/BHE/MG, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52583381"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 69/ALF/BHE/MG, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Alfândega da Receita Federal do Brasil em Belo Horizonte"
+resumo: "Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583381"
+id_materia: "24732145"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "96"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Alfândega da Receita Federal do Brasil em Belo Horizonte"
 ementa: "Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 10/12/2026
 

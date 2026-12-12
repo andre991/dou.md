@@ -1,15 +1,20 @@
 ---
-id: "52438973"
-id_materia: "24685858"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52438973"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Encanto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438973"
+id_materia: "24685858"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "299"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Encanto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

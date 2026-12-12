@@ -1,15 +1,20 @@
 ---
-id: "52457247"
-id_materia: "24685582"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155008"
+id: "dou:52457247"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155008"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457247"
+id_materia: "24685582"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "115"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

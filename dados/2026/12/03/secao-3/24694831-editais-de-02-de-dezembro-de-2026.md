@@ -1,15 +1,20 @@
 ---
-id: "52470178"
-id_materia: "24694831"
-titulo: "EDITAIS DE 02 DE DEZEMBRO DE 2026"
+id: "dou:52470178"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "EDITAIS DE 02 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470178"
+id_materia: "24694831"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "92"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 03/12/2026
 

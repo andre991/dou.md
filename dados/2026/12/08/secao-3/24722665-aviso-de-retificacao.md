@@ -1,15 +1,20 @@
 ---
-id: "52543787"
-id_materia: "24722665"
-titulo: "Aviso de Retificação"
+id: "dou:52543787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "Aviso de Retificação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543787"
+id_materia: "24722665"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 08/12/2026
 

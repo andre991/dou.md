@@ -1,15 +1,20 @@
 ---
-id: "52585886"
-id_materia: "24733337"
-titulo: "EDITAL 237/2026-BCB/DEPES, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52585886"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL 237/2026-BCB/DEPES, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585886"
+id_materia: "24733337"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "154"
-orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

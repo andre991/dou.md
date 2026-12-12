@@ -1,16 +1,22 @@
 ---
-id: "52461495"
-id_materia: "24691608"
-titulo: "PORTARIA NORMATIVA AGU Nº 245, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52461495"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA NORMATIVA AGU Nº 245, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Advocacia-Geral da União"
+resumo: "Dispõe sobre os critérios disciplinadores dos concursos públicos de provas e títulos destinados ao provimento de cargos de Procurador Federal de 2ª Categoria."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52461495"
+id_materia: "24691608"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "1"
-orgao: "Presidência da República/Advocacia-Geral da União"
 ementa: "Dispõe sobre os critérios disciplinadores dos concursos públicos de provas e títulos destinados ao provimento de cargos de Procurador Federal de 2ª Categoria."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

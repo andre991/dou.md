@@ -1,15 +1,20 @@
 ---
-id: "52490660"
-id_materia: "24698260"
-titulo: "AVISO DE ANULAÇÃO DE LICITAÇÃO"
+id: "dou:52490660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Cancelamento"
+titulo: "AVISO DE ANULAÇÃO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Uruará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490660"
+id_materia: "24698260"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "230"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Uruará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Cancelamento — DOU 04/12/2026
 

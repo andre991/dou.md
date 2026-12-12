@@ -1,15 +1,20 @@
 ---
-id: "52562656"
-id_materia: "24726485"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52562656"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santa Fé do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562656"
+id_materia: "24726485"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "294"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santa Fé do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

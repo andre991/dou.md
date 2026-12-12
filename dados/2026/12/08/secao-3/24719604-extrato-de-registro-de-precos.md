@@ -1,15 +1,20 @@
 ---
-id: "52544063"
-id_materia: "24719604"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52544063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A./BB Tecnologia e Serviços S.A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544063"
+id_materia: "24719604"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A./BB Tecnologia e Serviços S.A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 08/12/2026
 

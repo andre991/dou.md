@@ -1,15 +1,20 @@
 ---
-id: "52593393"
-id_materia: "24729693"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 781312"
+id: "dou:52593393"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 781312"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Capitania Fluvial de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593393"
+id_materia: "24729693"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Capitania Fluvial de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52470416"
-id_materia: "24694424"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52470416"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Entre Folhas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470416"
+id_materia: "24694424"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "252"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Entre Folhas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

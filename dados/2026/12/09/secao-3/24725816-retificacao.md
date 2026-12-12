@@ -1,15 +1,20 @@
 ---
-id: "52560846"
-id_materia: "24725816"
-titulo: "RETIFICAÇÃO"
+id: "dou:52560846"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras/Diretoria de Supervisão/Coordenação-Geral de Processo Administrativo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560846"
+id_materia: "24725816"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "219"
-orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras/Diretoria de Supervisão/Coordenação-Geral de Processo Administrativo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

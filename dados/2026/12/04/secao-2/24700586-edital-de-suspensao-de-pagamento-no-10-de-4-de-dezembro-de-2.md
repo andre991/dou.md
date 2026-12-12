@@ -1,15 +1,20 @@
 ---
-id: "52494580"
-id_materia: "24700586"
-titulo: "EDITAL DE SUSPENSAO DE PAGAMENTO Nº 10, de 4 de DEZEMBRO de 2026"
+id: "dou:52494580"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE SUSPENSAO DE PAGAMENTO Nº 10, de 4 de DEZEMBRO de 2026"
+data: "2026-12-04"
+orgao: "Editais e Avisos/Ministério da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494580"
+id_materia: "24700586"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "78"
-orgao: "Editais e Avisos/Ministério da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

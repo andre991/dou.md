@@ -1,15 +1,20 @@
 ---
-id: "52421200"
-id_materia: "24681508"
-titulo: "PORTARIA Nº 128.210, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52421200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.210, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421200"
+id_materia: "24681508"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "71"
-orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

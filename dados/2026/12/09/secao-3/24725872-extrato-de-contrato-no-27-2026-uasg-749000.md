@@ -1,15 +1,20 @@
 ---
-id: "52560951"
-id_materia: "24725872"
-titulo: "EXTRATO DE CONTRATO Nº 27/2026 - UASG 749000"
+id: "dou:52560951"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 27/2026 - UASG 749000"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560951"
+id_materia: "24725872"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "94"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52609109"
-id_materia: "24733300"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52609109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609109"
+id_materia: "24733300"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "201"
-orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 11/12/2026
 

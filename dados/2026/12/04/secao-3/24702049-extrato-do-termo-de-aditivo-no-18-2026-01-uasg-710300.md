@@ -1,15 +1,20 @@
 ---
-id: "52497737"
-id_materia: "24702049"
-titulo: "EXTRATO DO TERMO DE ADITIVO Nº 18/2026-01 - UASG 710300"
+id: "dou:52497737"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DO TERMO DE ADITIVO Nº 18/2026-01 - UASG 710300"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Amazônia Azul Tecnologias de Defesa S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497737"
+id_materia: "24702049"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "40"
-orgao: "Ministério da Defesa/Comando da Marinha/Amazônia Azul Tecnologias de Defesa S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

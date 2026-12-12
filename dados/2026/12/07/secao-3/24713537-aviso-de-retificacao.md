@@ -1,15 +1,20 @@
 ---
-id: "52516485"
-id_materia: "24713537"
-titulo: "aviso de RETIFICAÇÃO"
+id: "dou:52516485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "aviso de RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Itaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516485"
+id_materia: "24713537"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "235"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Itaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 07/12/2026
 

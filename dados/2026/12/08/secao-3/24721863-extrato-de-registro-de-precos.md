@@ -1,15 +1,20 @@
 ---
-id: "52542566"
-id_materia: "24721863"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52542566"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Trabalho e Assistência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542566"
+id_materia: "24721863"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "224"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Trabalho e Assistência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 08/12/2026
 

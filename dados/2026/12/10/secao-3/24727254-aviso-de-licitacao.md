@@ -1,15 +1,20 @@
 ---
-id: "52591176"
-id_materia: "24727254"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52591176"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591176"
+id_materia: "24727254"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "51"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

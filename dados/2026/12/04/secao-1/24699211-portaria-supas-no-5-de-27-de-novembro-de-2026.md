@@ -1,15 +1,20 @@
 ---
-id: "52491677"
-id_materia: "24699211"
-titulo: "PORTARIA SUPAS Nº 5, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52491677"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUPAS Nº 5, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491677"
+id_materia: "24699211"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "100"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

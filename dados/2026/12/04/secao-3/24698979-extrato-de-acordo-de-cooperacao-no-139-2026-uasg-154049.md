@@ -1,15 +1,20 @@
 ---
-id: "52507615"
-id_materia: "24698979"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO Nº 139/2026 - UASG 154049"
+id: "dou:52507615"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO Nº 139/2026 - UASG 154049"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507615"
+id_materia: "24698979"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "96"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 04/12/2026
 

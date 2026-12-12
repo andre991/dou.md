@@ -1,15 +1,20 @@
 ---
-id: "52478359"
-id_materia: "24697490"
-titulo: "Edital de Notificacao - Ferro Po"
+id: "dou:52478359"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Notificacao - Ferro Po"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478359"
+id_materia: "24697490"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "19"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

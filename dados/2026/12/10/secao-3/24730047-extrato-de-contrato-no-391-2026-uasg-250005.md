@@ -1,15 +1,20 @@
 ---
-id: "52594362"
-id_materia: "24730047"
-titulo: "EXTRATO DE CONTRATO Nº 391/2026 - UASG 250005"
+id: "dou:52594362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 391/2026 - UASG 250005"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594362"
+id_materia: "24730047"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "142"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

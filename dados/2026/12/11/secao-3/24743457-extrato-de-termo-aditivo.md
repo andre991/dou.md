@@ -1,15 +1,20 @@
 ---
-id: "52618822"
-id_materia: "24743457"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52618822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618822"
+id_materia: "24743457"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52523249"
-id_materia: "24716125"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52523249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523249"
+id_materia: "24716125"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "171"
-orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 07/12/2026
 

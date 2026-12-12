@@ -1,15 +1,20 @@
 ---
-id: "52420639"
-id_materia: "24681281"
-titulo: "EXTRATO DE NOTA DE EMPENHO"
+id: "dou:52420639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420639"
+id_materia: "24681281"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 01/12/2026
 

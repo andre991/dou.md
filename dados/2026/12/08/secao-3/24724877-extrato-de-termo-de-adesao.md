@@ -1,15 +1,20 @@
 ---
-id: "52547832"
-id_materia: "24724877"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52547832"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547832"
+id_materia: "24724877"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52425902"
-id_materia: "24683511"
-titulo: "PORTARIA MTUR Nº 40, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52425902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTUR Nº 40, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Turismo/Gabinete do Ministro"
+resumo: "Institui o grupo de trabalho responsável pela elaboração de proposta do 6º Plano Nacional de Turismo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425902"
+id_materia: "24683511"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "13"
-orgao: "Ministério do Turismo/Gabinete do Ministro"
 ementa: "Institui o grupo de trabalho responsável pela elaboração de proposta do 6º Plano Nacional de Turismo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

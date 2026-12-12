@@ -1,15 +1,20 @@
 ---
-id: "52550011"
-id_materia: "24721392"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158426"
+id: "dou:52550011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158426"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Santa Teresa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550011"
+id_materia: "24721392"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "39"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Santa Teresa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

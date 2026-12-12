@@ -1,15 +1,20 @@
 ---
-id: "52468876"
-id_materia: "24693413"
-titulo: "EXTRATO DE CONTRATO Nº 144/2026"
+id: "dou:52468876"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 144/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PIRANGUINHO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468876"
+id_materia: "24693413"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "256"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PIRANGUINHO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

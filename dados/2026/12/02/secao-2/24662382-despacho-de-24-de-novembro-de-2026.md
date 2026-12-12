@@ -1,15 +1,20 @@
 ---
-id: "52435463"
-id_materia: "24662382"
-titulo: "Despacho de 24 de novembro de 2026"
+id: "dou:52435463"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho de 24 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435463"
+id_materia: "24662382"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "54"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

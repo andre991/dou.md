@@ -1,15 +1,20 @@
 ---
-id: "52527137"
-id_materia: "24698323"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 440075"
+id: "dou:52527137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 440075"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527137"
+id_materia: "24698323"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "105"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 07/12/2026
 

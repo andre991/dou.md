@@ -1,15 +1,20 @@
 ---
-id: "52436486"
-id_materia: "24684512"
-titulo: "Despacho dE 1º de dezembro de 2026"
+id: "dou:52436486"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho dE 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436486"
+id_materia: "24684512"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "165"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

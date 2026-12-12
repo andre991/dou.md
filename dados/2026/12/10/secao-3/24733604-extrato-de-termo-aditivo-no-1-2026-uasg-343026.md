@@ -1,15 +1,20 @@
 ---
-id: "52591047"
-id_materia: "24733604"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 343026"
+id: "dou:52591047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 343026"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591047"
+id_materia: "24733604"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "20"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

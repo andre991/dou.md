@@ -1,16 +1,22 @@
 ---
-id: "52492412"
-id_materia: "24699465"
-titulo: "RESOLUÇÃO CIT Nº 9, de 1º DE DEZEMBRO DE 2026"
+id: "dou:52492412"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIT Nº 9, de 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Gabinete do Ministro/Comissão Intergestores Tripartite"
+resumo: "Estabelece os eixos e as diretrizes para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização no Sistema Unico de Saúde - SUS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492412"
+id_materia: "24699465"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "29"
-orgao: "Ministério da Saúde/Gabinete do Ministro/Comissão Intergestores Tripartite"
 ementa: "Estabelece os eixos e as diretrizes para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização no Sistema Unico de Saúde - SUS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52619658"
-id_materia: "24736914"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160365"
+id: "dou:52619658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160365"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/Hospital de Guarnição de Bagé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619658"
+id_materia: "24736914"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/Hospital de Guarnição de Bagé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

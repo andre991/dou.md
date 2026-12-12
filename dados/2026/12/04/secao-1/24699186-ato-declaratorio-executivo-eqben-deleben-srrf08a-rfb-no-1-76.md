@@ -1,16 +1,22 @@
 ---
-id: "52491860"
-id_materia: "24699186"
-titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.762, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52491860"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.762, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Cancela a habilitação ao regime de suspensão da Contribuição para o PIS/Pasep e da Cofins para pessoa jurídica preponderantemente exportadora, de que trata o art. 40 da Lei nº 10.865, de 30 de abril de 2004."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491860"
+id_materia: "24699186"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "66"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Cancela a habilitação ao regime de suspensão da Contribuição para o PIS/Pasep e da Cofins para pessoa jurídica preponderantemente exportadora, de que trata o art. 40 da Lei nº 10.865, de 30 de abril de 2004."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

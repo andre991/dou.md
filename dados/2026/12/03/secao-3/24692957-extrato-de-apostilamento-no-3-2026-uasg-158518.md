@@ -1,15 +1,20 @@
 ---
-id: "52480421"
-id_materia: "24692957"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 158518"
+id: "dou:52480421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 158518"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Santarém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480421"
+id_materia: "24692957"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "77"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Santarém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

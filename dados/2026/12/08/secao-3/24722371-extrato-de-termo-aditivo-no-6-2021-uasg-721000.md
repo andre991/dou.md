@@ -1,15 +1,20 @@
 ---
-id: "52550395"
-id_materia: "24722371"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2021 - UASG 721000"
+id: "dou:52550395"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2021 - UASG 721000"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada/Escola de Guerra Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550395"
+id_materia: "24722371"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada/Escola de Guerra Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52520250"
-id_materia: "24716439"
-titulo: "PORTARIA DGP Nº 812, DE 25 DE novembro DE 2026"
+id: "dou:52520250"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP Nº 812, DE 25 DE novembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas/Serviço de Mobilização de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520250"
+id_materia: "24716439"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "52"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas/Serviço de Mobilização de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

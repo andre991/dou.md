@@ -1,15 +1,20 @@
 ---
-id: "52491350"
-id_materia: "24698986"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153115"
+id: "dou:52491350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153115"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Filosofia e Ciências Humanas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491350"
+id_materia: "24698986"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Filosofia e Ciências Humanas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

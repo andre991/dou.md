@@ -1,15 +1,20 @@
 ---
-id: "52537692"
-id_materia: "24719670"
-titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52537692"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Proteção ao Trabalhador"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537692"
+id_materia: "24719670"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "174"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Proteção ao Trabalhador"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

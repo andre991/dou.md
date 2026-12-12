@@ -1,15 +1,20 @@
 ---
-id: "52450787"
-id_materia: "24691275"
-titulo: "AVISO DE REQUERIMENTO DE RENOVAÇÃO DE LICENÇA DE OPERAÇÃO"
+id: "dou:52450787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REQUERIMENTO DE RENOVAÇÃO DE LICENÇA DE OPERAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/Autopista Litoral Sul S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450787"
+id_materia: "24691275"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "226"
-orgao: "Ineditoriais/Autopista Litoral Sul S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

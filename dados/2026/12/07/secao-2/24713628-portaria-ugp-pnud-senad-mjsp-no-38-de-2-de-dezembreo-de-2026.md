@@ -1,15 +1,20 @@
 ---
-id: "52514063"
-id_materia: "24713628"
-titulo: "PORTARIA UGP-PNUD/SENAD/MJSP Nº 38, DE 2 DE DEZEMBREO DE 2026"
+id: "dou:52514063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA UGP-PNUD/SENAD/MJSP Nº 38, DE 2 DE DEZEMBREO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514063"
+id_materia: "24713628"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "53"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

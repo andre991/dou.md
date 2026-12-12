@@ -1,15 +1,20 @@
 ---
-id: "52425152"
-id_materia: "24683134"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52425152"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425152"
+id_materia: "24683134"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "36"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52592394"
-id_materia: "24729889"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52592394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592394"
+id_materia: "24729889"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "69"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 10/12/2026
 

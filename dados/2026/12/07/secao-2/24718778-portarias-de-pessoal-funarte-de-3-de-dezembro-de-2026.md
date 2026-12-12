@@ -1,15 +1,20 @@
 ---
-id: "52525902"
-id_materia: "24718778"
-titulo: "Portarias de Pessoal FUNARTE de 3 de dezembro de 2026"
+id: "dou:52525902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias de Pessoal FUNARTE de 3 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Fundação Nacional de Artes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525902"
+id_materia: "24718778"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "13"
-orgao: "Ministério da Cultura/Fundação Nacional de Artes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

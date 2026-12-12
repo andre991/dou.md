@@ -1,15 +1,20 @@
 ---
-id: "52428929"
-id_materia: "24681823"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52428929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428929"
+id_materia: "24681823"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "132"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430306"
-id_materia: "24679447"
-titulo: "EXTRATO DE CONTRATO Nº 172/2026 - UASG 160088"
+id: "dou:52430306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 172/2026 - UASG 160088"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430306"
+id_materia: "24679447"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

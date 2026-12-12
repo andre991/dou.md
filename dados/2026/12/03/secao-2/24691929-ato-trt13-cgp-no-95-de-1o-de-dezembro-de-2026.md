@@ -1,15 +1,20 @@
 ---
-id: "52464832"
-id_materia: "24691929"
-titulo: "ATO TRT13 CGP Nº 95, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52464832"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT13 CGP Nº 95, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 13ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464832"
+id_materia: "24691929"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "59"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 13ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52565144"
-id_materia: "24726997"
-titulo: "DECISÃO COFEN Nº 485, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO COFEN Nº 485, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
+resumo: "Homologa o resultado das eleições do Coren-RR para o triênio 2027/2029, Quadros I e II/III, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565144"
+id_materia: "24726997"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "209"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
 ementa: "Homologa o resultado das eleições do Coren-RR para o triênio 2027/2029, Quadros I e II/III, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

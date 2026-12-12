@@ -1,15 +1,20 @@
 ---
-id: "52491455"
-id_materia: "24680575"
-titulo: "EXTRATO DE TERMO ADITIVO nº 1-2026"
+id: "dou:52491455"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO nº 1-2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE JOSÉ GONÇALVES DE MINAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491455"
+id_materia: "24680575"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "215"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE JOSÉ GONÇALVES DE MINAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

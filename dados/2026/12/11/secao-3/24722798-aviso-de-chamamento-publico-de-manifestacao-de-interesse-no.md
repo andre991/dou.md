@@ -1,15 +1,20 @@
 ---
-id: "52601742"
-id_materia: "24722798"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO DE MANIFESTAÇÃO DE INTERESSE Nº 1/2026"
+id: "dou:52601742"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO DE MANIFESTAÇÃO DE INTERESSE Nº 1/2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601742"
+id_materia: "24722798"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "185"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 11/12/2026
 

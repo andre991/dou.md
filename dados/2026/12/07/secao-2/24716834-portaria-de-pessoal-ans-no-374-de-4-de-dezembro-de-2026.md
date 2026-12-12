@@ -1,15 +1,20 @@
 ---
-id: "52521189"
-id_materia: "24716834"
-titulo: "PORTARIA DE PESSOAL ANS Nº 374, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52521189"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANS Nº 374, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521189"
+id_materia: "24716834"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "63"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

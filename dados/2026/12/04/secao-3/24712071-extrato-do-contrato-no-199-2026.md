@@ -1,15 +1,20 @@
 ---
-id: "52505800"
-id_materia: "24712071"
-titulo: "EXTRATO DO CONTRATO Nº 199/2026"
+id: "dou:52505800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 199/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Várzea do Poço"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505800"
+id_materia: "24712071"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "197"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Várzea do Poço"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

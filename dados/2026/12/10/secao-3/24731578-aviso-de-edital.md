@@ -1,15 +1,20 @@
 ---
-id: "52583075"
-id_materia: "24731578"
-titulo: "AVISO DE EDITAL"
+id: "dou:52583075"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE EDITAL"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aratuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583075"
+id_materia: "24731578"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aratuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

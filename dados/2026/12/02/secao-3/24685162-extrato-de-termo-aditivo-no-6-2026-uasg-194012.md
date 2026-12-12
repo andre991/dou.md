@@ -1,15 +1,20 @@
 ---
-id: "52458033"
-id_materia: "24685162"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 194012"
+id: "dou:52458033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 194012"
+data: "2026-12-02"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Alto e Médio Tapajós"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458033"
+id_materia: "24685162"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "176"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Alto e Médio Tapajós"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52496876"
-id_materia: "24697973"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52496876"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE LAJEADO DO TOCANTINS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496876"
+id_materia: "24697973"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "257"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE LAJEADO DO TOCANTINS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

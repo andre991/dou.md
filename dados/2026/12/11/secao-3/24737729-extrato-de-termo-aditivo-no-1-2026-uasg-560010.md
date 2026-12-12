@@ -1,15 +1,20 @@
 ---
-id: "52622175"
-id_materia: "24737729"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 560010"
+id: "dou:52622175"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 560010"
+data: "2026-12-11"
+orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622175"
+id_materia: "24737729"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "7"
-orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

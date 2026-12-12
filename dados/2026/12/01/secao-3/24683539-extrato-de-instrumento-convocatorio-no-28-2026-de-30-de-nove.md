@@ -1,15 +1,20 @@
 ---
-id: "52426269"
-id_materia: "24683539"
-titulo: "EXTRATO DE INSTRUMENTO CONVOCATÓRIO Nº 28/2026, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426269"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumento Convocatório"
+titulo: "EXTRATO DE INSTRUMENTO CONVOCATÓRIO Nº 28/2026, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426269"
+id_materia: "24683539"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "118"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumento Convocatório — DOU 01/12/2026
 

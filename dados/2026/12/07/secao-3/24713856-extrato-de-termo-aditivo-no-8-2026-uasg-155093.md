@@ -1,15 +1,20 @@
 ---
-id: "52526594"
-id_materia: "24713856"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 8/2026 - UASG 155093"
+id: "dou:52526594"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 8/2026 - UASG 155093"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Diamantino"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526594"
+id_materia: "24713856"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "41"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Diamantino"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

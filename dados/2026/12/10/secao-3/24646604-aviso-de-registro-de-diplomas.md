@@ -1,15 +1,20 @@
 ---
-id: "52586688"
-id_materia: "24646604"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52586688"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ineditoriais/INSTITUTO EDUCACIONAL CAMPOS ELÍSEOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586688"
+id_materia: "24646604"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "182"
-orgao: "Ineditoriais/INSTITUTO EDUCACIONAL CAMPOS ELÍSEOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 10/12/2026
 

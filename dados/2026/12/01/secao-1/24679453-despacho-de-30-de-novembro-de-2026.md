@@ -1,15 +1,20 @@
 ---
-id: "52413379"
-id_materia: "24679453"
-titulo: "Despacho dE 30 de novembro de 2026"
+id: "dou:52413379"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho dE 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413379"
+id_materia: "24679453"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "206"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

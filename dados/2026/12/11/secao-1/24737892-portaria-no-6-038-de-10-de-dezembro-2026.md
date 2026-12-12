@@ -1,15 +1,20 @@
 ---
-id: "52607269"
-id_materia: "24737892"
-titulo: "PORTARIA Nº 6.038, DE 10 DE DEZEMBRO 2026"
+id: "dou:52607269"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 6.038, DE 10 DE DEZEMBRO 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria de Infraestrutura Ferroviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607269"
+id_materia: "24737892"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "198"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria de Infraestrutura Ferroviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

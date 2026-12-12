@@ -1,15 +1,20 @@
 ---
-id: "52464304"
-id_materia: "24670291"
-titulo: "Aviso de Licitação"
+id: "dou:52464304"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licença"
+titulo: "Aviso de Licitação"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Distrito Federal/SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA/Polícia Civil do Distrito Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464304"
+id_materia: "24670291"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "219"
-orgao: "Governo do Estado/Governo do Distrito Federal/SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA/Polícia Civil do Distrito Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licença — DOU 03/12/2026
 

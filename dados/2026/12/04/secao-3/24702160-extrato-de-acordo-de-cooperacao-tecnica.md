@@ -1,15 +1,20 @@
 ---
-id: "52497972"
-id_materia: "24702160"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52497972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-04"
+orgao: "Defensoria Pública da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497972"
+id_materia: "24702160"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Defensoria Pública da União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

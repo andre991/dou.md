@@ -1,15 +1,20 @@
 ---
-id: "52511278"
-id_materia: "24693765"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52511278"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Alegre de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511278"
+id_materia: "24693765"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "215"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Alegre de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

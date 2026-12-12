@@ -1,15 +1,20 @@
 ---
-id: "52467502"
-id_materia: "24693440"
-titulo: "PORTARIA Nº 20.435, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52467502"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.435, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Operadores 135"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467502"
+id_materia: "24693440"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "176"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Operadores 135"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

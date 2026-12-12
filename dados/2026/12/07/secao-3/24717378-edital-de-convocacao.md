@@ -1,15 +1,20 @@
 ---
-id: "52522186"
-id_materia: "24717378"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52522186"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES EM TRANSPORTE RODOVIÁRIO DA REGIÃO METROPOLITANA DE SALVADOR"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522186"
+id_materia: "24717378"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "175"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES EM TRANSPORTE RODOVIÁRIO DA REGIÃO METROPOLITANA DE SALVADOR"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52620963"
-id_materia: "24738005"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 250005"
+id: "dou:52620963"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 250005"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620963"
+id_materia: "24738005"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "147"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

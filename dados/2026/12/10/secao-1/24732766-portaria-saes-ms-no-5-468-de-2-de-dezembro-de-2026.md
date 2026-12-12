@@ -1,16 +1,22 @@
 ---
-id: "52584880"
-id_materia: "24732766"
-titulo: "Portaria SAES/MS Nº 5.468, DE 2 DE dezembro DE 2026"
+id: "dou:52584880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.468, DE 2 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Real e Benemérita Associação Portuguesa de Beneficência, com sede em São Paulo (SP)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584880"
+id_materia: "24732766"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "151"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Real e Benemérita Associação Portuguesa de Beneficência, com sede em São Paulo (SP)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

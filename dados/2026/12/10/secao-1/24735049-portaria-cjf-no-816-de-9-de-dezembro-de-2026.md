@@ -1,16 +1,22 @@
 ---
-id: "52590476"
-id_materia: "24735049"
-titulo: "PORTARIA CJF nº 816, DE 9 DE dezembro DE 2026"
+id: "dou:52590476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CJF nº 816, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Turma Nacional de Uniformização dos Juizados Especiais Federais"
+resumo: "Dispõe sobre a disponibilização dos votos aos demais membros da Turma Nacional de Uniformização dos Juizados Especiais Federais nas sessões ordinárias e virtuais de julgamento."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590476"
+id_materia: "24735049"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Turma Nacional de Uniformização dos Juizados Especiais Federais"
 ementa: "Dispõe sobre a disponibilização dos votos aos demais membros da Turma Nacional de Uniformização dos Juizados Especiais Federais nas sessões ordinárias e virtuais de julgamento."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

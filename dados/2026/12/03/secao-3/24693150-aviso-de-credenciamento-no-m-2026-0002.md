@@ -1,15 +1,20 @@
 ---
-id: "52467202"
-id_materia: "24693150"
-titulo: "AVISO  DE CREDENCIAMENTO Nº M.2026-0002"
+id: "dou:52467202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO  DE CREDENCIAMENTO Nº M.2026-0002"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467202"
+id_materia: "24693150"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "264"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 03/12/2026
 

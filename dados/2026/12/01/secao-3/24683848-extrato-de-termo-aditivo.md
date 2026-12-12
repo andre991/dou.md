@@ -1,15 +1,20 @@
 ---
-id: "52428422"
-id_materia: "24683848"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52428422"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Secretaria de Economia Criativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428422"
+id_materia: "24683848"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria de Economia Criativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

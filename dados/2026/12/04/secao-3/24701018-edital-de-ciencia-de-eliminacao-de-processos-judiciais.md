@@ -1,15 +1,20 @@
 ---
-id: "52495372"
-id_materia: "24701018"
-titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE PROCESSOS JUDICIAIS"
+id: "dou:52495372"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE PROCESSOS JUDICIAIS"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região/CONSELHO DE ADMINISTRAÇÃO E COMISSÕES PERMANENTES "
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495372"
+id_materia: "24701018"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "155"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região/CONSELHO DE ADMINISTRAÇÃO E COMISSÕES PERMANENTES "
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

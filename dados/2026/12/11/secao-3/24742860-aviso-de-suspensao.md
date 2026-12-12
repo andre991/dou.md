@@ -1,15 +1,20 @@
 ---
-id: "52611502"
-id_materia: "24742860"
-titulo: "Aviso de Suspensão"
+id: "dou:52611502"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "Aviso de Suspensão"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Caucaia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611502"
+id_materia: "24742860"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "227"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Caucaia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 11/12/2026
 

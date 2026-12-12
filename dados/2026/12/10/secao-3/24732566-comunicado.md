@@ -1,15 +1,20 @@
 ---
-id: "52587812"
-id_materia: "24732566"
-titulo: "COMUNICADO"
+id: "dou:52587812"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587812"
+id_materia: "24732566"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "110"
-orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 10/12/2026
 

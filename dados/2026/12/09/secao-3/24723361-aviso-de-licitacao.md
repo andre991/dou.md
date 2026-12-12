@@ -1,15 +1,20 @@
 ---
-id: "52558770"
-id_materia: "24723361"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52558770"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558770"
+id_materia: "24723361"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "272"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

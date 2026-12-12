@@ -1,15 +1,20 @@
 ---
-id: "52438865"
-id_materia: "24679826"
-titulo: "EXTRATOS DE TERMO ADITIVO"
+id: "dou:52438865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438865"
+id_materia: "24679826"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "221"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52593921"
-id_materia: "24730911"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 130010"
+id: "dou:52593921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 130010"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural/Comissão Executiva do Plano da Lavoura Cacaueira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593921"
+id_materia: "24730911"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural/Comissão Executiva do Plano da Lavoura Cacaueira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

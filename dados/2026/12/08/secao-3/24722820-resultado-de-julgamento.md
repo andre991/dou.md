@@ -1,15 +1,20 @@
 ---
-id: "52544108"
-id_materia: "24722820"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52544108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Infectologia Evandro Chagas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544108"
+id_materia: "24722820"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "150"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Infectologia Evandro Chagas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 08/12/2026
 

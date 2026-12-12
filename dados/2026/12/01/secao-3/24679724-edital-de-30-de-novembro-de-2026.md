@@ -1,15 +1,20 @@
 ---
-id: "52416331"
-id_materia: "24679724"
-titulo: "EDITAL DE 30 de novembro de 2026"
+id: "dou:52416331"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "EDITAL DE 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416331"
+id_materia: "24679724"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "36"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52415799"
-id_materia: "24679547"
-titulo: "Edital Regular de Seleção 2027"
+id: "dou:52415799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Edital Regular de Seleção 2027"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Pós-Graduação/Diretoria Acadêmica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415799"
+id_materia: "24679547"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Pós-Graduação/Diretoria Acadêmica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

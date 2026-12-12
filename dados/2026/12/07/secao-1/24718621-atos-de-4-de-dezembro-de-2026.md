@@ -1,15 +1,20 @@
 ---
-id: "52525623"
-id_materia: "24718621"
-titulo: "ATOS DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação/Gerência de Outorga e Licenciamento de Estações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525623"
+id_materia: "24718621"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "19"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação/Gerência de Outorga e Licenciamento de Estações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 07/12/2026
 

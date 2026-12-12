@@ -1,15 +1,20 @@
 ---
-id: "52613947"
-id_materia: "24743870"
-titulo: "EDITAL  Nº 402, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52613947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL  Nº 402, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613947"
+id_materia: "24743870"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "99"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

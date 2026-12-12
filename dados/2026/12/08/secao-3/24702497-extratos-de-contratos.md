@@ -1,15 +1,20 @@
 ---
-id: "52544783"
-id_materia: "24702497"
-titulo: "EXTRATOs DE CONTRATOs"
+id: "dou:52544783"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOs DE CONTRATOs"
+data: "2026-12-08"
+orgao: "Governo do Estado/Governo do Estado de Goiás/Saneamento de Goiás S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544783"
+id_materia: "24702497"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "190"
-orgao: "Governo do Estado/Governo do Estado de Goiás/Saneamento de Goiás S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

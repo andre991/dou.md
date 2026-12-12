@@ -1,15 +1,20 @@
 ---
-id: "52437680"
-id_materia: "24685289"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52437680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437680"
+id_materia: "24685289"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "57"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52419874"
-id_materia: "24681017"
-titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52419874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Cooperação Técnica"
+titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419874"
+id_materia: "24681017"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "120"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Cooperação Técnica — DOU 01/12/2026
 

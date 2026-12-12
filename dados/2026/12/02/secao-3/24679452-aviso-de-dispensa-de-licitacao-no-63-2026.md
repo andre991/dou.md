@@ -1,15 +1,20 @@
 ---
-id: "52439908"
-id_materia: "24679452"
-titulo: "AVISO DE DISPENSA de licitação nº 63/2026"
+id: "dou:52439908"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE DISPENSA de licitação nº 63/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Caldas Novas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439908"
+id_materia: "24679452"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "254"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Caldas Novas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

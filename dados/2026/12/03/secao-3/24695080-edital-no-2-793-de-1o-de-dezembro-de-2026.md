@@ -1,15 +1,20 @@
 ---
-id: "52470620"
-id_materia: "24695080"
-titulo: "EDITAL nº 2.793, DE 1º DE dezembro DE 2026"
+id: "dou:52470620"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL nº 2.793, DE 1º DE dezembro DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470620"
+id_materia: "24695080"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "96"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

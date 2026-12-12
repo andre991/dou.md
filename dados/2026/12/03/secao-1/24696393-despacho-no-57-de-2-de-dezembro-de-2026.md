@@ -1,16 +1,22 @@
 ---
-id: "52473375"
-id_materia: "24696393"
-titulo: "DESPACHO Nº 57, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52473375"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Normativo"
+titulo: "DESPACHO Nº 57, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
+resumo: "Publica Protocolos ICMS celebrados entre os Estados e o Distrito Federal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473375"
+id_materia: "24696393"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "135"
-orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
 ementa: "Publica Protocolos ICMS celebrados entre os Estados e o Distrito Federal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Normativo — DOU 03/12/2026
 

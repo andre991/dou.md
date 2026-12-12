@@ -1,15 +1,20 @@
 ---
-id: "52602684"
-id_materia: "24735649"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 183/2026"
+id: "dou:52602684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 183/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602684"
+id_materia: "24735649"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "275"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 11/12/2026
 

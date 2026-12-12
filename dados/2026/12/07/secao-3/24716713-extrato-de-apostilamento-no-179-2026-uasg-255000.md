@@ -1,15 +1,20 @@
 ---
-id: "52528756"
-id_materia: "24716713"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 179/2026 - UASG 255000"
+id: "dou:52528756"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 179/2026 - UASG 255000"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528756"
+id_materia: "24716713"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "139"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52530204"
-id_materia: "24713523"
-titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 170346"
+id: "dou:52530204"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 170346"
+data: "2026-12-07"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52530204"
+id_materia: "24713523"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "91"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

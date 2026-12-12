@@ -1,15 +1,20 @@
 ---
-id: "52414267"
-id_materia: "24675039"
-titulo: "PORTARIA SEGEP/SP Nº 188, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52414267"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEGEP/SP Nº 188, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em São Paulo/Serviço de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414267"
+id_materia: "24675039"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "66"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em São Paulo/Serviço de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

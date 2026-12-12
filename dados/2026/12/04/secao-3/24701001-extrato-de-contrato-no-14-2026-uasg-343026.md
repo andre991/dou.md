@@ -1,15 +1,20 @@
 ---
-id: "52503942"
-id_materia: "24701001"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 343026"
+id: "dou:52503942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 343026"
+data: "2026-12-04"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503942"
+id_materia: "24701001"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "15"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

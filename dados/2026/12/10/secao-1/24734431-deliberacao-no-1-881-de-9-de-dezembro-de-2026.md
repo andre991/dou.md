@@ -1,16 +1,22 @@
 ---
-id: "52588718"
-id_materia: "24734431"
-titulo: "DELIBERAÇÃO Nº 1.881, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52588718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 1.881, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
+resumo: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2026, 12/11/2026 e 25/11/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588718"
+id_materia: "24734431"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "82"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
 ementa: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2026, 12/11/2026 e 25/11/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 10/12/2026
 

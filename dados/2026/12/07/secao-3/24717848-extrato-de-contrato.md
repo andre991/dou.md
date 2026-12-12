@@ -1,15 +1,20 @@
 ---
-id: "52525117"
-id_materia: "24717848"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52525117"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Cachoeira do Piriá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525117"
+id_materia: "24717848"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "221"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Cachoeira do Piriá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

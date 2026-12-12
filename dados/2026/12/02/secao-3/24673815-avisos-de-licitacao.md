@@ -1,15 +1,20 @@
 ---
-id: "52436105"
-id_materia: "24673815"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52436105"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Toledo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436105"
+id_materia: "24673815"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "292"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Toledo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

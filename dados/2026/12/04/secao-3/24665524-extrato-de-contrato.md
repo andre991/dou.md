@@ -1,15 +1,20 @@
 ---
-id: "52495324"
-id_materia: "24665524"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52495324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado de Goiás/Secretaria de Estado da Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495324"
+id_materia: "24665524"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "185"
-orgao: "Governo do Estado/Governo do Estado de Goiás/Secretaria de Estado da Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

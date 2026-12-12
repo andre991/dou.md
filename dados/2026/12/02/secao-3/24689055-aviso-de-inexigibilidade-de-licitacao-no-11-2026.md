@@ -1,15 +1,20 @@
 ---
-id: "52446140"
-id_materia: "24689055"
-titulo: "AVISO DE Inexigibilidade DE LICITAÇÃO  nº 11/2026"
+id: "dou:52446140"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE Inexigibilidade DE LICITAÇÃO  nº 11/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE DORES DO INDAIÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446140"
+id_materia: "24689055"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "268"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE DORES DO INDAIÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

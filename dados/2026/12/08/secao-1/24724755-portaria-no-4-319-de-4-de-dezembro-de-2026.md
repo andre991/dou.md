@@ -1,15 +1,20 @@
 ---
-id: "52547592"
-id_materia: "24724755"
-titulo: "Portaria nº 4.319, de 4 de dezembro de 2026"
+id: "dou:52547592"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.319, de 4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547592"
+id_materia: "24724755"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

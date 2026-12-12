@@ -1,15 +1,20 @@
 ---
-id: "52487576"
-id_materia: "24660661"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52487576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Capão da Canoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487576"
+id_materia: "24660661"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "245"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Capão da Canoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

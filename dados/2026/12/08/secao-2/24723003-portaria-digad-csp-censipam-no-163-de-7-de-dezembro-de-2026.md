@@ -1,15 +1,20 @@
 ---
-id: "52544507"
-id_materia: "24723003"
-titulo: "PORTARIA DIGAD CSP-CENSIPAM Nº 163, de 7 de dezembro de 2026"
+id: "dou:52544507"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIGAD CSP-CENSIPAM Nº 163, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544507"
+id_materia: "24723003"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

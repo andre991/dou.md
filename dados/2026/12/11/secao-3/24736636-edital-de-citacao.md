@@ -1,15 +1,20 @@
 ---
-id: "52602837"
-id_materia: "24736636"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52602837"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Corregedoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602837"
+id_materia: "24736636"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "144"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Corregedoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 11/12/2026
 

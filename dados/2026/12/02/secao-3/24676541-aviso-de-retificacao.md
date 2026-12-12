@@ -1,15 +1,20 @@
 ---
-id: "52448718"
-id_materia: "24676541"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52448718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Logística Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448718"
+id_materia: "24676541"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "175"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Logística Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 02/12/2026
 

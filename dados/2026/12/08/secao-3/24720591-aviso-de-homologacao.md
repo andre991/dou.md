@@ -1,15 +1,20 @@
 ---
-id: "52539535"
-id_materia: "24720591"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52539535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539535"
+id_materia: "24720591"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "169"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 08/12/2026
 

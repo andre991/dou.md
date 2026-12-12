@@ -1,15 +1,20 @@
 ---
-id: "52483130"
-id_materia: "24692789"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 130017"
+id: "dou:52483130"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 130017"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483130"
+id_materia: "24692789"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

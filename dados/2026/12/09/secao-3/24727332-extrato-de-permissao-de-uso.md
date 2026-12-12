@@ -1,15 +1,20 @@
 ---
-id: "52563940"
-id_materia: "24727332"
-titulo: "EXTRATO DE PERMISSÃO DE USO"
+id: "dou:52563940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE PERMISSÃO DE USO"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563940"
+id_materia: "24727332"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "216"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 09/12/2026
 

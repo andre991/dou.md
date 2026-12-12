@@ -1,15 +1,20 @@
 ---
-id: "52492112"
-id_materia: "24699354"
-titulo: "PORTARIA Nº 3.135, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52492112"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.135, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492112"
+id_materia: "24699354"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "26"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

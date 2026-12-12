@@ -1,15 +1,20 @@
 ---
-id: "52549801"
-id_materia: "24721152"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52549801"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549801"
+id_materia: "24721152"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "101"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 08/12/2026
 

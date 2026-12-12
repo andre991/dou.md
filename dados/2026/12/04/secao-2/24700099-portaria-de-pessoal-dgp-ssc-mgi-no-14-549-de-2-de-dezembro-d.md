@@ -1,15 +1,20 @@
 ---
-id: "52493745"
-id_materia: "24700099"
-titulo: "PORTARIA DE PESSOAL DGP/SSC/MGI Nº 14.549, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52493745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL DGP/SSC/MGI Nº 14.549, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493745"
+id_materia: "24700099"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "53"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

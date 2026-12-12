@@ -1,15 +1,20 @@
 ---
-id: "52494607"
-id_materia: "24700638"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+id: "dou:52494607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+data: "2026-12-04"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494607"
+id_materia: "24700638"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "125"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

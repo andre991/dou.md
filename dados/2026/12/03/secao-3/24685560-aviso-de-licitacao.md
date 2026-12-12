@@ -1,15 +1,20 @@
 ---
-id: "52463982"
-id_materia: "24685560"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52463982"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patrocínio do Muriaé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463982"
+id_materia: "24685560"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "255"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patrocínio do Muriaé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

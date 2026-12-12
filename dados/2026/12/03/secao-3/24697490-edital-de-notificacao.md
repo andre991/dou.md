@@ -1,15 +1,20 @@
 ---
-id: "52478356"
-id_materia: "24697490"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52478356"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478356"
+id_materia: "24697490"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "19"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

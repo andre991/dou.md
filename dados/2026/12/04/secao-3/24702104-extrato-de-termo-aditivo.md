@@ -1,15 +1,20 @@
 ---
-id: "52498992"
-id_materia: "24702104"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52498992"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Urucânia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498992"
+id_materia: "24702104"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "221"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Urucânia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

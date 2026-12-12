@@ -1,16 +1,22 @@
 ---
-id: "52586573"
-id_materia: "24733579"
-titulo: "PORTARIA MCID Nº 1.684, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52586573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.684, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga a seleção de proposta do Programa Avançar Cidades - Mobilidade Urbana, setor público, no âmbito do Programa de Infraestrutura de Transporte e da Mobilidade Urbana (Pró-Transporte), com recursos do Fundo de Garantia do Tempo de Serviço (FGTS)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586573"
+id_materia: "24733579"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "13"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga a seleção de proposta do Programa Avançar Cidades - Mobilidade Urbana, setor público, no âmbito do Programa de Infraestrutura de Transporte e da Mobilidade Urbana (Pró-Transporte), com recursos do Fundo de Garantia do Tempo de Serviço (FGTS)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

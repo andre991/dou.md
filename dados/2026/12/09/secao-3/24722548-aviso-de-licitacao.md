@@ -1,15 +1,20 @@
 ---
-id: "52564700"
-id_materia: "24722548"
-titulo: "Aviso de Licitação"
+id: "dou:52564700"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-09"
+orgao: "Governo do Estado/Governo do Distrito Federal/SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA/Polícia Civil do Distrito Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564700"
+id_materia: "24722548"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "238"
-orgao: "Governo do Estado/Governo do Distrito Federal/SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA/Polícia Civil do Distrito Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

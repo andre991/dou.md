@@ -1,15 +1,20 @@
 ---
-id: "52506271"
-id_materia: "24712376"
-titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+id: "dou:52506271"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Memorando de Entendimento"
+titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Extraordinária do Mercado de Carbono"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506271"
+id_materia: "24712376"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "105"
-orgao: "Ministério da Fazenda/Secretaria Extraordinária do Mercado de Carbono"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Memorando de Entendimento — DOU 04/12/2026
 

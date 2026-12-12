@@ -1,15 +1,20 @@
 ---
-id: "52494262"
-id_materia: "24700381"
-titulo: "PORTARIA SEG Nº 1.808, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52494262"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEG Nº 1.808, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494262"
+id_materia: "24700381"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "74"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

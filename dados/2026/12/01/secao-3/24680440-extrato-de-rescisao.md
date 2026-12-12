@@ -1,15 +1,20 @@
 ---
-id: "52418431"
-id_materia: "24680440"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52418431"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Rescisão"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa/Campus Florestal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418431"
+id_materia: "24680440"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "84"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa/Campus Florestal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Rescisão — DOU 01/12/2026
 

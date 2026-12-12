@@ -1,16 +1,22 @@
 ---
-id: "52491188"
-id_materia: "24698939"
-titulo: "Portaria TSE nº 786, de 30 de novembro de 2026"
+id: "dou:52491188"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria TSE nº 786, de 30 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
+resumo: "Dispõe sobre a limitação de empenho e movimentação financeira no âmbito do Tribunal Superior Eleitoral."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491188"
+id_materia: "24698939"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
 ementa: "Dispõe sobre a limitação de empenho e movimentação financeira no âmbito do Tribunal Superior Eleitoral."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

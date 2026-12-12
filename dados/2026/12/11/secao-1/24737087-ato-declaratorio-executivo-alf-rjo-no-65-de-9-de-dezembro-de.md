@@ -1,16 +1,22 @@
 ---
-id: "52603618"
-id_materia: "24737087"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/RJO Nº 65, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603618"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/RJO Nº 65, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Alfândega da Receita Federal do Brasil no Porto do Rio de Janeiro"
+resumo: "Inscrição no Registro de Ajudante de Despachante Aduaneiro."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603618"
+id_materia: "24737087"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "126"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Alfândega da Receita Federal do Brasil no Porto do Rio de Janeiro"
 ementa: "Inscrição no Registro de Ajudante de Despachante Aduaneiro."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

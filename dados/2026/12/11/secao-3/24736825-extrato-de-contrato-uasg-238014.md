@@ -1,15 +1,20 @@
 ---
-id: "52606654"
-id_materia: "24736825"
-titulo: "EXTRATO DE CONTRATO - UASG 238014"
+id: "dou:52606654"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO - UASG 238014"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606654"
+id_materia: "24736825"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "120"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

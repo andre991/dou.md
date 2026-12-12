@@ -1,15 +1,20 @@
 ---
-id: "52546053"
-id_materia: "24724041"
-titulo: "Portaria SPU/MGI Nº 9.503, DE 23 DE novembro DE 2026"
+id: "dou:52546053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.503, DE 23 DE novembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546053"
+id_materia: "24724041"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "106"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

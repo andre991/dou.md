@@ -1,15 +1,20 @@
 ---
-id: "52519019"
-id_materia: "24715890"
-titulo: "EDITAL DE ELIMINAÇÃO ANTECIPADA DE AUTOS DIGITALIZADOS Nº 12/2026"
+id: "dou:52519019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE ELIMINAÇÃO ANTECIPADA DE AUTOS DIGITALIZADOS Nº 12/2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária em São Paulo/Diretoria do Foro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519019"
+id_materia: "24715890"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "155"
-orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária em São Paulo/Diretoria do Foro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

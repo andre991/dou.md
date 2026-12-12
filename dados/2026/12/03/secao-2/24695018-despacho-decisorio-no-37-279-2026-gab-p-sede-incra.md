@@ -1,15 +1,20 @@
 ---
-id: "52470515"
-id_materia: "24695018"
-titulo: "DESPACHO DECISÓRIO nº 37.279/2026/GAB/P/SEDE/INCRA"
+id: "dou:52470515"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO nº 37.279/2026/GAB/P/SEDE/INCRA"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470515"
+id_materia: "24695018"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "9"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

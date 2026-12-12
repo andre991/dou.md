@@ -1,15 +1,20 @@
 ---
-id: "52511764"
-id_materia: "24700538"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52511764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE CRUZ DO ESPÍRITO SANTO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511764"
+id_materia: "24700538"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "230"
-orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE CRUZ DO ESPÍRITO SANTO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

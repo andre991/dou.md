@@ -1,15 +1,20 @@
 ---
-id: "52543751"
-id_materia: "24722656"
-titulo: "Aviso de Homologação e Adjudicação"
+id: "dou:52543751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Homologação e Adjudicação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Novo Oriente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543751"
+id_materia: "24722656"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "203"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Novo Oriente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

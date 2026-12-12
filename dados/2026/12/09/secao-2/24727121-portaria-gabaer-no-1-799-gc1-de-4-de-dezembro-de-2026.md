@@ -1,15 +1,20 @@
 ---
-id: "52563667"
-id_materia: "24727121"
-titulo: "PORTARIA GABAER Nº 1.799/GC1, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52563667"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABAER Nº 1.799/GC1, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563667"
+id_materia: "24727121"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "8"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

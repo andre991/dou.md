@@ -1,15 +1,20 @@
 ---
-id: "52540039"
-id_materia: "24720728"
-titulo: "PORTARIA Nº 128.385, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52540039"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.385, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil/Comitê de Regulação e Fiscaliz. do Mercados Financeiro, de Capitais,de Seguros, de Previdência e Capitalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540039"
+id_materia: "24720728"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "48"
-orgao: "Banco Central do Brasil/Comitê de Regulação e Fiscaliz. do Mercados Financeiro, de Capitais,de Seguros, de Previdência e Capitalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

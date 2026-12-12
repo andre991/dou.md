@@ -1,15 +1,20 @@
 ---
-id: "52609244"
-id_materia: "24738272"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52609244"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609244"
+id_materia: "24738272"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "245"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

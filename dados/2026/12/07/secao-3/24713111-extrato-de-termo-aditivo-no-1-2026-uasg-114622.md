@@ -1,15 +1,20 @@
 ---
-id: "52528234"
-id_materia: "24713111"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 114622"
+id: "dou:52528234"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 114622"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual em São Paulo/Divisão de Pesquisas de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528234"
+id_materia: "24713111"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "125"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual em São Paulo/Divisão de Pesquisas de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

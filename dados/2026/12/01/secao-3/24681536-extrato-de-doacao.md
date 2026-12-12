@@ -1,15 +1,20 @@
 ---
-id: "52421218"
-id_materia: "24681536"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52421218"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421218"
+id_materia: "24681536"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "35"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

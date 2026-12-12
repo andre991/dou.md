@@ -1,15 +1,20 @@
 ---
-id: "52414057"
-id_materia: "24638989"
-titulo: "PORTARIA Nº 2.379, de 9 de novembro de 2026"
+id: "dou:52414057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.379, de 9 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414057"
+id_materia: "24638989"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "91"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

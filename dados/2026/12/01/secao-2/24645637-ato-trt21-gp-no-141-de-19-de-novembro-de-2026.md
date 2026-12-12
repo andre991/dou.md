@@ -1,15 +1,20 @@
 ---
-id: "52413625"
-id_materia: "24645637"
-titulo: "ATO TRT21-GP Nº 141, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52413625"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT21-GP Nº 141, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 21ª Região/Presidência/Diretoria-Geral/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413625"
+id_materia: "24645637"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "96"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 21ª Região/Presidência/Diretoria-Geral/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

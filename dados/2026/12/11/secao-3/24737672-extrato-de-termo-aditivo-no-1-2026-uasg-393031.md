@@ -1,15 +1,20 @@
 ---
-id: "52621260"
-id_materia: "24737672"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 393031"
+id: "dou:52621260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 393031"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621260"
+id_materia: "24737672"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "173"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52590260"
-id_materia: "24734294"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52590260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/SECRETARIA MUNICIPAL DE COORDENAÇÃO GERAL DO PLANEJAMENTO E GESTÃO - SEGEP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590260"
+id_materia: "24734294"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "223"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/SECRETARIA MUNICIPAL DE COORDENAÇÃO GERAL DO PLANEJAMENTO E GESTÃO - SEGEP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

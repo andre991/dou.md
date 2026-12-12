@@ -1,15 +1,20 @@
 ---
-id: "52465921"
-id_materia: "24692707"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52465921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465921"
+id_materia: "24692707"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "11"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 03/12/2026
 

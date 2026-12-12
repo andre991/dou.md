@@ -1,15 +1,20 @@
 ---
-id: "52453761"
-id_materia: "24685033"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153061"
+id: "dou:52453761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153061"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453761"
+id_materia: "24685033"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "92"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

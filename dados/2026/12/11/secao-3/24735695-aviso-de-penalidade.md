@@ -1,15 +1,20 @@
 ---
-id: "52605694"
-id_materia: "24735695"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52605694"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605694"
+id_materia: "24735695"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "124"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 11/12/2026
 

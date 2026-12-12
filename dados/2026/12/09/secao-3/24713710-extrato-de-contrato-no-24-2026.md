@@ -1,15 +1,20 @@
 ---
-id: "52561665"
-id_materia: "24713710"
-titulo: "EXTRATO DE CONTRATO Nº 24/2026"
+id: "dou:52561665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 24/2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561665"
+id_materia: "24713710"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "233"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

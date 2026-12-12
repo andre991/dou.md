@@ -1,15 +1,20 @@
 ---
-id: "52614232"
-id_materia: "24744078"
-titulo: "PORTARIA PGT N° 1.770, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52614232"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGT N° 1.770, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614232"
+id_materia: "24744078"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "67"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

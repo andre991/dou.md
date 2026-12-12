@@ -1,15 +1,20 @@
 ---
-id: "52456248"
-id_materia: "24684941"
-titulo: "EXTRATO DE CONTRATO Nº 16/2026 - UASG 783810"
+id: "dou:52456248"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 16/2026 - UASG 783810"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Centro de Intendência da Marinha em Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456248"
+id_materia: "24684941"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "46"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Centro de Intendência da Marinha em Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

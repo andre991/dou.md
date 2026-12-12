@@ -1,15 +1,20 @@
 ---
-id: "52517353"
-id_materia: "24715144"
-titulo: "PORTARIA COINF N° 303, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52517353"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COINF N° 303, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região/Tribunal Pleno/Presidência/Coordenadoria de Informações Funcionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517353"
+id_materia: "24715144"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "76"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região/Tribunal Pleno/Presidência/Coordenadoria de Informações Funcionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

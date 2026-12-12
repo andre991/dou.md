@@ -1,15 +1,20 @@
 ---
-id: "52606918"
-id_materia: "24737673"
-titulo: "Portaria GABDPGF DPGU Nº 1.839, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52606918"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GABDPGF DPGU Nº 1.839, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606918"
+id_materia: "24737673"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "69"
-orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

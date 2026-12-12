@@ -1,15 +1,20 @@
 ---
-id: "52447369"
-id_materia: "24689054"
-titulo: "EXTRATOS DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52447369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATOS DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Mariano Moro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=303"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447369"
+id_materia: "24689054"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "303"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Mariano Moro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=303"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 02/12/2026
 

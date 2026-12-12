@@ -1,15 +1,20 @@
 ---
-id: "52502821"
-id_materia: "24697391"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158132"
+id: "dou:52502821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158132"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502821"
+id_materia: "24697391"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "54"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

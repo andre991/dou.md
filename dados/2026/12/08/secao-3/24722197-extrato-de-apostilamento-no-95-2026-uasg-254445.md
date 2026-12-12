@@ -1,15 +1,20 @@
 ---
-id: "52549072"
-id_materia: "24722197"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 95/2026 - UASG 254445"
+id: "dou:52549072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 95/2026 - UASG 254445"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549072"
+id_materia: "24722197"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "151"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

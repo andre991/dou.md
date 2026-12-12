@@ -1,15 +1,20 @@
 ---
-id: "52516837"
-id_materia: "24714497"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 379/2026-SMSA NUP 652964/2026"
+id: "dou:52516837"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 379/2026-SMSA NUP 652964/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516837"
+id_materia: "24714497"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "252"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52496747"
-id_materia: "24700300"
-titulo: "aviso de  DE HOMOLOGAÇÃO"
+id: "dou:52496747"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de  DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campina Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496747"
+id_materia: "24700300"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "212"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campina Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

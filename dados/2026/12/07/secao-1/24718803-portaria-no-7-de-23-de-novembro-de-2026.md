@@ -1,16 +1,22 @@
 ---
-id: "52525866"
-id_materia: "24718803"
-titulo: "PORTARIA Nº 7, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52525866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 7, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
+resumo: "Apurar eventuais irregularidades e ausência de transparência na gestão, na disponibilização e no controle de pautas do Espaço Cultural Renato Russo (508 Sul), na cobrança, retenção ou repasse de valores durante e após a gestão compartilhada com o Instituto Janelas da Arte, bem como a fiscalização exercida pelo Poder Público distrital e a publicidade das regras de fomento vinculadas ao Fundo de Apoio à Cultura (FAC) [19953676, 19953685, 21567620, 21636346]."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=368"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525866"
+id_materia: "24718803"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "368"
-orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
 ementa: "Apurar eventuais irregularidades e ausência de transparência na gestão, na disponibilização e no controle de pautas do Espaço Cultural Renato Russo (508 Sul), na cobrança, retenção ou repasse de valores durante e após a gestão compartilhada com o Instituto Janelas da Arte, bem como a fiscalização exercida pelo Poder Público distrital e a publicidade das regras de fomento vinculadas ao Fundo de Apoio à Cultura (FAC) [19953676, 19953685, 21567620, 21636346]."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=368"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

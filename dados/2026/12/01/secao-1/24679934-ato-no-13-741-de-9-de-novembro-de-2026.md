@@ -1,15 +1,20 @@
 ---
-id: "52416926"
-id_materia: "24679934"
-titulo: "Ato nº 13.741, de 9 de novembro de 2026"
+id: "dou:52416926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato nº 13.741, de 9 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416926"
+id_materia: "24679934"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "72"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

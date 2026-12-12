@@ -1,15 +1,20 @@
 ---
-id: "52576486"
-id_materia: "24729948"
-titulo: "Edital 2820 ABERTURA CONCURSO PU"
+id: "dou:52576486"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital 2820 ABERTURA CONCURSO PU"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576486"
+id_materia: "24729948"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "58"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

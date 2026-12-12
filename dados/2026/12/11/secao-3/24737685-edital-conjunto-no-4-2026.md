@@ -1,15 +1,20 @@
 ---
-id: "52606984"
-id_materia: "24737685"
-titulo: "EDITAL CONJUNTO Nº 4/2026"
+id: "dou:52606984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL CONJUNTO Nº 4/2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606984"
+id_materia: "24737685"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "95"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

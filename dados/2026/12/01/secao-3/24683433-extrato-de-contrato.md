@@ -1,15 +1,20 @@
 ---
-id: "52425758"
-id_materia: "24683433"
-titulo: "EXTRATO DE  CONTRATO"
+id: "dou:52425758"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE  CONTRATO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Rondonópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425758"
+id_materia: "24683433"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Educação/Universidade Federal de Rondonópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

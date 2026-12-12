@@ -1,15 +1,20 @@
 ---
-id: "52545093"
-id_materia: "24723322"
-titulo: "DESPACHO Nº 4.646, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52545093"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.646, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545093"
+id_materia: "24723322"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

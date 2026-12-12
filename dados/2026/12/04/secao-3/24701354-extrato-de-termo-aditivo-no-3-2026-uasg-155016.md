@@ -1,15 +1,20 @@
 ---
-id: "52504338"
-id_materia: "24701354"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155016"
+id: "dou:52504338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155016"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário da UFGD"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504338"
+id_materia: "24701354"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "82"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário da UFGD"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

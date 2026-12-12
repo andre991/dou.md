@@ -1,15 +1,20 @@
 ---
-id: "52450735"
-id_materia: "24690724"
-titulo: "AVISO DE  CREDENCIAMENTO Nº 3/2026"
+id: "dou:52450735"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE  CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Pau dos Ferros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=301"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450735"
+id_materia: "24690724"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "301"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Pau dos Ferros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=301"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

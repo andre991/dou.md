@@ -1,15 +1,20 @@
 ---
-id: "52465303"
-id_materia: "24692125"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 48/2026 - DRG-RGT/IFSP"
+id: "dou:52465303"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 48/2026 - DRG-RGT/IFSP"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Registro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465303"
+id_materia: "24692125"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "87"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Registro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 03/12/2026
 

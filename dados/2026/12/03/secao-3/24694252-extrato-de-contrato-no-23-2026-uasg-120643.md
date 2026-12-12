@@ -1,15 +1,20 @@
 ---
-id: "52483568"
-id_materia: "24694252"
-titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 120643"
+id: "dou:52483568"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 120643"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/V Comando Aéreo Regional/Base Aérea de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483568"
+id_materia: "24694252"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/V Comando Aéreo Regional/Base Aérea de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

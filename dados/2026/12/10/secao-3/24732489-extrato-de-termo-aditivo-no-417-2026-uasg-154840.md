@@ -1,15 +1,20 @@
 ---
-id: "52593288"
-id_materia: "24732489"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 417/2026 - UASG 154840"
+id: "dou:52593288"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 417/2026 - UASG 154840"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus São Paulo do Potengi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593288"
+id_materia: "24732489"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "46"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus São Paulo do Potengi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

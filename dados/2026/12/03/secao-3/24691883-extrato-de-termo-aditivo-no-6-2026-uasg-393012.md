@@ -1,15 +1,20 @@
 ---
-id: "52482926"
-id_materia: "24691883"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 393012"
+id: "dou:52482926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 393012"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482926"
+id_materia: "24691883"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "196"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52564877"
-id_materia: "24727680"
-titulo: "PORTARIA GM/MS Nº 12.676, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52564877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.676, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o Município ou Distrito Federal a receber recursos financeiros destinados à execução de obras de ampliação de Unidade Básica de Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564877"
+id_materia: "24727680"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "189"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o Município ou Distrito Federal a receber recursos financeiros destinados à execução de obras de ampliação de Unidade Básica de Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

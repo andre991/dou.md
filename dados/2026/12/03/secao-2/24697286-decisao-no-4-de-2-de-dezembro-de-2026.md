@@ -1,15 +1,20 @@
 ---
-id: "52477326"
-id_materia: "24697286"
-titulo: "DECISÃO Nº 4, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52477326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 4, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Turismo/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477326"
+id_materia: "24697286"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "47"
-orgao: "Ministério do Turismo/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52426500"
-id_materia: "24683606"
-titulo: "EDITAL DE SELEÇÃO Nº 10, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426500"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE SELEÇÃO Nº 10, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426500"
+id_materia: "24683606"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "116"
-orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

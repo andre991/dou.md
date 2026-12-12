@@ -1,16 +1,22 @@
 ---
-id: "52444047"
-id_materia: "24688108"
-titulo: "PORTARIA Nº 123, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52444047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 123, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Esporte/Gabinete do Ministro"
+resumo: "Altera a Portaria MESP n° 23, de 10 de março de 2025, que dispõe sobre procedimentos para análise financeira das prestações de contas e instauração de Tomada de Contas Especial dos convênios e instrumentos congêneres sob responsabilidade do Ministério do Esporte."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444047"
+id_materia: "24688108"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "1"
-orgao: "Ministério do Esporte/Gabinete do Ministro"
 ementa: "Altera a Portaria MESP n° 23, de 10 de março de 2025, que dispõe sobre procedimentos para análise financeira das prestações de contas e instauração de Tomada de Contas Especial dos convênios e instrumentos congêneres sob responsabilidade do Ministério do Esporte."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

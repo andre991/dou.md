@@ -1,15 +1,20 @@
 ---
-id: "52490648"
-id_materia: "24698716"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52490648"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Milho e Sorgo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490648"
+id_materia: "24698716"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Milho e Sorgo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 04/12/2026
 

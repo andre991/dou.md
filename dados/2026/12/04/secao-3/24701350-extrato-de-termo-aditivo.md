@@ -1,15 +1,20 @@
 ---
-id: "52495959"
-id_materia: "24701350"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52495959"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Mato Grosso/Presidência/Diretoria-Geral/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495959"
+id_materia: "24701350"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "156"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Mato Grosso/Presidência/Diretoria-Geral/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

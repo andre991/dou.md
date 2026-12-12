@@ -1,16 +1,22 @@
 ---
-id: "52421911"
-id_materia: "24681893"
-titulo: "PORTARIA SDA/MAPA Nº 1.715, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52421911"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SDA/MAPA Nº 1.715, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+resumo: "Reconhece o Sistema de Mitigação de Risco para a praga Anastrepha grandis no município de Itacuruba."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421911"
+id_materia: "24681893"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "68"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 ementa: "Reconhece o Sistema de Mitigação de Risco para a praga Anastrepha grandis no município de Itacuruba."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

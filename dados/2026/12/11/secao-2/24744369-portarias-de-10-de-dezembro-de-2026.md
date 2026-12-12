@@ -1,15 +1,20 @@
 ---
-id: "52618699"
-id_materia: "24744369"
-titulo: "PORTARIAS DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52618699"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Departamento de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618699"
+id_materia: "24744369"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "62"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Departamento de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

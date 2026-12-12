@@ -1,15 +1,20 @@
 ---
-id: "52493025"
-id_materia: "24699232"
-titulo: "extrato de TERMO ADITIVO"
+id: "dou:52493025"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "extrato de TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Uchoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493025"
+id_materia: "24699232"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "256"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Uchoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52581859"
-id_materia: "24729658"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52581859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581859"
+id_materia: "24729658"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "117"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

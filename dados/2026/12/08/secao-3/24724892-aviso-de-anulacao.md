@@ -1,15 +1,20 @@
 ---
-id: "52547850"
-id_materia: "24724892"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52547850"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547850"
+id_materia: "24724892"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "95"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 08/12/2026
 

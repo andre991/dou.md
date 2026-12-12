@@ -1,16 +1,22 @@
 ---
-id: "52448984"
-id_materia: "24690353"
-titulo: "PORTARIA COGEA Nº 395, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COGEA Nº 395, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Atendimento"
+resumo: "Altera o Anexo Único da Portaria RFB nº 328, de 16 de junho de 2023, que regulamenta o canal de atendimento Fale Conosco da Secretaria Especial da Receita Federal do Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448984"
+id_materia: "24690353"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "1"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Atendimento"
 ementa: "Altera o Anexo Único da Portaria RFB nº 328, de 16 de junho de 2023, que regulamenta o canal de atendimento Fale Conosco da Secretaria Especial da Receita Federal do Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

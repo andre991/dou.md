@@ -1,15 +1,20 @@
 ---
-id: "52607633"
-id_materia: "24738032"
-titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+id: "dou:52607633"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Filadélfia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607633"
+id_materia: "24738032"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "222"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Filadélfia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

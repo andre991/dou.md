@@ -1,15 +1,20 @@
 ---
-id: "52578916"
-id_materia: "24730079"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52578916"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sul/Gerência Executiva Cascavel"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578916"
+id_materia: "24730079"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "142"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Sul/Gerência Executiva Cascavel"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 10/12/2026
 

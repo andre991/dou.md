@@ -1,15 +1,20 @@
 ---
-id: "52612807"
-id_materia: "24743257"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52612807"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE SÃO FRANCISCO DO PIAUÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612807"
+id_materia: "24743257"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "274"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE SÃO FRANCISCO DO PIAUÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

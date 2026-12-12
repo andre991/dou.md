@@ -1,15 +1,20 @@
 ---
-id: "52582519"
-id_materia: "24731679"
-titulo: "EXTRATO DO TERMO DE CONVÊNIO"
+id: "dou:52582519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DO TERMO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582519"
+id_materia: "24731679"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "157"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

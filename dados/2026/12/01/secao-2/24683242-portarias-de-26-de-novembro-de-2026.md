@@ -1,15 +1,20 @@
 ---
-id: "52425338"
-id_materia: "24683242"
-titulo: "Portarias de 26 de Novembro de 2026"
+id: "dou:52425338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias de 26 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425338"
+id_materia: "24683242"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "30"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

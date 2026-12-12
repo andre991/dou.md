@@ -1,16 +1,22 @@
 ---
-id: "52505348"
-id_materia: "24712263"
-titulo: "PORTARIA MCID Nº 1.630, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52505348"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.630, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Autoriza a contratação das propostas selecionadas no âmbito do Programa Minha Casa, Minha Vida - MCMV Rural, objeto do processo seletivo instituído pela Portaria MCID nº 1.161, de 3 de outubro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505348"
+id_materia: "24712263"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "45"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Autoriza a contratação das propostas selecionadas no âmbito do Programa Minha Casa, Minha Vida - MCMV Rural, objeto do processo seletivo instituído pela Portaria MCID nº 1.161, de 3 de outubro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

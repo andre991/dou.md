@@ -1,16 +1,22 @@
 ---
-id: "52434658"
-id_materia: "24684246"
-titulo: "DECRETO Nº 13.188, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52434658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.188, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Atos do Poder Executivo"
+resumo: "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Arapucu, localizados no Município de Óbidos, Estado do Pará."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52434658"
+id_materia: "24684246"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "4"
-orgao: "Atos do Poder Executivo"
 ementa: "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Arapucu, localizados no Município de Óbidos, Estado do Pará."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 01/12/2026
 

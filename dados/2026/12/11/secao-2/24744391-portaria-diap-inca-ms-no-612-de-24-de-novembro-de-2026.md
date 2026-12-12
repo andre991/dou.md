@@ -1,15 +1,20 @@
 ---
-id: "52618618"
-id_materia: "24744391"
-titulo: "Portaria DIAP/INCA/MS nº 612, de 24 de Novembro de 2026"
+id: "dou:52618618"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DIAP/INCA/MS nº 612, de 24 de Novembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618618"
+id_materia: "24744391"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "60"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

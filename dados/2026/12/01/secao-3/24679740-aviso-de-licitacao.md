@@ -1,15 +1,20 @@
 ---
-id: "52416340"
-id_materia: "24679740"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52416340"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá/Superintendência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416340"
+id_materia: "24679740"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá/Superintendência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52566799"
-id_materia: "24728238"
-titulo: "DESPACHO Nº 58, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Normativo"
+titulo: "DESPACHO Nº 58, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
+resumo: "Publica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566799"
+id_materia: "24728238"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "104"
-orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
 ementa: "Publica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Normativo — DOU 09/12/2026
 

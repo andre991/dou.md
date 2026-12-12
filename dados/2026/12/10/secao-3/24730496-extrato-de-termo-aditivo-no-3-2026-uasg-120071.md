@@ -1,15 +1,20 @@
 ---
-id: "52591323"
-id_materia: "24730496"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 120071"
+id: "dou:52591323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 120071"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591323"
+id_materia: "24730496"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

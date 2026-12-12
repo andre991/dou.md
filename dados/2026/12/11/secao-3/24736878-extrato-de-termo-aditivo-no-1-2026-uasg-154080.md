@@ -1,15 +1,20 @@
 ---
-id: "52621299"
-id_materia: "24736878"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154080"
+id: "dou:52621299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154080"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621299"
+id_materia: "24736878"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "104"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

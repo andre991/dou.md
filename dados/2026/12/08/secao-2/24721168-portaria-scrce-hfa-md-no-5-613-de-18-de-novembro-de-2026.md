@@ -1,15 +1,20 @@
 ---
-id: "52540894"
-id_materia: "24721168"
-titulo: "PORTARIA SCRCE HFA-MD Nº 5.613, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52540894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SCRCE HFA-MD Nº 5.613, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540894"
+id_materia: "24721168"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

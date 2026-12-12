@@ -1,15 +1,20 @@
 ---
-id: "52491065"
-id_materia: "24698909"
-titulo: "PORTARIA SEGPNR-MD N° 5.571, de 16 de novembro de 2026"
+id: "dou:52491065"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEGPNR-MD N° 5.571, de 16 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Engenharia e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491065"
+id_materia: "24698909"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "11"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Engenharia e Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

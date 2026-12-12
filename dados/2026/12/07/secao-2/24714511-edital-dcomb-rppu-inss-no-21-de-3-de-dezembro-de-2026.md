@@ -1,15 +1,20 @@
 ---
-id: "52518139"
-id_materia: "24714511"
-titulo: "Edital DCOMB-RPPU/INSS Nº 21, de 3 de DEZEMBRO de 2026"
+id: "dou:52518139"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital DCOMB-RPPU/INSS Nº 21, de 3 de DEZEMBRO de 2026"
+data: "2026-12-07"
+orgao: "Editais e Avisos/Ministério da Previdência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518139"
+id_materia: "24714511"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "85"
-orgao: "Editais e Avisos/Ministério da Previdência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52417990"
-id_materia: "24680310"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 8.358/2026"
+id: "dou:52417990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 8.358/2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417990"
+id_materia: "24680310"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "127"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 01/12/2026
 

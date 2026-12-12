@@ -1,15 +1,20 @@
 ---
-id: "52490633"
-id_materia: "24698229"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52490633"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490633"
+id_materia: "24698229"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "231"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

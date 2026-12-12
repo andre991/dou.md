@@ -1,15 +1,20 @@
 ---
-id: "52421356"
-id_materia: "24679584"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52421356"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Mangaratiba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=220"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421356"
+id_materia: "24679584"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "220"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Mangaratiba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=220"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 01/12/2026
 

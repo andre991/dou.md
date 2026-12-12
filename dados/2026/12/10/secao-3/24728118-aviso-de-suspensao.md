@@ -1,15 +1,20 @@
 ---
-id: "52576717"
-id_materia: "24728118"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52576717"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Cancelamento"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-10"
+orgao: "Ineditoriais/UNIÃO DE EDUCAÇÃO E CULTURA VALE DO JAGUARIBE LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576717"
+id_materia: "24728118"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Ineditoriais/UNIÃO DE EDUCAÇÃO E CULTURA VALE DO JAGUARIBE LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Cancelamento — DOU 10/12/2026
 

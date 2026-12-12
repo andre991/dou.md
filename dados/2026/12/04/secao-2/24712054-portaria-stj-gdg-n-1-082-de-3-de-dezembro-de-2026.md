@@ -1,15 +1,20 @@
 ---
-id: "52505428"
-id_materia: "24712054"
-titulo: "PORTARIA STJ/GDG N° 1.082, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52505428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STJ/GDG N° 1.082, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência/Secretaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505428"
+id_materia: "24712054"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "72"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência/Secretaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

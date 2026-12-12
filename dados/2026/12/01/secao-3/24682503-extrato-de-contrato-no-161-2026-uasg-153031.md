@@ -1,15 +1,20 @@
 ---
-id: "52428824"
-id_materia: "24682503"
-titulo: "EXTRATO DE CONTRATO Nº 161/2026 - UASG 153031"
+id: "dou:52428824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 161/2026 - UASG 153031"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428824"
+id_materia: "24682503"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "70"
-orgao: "Ministério da Educação/Universidade Federal de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52542593"
-id_materia: "24717283"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52542593"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542593"
+id_materia: "24717283"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "175"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

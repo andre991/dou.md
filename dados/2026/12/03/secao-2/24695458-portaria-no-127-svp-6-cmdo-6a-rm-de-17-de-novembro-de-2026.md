@@ -1,15 +1,20 @@
 ---
-id: "52471262"
-id_materia: "24695458"
-titulo: "PORTARIA Nº 127 SVP 6/CMDO 6ª RM, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52471262"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 127 SVP 6/CMDO 6ª RM, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/6ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471262"
+id_materia: "24695458"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "6"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/6ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

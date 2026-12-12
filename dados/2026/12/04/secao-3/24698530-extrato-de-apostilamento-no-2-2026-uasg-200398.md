@@ -1,15 +1,20 @@
 ---
-id: "52503777"
-id_materia: "24698530"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 200398"
+id: "dou:52503777"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 200398"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503777"
+id_materia: "24698530"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "118"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52502848"
-id_materia: "24699907"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 393012"
+id: "dou:52502848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 393012"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502848"
+id_materia: "24699907"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "149"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

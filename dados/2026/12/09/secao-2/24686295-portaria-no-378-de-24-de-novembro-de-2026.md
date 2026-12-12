@@ -1,15 +1,20 @@
 ---
-id: "52557383"
-id_materia: "24686295"
-titulo: "PORTARIA nº 378, de 24 de novembro de 2026"
+id: "dou:52557383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 378, de 24 de novembro de 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557383"
+id_materia: "24686295"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "64"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

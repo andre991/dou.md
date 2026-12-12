@@ -1,15 +1,20 @@
 ---
-id: "52579300"
-id_materia: "24693528"
-titulo: "RESOLUCAO CREF22 064 - DISPOE SO"
+id: "dou:52579300"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUCAO CREF22 064 - DISPOE SO"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579300"
+id_materia: "24693528"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "181"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

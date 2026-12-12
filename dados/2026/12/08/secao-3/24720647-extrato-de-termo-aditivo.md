@@ -1,15 +1,20 @@
 ---
-id: "52539892"
-id_materia: "24720647"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52539892"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539892"
+id_materia: "24720647"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "169"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

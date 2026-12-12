@@ -1,15 +1,20 @@
 ---
-id: "52581012"
-id_materia: "24731436"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 182/2026"
+id: "dou:52581012"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 182/2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581012"
+id_materia: "24731436"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "85"
-orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 10/12/2026
 

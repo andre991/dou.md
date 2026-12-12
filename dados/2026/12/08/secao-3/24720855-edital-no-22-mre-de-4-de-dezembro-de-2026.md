@@ -1,15 +1,20 @@
 ---
-id: "52540165"
-id_materia: "24720855"
-titulo: "EDITAL Nº 22 - MRE, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52540165"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 22 - MRE, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540165"
+id_materia: "24720855"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "140"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 08/12/2026
 

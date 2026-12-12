@@ -1,15 +1,20 @@
 ---
-id: "52436090"
-id_materia: "24684362"
-titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO"
+id: "dou:52436090"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436090"
+id_materia: "24684362"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "200"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 02/12/2026
 

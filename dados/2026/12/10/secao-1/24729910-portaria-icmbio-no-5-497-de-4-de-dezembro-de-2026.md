@@ -1,16 +1,22 @@
 ---
-id: "52579261"
-id_materia: "24729910"
-titulo: "PORTARIA ICMBIO Nº 5.497, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52579261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ICMBIO Nº 5.497, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+resumo: "Cria a Reserva Particular do Patrimônio Natural Reserva do Pinhal - RPPN Reserva do Pinhal - Gleba 20 (processo n° 02070.020690/2026-62."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579261"
+id_materia: "24729910"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "117"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 ementa: "Cria a Reserva Particular do Patrimônio Natural Reserva do Pinhal - RPPN Reserva do Pinhal - Gleba 20 (processo n° 02070.020690/2026-62."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

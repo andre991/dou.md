@@ -1,15 +1,20 @@
 ---
-id: "52451188"
-id_materia: "24691346"
-titulo: "ReTIFICAÇÃO"
+id: "dou:52451188"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "ReTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451188"
+id_materia: "24691346"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "161"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

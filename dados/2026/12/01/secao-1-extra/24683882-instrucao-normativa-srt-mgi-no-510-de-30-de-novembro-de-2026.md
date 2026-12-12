@@ -1,16 +1,22 @@
 ---
-id: "52427423"
-id_materia: "24683882"
-titulo: "INSTRUÇÃO NORMATIVA SRT/MGI Nº 510, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52427423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA SRT/MGI Nº 510, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Relações de Trabalho"
+resumo: "Altera a Instrução Normativa SRT/MGI nº 338, de 14 de agosto de 2026, que dispõe sobre as regras e os procedimentos para a concessão de auxílio-moradia no âmbito do Sistema de Pessoal Civil da Administração Federal - Sipec."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427423"
+id_materia: "24683882"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "11"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Relações de Trabalho"
 ementa: "Altera a Instrução Normativa SRT/MGI nº 338, de 14 de agosto de 2026, que dispõe sobre as regras e os procedimentos para a concessão de auxílio-moradia no âmbito do Sistema de Pessoal Civil da Administração Federal - Sipec."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 01/12/2026
 

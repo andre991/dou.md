@@ -1,15 +1,20 @@
 ---
-id: "52613362"
-id_materia: "24743781"
-titulo: "aviso de suspensão"
+id: "dou:52613362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "aviso de suspensão"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Tefé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613362"
+id_materia: "24743781"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "218"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Tefé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

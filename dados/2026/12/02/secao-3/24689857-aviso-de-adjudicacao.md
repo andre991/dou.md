@@ -1,15 +1,20 @@
 ---
-id: "52448394"
-id_materia: "24689857"
-titulo: "AVISO DE ADJUDICAÇÃO"
+id: "dou:52448394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448394"
+id_materia: "24689857"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "270"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adjudicação — DOU 02/12/2026
 

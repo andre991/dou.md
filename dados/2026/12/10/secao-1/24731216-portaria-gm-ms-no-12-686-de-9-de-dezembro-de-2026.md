@@ -1,16 +1,22 @@
 ---
-id: "52579072"
-id_materia: "24731216"
-titulo: "PORTARIA GM/MS Nº 12.686, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52579072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.686, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579072"
+id_materia: "24731216"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "136"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

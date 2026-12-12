@@ -1,15 +1,20 @@
 ---
-id: "52545480"
-id_materia: "24723755"
-titulo: "EDITAL DE COMUNICAÇÃO"
+id: "dou:52545480"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE COMUNICAÇÃO"
+data: "2026-12-08"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545480"
+id_materia: "24723755"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "167"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 08/12/2026
 

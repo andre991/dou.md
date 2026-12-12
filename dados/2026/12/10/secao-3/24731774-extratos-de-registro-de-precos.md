@@ -1,15 +1,20 @@
 ---
-id: "52586882"
-id_materia: "24731774"
-titulo: "EXTRATOS DE REGISTRO DE PREÇOS"
+id: "dou:52586882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATOS DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Apuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586882"
+id_materia: "24731774"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "187"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Apuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52414904"
-id_materia: "24657812"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52414904"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414904"
+id_materia: "24657812"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "115"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

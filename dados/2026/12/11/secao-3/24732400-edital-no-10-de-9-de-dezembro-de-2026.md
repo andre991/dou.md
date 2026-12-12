@@ -1,15 +1,20 @@
 ---
-id: "52612318"
-id_materia: "24732400"
-titulo: "EDITAL Nº 10, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52612318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL Nº 10, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ODONTOLOGIA DE RONDÔNIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612318"
+id_materia: "24732400"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "195"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ODONTOLOGIA DE RONDÔNIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 11/12/2026
 

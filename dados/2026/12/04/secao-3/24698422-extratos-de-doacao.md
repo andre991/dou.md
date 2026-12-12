@@ -1,15 +1,20 @@
 ---
-id: "52489895"
-id_materia: "24698422"
-titulo: "EXTRATOS  DE DOAÇÃO"
+id: "dou:52489895"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATOS  DE DOAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489895"
+id_materia: "24698422"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "123"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 04/12/2026
 

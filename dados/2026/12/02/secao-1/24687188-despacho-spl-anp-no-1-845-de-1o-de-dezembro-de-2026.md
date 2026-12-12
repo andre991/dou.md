@@ -1,15 +1,20 @@
 ---
-id: "52442349"
-id_materia: "24687188"
-titulo: "DESPACHO SPL-ANP Nº 1.845, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52442349"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO SPL-ANP Nº 1.845, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Promoção de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442349"
+id_materia: "24687188"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "152"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Promoção de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

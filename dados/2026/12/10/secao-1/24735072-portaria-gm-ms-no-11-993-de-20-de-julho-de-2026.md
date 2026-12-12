@@ -1,15 +1,20 @@
 ---
-id: "52590602"
-id_materia: "24735072"
-titulo: "PORTARIA GM/MS Nº 11.993, DE 20 DE JULHO DE 2026 (*)"
+id: "dou:52590602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 11.993, DE 20 DE JULHO DE 2026 (*)"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590602"
+id_materia: "24735072"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "129"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

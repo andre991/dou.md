@@ -1,15 +1,20 @@
 ---
-id: "52601361"
-id_materia: "24736071"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52601361"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601361"
+id_materia: "24736071"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "85"
-orgao: "Ministério da Educação/Universidade Federal do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 11/12/2026
 

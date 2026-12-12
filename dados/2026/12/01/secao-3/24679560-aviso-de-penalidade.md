@@ -1,15 +1,20 @@
 ---
-id: "52415847"
-id_materia: "24679560"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52415847"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Januária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415847"
+id_materia: "24679560"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Januária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 01/12/2026
 

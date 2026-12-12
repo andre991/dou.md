@@ -1,15 +1,20 @@
 ---
-id: "52589365"
-id_materia: "24734682"
-titulo: "PORTARIA SEFIC/MINC Nº 843, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEFIC/MINC Nº 843, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589365"
+id_materia: "24734682"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

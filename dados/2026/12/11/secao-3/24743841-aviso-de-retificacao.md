@@ -1,15 +1,20 @@
 ---
-id: "52613896"
-id_materia: "24743841"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52613896"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cananéia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613896"
+id_materia: "24743841"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "284"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cananéia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

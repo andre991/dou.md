@@ -1,15 +1,20 @@
 ---
-id: "52498296"
-id_materia: "24702069"
-titulo: "Aviso de Chamada Pública Nº 1/2026-SME"
+id: "dou:52498296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 1/2026-SME"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jucás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498296"
+id_materia: "24702069"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jucás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 04/12/2026
 

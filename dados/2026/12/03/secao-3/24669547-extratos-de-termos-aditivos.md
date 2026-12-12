@@ -1,15 +1,20 @@
 ---
-id: "52463432"
-id_materia: "24669547"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52463432"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-03"
+orgao: "Ineditoriais/Mútua de Assistência dos Profissionais da Engenharia, Arquitetura e Agronomia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463432"
+id_materia: "24669547"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "217"
-orgao: "Ineditoriais/Mútua de Assistência dos Profissionais da Engenharia, Arquitetura e Agronomia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

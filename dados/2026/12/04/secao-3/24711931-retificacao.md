@@ -1,15 +1,20 @@
 ---
-id: "52505989"
-id_materia: "24711931"
-titulo: "RETIFICAÇÃO"
+id: "dou:52505989"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505989"
+id_materia: "24711931"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 04/12/2026
 

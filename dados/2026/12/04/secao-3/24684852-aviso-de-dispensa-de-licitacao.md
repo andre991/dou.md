@@ -1,15 +1,20 @@
 ---
-id: "52489949"
-id_materia: "24684852"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52489949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Autorização"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Alagoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489949"
+id_materia: "24684852"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "164"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Alagoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Autorização — DOU 04/12/2026
 

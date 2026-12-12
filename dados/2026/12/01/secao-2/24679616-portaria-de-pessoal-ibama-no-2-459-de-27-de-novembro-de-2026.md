@@ -1,15 +1,20 @@
 ---
-id: "52415926"
-id_materia: "24679616"
-titulo: "PORTARIA DE PESSOAL IBAMA Nº 2.459, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52415926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL IBAMA Nº 2.459, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415926"
+id_materia: "24679616"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "56"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

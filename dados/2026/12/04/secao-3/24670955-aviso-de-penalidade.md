@@ -1,15 +1,20 @@
 ---
-id: "52488176"
-id_materia: "24670955"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52488176"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488176"
+id_materia: "24670955"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "165"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

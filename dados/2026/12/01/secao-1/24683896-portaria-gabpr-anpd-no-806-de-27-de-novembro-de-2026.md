@@ -1,16 +1,22 @@
 ---
-id: "52427429"
-id_materia: "24683896"
-titulo: "PORTARIA GABPR/ANPD Nº 806, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52427429"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABPR/ANPD Nº 806, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados"
+resumo: "Efetiva permuta entre cargo e função de mesmo nível e categoria, dentro do Quadro Demonstrativo de Distribuição dos Cargos Comissionados Executivos - CCE e Funções Comissionadas Executivas - FCE, da Agência Nacional de Proteção de Dados - ANPD."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427429"
+id_materia: "24683896"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "146"
-orgao: "Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados"
 ementa: "Efetiva permuta entre cargo e função de mesmo nível e categoria, dentro do Quadro Demonstrativo de Distribuição dos Cargos Comissionados Executivos - CCE e Funções Comissionadas Executivas - FCE, da Agência Nacional de Proteção de Dados - ANPD."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

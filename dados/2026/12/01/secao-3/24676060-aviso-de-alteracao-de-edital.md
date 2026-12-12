@@ -1,15 +1,20 @@
 ---
-id: "52429724"
-id_materia: "24676060"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52429724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429724"
+id_materia: "24676060"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "131"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 01/12/2026
 

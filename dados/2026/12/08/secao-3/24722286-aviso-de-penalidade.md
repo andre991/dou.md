@@ -1,15 +1,20 @@
 ---
-id: "52542965"
-id_materia: "24722286"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52542965"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542965"
+id_materia: "24722286"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "59"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 08/12/2026
 

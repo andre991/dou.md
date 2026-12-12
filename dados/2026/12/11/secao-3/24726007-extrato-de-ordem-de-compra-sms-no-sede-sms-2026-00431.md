@@ -1,15 +1,20 @@
 ---
-id: "52611787"
-id_materia: "24726007"
-titulo: "EXTRATO DE ORDEM DE COMPRA SMS Nº SEDE-SMS-2026/00431"
+id: "dou:52611787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ordem de Compra"
+titulo: "EXTRATO DE ORDEM DE COMPRA SMS Nº SEDE-SMS-2026/00431"
+data: "2026-12-11"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria Executiva/Diretoria de Operações/Superintendência de Manutenção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611787"
+id_materia: "24726007"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "143"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria Executiva/Diretoria de Operações/Superintendência de Manutenção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ordem de Compra — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498329"
-id_materia: "24702070"
-titulo: "Aviso de Chamamento Público Para Credenciamento Nº 3/2026-SMS"
+id: "dou:52498329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Chamamento Público Para Credenciamento Nº 3/2026-SMS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jucás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498329"
+id_materia: "24702070"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jucás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

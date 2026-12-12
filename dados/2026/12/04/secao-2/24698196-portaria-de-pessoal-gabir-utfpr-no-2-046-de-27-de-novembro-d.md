@@ -1,15 +1,20 @@
 ---
-id: "52489424"
-id_materia: "24698196"
-titulo: "Portaria de Pessoal GABIR/UTFPR nº 2.046, de 27 de novembro de 2026"
+id: "dou:52489424"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal GABIR/UTFPR nº 2.046, de 27 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489424"
+id_materia: "24698196"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52488761"
-id_materia: "24676478"
-titulo: "PORTARIA CRM-MG SEI-Nº 95, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52488761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRM-MG SEI-Nº 95, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Minas Gerais"
+resumo: "Delega aos servidores do Setor de Processos e Sindicâncias do CRM-MG competência para a prática de atos de mero expediente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488761"
+id_materia: "24676478"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "158"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Minas Gerais"
 ementa: "Delega aos servidores do Setor de Processos e Sindicâncias do CRM-MG competência para a prática de atos de mero expediente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

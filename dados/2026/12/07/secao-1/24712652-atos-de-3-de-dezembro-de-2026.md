@@ -1,15 +1,20 @@
 ---
-id: "52510048"
-id_materia: "24712652"
-titulo: "ATOS DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52510048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Amazonas, Acre, Rondônia e Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510048"
+id_materia: "24712652"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "18"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Amazonas, Acre, Rondônia e Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 07/12/2026
 

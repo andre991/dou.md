@@ -1,15 +1,20 @@
 ---
-id: "52436615"
-id_materia: "24684509"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52436615"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436615"
+id_materia: "24684509"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "189"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

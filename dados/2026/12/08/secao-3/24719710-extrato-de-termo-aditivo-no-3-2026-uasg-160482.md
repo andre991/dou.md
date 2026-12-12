@@ -1,15 +1,20 @@
 ---
-id: "52548268"
-id_materia: "24719710"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160482"
+id: "dou:52548268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160482"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548268"
+id_materia: "24719710"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "16"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

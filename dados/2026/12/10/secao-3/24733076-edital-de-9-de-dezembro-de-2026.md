@@ -1,15 +1,20 @@
 ---
-id: "52585339"
-id_materia: "24733076"
-titulo: "EDITAL DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52585339"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585339"
+id_materia: "24733076"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "158"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

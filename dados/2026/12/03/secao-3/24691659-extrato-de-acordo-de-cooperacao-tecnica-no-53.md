@@ -1,15 +1,20 @@
 ---
-id: "52463204"
-id_materia: "24691659"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 53"
+id: "dou:52463204"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 53"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Pró-Reitoria de Extensão e Cultura/Diretoria de Cooperação e Sustentabilidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463204"
+id_materia: "24691659"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "87"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Pró-Reitoria de Extensão e Cultura/Diretoria de Cooperação e Sustentabilidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Cooperação Técnica — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52582823"
-id_materia: "24731878"
-titulo: "PORTARIA DPC Nº 847, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52582823"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DPC Nº 847, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Portos e Costas"
+resumo: "Estabelece condições adicionais para o ingresso, na Marinha Mercante, de Praças da Reserva Remunerada da Marinha do Brasil (RM1) da especialidade de Motores (MO)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582823"
+id_materia: "24731878"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "1"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Portos e Costas"
 ementa: "Estabelece condições adicionais para o ingresso, na Marinha Mercante, de Praças da Reserva Remunerada da Marinha do Brasil (RM1) da especialidade de Motores (MO)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

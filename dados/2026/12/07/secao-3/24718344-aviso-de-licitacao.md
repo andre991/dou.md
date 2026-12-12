@@ -1,15 +1,20 @@
 ---
-id: "52527206"
-id_materia: "24718344"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52527206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/28º Grupo de Artilharia de Campanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527206"
+id_materia: "24718344"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/28º Grupo de Artilharia de Campanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

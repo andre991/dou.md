@@ -1,15 +1,20 @@
 ---
-id: "52491149"
-id_materia: "24684586"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52491149"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491149"
+id_materia: "24684586"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "226"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

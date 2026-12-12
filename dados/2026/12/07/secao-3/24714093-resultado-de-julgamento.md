@@ -1,15 +1,20 @@
 ---
-id: "52517251"
-id_materia: "24714093"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52517251"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-07"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517251"
+id_materia: "24714093"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "92"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 07/12/2026
 

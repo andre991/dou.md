@@ -1,15 +1,20 @@
 ---
-id: "52453650"
-id_materia: "24687109"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 8/2026 - UASG 158958"
+id: "dou:52453650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 8/2026 - UASG 158958"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Aracati"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453650"
+id_materia: "24687109"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "67"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Aracati"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

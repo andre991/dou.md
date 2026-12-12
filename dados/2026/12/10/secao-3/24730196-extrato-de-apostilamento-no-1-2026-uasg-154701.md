@@ -1,15 +1,20 @@
 ---
-id: "52592637"
-id_materia: "24730196"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 154701"
+id: "dou:52592637"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 154701"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Oeiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592637"
+id_materia: "24730196"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "46"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Oeiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

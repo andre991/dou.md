@@ -1,15 +1,20 @@
 ---
-id: "52456635"
-id_materia: "24684722"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 200334"
+id: "dou:52456635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 200334"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456635"
+id_materia: "24684722"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "157"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

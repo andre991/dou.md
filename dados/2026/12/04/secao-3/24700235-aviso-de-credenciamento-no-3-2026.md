@@ -1,15 +1,20 @@
 ---
-id: "52494010"
-id_materia: "24700235"
-titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+id: "dou:52494010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal do Rio do Antônio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494010"
+id_materia: "24700235"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal do Rio do Antônio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 04/12/2026
 

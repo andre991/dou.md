@@ -1,15 +1,20 @@
 ---
-id: "52464006"
-id_materia: "24669391"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52464006"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/PREFEITURA MUNICIPAL DE MACHADINHO DOESTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=290"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464006"
+id_materia: "24669391"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "290"
-orgao: "Prefeituras/Estado de Rondônia/PREFEITURA MUNICIPAL DE MACHADINHO DOESTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=290"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 03/12/2026
 

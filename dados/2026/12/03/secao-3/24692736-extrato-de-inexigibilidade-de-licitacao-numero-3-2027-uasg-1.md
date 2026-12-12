@@ -1,15 +1,20 @@
 ---
-id: "52482122"
-id_materia: "24692736"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITACAO Numero 3/2027  UASG 160209"
+id: "dou:52482122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITACAO Numero 3/2027  UASG 160209"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482122"
+id_materia: "24692736"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 03/12/2026
 

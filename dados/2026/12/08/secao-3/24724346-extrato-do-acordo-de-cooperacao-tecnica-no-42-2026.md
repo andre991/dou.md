@@ -1,15 +1,20 @@
 ---
-id: "52546701"
-id_materia: "24724346"
-titulo: "EXTRATO DO ACORDO DE COOPERAÇÃO TÉCNICA Nº 42/2026"
+id: "dou:52546701"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DO ACORDO DE COOPERAÇÃO TÉCNICA Nº 42/2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546701"
+id_materia: "24724346"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "141"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

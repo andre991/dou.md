@@ -1,15 +1,20 @@
 ---
-id: "52606882"
-id_materia: "24730074"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52606882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606882"
+id_materia: "24730074"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "212"
-orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

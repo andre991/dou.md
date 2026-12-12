@@ -1,15 +1,20 @@
 ---
-id: "52504557"
-id_materia: "24700180"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52504557"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-04"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504557"
+id_materia: "24700180"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "123"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

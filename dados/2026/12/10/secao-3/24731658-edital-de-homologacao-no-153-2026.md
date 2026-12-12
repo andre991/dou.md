@@ -1,15 +1,20 @@
 ---
-id: "52582342"
-id_materia: "24731658"
-titulo: "EDITAL DE HOMOLOGAÇÃO Nº 153/2026"
+id: "dou:52582342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL DE HOMOLOGAÇÃO Nº 153/2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582342"
+id_materia: "24731658"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "52"
-orgao: "Ministério da Educação/Universidade Federal Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 10/12/2026
 

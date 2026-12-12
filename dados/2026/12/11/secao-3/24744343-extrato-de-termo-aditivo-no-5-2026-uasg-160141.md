@@ -1,15 +1,20 @@
 ---
-id: "52620162"
-id_materia: "24744343"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 160141"
+id: "dou:52620162"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 160141"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620162"
+id_materia: "24744343"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

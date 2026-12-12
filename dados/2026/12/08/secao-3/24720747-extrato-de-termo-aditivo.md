@@ -1,15 +1,20 @@
 ---
-id: "52544273"
-id_materia: "24720747"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52544273"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544273"
+id_materia: "24720747"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "230"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52513718"
-id_materia: "24713430"
-titulo: "Extratos de Termos Aditivos"
+id: "dou:52513718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extratos de Termos Aditivos"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513718"
+id_materia: "24713430"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

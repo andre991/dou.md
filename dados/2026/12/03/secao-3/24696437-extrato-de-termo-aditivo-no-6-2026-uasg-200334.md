@@ -1,15 +1,20 @@
 ---
-id: "52483502"
-id_materia: "24696437"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 200334"
+id: "dou:52483502"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 200334"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483502"
+id_materia: "24696437"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "149"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

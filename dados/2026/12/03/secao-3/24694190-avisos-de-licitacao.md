@@ -1,15 +1,20 @@
 ---
-id: "52470386"
-id_materia: "24694190"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52470386"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Sítio do Quinto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470386"
+id_materia: "24694190"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "234"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Sítio do Quinto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

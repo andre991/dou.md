@@ -1,15 +1,20 @@
 ---
-id: "52442064"
-id_materia: "24687053"
-titulo: "edital de 1º de dezembro de 2026"
+id: "dou:52442064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "edital de 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Itajubá/Pró-Reitoria de Gestão de Pessoas/Diretoria de Desenvolvimento de  Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442064"
+id_materia: "24687053"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "91"
-orgao: "Ministério da Educação/Universidade Federal de Itajubá/Pró-Reitoria de Gestão de Pessoas/Diretoria de Desenvolvimento de  Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52419808"
-id_materia: "24680579"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52419808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de São Roque do Canaã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419808"
+id_materia: "24680579"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "174"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de São Roque do Canaã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 01/12/2026
 

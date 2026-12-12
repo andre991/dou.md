@@ -1,15 +1,20 @@
 ---
-id: "52417794"
-id_materia: "24675742"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52417794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417794"
+id_materia: "24675742"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "184"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 01/12/2026
 

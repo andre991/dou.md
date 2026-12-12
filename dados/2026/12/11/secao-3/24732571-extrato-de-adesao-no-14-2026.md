@@ -1,15 +1,20 @@
 ---
-id: "52602117"
-id_materia: "24732571"
-titulo: "EXTRATO DE ADESÃO Nº 14/2026"
+id: "dou:52602117"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO Nº 14/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602117"
+id_materia: "24732571"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "239"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541446"
-id_materia: "24721453"
-titulo: "AVISO DE SUSPENSÃO DE LICITAÇÃO"
+id: "dou:52541446"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE RIO NEGRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541446"
+id_materia: "24721453"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "213"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE RIO NEGRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52480740"
-id_materia: "24692890"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 7/2026 - UASG 158485"
+id: "dou:52480740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 7/2026 - UASG 158485"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro/Campus Pinheiral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480740"
+id_materia: "24692890"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "86"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro/Campus Pinheiral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

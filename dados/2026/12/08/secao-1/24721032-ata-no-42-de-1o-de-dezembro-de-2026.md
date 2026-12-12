@@ -1,15 +1,20 @@
 ---
-id: "52542365"
-id_materia: "24721032"
-titulo: "ATA Nº 42, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52542365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA Nº 42, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Tribunal de Contas da União/1ª Câmara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542365"
+id_materia: "24721032"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "179"
-orgao: "Tribunal de Contas da União/1ª Câmara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 08/12/2026
 

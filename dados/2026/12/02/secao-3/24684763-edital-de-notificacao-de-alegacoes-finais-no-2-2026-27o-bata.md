@@ -1,15 +1,20 @@
 ---
-id: "52437014"
-id_materia: "24684763"
-titulo: "EDITAL DE NOTIFICAÇÃO DE ALEGAÇÕES FINAIS Nº 2/2026  - 27º BATALHÃO LOGÍSTICO"
+id: "dou:52437014"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE NOTIFICAÇÃO DE ALEGAÇÕES FINAIS Nº 2/2026  - 27º BATALHÃO LOGÍSTICO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/27º Batalhão Logístico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437014"
+id_materia: "24684763"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/27º Batalhão Logístico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

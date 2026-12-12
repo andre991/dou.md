@@ -1,15 +1,20 @@
 ---
-id: "52492286"
-id_materia: "24699435"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52492286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492286"
+id_materia: "24699435"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "230"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 04/12/2026
 

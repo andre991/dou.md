@@ -1,16 +1,22 @@
 ---
-id: "52472589"
-id_materia: "24696040"
-titulo: "PORTARIA GM/MPO Nº 532, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52472589"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 532, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Adequa os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e alterações posteriores, no que concerne a diversos órgãos do Poder Executivo Federal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472589"
+id_materia: "24696040"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-C"
 pagina: "1"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Adequa os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e alterações posteriores, no que concerne a diversos órgãos do Poder Executivo Federal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

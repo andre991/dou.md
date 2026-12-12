@@ -1,15 +1,20 @@
 ---
-id: "52468984"
-id_materia: "24694243"
-titulo: "PORTARIA Nº 538/CPesFN, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52468984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 538/CPesFN, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468984"
+id_materia: "24694243"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "7"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52443489"
-id_materia: "24685664"
-titulo: "RESOLUÇÃO Nº 1.730, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52443489"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 1.730, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina Veterinária"
+resumo: "Aprova a 1ª Reformulação Orçamentária do CRMV-BA, CRMV-GO e do CRMV-PI referente ao exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443489"
+id_materia: "24685664"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "248"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina Veterinária"
 ementa: "Aprova a 1ª Reformulação Orçamentária do CRMV-BA, CRMV-GO e do CRMV-PI referente ao exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

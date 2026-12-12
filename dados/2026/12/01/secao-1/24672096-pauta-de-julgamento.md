@@ -1,15 +1,20 @@
 ---
-id: "52413388"
-id_materia: "24672096"
-titulo: "PAUTA DE JULGAMENTO"
+id: "dou:52413388"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 07/Terceira Turma"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413388"
+id_materia: "24672096"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "139"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 07/Terceira Turma"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 01/12/2026
 

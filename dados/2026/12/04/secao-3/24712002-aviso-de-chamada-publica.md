@@ -1,15 +1,20 @@
 ---
-id: "52505668"
-id_materia: "24712002"
-titulo: "AVISO DE CHAMADA PÚBLICA"
+id: "dou:52505668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Glória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505668"
+id_materia: "24712002"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "193"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Glória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

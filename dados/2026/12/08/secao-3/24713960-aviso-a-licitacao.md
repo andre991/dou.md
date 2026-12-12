@@ -1,15 +1,20 @@
 ---
-id: "52535632"
-id_materia: "24713960"
-titulo: "AVISO A LICITAÇÃO"
+id: "dou:52535632"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO A LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Governador Dix-Sept Rosado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535632"
+id_materia: "24713960"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "232"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Governador Dix-Sept Rosado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

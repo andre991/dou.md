@@ -1,15 +1,20 @@
 ---
-id: "52541263"
-id_materia: "24720143"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52541263"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Autorização"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Candeias do Jamari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541263"
+id_materia: "24720143"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "237"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Candeias do Jamari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Autorização — DOU 08/12/2026
 

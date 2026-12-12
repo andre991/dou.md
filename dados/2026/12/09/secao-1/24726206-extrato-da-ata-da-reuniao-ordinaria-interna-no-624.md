@@ -1,15 +1,20 @@
 ---
-id: "52561998"
-id_materia: "24726206"
-titulo: "EXTRATO DA ATA DA REUNIÃO ORDINÁRIA INTERNA Nº 624"
+id: "dou:52561998"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DA ATA DA REUNIÃO ORDINÁRIA INTERNA Nº 624"
+data: "2026-12-09"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561998"
+id_materia: "24726206"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "155"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 09/12/2026
 

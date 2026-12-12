@@ -1,15 +1,20 @@
 ---
-id: "52537668"
-id_materia: "24716360"
-titulo: "EXTRATOs DE TERMOs ADITIVOs"
+id: "dou:52537668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOs DE TERMOs ADITIVOs"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537668"
+id_materia: "24716360"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "171"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

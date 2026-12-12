@@ -1,15 +1,20 @@
 ---
-id: "52482443"
-id_materia: "24691769"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 200125"
+id: "dou:52482443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 200125"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482443"
+id_materia: "24691769"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "151"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

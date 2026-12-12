@@ -1,15 +1,20 @@
 ---
-id: "52494088"
-id_materia: "24700288"
-titulo: "PORTARIA Nº 529, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52494088"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 529, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494088"
+id_materia: "24700288"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "27"
-orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

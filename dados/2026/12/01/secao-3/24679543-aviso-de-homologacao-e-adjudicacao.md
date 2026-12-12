@@ -1,15 +1,20 @@
 ---
-id: "52415787"
-id_materia: "24679543"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52415787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira na Europa/Divisão de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415787"
+id_materia: "24679543"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira na Europa/Divisão de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

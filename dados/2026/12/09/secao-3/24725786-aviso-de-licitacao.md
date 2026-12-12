@@ -1,15 +1,20 @@
 ---
-id: "52565204"
-id_materia: "24725786"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52565204"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE IAPU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565204"
+id_materia: "24725786"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "264"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE IAPU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

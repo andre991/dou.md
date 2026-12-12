@@ -1,15 +1,20 @@
 ---
-id: "52445818"
-id_materia: "24689037"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52445818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Centro de Aquisições Específicas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445818"
+id_materia: "24689037"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "32"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Centro de Aquisições Específicas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52467172"
-id_materia: "24693272"
-titulo: "EXTRATO   DE COOPERAÇÃO Nº 50.0135095.26.9"
+id: "dou:52467172"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO   DE COOPERAÇÃO Nº 50.0135095.26.9"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467172"
+id_materia: "24693272"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "101"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

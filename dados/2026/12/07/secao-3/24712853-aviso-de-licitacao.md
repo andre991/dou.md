@@ -1,15 +1,20 @@
 ---
-id: "52524653"
-id_materia: "24712853"
-titulo: "Aviso de Licitação"
+id: "dou:52524653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Licitação"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Barreiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524653"
+id_materia: "24712853"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "234"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Barreiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

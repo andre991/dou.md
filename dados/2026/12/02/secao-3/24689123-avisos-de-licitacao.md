@@ -1,15 +1,20 @@
 ---
-id: "52449074"
-id_materia: "24689123"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52449074"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449074"
+id_materia: "24689123"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "227"
-orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 02/12/2026
 

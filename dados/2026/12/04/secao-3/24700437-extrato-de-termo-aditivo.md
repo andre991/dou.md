@@ -1,15 +1,20 @@
 ---
-id: "52497879"
-id_materia: "24700437"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52497879"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Guaraí/FUNDO MUNICIPAL DE EDUCAÇÃO DE GUARAÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497879"
+id_materia: "24700437"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "257"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Guaraí/FUNDO MUNICIPAL DE EDUCAÇÃO DE GUARAÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

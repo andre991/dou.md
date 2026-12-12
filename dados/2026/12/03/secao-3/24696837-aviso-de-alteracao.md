@@ -1,15 +1,20 @@
 ---
-id: "52483214"
-id_materia: "24696837"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52483214"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-03"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/-"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483214"
+id_materia: "24696837"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/-"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

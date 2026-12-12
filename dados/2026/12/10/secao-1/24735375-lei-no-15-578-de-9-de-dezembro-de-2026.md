@@ -1,16 +1,22 @@
 ---
-id: "52598383"
-id_materia: "24735375"
-titulo: "LEI Nº 15.578, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52598383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.578, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Atos do Poder Legislativo"
+resumo: "Institui o mês de agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598383"
+id_materia: "24735375"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Institui o mês de agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 10/12/2026
 

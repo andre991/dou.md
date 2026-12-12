@@ -1,15 +1,20 @@
 ---
-id: "52481903"
-id_materia: "24694858"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110402"
+id: "dou:52481903"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110402"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Educação e Cultura/Escola Superior de Guerra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481903"
+id_materia: "24694858"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "37"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Educação e Cultura/Escola Superior de Guerra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

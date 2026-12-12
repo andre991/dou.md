@@ -1,15 +1,20 @@
 ---
-id: "52492571"
-id_materia: "24698129"
-titulo: "DOUarquivo corretoedital 29.rtf("
+id: "dou:52492571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "DOUarquivo corretoedital 29.rtf("
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Delta do Parnaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492571"
+id_materia: "24698129"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "66"
-orgao: "Ministério da Educação/Universidade Federal do Delta do Parnaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

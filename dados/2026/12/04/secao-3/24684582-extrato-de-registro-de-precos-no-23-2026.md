@@ -1,15 +1,20 @@
 ---
-id: "52488614"
-id_materia: "24684582"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 23/2026"
+id: "dou:52488614"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 23/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Peabiru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488614"
+id_materia: "24684582"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "236"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Peabiru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

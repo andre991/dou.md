@@ -1,15 +1,20 @@
 ---
-id: "52537885"
-id_materia: "24701761"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52537885"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537885"
+id_materia: "24701761"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 08/12/2026
 

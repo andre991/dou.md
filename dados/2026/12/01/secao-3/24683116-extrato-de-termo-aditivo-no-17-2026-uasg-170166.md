@@ -1,15 +1,20 @@
 ---
-id: "52429859"
-id_materia: "24683116"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 17/2026 - UASG 170166"
+id: "dou:52429859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 17/2026 - UASG 170166"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429859"
+id_materia: "24683116"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "90"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

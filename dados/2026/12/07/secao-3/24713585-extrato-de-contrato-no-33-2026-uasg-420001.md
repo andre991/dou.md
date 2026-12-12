@@ -1,15 +1,20 @@
 ---
-id: "52527727"
-id_materia: "24713585"
-titulo: "EXTRATO DE CONTRATO Nº 33/2026 - UASG 420001"
+id: "dou:52527727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 33/2026 - UASG 420001"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Secretaria Executiva/Subsecretaria de Gestão Interna/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527727"
+id_materia: "24713585"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "17"
-orgao: "Ministério da Cultura/Secretaria Executiva/Subsecretaria de Gestão Interna/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

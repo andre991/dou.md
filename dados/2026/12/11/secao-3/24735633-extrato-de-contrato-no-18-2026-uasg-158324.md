@@ -1,15 +1,20 @@
 ---
-id: "52622391"
-id_materia: "24735633"
-titulo: "EXTRATO DE CONTRATO Nº 18/2026 - UASG 158324"
+id: "dou:52622391"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 18/2026 - UASG 158324"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Crateús"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622391"
+id_materia: "24735633"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "66"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Crateús"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

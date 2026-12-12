@@ -1,15 +1,20 @@
 ---
-id: "52586763"
-id_materia: "24733542"
-titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+id: "dou:52586763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+data: "2026-12-10"
+orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Alto Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586763"
+id_materia: "24733542"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "182"
-orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Alto Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 10/12/2026
 

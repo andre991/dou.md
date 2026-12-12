@@ -1,15 +1,20 @@
 ---
-id: "52423640"
-id_materia: "24681325"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 14/2026-FMS"
+id: "dou:52423640"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 14/2026-FMS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vargem Alta"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423640"
+id_materia: "24681325"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "174"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vargem Alta"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 01/12/2026
 

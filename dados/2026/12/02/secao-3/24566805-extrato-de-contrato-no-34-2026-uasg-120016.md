@@ -1,15 +1,20 @@
 ---
-id: "52456854"
-id_materia: "24566805"
-titulo: "EXTRATO DE CONTRATO Nº 34/2026 - UASG 120016"
+id: "dou:52456854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 34/2026 - UASG 120016"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Grupamento de Apoio de São José dos Campos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456854"
+id_materia: "24566805"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "32"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Grupamento de Apoio de São José dos Campos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

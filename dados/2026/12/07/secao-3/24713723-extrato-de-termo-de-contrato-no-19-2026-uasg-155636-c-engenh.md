@@ -1,15 +1,20 @@
 ---
-id: "52514312"
-id_materia: "24713723"
-titulo: "EXTRATO DE TERMO DE CONTRATO Nº 19/2026 - UASG 155636 - C. ENGENHO NOVO II"
+id: "dou:52514312"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE TERMO DE CONTRATO Nº 19/2026 - UASG 155636 - C. ENGENHO NOVO II"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo II"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514312"
+id_materia: "24713723"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "33"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo II"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

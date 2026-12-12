@@ -1,16 +1,22 @@
 ---
-id: "52565033"
-id_materia: "24727775"
-titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 18, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52565033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 18, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal"
+resumo: "Concede Regime Especial de Substituição Tributária do Imposto sobre Produtos Industrializados (IPI)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565033"
+id_materia: "24727775"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "112"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal"
 ementa: "Concede Regime Especial de Substituição Tributária do Imposto sobre Produtos Industrializados (IPI)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 09/12/2026
 

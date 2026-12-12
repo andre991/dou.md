@@ -1,15 +1,20 @@
 ---
-id: "52543316"
-id_materia: "24722486"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52543316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543316"
+id_materia: "24722486"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "208"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

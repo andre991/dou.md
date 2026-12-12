@@ -1,15 +1,20 @@
 ---
-id: "52495072"
-id_materia: "24700878"
-titulo: "PORTARIA Nº 78/COM9ºDN, DE 3 DE MARÇO DE 2026"
+id: "dou:52495072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 78/COM9ºDN, DE 3 DE MARÇO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495072"
+id_materia: "24700878"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506474"
-id_materia: "24700435"
-titulo: "EXTRATO DE CONTRATO Nº 171/2026 - UASG 771300"
+id: "dou:52506474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 171/2026 - UASG 771300"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Obtenção da Marinha no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506474"
+id_materia: "24700435"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "41"
-orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Obtenção da Marinha no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

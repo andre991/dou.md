@@ -1,16 +1,22 @@
 ---
-id: "52521405"
-id_materia: "24716902"
-titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 14, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52521405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 14, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
+resumo: "Dispõe sobre a aprovação da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521405"
+id_materia: "24716902"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "13"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
 ementa: "Dispõe sobre a aprovação da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

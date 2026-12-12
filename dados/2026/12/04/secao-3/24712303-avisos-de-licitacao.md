@@ -1,15 +1,20 @@
 ---
-id: "52506310"
-id_materia: "24712303"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52506310"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Consórcio Intermunicipal Norte Mineiro de Desenvolvimento Regional dos Vales do Carinhanha, Cochá, Peruaçu, Japoré e São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506310"
+id_materia: "24712303"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "178"
-orgao: "Ineditoriais/Consórcio Intermunicipal Norte Mineiro de Desenvolvimento Regional dos Vales do Carinhanha, Cochá, Peruaçu, Japoré e São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

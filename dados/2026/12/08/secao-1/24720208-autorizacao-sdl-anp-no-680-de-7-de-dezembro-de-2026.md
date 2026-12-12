@@ -1,15 +1,20 @@
 ---
-id: "52538854"
-id_materia: "24720208"
-titulo: "AUTORIZAÇÃO SDL-ANP Nº 680, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52538854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Autorização"
+titulo: "AUTORIZAÇÃO SDL-ANP Nº 680, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538854"
+id_materia: "24720208"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Autorização — DOU 08/12/2026
 

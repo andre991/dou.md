@@ -1,15 +1,20 @@
 ---
-id: "52487714"
-id_materia: "24653254"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 399008"
+id: "dou:52487714"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 399008"
+data: "2026-12-04"
+orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487714"
+id_materia: "24653254"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "131"
-orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

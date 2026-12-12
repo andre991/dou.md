@@ -1,15 +1,20 @@
 ---
-id: "52421725"
-id_materia: "24681795"
-titulo: "DESPACHOs"
+id: "dou:52421725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOs"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação/Diretoria de Auditoria, Fiscalização e Normalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421725"
+id_materia: "24681795"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação/Diretoria de Auditoria, Fiscalização e Normalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

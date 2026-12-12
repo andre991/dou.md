@@ -1,15 +1,20 @@
 ---
-id: "52415751"
-id_materia: "24679571"
-titulo: "EDITAL DG/FOZ/IFPR Nº 160, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52415751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL DG/FOZ/IFPR Nº 160, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Foz do Iguaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415751"
+id_materia: "24679571"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "39"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Foz do Iguaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 01/12/2026
 

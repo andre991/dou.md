@@ -1,15 +1,20 @@
 ---
-id: "52564838"
-id_materia: "24727675"
-titulo: "PORTARIA N° 4.339, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52564838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 4.339, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564838"
+id_materia: "24727675"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "24"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

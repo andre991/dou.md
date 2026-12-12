@@ -1,15 +1,20 @@
 ---
-id: "52482062"
-id_materia: "24691953"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 90002/2026 - UASG 158497"
+id: "dou:52482062"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 90002/2026 - UASG 158497"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Barra do Garças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482062"
+id_materia: "24691953"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "75"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Barra do Garças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 03/12/2026
 

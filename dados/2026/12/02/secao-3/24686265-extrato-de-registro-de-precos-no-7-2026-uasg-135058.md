@@ -1,15 +1,20 @@
 ---
-id: "52439929"
-id_materia: "24686265"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS nº 7-2026 - UASG 135058"
+id: "dou:52439929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS nº 7-2026 - UASG 135058"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439929"
+id_materia: "24686265"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 02/12/2026
 

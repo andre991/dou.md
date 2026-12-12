@@ -1,15 +1,20 @@
 ---
-id: "52470305"
-id_materia: "24694794"
-titulo: "DESPACHO DECISÓRIO nº 37.272/2026/GAB/P/SEDE/INCRA"
+id: "dou:52470305"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO nº 37.272/2026/GAB/P/SEDE/INCRA"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470305"
+id_materia: "24694794"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

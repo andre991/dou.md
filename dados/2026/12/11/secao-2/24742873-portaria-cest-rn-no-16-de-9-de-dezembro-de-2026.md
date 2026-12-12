@@ -1,15 +1,20 @@
 ---
-id: "52611208"
-id_materia: "24742873"
-titulo: "PORTARIA CEST-RN Nº 16, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52611208"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CEST-RN Nº 16, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual no Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611208"
+id_materia: "24742873"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "43"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual no Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

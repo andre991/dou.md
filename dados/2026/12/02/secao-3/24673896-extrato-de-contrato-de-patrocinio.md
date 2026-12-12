@@ -1,15 +1,20 @@
 ---
-id: "52436318"
-id_materia: "24673896"
-titulo: "EXTRATO DE CONTRATO DE PATROCÍNIO"
+id: "dou:52436318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONTRATO DE PATROCÍNIO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Administração do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436318"
+id_materia: "24673896"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "219"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Administração do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

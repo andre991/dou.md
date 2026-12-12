@@ -1,15 +1,20 @@
 ---
-id: "52565450"
-id_materia: "24727990"
-titulo: "Portaria Previc Nº 1.002, DE 4 DE dezembro DE 2026"
+id: "dou:52565450"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Previc Nº 1.002, DE 4 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Previdência Social/Superintendência Nacional de Previdência Complementar/Diretoria de Licenciamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565450"
+id_materia: "24727990"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "155"
-orgao: "Ministério da Previdência Social/Superintendência Nacional de Previdência Complementar/Diretoria de Licenciamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

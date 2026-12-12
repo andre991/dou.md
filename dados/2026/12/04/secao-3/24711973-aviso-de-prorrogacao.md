@@ -1,15 +1,20 @@
 ---
-id: "52505863"
-id_materia: "24711973"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52505863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Bárbara do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505863"
+id_materia: "24711973"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "228"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Bárbara do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 04/12/2026
 

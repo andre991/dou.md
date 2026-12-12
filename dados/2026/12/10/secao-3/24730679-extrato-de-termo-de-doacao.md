@@ -1,15 +1,20 @@
 ---
-id: "52581688"
-id_materia: "24730679"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52581688"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Instituto Brasileiro de Museus/Museu da Inconfidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581688"
+id_materia: "24730679"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "19"
-orgao: "Ministério da Cultura/Instituto Brasileiro de Museus/Museu da Inconfidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606891"
-id_materia: "24730073"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52606891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606891"
+id_materia: "24730073"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "212"
-orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE JEQUIÁ DA PRAIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52544354"
-id_materia: "24722947"
-titulo: "EDITAL Nº 314/DICS/DAP/PROGEPE, DE 7 DE dezembro DE 2026"
+id: "dou:52544354"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Processo Seletivo"
+titulo: "EDITAL Nº 314/DICS/DAP/PROGEPE, DE 7 DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544354"
+id_materia: "24722947"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "58"
-orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Processo Seletivo — DOU 08/12/2026
 

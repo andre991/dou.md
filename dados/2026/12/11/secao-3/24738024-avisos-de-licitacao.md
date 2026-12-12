@@ -1,15 +1,20 @@
 ---
-id: "52607570"
-id_materia: "24738024"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52607570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Vale Real"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607570"
+id_materia: "24738024"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "280"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Vale Real"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

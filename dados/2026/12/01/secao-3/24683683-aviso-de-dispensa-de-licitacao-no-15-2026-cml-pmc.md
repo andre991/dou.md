@@ -1,15 +1,20 @@
 ---
-id: "52426683"
-id_materia: "24683683"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 15/2026 - CML/PMC"
+id: "dou:52426683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 15/2026 - CML/PMC"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE CAREIRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426683"
+id_materia: "24683683"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "163"
-orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE CAREIRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52613122"
-id_materia: "24743750"
-titulo: "AUTORIZAÇÃO ANP Nº 690, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52613122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Autorização"
+titulo: "AUTORIZAÇÃO ANP Nº 690, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613122"
+id_materia: "24743750"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "161"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Autorização — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52477280"
-id_materia: "24697267"
-titulo: "PORTARIA Nº 5.720- GAB-REIT/IFMA,  de 2 DE DEZEMBRO DE 2026"
+id: "dou:52477280"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.720- GAB-REIT/IFMA,  de 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477280"
+id_materia: "24697267"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

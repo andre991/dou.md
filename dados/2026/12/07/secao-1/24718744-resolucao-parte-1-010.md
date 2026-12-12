@@ -1,15 +1,20 @@
 ---
-id: "52526082"
-id_materia: "24718744"
-titulo: "Resolucao parte 1_010"
+id: "dou:52526082"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolucao parte 1_010"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Secretaria de Educação Básica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526082"
+id_materia: "24718744"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "76"
-orgao: "Ministério da Educação/Secretaria de Educação Básica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

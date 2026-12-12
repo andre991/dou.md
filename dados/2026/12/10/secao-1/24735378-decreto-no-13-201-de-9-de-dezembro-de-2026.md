@@ -1,16 +1,22 @@
 ---
-id: "52598392"
-id_materia: "24735378"
-titulo: "DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52598392"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Atos do Poder Executivo"
+resumo: "Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598392"
+id_materia: "24735378"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 10/12/2026
 

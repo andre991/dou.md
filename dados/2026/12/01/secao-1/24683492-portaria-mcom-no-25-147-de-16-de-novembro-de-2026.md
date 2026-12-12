@@ -1,15 +1,20 @@
 ---
-id: "52425866"
-id_materia: "24683492"
-titulo: "PORTARIA MCOM Nº 25.147, de 16 de NOVEMbro de 2026"
+id: "dou:52425866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 25.147, de 16 de NOVEMbro de 2026"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Radiodifusão Privada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425866"
+id_materia: "24683492"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "72"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Radiodifusão Privada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

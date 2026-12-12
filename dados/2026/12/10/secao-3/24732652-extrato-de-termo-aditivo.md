@@ -1,15 +1,20 @@
 ---
-id: "52584678"
-id_materia: "24732652"
-titulo: "extrato de termo aditivo"
+id: "dou:52584678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "extrato de termo aditivo"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584678"
+id_materia: "24732652"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

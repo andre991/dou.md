@@ -1,15 +1,20 @@
 ---
-id: "52490342"
-id_materia: "24698567"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 7.884/2026"
+id: "dou:52490342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 7.884/2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490342"
+id_materia: "24698567"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "140"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 04/12/2026
 

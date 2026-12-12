@@ -1,15 +1,20 @@
 ---
-id: "52549234"
-id_materia: "24720512"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2025 - UASG 154580"
+id: "dou:52549234"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2025 - UASG 154580"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Itapetinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549234"
+id_materia: "24720512"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "37"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Itapetinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

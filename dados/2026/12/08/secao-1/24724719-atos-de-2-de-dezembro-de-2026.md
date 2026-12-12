@@ -1,15 +1,20 @@
 ---
-id: "52547464"
-id_materia: "24724719"
-titulo: "ATOS DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52547464"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação/Gerência de Outorga e Licenciamento de Estações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547464"
+id_materia: "24724719"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "67"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação/Gerência de Outorga e Licenciamento de Estações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

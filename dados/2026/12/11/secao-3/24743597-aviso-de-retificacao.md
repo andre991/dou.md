@@ -1,15 +1,20 @@
 ---
-id: "52613170"
-id_materia: "24743597"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52613170"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Flores do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613170"
+id_materia: "24743597"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "272"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Flores do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

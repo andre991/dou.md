@@ -1,15 +1,20 @@
 ---
-id: "52543961"
-id_materia: "24720976"
-titulo: "AVISO DE ADJUDICAÇÃO"
+id: "dou:52543961"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SANTANA DA PONTE PENSA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543961"
+id_materia: "24720976"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "244"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SANTANA DA PONTE PENSA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

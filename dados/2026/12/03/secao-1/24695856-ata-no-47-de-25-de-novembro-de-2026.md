@@ -1,15 +1,20 @@
 ---
-id: "52474593"
-id_materia: "24695856"
-titulo: "ATA Nº 47, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52474593"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA Nº 47, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Tribunal de Contas da União/Plenário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474593"
+id_materia: "24695856"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "260"
-orgao: "Tribunal de Contas da União/Plenário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52613137"
-id_materia: "24743450"
-titulo: "ATA95_terceira_sccr_002"
+id: "dou:52613137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA95_terceira_sccr_002"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613137"
+id_materia: "24743450"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "202"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 11/12/2026
 

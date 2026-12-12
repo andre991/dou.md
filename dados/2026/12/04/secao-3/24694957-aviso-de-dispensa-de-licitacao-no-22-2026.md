@@ -1,15 +1,20 @@
 ---
-id: "52487855"
-id_materia: "24694957"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 22/2026"
+id: "dou:52487855"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 22/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aracatu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487855"
+id_materia: "24694957"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "192"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aracatu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

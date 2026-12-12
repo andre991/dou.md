@@ -1,15 +1,20 @@
 ---
-id: "52472951"
-id_materia: "24692253"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52472951"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE BONITO/FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472951"
+id_materia: "24692253"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "261"
-orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE BONITO/FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

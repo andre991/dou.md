@@ -1,15 +1,20 @@
 ---
-id: "52417827"
-id_materia: "24680222"
-titulo: "PORTARIA DE PESSOAL SSC/MGI Nº 14.345, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52417827"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SSC/MGI Nº 14.345, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417827"
+id_materia: "24680222"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "49"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52440449"
-id_materia: "24686510"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52440449"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 3/Superintendência de Regulação de Saneamento Básico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440449"
+id_materia: "24686510"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "150"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 3/Superintendência de Regulação de Saneamento Básico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

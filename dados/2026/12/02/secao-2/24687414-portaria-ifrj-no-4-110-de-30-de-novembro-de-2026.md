@@ -1,15 +1,20 @@
 ---
-id: "52442631"
-id_materia: "24687414"
-titulo: "PORTARIA IFRJ Nº 4.110 , DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52442631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IFRJ Nº 4.110 , DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442631"
+id_materia: "24687414"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "23"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52477539"
-id_materia: "24697278"
-titulo: "EXTRATO DE CONTRATO Nº 165/2026"
+id: "dou:52477539"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO Nº 165/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mossâmedes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477539"
+id_materia: "24697278"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "242"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mossâmedes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

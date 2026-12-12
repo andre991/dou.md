@@ -1,15 +1,20 @@
 ---
-id: "52567829"
-id_materia: "24728901"
-titulo: "PORTARIA Nº 3.484, DE 30 DE SETEMBRO DE 2026"
+id: "dou:52567829"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.484, DE 30 DE SETEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567829"
+id_materia: "24728901"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "52"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

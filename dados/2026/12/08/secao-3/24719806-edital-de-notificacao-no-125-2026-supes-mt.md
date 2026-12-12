@@ -1,15 +1,20 @@
 ---
-id: "52538155"
-id_materia: "24719806"
-titulo: "Edital de Notificação nº 125/2026 - Supes-MT"
+id: "dou:52538155"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Notificação nº 125/2026 - Supes-MT"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538155"
+id_materia: "24719806"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "126"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

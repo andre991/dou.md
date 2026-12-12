@@ -1,15 +1,20 @@
 ---
-id: "52423049"
-id_materia: "24682336"
-titulo: "EXTRATO DE NOTA DE EMPENHO"
+id: "dou:52423049"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423049"
+id_materia: "24682336"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "92"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 01/12/2026
 

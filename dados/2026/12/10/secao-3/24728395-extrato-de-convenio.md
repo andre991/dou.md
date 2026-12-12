@@ -1,15 +1,20 @@
 ---
-id: "52577233"
-id_materia: "24728395"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52577233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N2 SC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577233"
+id_materia: "24728395"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N2 SC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

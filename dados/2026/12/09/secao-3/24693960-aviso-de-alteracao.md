@@ -1,15 +1,20 @@
 ---
-id: "52567766"
-id_materia: "24693960"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52567766"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Cacoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567766"
+id_materia: "24693960"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "288"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Cacoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

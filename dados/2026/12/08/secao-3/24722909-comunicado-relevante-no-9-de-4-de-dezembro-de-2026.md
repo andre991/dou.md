@@ -1,15 +1,20 @@
 ---
-id: "52544246"
-id_materia: "24722909"
-titulo: "COMUNICADO RELEVANTE Nº 9, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52544246"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO RELEVANTE Nº 9, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Comissões de Outorga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544246"
+id_materia: "24722909"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "152"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Comissões de Outorga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 08/12/2026
 

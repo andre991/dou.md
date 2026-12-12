@@ -1,15 +1,20 @@
 ---
-id: "52442265"
-id_materia: "24686574"
-titulo: "EDITAL Nº 25/CREF3/SC, de  1º de dezembro de 2026"
+id: "dou:52442265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL Nº 25/CREF3/SC, de  1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 3ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442265"
+id_materia: "24686574"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 3ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 02/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52607422"
-id_materia: "24737999"
-titulo: "PORTARIA MF Nº 3.626, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52607422"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MF Nº 3.626, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+resumo: "Altera, mediante remanejamento, os valores autorizados para pagamento de que tratam os Anexos II e V do Decreto nº 12.846, de 12 de fevereiro de 2026, que dispõe sobre a programação orçamentária e financeira, estabelece o cronograma de execução mensal de desembolso do Poder Executivo federal para o exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607422"
+id_materia: "24737999"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "117"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 ementa: "Altera, mediante remanejamento, os valores autorizados para pagamento de que tratam os Anexos II e V do Decreto nº 12.846, de 12 de fevereiro de 2026, que dispõe sobre a programação orçamentária e financeira, estabelece o cronograma de execução mensal de desembolso do Poder Executivo federal para o exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52471521"
-id_materia: "24688148"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52471521"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Jataí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471521"
+id_materia: "24688148"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "242"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Jataí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

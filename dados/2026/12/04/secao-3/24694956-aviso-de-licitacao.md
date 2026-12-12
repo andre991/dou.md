@@ -1,15 +1,20 @@
 ---
-id: "52488584"
-id_materia: "24694956"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52488584"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Senhor do Bonfim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488584"
+id_materia: "24694956"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "197"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Senhor do Bonfim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

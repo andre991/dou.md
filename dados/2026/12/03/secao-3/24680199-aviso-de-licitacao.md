@@ -1,15 +1,20 @@
 ---
-id: "52463489"
-id_materia: "24680199"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52463489"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE AGUA BRANCA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463489"
+id_materia: "24680199"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "280"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE AGUA BRANCA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 03/12/2026
 

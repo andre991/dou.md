@@ -1,15 +1,20 @@
 ---
-id: "52471193"
-id_materia: "24695387"
-titulo: "PORTARIA N° 1.602, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52471193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.602, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério das Cidades/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471193"
+id_materia: "24695387"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério das Cidades/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

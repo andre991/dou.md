@@ -1,15 +1,20 @@
 ---
-id: "52611508"
-id_materia: "24742864"
-titulo: "Aviso de Adiamento de Licitação"
+id: "dou:52611508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "Aviso de Adiamento de Licitação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Hidrolândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611508"
+id_materia: "24742864"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "228"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Hidrolândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 11/12/2026
 

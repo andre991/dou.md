@@ -1,15 +1,20 @@
 ---
-id: "52473003"
-id_materia: "24696142"
-titulo: "Aviso de Homologação E Adjudicação"
+id: "dou:52473003"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Homologação E Adjudicação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Horizonte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473003"
+id_materia: "24696142"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "236"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Horizonte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 03/12/2026
 

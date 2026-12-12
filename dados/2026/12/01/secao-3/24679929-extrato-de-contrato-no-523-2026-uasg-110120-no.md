@@ -1,15 +1,20 @@
 ---
-id: "52430348"
-id_materia: "24679929"
-titulo: "EXTRATO DE CONTRATO Nº 523/2026 - UASG 110120 Nº"
+id: "dou:52430348"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 523/2026 - UASG 110120 Nº"
+data: "2026-12-01"
+orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430348"
+id_materia: "24679929"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

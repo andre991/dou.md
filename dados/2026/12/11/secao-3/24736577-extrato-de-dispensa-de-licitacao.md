@@ -1,15 +1,20 @@
 ---
-id: "52600851"
-id_materia: "24736577"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52600851"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Reitoria/Pró-Reitoria de Planejamento e Orçamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600851"
+id_materia: "24736577"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "70"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Reitoria/Pró-Reitoria de Planejamento e Orçamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 11/12/2026
 

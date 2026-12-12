@@ -1,16 +1,22 @@
 ---
-id: "52571313"
-id_materia: "24729183"
-titulo: "PORTARIA Nº 715, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52571313"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 715, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
+resumo: "Altera os Selos de Identificação da Conformidade para Fios, Cabos e Cordões Flexíveis Elétricos, BateriasChumbo-ÁcidoparaVeículosAutomotores, Colchões e Colchonetes de Espuma Flexível de Poliuretano, Colchões de Molas, Panelas Metálicas, Pneus Novos, Isqueiros a Gás e Lâmpadas e Luminárias com Tecnologia LED, cujos Regulamentos Consolidados são estabelecidos pelas Portarias Inmetronº131,de23demarçode2022,nº145,de 28 de março de 2022; nº35, de 5 de fevereiro de 2021; nº75, de 4 de fevereiro de 2021; nº499, de 20 de dezembro de 2021; nº379, de 14 de setembro de 2021; nº 63, de 14 de janeiro de 2026, e nº 231, de 13 de abril de 2026, respectivamente, com vistas à integração desses setores ao projeto \"Inmetro na Palma da Mão\"."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571313"
+id_materia: "24729183"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "76"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
 ementa: "Altera os Selos de Identificação da Conformidade para Fios, Cabos e Cordões Flexíveis Elétricos, BateriasChumbo-ÁcidoparaVeículosAutomotores, Colchões e Colchonetes de Espuma Flexível de Poliuretano, Colchões de Molas, Panelas Metálicas, Pneus Novos, Isqueiros a Gás e Lâmpadas e Luminárias com Tecnologia LED, cujos Regulamentos Consolidados são estabelecidos pelas Portarias Inmetronº131,de23demarçode2022,nº145,de 28 de março de 2022; nº35, de 5 de fevereiro de 2021; nº75, de 4 de fevereiro de 2021; nº499, de 20 de dezembro de 2021; nº379, de 14 de setembro de 2021; nº 63, de 14 de janeiro de 2026, e nº 231, de 13 de abril de 2026, respectivamente, com vistas à integração desses setores ao projeto \"Inmetro na Palma da Mão\"."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52527398"
-id_materia: "24715688"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155708"
+id: "dou:52527398"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155708"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Guarantã do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527398"
+id_materia: "24715688"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "41"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Guarantã do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52521652"
-id_materia: "24717101"
-titulo: "portaria CODAR Nº 399, DE 2 de dezembro de 2026"
+id: "dou:52521652"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "portaria CODAR Nº 399, DE 2 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório"
+resumo: "Altera a Portaria n° 394, de 26 de novembro de 2026, que institui Grupo de Trabalho para atuar na análise de Pedidos de Restituição, Ressarcimento ou Reembolso e Declarações de Compensação - PER/DCOMP relativos a créditos de Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público - Contribuição para o PIS/Pasep e de Contribuição para o Financiamento da Seguridade Social - Cofins."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521652"
+id_materia: "24717101"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "36"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório"
 ementa: "Altera a Portaria n° 394, de 26 de novembro de 2026, que institui Grupo de Trabalho para atuar na análise de Pedidos de Restituição, Ressarcimento ou Reembolso e Declarações de Compensação - PER/DCOMP relativos a créditos de Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público - Contribuição para o PIS/Pasep e de Contribuição para o Financiamento da Seguridade Social - Cofins."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

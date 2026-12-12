@@ -1,15 +1,20 @@
 ---
-id: "52527089"
-id_materia: "24714660"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 250/2026 - UASG 393024"
+id: "dou:52527089"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 250/2026 - UASG 393024"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527089"
+id_materia: "24714660"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "144"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 07/12/2026
 

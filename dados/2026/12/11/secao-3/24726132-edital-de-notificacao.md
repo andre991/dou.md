@@ -1,15 +1,20 @@
 ---
-id: "52602558"
-id_materia: "24726132"
-titulo: "Edital de Notificação"
+id: "dou:52602558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "Edital de Notificação"
+data: "2026-12-11"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Finanças, Orçamento e Contabilidade/Coordenação de Movimentação Financeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602558"
+id_materia: "24726132"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "177"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Finanças, Orçamento e Contabilidade/Coordenação de Movimentação Financeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52515369"
-id_materia: "24700847"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52515369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Baião"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515369"
+id_materia: "24700847"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "221"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Baião"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 07/12/2026
 

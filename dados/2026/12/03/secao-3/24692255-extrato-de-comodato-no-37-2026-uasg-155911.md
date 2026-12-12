@@ -1,15 +1,20 @@
 ---
-id: "52481933"
-id_materia: "24692255"
-titulo: "EXTRATO DE COMODATO Nº 37/2026 - UASG 155911"
+id: "dou:52481933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Comodato"
+titulo: "EXTRATO DE COMODATO Nº 37/2026 - UASG 155911"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481933"
+id_materia: "24692255"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "113"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Comodato — DOU 03/12/2026
 

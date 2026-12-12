@@ -1,16 +1,22 @@
 ---
-id: "52507871"
-id_materia: "24712444"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 128, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52507871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 128, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo/Equipe de Gestão de Operadores Econômicos Autorizados"
+resumo: "Certifica como Operador Econômico Autorizado a empresa que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507871"
+id_materia: "24712444"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "66"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo/Equipe de Gestão de Operadores Econômicos Autorizados"
 ementa: "Certifica como Operador Econômico Autorizado a empresa que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

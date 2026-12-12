@@ -1,15 +1,20 @@
 ---
-id: "52549981"
-id_materia: "24722304"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 783800"
+id: "dou:52549981"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 783800"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549981"
+id_materia: "24722304"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

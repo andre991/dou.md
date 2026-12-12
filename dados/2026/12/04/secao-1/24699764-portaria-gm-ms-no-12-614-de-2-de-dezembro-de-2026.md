@@ -1,16 +1,22 @@
 ---
-id: "52493235"
-id_materia: "24699764"
-titulo: "PORTARIA GM/MS Nº 12.614, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52493235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.614, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Inclui procedimento na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (Tabela de Procedimentos do SUS)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493235"
+id_materia: "24699764"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "88"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Inclui procedimento na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (Tabela de Procedimentos do SUS)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

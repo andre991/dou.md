@@ -1,15 +1,20 @@
 ---
-id: "52482686"
-id_materia: "24695383"
-titulo: "EXTRATO DE CONTRATO Nº 8/2026 - UASG 158416"
+id: "dou:52482686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 8/2026 - UASG 158416"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Vitória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482686"
+id_materia: "24695383"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "48"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus Vitória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

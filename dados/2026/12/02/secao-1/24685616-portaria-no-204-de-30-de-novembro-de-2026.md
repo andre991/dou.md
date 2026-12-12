@@ -1,15 +1,20 @@
 ---
-id: "52438229"
-id_materia: "24685616"
-titulo: "Portaria nº 204, de 30 de  novembro de 2026"
+id: "dou:52438229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 204, de 30 de  novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438229"
+id_materia: "24685616"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "59"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

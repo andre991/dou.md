@@ -1,15 +1,20 @@
 ---
-id: "52482950"
-id_materia: "24691692"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 257048"
+id: "dou:52482950"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 257048"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Litoral Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482950"
+id_materia: "24691692"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "182"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Litoral Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

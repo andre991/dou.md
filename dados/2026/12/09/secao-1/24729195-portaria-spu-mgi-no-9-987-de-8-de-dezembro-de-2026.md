@@ -1,16 +1,22 @@
 ---
-id: "52568184"
-id_materia: "24729195"
-titulo: "Portaria SPU/MGI Nº 9.987, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52568184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.987, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Cessão de Uso, sob regime de utilização gratuita, à Agência Goiana de Infraestrutura e Transportes - GOINFRA de imóvel da União, situado na Avenida Governador José Ludovico de Almeida, nº 20 - Área 5, Conjunto Caiçara, Município de Goiânia/GO, com área de terreno de 97.471,70 m² e área construída de 17.398,77 m², objetivando à regularização de utilização do imóvel pela Agência Goiana de Infraestrutura e Transportes - GOINFRA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568184"
+id_materia: "24729195"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "118"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Cessão de Uso, sob regime de utilização gratuita, à Agência Goiana de Infraestrutura e Transportes - GOINFRA de imóvel da União, situado na Avenida Governador José Ludovico de Almeida, nº 20 - Área 5, Conjunto Caiçara, Município de Goiânia/GO, com área de terreno de 97.471,70 m² e área construída de 17.398,77 m², objetivando à regularização de utilização do imóvel pela Agência Goiana de Infraestrutura e Transportes - GOINFRA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52514126"
-id_materia: "24713283"
-titulo: "EXTRATO DE TERMO  ADITIVO"
+id: "dou:52514126"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO  ADITIVO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Piancó/Secretaria de Administração e Gestão Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514126"
+id_materia: "24713283"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "231"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Piancó/Secretaria de Administração e Gestão Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

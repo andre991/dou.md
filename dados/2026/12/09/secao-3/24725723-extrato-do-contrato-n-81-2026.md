@@ -1,15 +1,20 @@
 ---
-id: "52565600"
-id_materia: "24725723"
-titulo: "EXTRATO Do CONTRATO N° 81/2026"
+id: "dou:52565600"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO Do CONTRATO N° 81/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Caraúbas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565600"
+id_materia: "24725723"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "282"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Caraúbas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

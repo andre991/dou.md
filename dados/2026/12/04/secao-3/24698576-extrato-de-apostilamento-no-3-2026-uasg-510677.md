@@ -1,15 +1,20 @@
 ---
-id: "52506522"
-id_materia: "24698576"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 510677"
+id: "dou:52506522"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 510677"
+data: "2026-12-04"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Nordeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506522"
+id_materia: "24698576"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "133"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Nordeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

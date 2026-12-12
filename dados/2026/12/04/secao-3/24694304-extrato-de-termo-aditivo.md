@@ -1,15 +1,20 @@
 ---
-id: "52493454"
-id_materia: "24694304"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52493454"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE CORUMBÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493454"
+id_materia: "24694304"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "211"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE CORUMBÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52570872"
-id_materia: "24727473"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158009"
+id: "dou:52570872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158009"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570872"
+id_materia: "24727473"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "105"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

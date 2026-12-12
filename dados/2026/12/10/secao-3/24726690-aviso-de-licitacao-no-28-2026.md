@@ -1,15 +1,20 @@
 ---
-id: "52587110"
-id_materia: "24726690"
-titulo: "AVISO DE LICITAÇÃO Nº 28/2026"
+id: "dou:52587110"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO Nº 28/2026"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Araucária Nitrogenados S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587110"
+id_materia: "24726690"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "137"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Araucária Nitrogenados S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

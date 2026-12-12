@@ -1,15 +1,20 @@
 ---
-id: "52557185"
-id_materia: "24698434"
-titulo: "PORTARIA N° 88, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52557185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 88, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS TÉCNICOS INDUSTRIAIS DE SANTA CATARINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557185"
+id_materia: "24698434"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "67"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS TÉCNICOS INDUSTRIAIS DE SANTA CATARINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

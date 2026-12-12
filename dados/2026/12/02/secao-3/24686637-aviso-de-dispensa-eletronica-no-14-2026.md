@@ -1,15 +1,20 @@
 ---
-id: "52442475"
-id_materia: "24686637"
-titulo: "AVISO DE DISPENSA ELETRÔNICA Nº 14/2026"
+id: "dou:52442475"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE DISPENSA ELETRÔNICA Nº 14/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CAMPO FLORIDO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442475"
+id_materia: "24686637"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "267"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CAMPO FLORIDO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

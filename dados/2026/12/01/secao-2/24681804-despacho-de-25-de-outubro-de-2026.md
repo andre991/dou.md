@@ -1,15 +1,20 @@
 ---
-id: "52421761"
-id_materia: "24681804"
-titulo: "DESPACHO DE 25 DE OUTUBRO DE 2026"
+id: "dou:52421761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 25 DE OUTUBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421761"
+id_materia: "24681804"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "8"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

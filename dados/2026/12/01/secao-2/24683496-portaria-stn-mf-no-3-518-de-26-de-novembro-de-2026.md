@@ -1,15 +1,20 @@
 ---
-id: "52426006"
-id_materia: "24683496"
-titulo: "PORTARIA STN/MF Nº 3.518, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52426006"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STN/MF Nº 3.518, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional/Coordenação-Geral de Gestão Estratégica e de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426006"
+id_materia: "24683496"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "46"
-orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional/Coordenação-Geral de Gestão Estratégica e de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

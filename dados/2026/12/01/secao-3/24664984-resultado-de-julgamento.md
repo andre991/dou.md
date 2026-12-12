@@ -1,15 +1,20 @@
 ---
-id: "52426137"
-id_materia: "24664984"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52426137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426137"
+id_materia: "24664984"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "183"
-orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 01/12/2026
 

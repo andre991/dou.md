@@ -1,15 +1,20 @@
 ---
-id: "52603990"
-id_materia: "24735823"
-titulo: "PORTARIA Nº 38-SSBIP.1/SAP/SVP/CMDO DA 10ª RM, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 38-SSBIP.1/SAP/SVP/CMDO DA 10ª RM, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603990"
+id_materia: "24735823"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "5"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

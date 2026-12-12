@@ -1,15 +1,20 @@
 ---
-id: "52570482"
-id_materia: "24725098"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 765706"
+id: "dou:52570482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 765706"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial/Sanatório Naval de Nova Friburgo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570482"
+id_materia: "24725098"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "95"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial/Sanatório Naval de Nova Friburgo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

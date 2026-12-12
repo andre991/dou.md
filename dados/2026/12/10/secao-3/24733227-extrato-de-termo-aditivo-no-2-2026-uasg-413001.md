@@ -1,15 +1,20 @@
 ---
-id: "52593291"
-id_materia: "24733227"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 413001"
+id: "dou:52593291"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 413001"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593291"
+id_materia: "24733227"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "13"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

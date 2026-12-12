@@ -1,16 +1,22 @@
 ---
-id: "52413364"
-id_materia: "24676691"
-titulo: "PORTARIA CRBIO-02 Nº 114, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52413364"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRBIO-02 Nº 114, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA DA 2ª REGIÃO"
+resumo: "Estabelece os percentuais de desconto para pagamento integral, em cota única, das anuidades de pessoas físicas e jurídicas referentes ao exercício de 2027, no âmbito do Conselho Regional de Biologia da 2ª Região - CRBio-02."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413364"
+id_materia: "24676691"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "221"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA DA 2ª REGIÃO"
 ementa: "Estabelece os percentuais de desconto para pagamento integral, em cota única, das anuidades de pessoas físicas e jurídicas referentes ao exercício de 2027, no âmbito do Conselho Regional de Biologia da 2ª Região - CRBio-02."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

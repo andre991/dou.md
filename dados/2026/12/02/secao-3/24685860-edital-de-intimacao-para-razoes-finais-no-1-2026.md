@@ -1,15 +1,20 @@
 ---
-id: "52438601"
-id_materia: "24685860"
-titulo: "EDITAL DE INTIMAÇÃO PARA RAZÕES FINAIS Nº 1/2026"
+id: "dou:52438601"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO PARA RAZÕES FINAIS Nº 1/2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438601"
+id_materia: "24685860"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "57"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 02/12/2026
 

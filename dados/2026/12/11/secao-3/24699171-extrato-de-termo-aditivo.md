@@ -1,15 +1,20 @@
 ---
-id: "52601352"
-id_materia: "24699171"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52601352"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Garuva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601352"
+id_materia: "24699171"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "284"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Garuva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

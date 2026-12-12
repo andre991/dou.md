@@ -1,15 +1,20 @@
 ---
-id: "52536292"
-id_materia: "24719372"
-titulo: "EDITAL Nº 102/CAMDP/IFC/2026, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52536292"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 102/CAMDP/IFC/2026, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536292"
+id_materia: "24719372"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606060"
-id_materia: "24731138"
-titulo: "EXTRATO DE TERMO ADITIVO Nº  2025901302"
+id: "dou:52606060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº  2025901302"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE IRITUIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606060"
+id_materia: "24731138"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "262"
-orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE IRITUIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

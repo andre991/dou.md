@@ -1,15 +1,20 @@
 ---
-id: "52482821"
-id_materia: "24691998"
-titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 153178"
+id: "dou:52482821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 153178"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Ponta Grossa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482821"
+id_materia: "24691998"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "109"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Ponta Grossa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

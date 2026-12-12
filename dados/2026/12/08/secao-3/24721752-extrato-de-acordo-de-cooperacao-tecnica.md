@@ -1,15 +1,20 @@
 ---
-id: "52541993"
-id_materia: "24721752"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52541993"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-08"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa/Coordenação-Geral de Patrimônio Histórico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541993"
+id_materia: "24721752"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "141"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa/Coordenação-Geral de Patrimônio Histórico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

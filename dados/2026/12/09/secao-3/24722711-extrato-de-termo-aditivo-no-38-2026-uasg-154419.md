@@ -1,15 +1,20 @@
 ---
-id: "52571535"
-id_materia: "24722711"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 38/2026 - UASG 154419"
+id: "dou:52571535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 38/2026 - UASG 154419"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571535"
+id_materia: "24722711"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "150"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

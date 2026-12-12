@@ -1,15 +1,20 @@
 ---
-id: "52588867"
-id_materia: "24733776"
-titulo: "EXTRATO DE CONTRATO Nº 2CC/2026"
+id: "dou:52588867"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 2CC/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588867"
+id_materia: "24733776"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "190"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

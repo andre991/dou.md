@@ -1,15 +1,20 @@
 ---
-id: "52614037"
-id_materia: "24744000"
-titulo: "Extrato de Compromisso"
+id: "dou:52614037"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "Extrato de Compromisso"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Meio Ambiente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614037"
+id_materia: "24744000"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Meio Ambiente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 11/12/2026
 

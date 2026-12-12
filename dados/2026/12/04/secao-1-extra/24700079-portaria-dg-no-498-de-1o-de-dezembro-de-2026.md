@@ -1,16 +1,22 @@
 ---
-id: "52493691"
-id_materia: "24700079"
-titulo: "Portaria DG nº 498, de 1º DE DEZEMBRO DE 2026"
+id: "dou:52493691"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DG nº 498, de 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+resumo: "Processo nº 59402.002288/2026-14."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493691"
+id_materia: "24700079"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "23"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 ementa: "Processo nº 59402.002288/2026-14."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

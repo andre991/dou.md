@@ -1,15 +1,20 @@
 ---
-id: "52492433"
-id_materia: "24680933"
-titulo: "EDITAL Nº 3 S CONC ADMS, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52492433"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "EDITAL Nº 3 S CONC ADMS, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército/Chefia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492433"
+id_materia: "24680933"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército/Chefia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 04/12/2026
 

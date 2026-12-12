@@ -1,16 +1,22 @@
 ---
-id: "52520265"
-id_materia: "24716012"
-titulo: "RESOLUÇÃO-COFECI Nº 1.579, de 26 de novembro de 2026"
+id: "dou:52520265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-COFECI Nº 1.579, de 26 de novembro de 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Corretores de Imóveis"
+resumo: "Estabelece valores de anuidades e emolumentos devidos ao Sistema Cofeci-Creci no exercício de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=376"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520265"
+id_materia: "24716012"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "376"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Corretores de Imóveis"
 ementa: "Estabelece valores de anuidades e emolumentos devidos ao Sistema Cofeci-Creci no exercício de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=376"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

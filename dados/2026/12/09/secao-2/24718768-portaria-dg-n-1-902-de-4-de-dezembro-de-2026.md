@@ -1,15 +1,20 @@
 ---
-id: "52557362"
-id_materia: "24718768"
-titulo: "PORTARIA DG N° 1.902, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52557362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG N° 1.902, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557362"
+id_materia: "24718768"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "56"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

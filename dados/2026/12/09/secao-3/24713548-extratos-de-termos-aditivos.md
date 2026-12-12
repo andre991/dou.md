@@ -1,15 +1,20 @@
 ---
-id: "52558929"
-id_materia: "24713548"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52558929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558929"
+id_materia: "24713548"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "228"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

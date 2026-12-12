@@ -1,15 +1,20 @@
 ---
-id: "52538761"
-id_materia: "24720161"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52538761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado de São Paulo/Seção de Multas e Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538761"
+id_materia: "24720161"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "152"
-orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado de São Paulo/Seção de Multas e Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

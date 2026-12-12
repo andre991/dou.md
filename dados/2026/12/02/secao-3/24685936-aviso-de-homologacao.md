@@ -1,15 +1,20 @@
 ---
-id: "52439282"
-id_materia: "24685936"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52439282"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SÃO CAETANO DE ODIVELAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439282"
+id_materia: "24685936"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "284"
-orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SÃO CAETANO DE ODIVELAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 02/12/2026
 

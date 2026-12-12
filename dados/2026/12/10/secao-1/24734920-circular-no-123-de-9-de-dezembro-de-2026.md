@@ -1,15 +1,20 @@
 ---
-id: "52590128"
-id_materia: "24734920"
-titulo: "CIRCULAR Nº  123,  DE  9  DE  DEZEMBRO  DE  2026"
+id: "dou:52590128"
+fonte: "dou"
+categoria: "ato"
 tipo: "Circular"
+titulo: "CIRCULAR Nº  123,  DE  9  DE  DEZEMBRO  DE  2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590128"
+id_materia: "24734920"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "75"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Circular — DOU 10/12/2026
 

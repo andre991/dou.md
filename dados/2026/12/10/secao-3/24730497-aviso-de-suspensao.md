@@ -1,15 +1,20 @@
 ---
-id: "52581018"
-id_materia: "24730497"
-titulo: "Aviso de Suspensão"
+id: "dou:52581018"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "Aviso de Suspensão"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE UBARANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581018"
+id_materia: "24730497"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "260"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE UBARANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 10/12/2026
 

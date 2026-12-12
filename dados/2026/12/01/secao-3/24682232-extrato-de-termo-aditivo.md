@@ -1,15 +1,20 @@
 ---
-id: "52422800"
-id_materia: "24682232"
-titulo: "extrato de termo aditivo"
+id: "dou:52422800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "extrato de termo aditivo"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Programa de Saúde e Assistência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422800"
+id_materia: "24682232"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "137"
-orgao: "Ministério Público da União/Programa de Saúde e Assistência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

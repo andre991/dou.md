@@ -1,15 +1,20 @@
 ---
-id: "52413703"
-id_materia: "24678040"
-titulo: "PORTARIA Nº 375 GAB-CAX/CAMP-CAX/IFMA, DE 12 DE NOVEMBRO DE 2026"
+id: "dou:52413703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 375 GAB-CAX/CAMP-CAX/IFMA, DE 12 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Caxias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413703"
+id_materia: "24678040"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "21"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Caxias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

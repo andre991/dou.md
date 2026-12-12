@@ -1,15 +1,20 @@
 ---
-id: "52473423"
-id_materia: "24696388"
-titulo: "EDITAL PROGEPE Nº 152, DE  2 DE DEZEMBRO DE 2026"
+id: "dou:52473423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL PROGEPE Nº 152, DE  2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473423"
+id_materia: "24696388"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "95"
-orgao: "Ministério da Educação/Universidade Federal de Lavras/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

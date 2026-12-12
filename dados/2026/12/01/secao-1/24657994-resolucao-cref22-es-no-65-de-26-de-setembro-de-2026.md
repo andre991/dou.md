@@ -1,16 +1,22 @@
 ---
-id: "52413406"
-id_materia: "24657994"
-titulo: "Resolução CREF22/ES nº 65, de 26 de setembro de 2026"
+id: "dou:52413406"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CREF22/ES nº 65, de 26 de setembro de 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
+resumo: "Dispõe sobre as multas por infrações devidas ao Conselho Regional de Educação Física da 22ª Região - CREF22/ES para o exercício 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413406"
+id_materia: "24657994"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
 ementa: "Dispõe sobre as multas por infrações devidas ao Conselho Regional de Educação Física da 22ª Região - CREF22/ES para o exercício 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

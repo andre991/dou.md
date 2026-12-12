@@ -1,15 +1,20 @@
 ---
-id: "52581676"
-id_materia: "24730421"
-titulo: "EXTRATO DE INEXIGIBILIDADE Nº  150/2026- UASG 135030"
+id: "dou:52581676"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE Nº  150/2026- UASG 135030"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581676"
+id_materia: "24730421"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 10/12/2026
 

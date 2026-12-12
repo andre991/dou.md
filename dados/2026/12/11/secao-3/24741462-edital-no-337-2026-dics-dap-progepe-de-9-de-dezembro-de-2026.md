@@ -1,15 +1,20 @@
 ---
-id: "52610543"
-id_materia: "24741462"
-titulo: "EDITAL Nº 337/2026/DICS/DAP/PROGEPE, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52610543"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 337/2026/DICS/DAP/PROGEPE, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610543"
+id_materia: "24741462"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 11/12/2026
 

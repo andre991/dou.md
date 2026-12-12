@@ -1,15 +1,20 @@
 ---
-id: "52583321"
-id_materia: "24732130"
-titulo: "RETIFICAÇÃO"
+id: "dou:52583321"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583321"
+id_materia: "24732130"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "95"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

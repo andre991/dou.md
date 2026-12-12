@@ -1,16 +1,22 @@
 ---
-id: "52506073"
-id_materia: "24712327"
-titulo: "PORTARIA MCID Nº 1.626, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52506073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.626, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga proposta selecionada no processo seletivo para contratação de operações de crédito para a execução de ações na modalidade Periferia Viva - Urbanização de Favelas pelo Programa de Atendimento Habitacional por intermédio do Poder Público - PRÓ-MORADIA, com recursos do Fundo de Garantia do Tempo de Serviço - FGTS, no âmbito do Programa de Aceleração do Crescimento - Novo PAC, de que trata o Decreto nº 11.632, de 11 de agosto de 2023."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506073"
+id_materia: "24712327"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "45"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga proposta selecionada no processo seletivo para contratação de operações de crédito para a execução de ações na modalidade Periferia Viva - Urbanização de Favelas pelo Programa de Atendimento Habitacional por intermédio do Poder Público - PRÓ-MORADIA, com recursos do Fundo de Garantia do Tempo de Serviço - FGTS, no âmbito do Programa de Aceleração do Crescimento - Novo PAC, de que trata o Decreto nº 11.632, de 11 de agosto de 2023."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

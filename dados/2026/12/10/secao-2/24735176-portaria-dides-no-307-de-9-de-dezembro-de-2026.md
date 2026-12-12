@@ -1,15 +1,20 @@
 ---
-id: "52590870"
-id_materia: "24735176"
-titulo: "PORTARIA DIDES Nº 307, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52590870"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIDES Nº 307, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Desenvolvimento Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590870"
+id_materia: "24735176"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "48"
-orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Desenvolvimento Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

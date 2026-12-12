@@ -1,15 +1,20 @@
 ---
-id: "52581403"
-id_materia: "24731296"
-titulo: "EDITAL DE NOTIFICAÇÃO DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52581403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581403"
+id_materia: "24731296"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "157"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52492079"
-id_materia: "24699110"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 3/2026"
+id: "dou:52492079"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 3/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Muniz Ferreira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492079"
+id_materia: "24699110"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "195"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Muniz Ferreira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52558007"
-id_materia: "24721299"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52558007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Reabertura de Prazo"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-09"
+orgao: "Governo do Estado/Governo do Estado do Acre/Secretaria de Estado da Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558007"
+id_materia: "24721299"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "238"
-orgao: "Governo do Estado/Governo do Estado do Acre/Secretaria de Estado da Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Reabertura de Prazo — DOU 09/12/2026
 

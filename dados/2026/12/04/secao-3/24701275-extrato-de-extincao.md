@@ -1,15 +1,20 @@
 ---
-id: "52495818"
-id_materia: "24701275"
-titulo: "EXTRATO DE EXTINÇÃO"
+id: "dou:52495818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Extinção (Lei nº 8.745 - contratação temporária)"
+titulo: "EXTRATO DE EXTINÇÃO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495818"
+id_materia: "24701275"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "158"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Extinção (Lei nº 8.745 - contratação temporária) — DOU 04/12/2026
 

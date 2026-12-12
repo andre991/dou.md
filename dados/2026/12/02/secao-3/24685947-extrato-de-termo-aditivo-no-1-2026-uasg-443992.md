@@ -1,15 +1,20 @@
 ---
-id: "52456458"
-id_materia: "24685947"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 443992"
+id: "dou:52456458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 443992"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Unidade Avançada de Administração e Finanças 2"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456458"
+id_materia: "24685947"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "168"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Unidade Avançada de Administração e Finanças 2"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

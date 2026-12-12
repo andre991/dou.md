@@ -1,16 +1,22 @@
 ---
-id: "52509740"
-id_materia: "24712595"
-titulo: "LEI Nº 15.565, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.565, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Atos do Poder Legislativo"
+resumo: "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509740"
+id_materia: "24712595"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52602321"
-id_materia: "24736025"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52602321"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602321"
+id_materia: "24736025"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 11/12/2026
 

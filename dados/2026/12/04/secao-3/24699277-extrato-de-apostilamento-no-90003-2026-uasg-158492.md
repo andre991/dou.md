@@ -1,15 +1,20 @@
 ---
-id: "52506447"
-id_materia: "24699277"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 90003/2026 - UASG 158492"
+id: "dou:52506447"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 90003/2026 - UASG 158492"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Campo Novo do Parecis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506447"
+id_materia: "24699277"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "53"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Campus Campo Novo do Parecis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

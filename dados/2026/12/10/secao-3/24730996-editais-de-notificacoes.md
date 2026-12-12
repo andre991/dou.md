@@ -1,15 +1,20 @@
 ---
-id: "52586558"
-id_materia: "24730996"
-titulo: "EDITAIS DE NOTIFICAÇÕES"
+id: "dou:52586558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAIS DE NOTIFICAÇÕES"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586558"
+id_materia: "24730996"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "109"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

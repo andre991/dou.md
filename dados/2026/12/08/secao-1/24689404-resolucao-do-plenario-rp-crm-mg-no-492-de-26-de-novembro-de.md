@@ -1,16 +1,22 @@
 ---
-id: "52535839"
-id_materia: "24689404"
-titulo: "RESOLUÇÃO DO PLENÁRIO RP/CRM-MG Nº 492, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52535839"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO DO PLENÁRIO RP/CRM-MG Nº 492, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Minas Gerais"
+resumo: "Disciplina a tramitação do procedimento de desagravo público no âmbito do Conselho Regional de Medicina do Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535839"
+id_materia: "24689404"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "215"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado de Minas Gerais"
 ementa: "Disciplina a tramitação do procedimento de desagravo público no âmbito do Conselho Regional de Medicina do Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 08/12/2026
 

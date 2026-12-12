@@ -1,15 +1,20 @@
 ---
-id: "52591965"
-id_materia: "24732180"
-titulo: "EXTRATO DE CONTRATO Nº 2515/2026 - UASG 168001"
+id: "dou:52591965"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 2515/2026 - UASG 168001"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Fundação Habitacional do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591965"
+id_materia: "24732180"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando do Exército/Fundação Habitacional do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52619371"
-id_materia: "24736298"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 158153"
+id: "dou:52619371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 158153"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619371"
+id_materia: "24736298"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "68"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

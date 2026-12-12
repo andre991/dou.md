@@ -1,16 +1,22 @@
 ---
-id: "52445187"
-id_materia: "24688582"
-titulo: "Portaria Nº 2.353, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52445187"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 2.353, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Reconhece indivíduos ou famílias quilombolas da Comunidade Morro da Onça, código PGT ES9999995, situada no município de Conceição da Barra, estado do Espírito Santo, para fins de acesso às políticas do Programa Nacional de Reforma Agrária - PNRA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445187"
+id_materia: "24688582"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "94"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Reconhece indivíduos ou famílias quilombolas da Comunidade Morro da Onça, código PGT ES9999995, situada no município de Conceição da Barra, estado do Espírito Santo, para fins de acesso às políticas do Programa Nacional de Reforma Agrária - PNRA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

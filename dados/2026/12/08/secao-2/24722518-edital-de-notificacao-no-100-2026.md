@@ -1,15 +1,20 @@
 ---
-id: "52543349"
-id_materia: "24722518"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 100/2026"
+id: "dou:52543349"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 100/2026"
+data: "2026-12-08"
+orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543349"
+id_materia: "24722518"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "53"
-orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

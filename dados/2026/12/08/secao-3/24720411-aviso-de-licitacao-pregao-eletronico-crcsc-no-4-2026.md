@@ -1,15 +1,20 @@
 ---
-id: "52543166"
-id_materia: "24720411"
-titulo: "AVISO DE LICITAÇAO PREGÃO ELETRÔNICO CRCSC Nº 4/2026"
+id: "dou:52543166"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇAO PREGÃO ELETRÔNICO CRCSC Nº 4/2026"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543166"
+id_materia: "24720411"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "171"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

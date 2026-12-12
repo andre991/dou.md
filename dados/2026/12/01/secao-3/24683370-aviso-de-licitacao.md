@@ -1,15 +1,20 @@
 ---
-id: "52426437"
-id_materia: "24683370"
-titulo: "AVISO DE licitação"
+id: "dou:52426437"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PANAMÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426437"
+id_materia: "24683370"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "177"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PANAMÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

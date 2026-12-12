@@ -1,16 +1,22 @@
 ---
-id: "52618309"
-id_materia: "24744417"
-titulo: "PORTARIA GM/MS Nº 12.701, DE 9 DE dezembro DE 2026"
+id: "dou:52618309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.701, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção III) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Rio do Sul, no Estado de Santa Catarina.Art. 1º Fica renovada, a contar da 12ª parcela de 2026, a qualificação da Unidade de Pronto Atendimento (UPA 24h Nova, Opção III, Unidade de Pronto Atendimento), conforme Anexo a esta Portaria."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618309"
+id_materia: "24744417"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "174"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção III) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Rio do Sul, no Estado de Santa Catarina.Art. 1º Fica renovada, a contar da 12ª parcela de 2026, a qualificação da Unidade de Pronto Atendimento (UPA 24h Nova, Opção III, Unidade de Pronto Atendimento), conforme Anexo a esta Portaria."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52548484"
-id_materia: "24720549"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52548484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-08"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Suporte São Luís"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548484"
+id_materia: "24720549"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "138"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Suporte São Luís"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 08/12/2026
 

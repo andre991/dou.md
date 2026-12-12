@@ -1,15 +1,20 @@
 ---
-id: "52494535"
-id_materia: "24700558"
-titulo: "AVISO DE NOTIFICAÇÃO"
+id: "dou:52494535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494535"
+id_materia: "24700558"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

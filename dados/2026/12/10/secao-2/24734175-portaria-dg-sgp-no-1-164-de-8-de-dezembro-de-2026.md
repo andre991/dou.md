@@ -1,15 +1,20 @@
 ---
-id: "52588115"
-id_materia: "24734175"
-titulo: "PORTARIA DG/SGP nº 1.164, de 8 de dezembro de 2026"
+id: "dou:52588115"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/SGP nº 1.164, de 8 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região/Diretoria-Geral da Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588115"
+id_materia: "24734175"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "64"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região/Diretoria-Geral da Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

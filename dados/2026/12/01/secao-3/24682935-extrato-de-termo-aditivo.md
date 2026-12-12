@@ -1,15 +1,20 @@
 ---
-id: "52424864"
-id_materia: "24682935"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52424864"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE SANTA TEREZINHA DE GOIÁS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424864"
+id_materia: "24682935"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "178"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE SANTA TEREZINHA DE GOIÁS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

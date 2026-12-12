@@ -1,15 +1,20 @@
 ---
-id: "52457589"
-id_materia: "24688868"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 19/2026 - UASG 393020"
+id: "dou:52457589"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 19/2026 - UASG 393020"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457589"
+id_materia: "24688868"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "198"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

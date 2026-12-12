@@ -1,15 +1,20 @@
 ---
-id: "52619380"
-id_materia: "24736480"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52619380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-11"
+orgao: "Presidência da República/Advocacia-Geral da União/Escola Superior da Advocacia-Geral da União Ministro Victor Nunes Leal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619380"
+id_materia: "24736480"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "1"
-orgao: "Presidência da República/Advocacia-Geral da União/Escola Superior da Advocacia-Geral da União Ministro Victor Nunes Leal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

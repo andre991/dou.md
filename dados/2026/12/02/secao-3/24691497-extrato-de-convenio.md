@@ -1,15 +1,20 @@
 ---
-id: "52453233"
-id_materia: "24691497"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52453233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Segurança Alimentar e Nutricional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453233"
+id_materia: "24691497"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "59"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Segurança Alimentar e Nutricional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52519329"
-id_materia: "24715990"
-titulo: "PORTARIA DE PESSOAL MAPA  Nº 321, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52519329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL MAPA  Nº 321, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519329"
+id_materia: "24715990"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469272"
-id_materia: "24694372"
-titulo: "ATO VPCRE Nº 65, DE 1º DEZEMBRO  DE 2026"
+id: "dou:52469272"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO VPCRE Nº 65, DE 1º DEZEMBRO  DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Vice-Presidência e Corregedoria Regional Eleitoral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469272"
+id_materia: "24694372"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "55"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Vice-Presidência e Corregedoria Regional Eleitoral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52503193"
-id_materia: "24697812"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52503193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Amazonas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503193"
+id_materia: "24697812"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "119"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Amazonas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52549417"
-id_materia: "24721608"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 200366"
+id: "dou:52549417"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 200366"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Paraná/Delegacia de Polícia Federal em Foz do Iguaçu - PR"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549417"
+id_materia: "24721608"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "109"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Paraná/Delegacia de Polícia Federal em Foz do Iguaçu - PR"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52571481"
-id_materia: "24727186"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52571481"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/FUNDO MUNICIPAL DE EDUCAÇÃO DE RONDON DO PARÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571481"
+id_materia: "24727186"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "274"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/FUNDO MUNICIPAL DE EDUCAÇÃO DE RONDON DO PARÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 09/12/2026
 

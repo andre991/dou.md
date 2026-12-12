@@ -1,15 +1,20 @@
 ---
-id: "52563350"
-id_materia: "24726919"
-titulo: "EXTRATO DE NOTAS DE EMPENHO"
+id: "dou:52563350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTAS DE EMPENHO"
+data: "2026-12-09"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563350"
+id_materia: "24726919"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "100"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506690"
-id_materia: "24699298"
-titulo: "EXTRATO DE CONTRATO Nº 734/2026 - UASG 393009"
+id: "dou:52506690"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 734/2026 - UASG 393009"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 9-SRE-AM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506690"
+id_materia: "24699298"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "148"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 9-SRE-AM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

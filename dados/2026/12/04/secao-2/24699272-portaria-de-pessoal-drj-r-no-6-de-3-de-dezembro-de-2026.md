@@ -1,15 +1,20 @@
 ---
-id: "52491971"
-id_materia: "24699272"
-titulo: "Portaria DE PESSOAL DRJ-R Nº 6, DE 3 de DEZEMBRO DE 2026"
+id: "dou:52491971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DE PESSOAL DRJ-R Nº 6, DE 3 de DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491971"
+id_materia: "24699272"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "36"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

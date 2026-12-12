@@ -1,15 +1,20 @@
 ---
-id: "52470527"
-id_materia: "24686322"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº 8/2025-SEMAS-PMI"
+id: "dou:52470527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº 8/2025-SEMAS-PMI"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Serra do Navio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470527"
+id_materia: "24686322"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "224"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Serra do Navio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 03/12/2026
 

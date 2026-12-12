@@ -1,15 +1,20 @@
 ---
-id: "52439177"
-id_materia: "24686097"
-titulo: "EXTRATO DE CONTRATO Nº 24/2026"
+id: "dou:52439177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 24/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439177"
+id_materia: "24686097"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "107"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

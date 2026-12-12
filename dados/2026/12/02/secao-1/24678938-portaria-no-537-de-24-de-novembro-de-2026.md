@@ -1,16 +1,22 @@
 ---
-id: "52412824"
-id_materia: "24678938"
-titulo: "PORTARIA Nº 537, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52412824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 537, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Secretaria Executiva"
+resumo: "Institui Grupo de Trabalho destinado à elaboração de proposta de Plano de Governança de Dados no âmbito do Ministério de Portos e Aeroportos - MPOR."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52412824"
+id_materia: "24678938"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "154"
-orgao: "Ministério de Portos e Aeroportos/Secretaria Executiva"
 ementa: "Institui Grupo de Trabalho destinado à elaboração de proposta de Plano de Governança de Dados no âmbito do Ministério de Portos e Aeroportos - MPOR."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

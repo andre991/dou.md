@@ -1,15 +1,20 @@
 ---
-id: "52580853"
-id_materia: "24730201"
-titulo: "PORTARIA Nº 3.055, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52580853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.055, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Desenvolvimento e Movimentação de Pessoal/REI/C. de Movimentação de Pessoal/REI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580853"
+id_materia: "24730201"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "17"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Desenvolvimento e Movimentação de Pessoal/REI/C. de Movimentação de Pessoal/REI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

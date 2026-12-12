@@ -1,15 +1,20 @@
 ---
-id: "52447891"
-id_materia: "24689916"
-titulo: "DESPACHOS De 1º de dezembro de 2026"
+id: "dou:52447891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS De 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447891"
+id_materia: "24689916"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "53"
-orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

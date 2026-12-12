@@ -1,15 +1,20 @@
 ---
-id: "52476315"
-id_materia: "24696875"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52476315"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DO VALE PARANAPANEMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476315"
+id_materia: "24696875"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "216"
-orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DO VALE PARANAPANEMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adjudicação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52577995"
-id_materia: "24729872"
-titulo: "EDITAL Nº 862, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52577995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 862, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577995"
+id_materia: "24729872"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "39"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

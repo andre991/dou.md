@@ -1,15 +1,20 @@
 ---
-id: "52523764"
-id_materia: "24717773"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52523764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523764"
+id_materia: "24717773"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "182"
-orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

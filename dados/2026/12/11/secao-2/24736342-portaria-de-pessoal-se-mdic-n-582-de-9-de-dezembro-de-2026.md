@@ -1,15 +1,20 @@
 ---
-id: "52604680"
-id_materia: "24736342"
-titulo: "PORTARIA DE PESSOAL SE/MDIC N° 582, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/MDIC N° 582, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604680"
+id_materia: "24736342"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "18"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52547401"
-id_materia: "24724710"
-titulo: "PORTARIA Nº 3.527, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.527, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547401"
+id_materia: "24724710"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "12"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

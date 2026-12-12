@@ -1,15 +1,20 @@
 ---
-id: "52549930"
-id_materia: "24722387"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 36/2026 - UASG 155912"
+id: "dou:52549930"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 36/2026 - UASG 155912"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Júlio Maria Bandeira de Mello"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549930"
+id_materia: "24722387"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "82"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Júlio Maria Bandeira de Mello"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

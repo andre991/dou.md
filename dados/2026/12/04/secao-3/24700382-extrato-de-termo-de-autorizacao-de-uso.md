@@ -1,15 +1,20 @@
 ---
-id: "52494298"
-id_materia: "24700382"
-titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO DE USO"
+id: "dou:52494298"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Uso"
+titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO DE USO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494298"
+id_materia: "24700382"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Uso — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52578946"
-id_materia: "24690719"
-titulo: "EXTRATO DE CONVÊNIO Nº 2/2026"
+id: "dou:52578946"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO Nº 2/2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578946"
+id_materia: "24690719"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "169"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

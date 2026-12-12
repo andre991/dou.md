@@ -1,15 +1,20 @@
 ---
-id: "52602507"
-id_materia: "24736052"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52602507"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602507"
+id_materia: "24736052"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "179"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

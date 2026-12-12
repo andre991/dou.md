@@ -1,15 +1,20 @@
 ---
-id: "52570545"
-id_materia: "24725373"
-titulo: "EXTRATO DE CONTRATO Nº 6/2026 - UASG 160468"
+id: "dou:52570545"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 6/2026 - UASG 160468"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570545"
+id_materia: "24725373"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "92"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Escola Preparatória de Cadetes do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

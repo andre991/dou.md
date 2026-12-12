@@ -1,15 +1,20 @@
 ---
-id: "52612474"
-id_materia: "24743338"
-titulo: "Portaria nº 8.795, de 10 de dezembro de 2026"
+id: "dou:52612474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 8.795, de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612474"
+id_materia: "24743338"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "37"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

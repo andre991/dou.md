@@ -1,15 +1,20 @@
 ---
-id: "52516251"
-id_materia: "24713684"
-titulo: "EXTRATO DO CONTRATO Nº 1-01.12.2026 - F.M.E"
+id: "dou:52516251"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO CONTRATO Nº 1-01.12.2026 - F.M.E"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516251"
+id_materia: "24713684"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

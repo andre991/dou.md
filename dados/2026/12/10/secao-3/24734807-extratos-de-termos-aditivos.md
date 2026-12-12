@@ -1,15 +1,20 @@
 ---
-id: "52590050"
-id_materia: "24734807"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52590050"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Formoso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590050"
+id_materia: "24734807"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "218"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Formoso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

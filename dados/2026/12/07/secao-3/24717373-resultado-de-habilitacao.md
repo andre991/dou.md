@@ -1,15 +1,20 @@
 ---
-id: "52524623"
-id_materia: "24717373"
-titulo: "RESULTADO DE HABILITAÇÃO"
+id: "dou:52524623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "RESULTADO DE HABILITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Monte Azul Paulista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524623"
+id_materia: "24717373"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "259"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Monte Azul Paulista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 07/12/2026
 

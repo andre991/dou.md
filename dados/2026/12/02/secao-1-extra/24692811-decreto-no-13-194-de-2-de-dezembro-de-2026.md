@@ -1,16 +1,22 @@
 ---
-id: "52466404"
-id_materia: "24692811"
-titulo: "DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52466404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466404"
+id_materia: "24692811"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-A"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 02/12/2026
 

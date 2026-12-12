@@ -1,15 +1,20 @@
 ---
-id: "52497248"
-id_materia: "24701828"
-titulo: "DESPACHO Nº 4.635, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52497248"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.635, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497248"
+id_materia: "24701828"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "78"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

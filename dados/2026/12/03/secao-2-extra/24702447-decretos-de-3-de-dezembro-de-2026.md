@@ -1,15 +1,20 @@
 ---
-id: "52498758"
-id_materia: "24702447"
-titulo: "DECRETOS DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52498758"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto de Pessoal"
+titulo: "DECRETOS DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Atos do Poder Executivo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=604&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498758"
+id_materia: "24702447"
 secao: "DO2E"
 data_publicacao: "2026-12-03"
 edicao: "227-A"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=604&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto de Pessoal — DOU 03/12/2026
 

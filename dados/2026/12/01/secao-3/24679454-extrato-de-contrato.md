@@ -1,15 +1,20 @@
 ---
-id: "52422698"
-id_materia: "24679454"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52422698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE BELA VISTA DO TOLDO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422698"
+id_materia: "24679454"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "223"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE BELA VISTA DO TOLDO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

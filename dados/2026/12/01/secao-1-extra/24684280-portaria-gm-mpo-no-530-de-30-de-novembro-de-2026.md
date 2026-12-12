@@ -1,16 +1,22 @@
 ---
-id: "52439609"
-id_materia: "24684280"
-titulo: "PORTARIA GM/MPO Nº 530, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52439609"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 530, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo federal e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 538.255.010,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=600&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439609"
+id_materia: "24684280"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-A"
 pagina: "103"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo federal e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 538.255.010,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=600&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52569499"
-id_materia: "24728159"
-titulo: "EXTRATO DE RERRATIFICAÇÃO"
+id: "dou:52569499"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE RERRATIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569499"
+id_materia: "24728159"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "135"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

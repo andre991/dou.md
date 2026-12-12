@@ -1,15 +1,20 @@
 ---
-id: "52566520"
-id_materia: "24728335"
-titulo: "Aviso de Resultado Final da Etapa de Habilitação"
+id: "dou:52566520"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Resultado Final da Etapa de Habilitação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itapajé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566520"
+id_materia: "24728335"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "250"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itapajé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52414979"
-id_materia: "24657217"
-titulo: "EXTRATO DE CONTRATO Nº 148/2026"
+id: "dou:52414979"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 148/2026"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado do Piauí/Instituto de Desenvolvimento do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414979"
+id_materia: "24657217"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "160"
-orgao: "Governo do Estado/Governo do Estado do Piauí/Instituto de Desenvolvimento do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

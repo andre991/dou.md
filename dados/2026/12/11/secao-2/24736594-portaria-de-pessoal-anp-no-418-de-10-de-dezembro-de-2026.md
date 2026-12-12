@@ -1,15 +1,20 @@
 ---
-id: "52604965"
-id_materia: "24736594"
-titulo: "PORTARIA DE PESSOAL ANP Nº 418, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52604965"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANP Nº 418, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Gestão de Pessoas e do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604965"
+id_materia: "24736594"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "51"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Gestão de Pessoas e do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

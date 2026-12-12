@@ -1,15 +1,20 @@
 ---
-id: "52526208"
-id_materia: "24718745"
-titulo: "Resolucao Parte 2 final_024"
+id: "dou:52526208"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolucao Parte 2 final_024"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Secretaria de Educação Básica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526208"
+id_materia: "24718745"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "93"
-orgao: "Ministério da Educação/Secretaria de Educação Básica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

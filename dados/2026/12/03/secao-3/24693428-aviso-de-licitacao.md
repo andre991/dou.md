@@ -1,15 +1,20 @@
 ---
-id: "52483673"
-id_materia: "24693428"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52483673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola de Especialistas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483673"
+id_materia: "24693428"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola de Especialistas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

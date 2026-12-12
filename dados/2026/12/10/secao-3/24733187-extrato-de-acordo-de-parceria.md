@@ -1,15 +1,20 @@
 ---
-id: "52585793"
-id_materia: "24733187"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52585793"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585793"
+id_materia: "24733187"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "66"
-orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 10/12/2026
 

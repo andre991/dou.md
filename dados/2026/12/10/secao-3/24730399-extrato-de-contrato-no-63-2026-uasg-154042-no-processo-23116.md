@@ -1,15 +1,20 @@
 ---
-id: "52594215"
-id_materia: "24730399"
-titulo: "EXTRATO DE CONTRATO Nº 63/2026 - UASG 154042 Nº Processo: 23116.006586/2025-81"
+id: "dou:52594215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 63/2026 - UASG 154042 Nº Processo: 23116.006586/2025-81"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594215"
+id_materia: "24730399"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "83"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

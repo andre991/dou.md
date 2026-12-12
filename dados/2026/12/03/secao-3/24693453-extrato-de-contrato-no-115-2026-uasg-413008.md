@@ -1,15 +1,20 @@
 ---
-id: "52480092"
-id_materia: "24693453"
-titulo: "EXTRATO DE CONTRATO Nº 115/2026 - UASG 413008"
+id: "dou:52480092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 115/2026 - UASG 413008"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Radiofrequência e Fiscalização/Gerência-Geral de Fiscalização/Escritório Regional no Estado de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480092"
+id_materia: "24693453"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "15"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Radiofrequência e Fiscalização/Gerência-Geral de Fiscalização/Escritório Regional no Estado de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

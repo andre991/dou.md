@@ -1,15 +1,20 @@
 ---
-id: "52529817"
-id_materia: "24716363"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52529817"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Diretoria Executiva/COORDENAÇÃO DE RECURSOS MATERIAIS/Gerência de Compras de Materiais e Serviços/Gerência de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529817"
+id_materia: "24716363"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "124"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Diretoria Executiva/COORDENAÇÃO DE RECURSOS MATERIAIS/Gerência de Compras de Materiais e Serviços/Gerência de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 07/12/2026
 

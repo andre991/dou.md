@@ -1,15 +1,20 @@
 ---
-id: "52505971"
-id_materia: "24712259"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 1/2025"
+id: "dou:52505971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 1/2025"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Delegacia da Receita Federal do Brasil em Santo Ângelo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505971"
+id_materia: "24712259"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "105"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Delegacia da Receita Federal do Brasil em Santo Ângelo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 04/12/2026
 

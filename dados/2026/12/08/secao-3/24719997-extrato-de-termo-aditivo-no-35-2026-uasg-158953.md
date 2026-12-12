@@ -1,15 +1,20 @@
 ---
-id: "52548043"
-id_materia: "24719997"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 35/2026 - UASG 158953"
+id: "dou:52548043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 35/2026 - UASG 158953"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Tabuleiro do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548043"
+id_materia: "24719997"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "39"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Tabuleiro do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

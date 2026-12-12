@@ -1,15 +1,20 @@
 ---
-id: "52580775"
-id_materia: "24730374"
-titulo: "DESPACHO DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52580775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Autoridade Nacional de Segurança Nuclear/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580775"
+id_materia: "24730374"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "46"
-orgao: "Ministério de Minas e Energia/Autoridade Nacional de Segurança Nuclear/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

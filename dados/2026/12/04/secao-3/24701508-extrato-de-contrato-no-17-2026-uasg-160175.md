@@ -1,15 +1,20 @@
 ---
-id: "52502896"
-id_materia: "24701508"
-titulo: "EXTRATO DE CONTRATO Nº 17/2026 - UASG 160175"
+id: "dou:52502896"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 17/2026 - UASG 160175"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/Base Administrativa da Guarnição de João Pessoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502896"
+id_materia: "24701508"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/Base Administrativa da Guarnição de João Pessoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

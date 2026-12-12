@@ -1,15 +1,20 @@
 ---
-id: "52416001"
-id_materia: "24679622"
-titulo: "EDITAL Nº 2760, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52416001"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL Nº 2760, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416001"
+id_materia: "24679622"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

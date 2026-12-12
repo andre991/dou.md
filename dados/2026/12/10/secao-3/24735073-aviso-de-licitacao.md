@@ -1,15 +1,20 @@
 ---
-id: "52590639"
-id_materia: "24735073"
-titulo: "Aviso de Licitação"
+id: "dou:52590639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Licitação"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Maria da Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590639"
+id_materia: "24735073"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "241"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Santa Maria da Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

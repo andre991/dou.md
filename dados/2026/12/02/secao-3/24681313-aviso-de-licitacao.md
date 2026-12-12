@@ -1,15 +1,20 @@
 ---
-id: "52437137"
-id_materia: "24681313"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52437137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Pio XII"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437137"
+id_materia: "24681313"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "260"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Pio XII"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

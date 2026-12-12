@@ -1,16 +1,22 @@
 ---
-id: "52491266"
-id_materia: "24698973"
-titulo: "RESOLUÇÃO SUSEP nº 104, de 30 de novembro de 2026"
+id: "dou:52491266"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO SUSEP nº 104, de 30 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Estabelece o Processo para Reparação de Apontamento."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491266"
+id_materia: "24698973"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "16"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Estabelece o Processo para Reparação de Apontamento."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

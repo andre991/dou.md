@@ -1,15 +1,20 @@
 ---
-id: "52415664"
-id_materia: "24679518"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 5/2026"
+id: "dou:52415664"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 5/2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Cornélio Procópio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415664"
+id_materia: "24679518"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "72"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Cornélio Procópio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52537362"
-id_materia: "24719550"
-titulo: "Despacho de  7 de dezembro de 2023"
+id: "dou:52537362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho de  7 de dezembro de 2023"
+data: "2026-12-08"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537362"
+id_materia: "24719550"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "174"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

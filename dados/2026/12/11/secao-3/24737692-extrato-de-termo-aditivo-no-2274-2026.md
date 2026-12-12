@@ -1,15 +1,20 @@
 ---
-id: "52606948"
-id_materia: "24737692"
-titulo: "EXTRATO de Termo Aditivo Nº 2274/2026"
+id: "dou:52606948"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO de Termo Aditivo Nº 2274/2026"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Piauí/Divisão de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606948"
+id_materia: "24737692"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Piauí/Divisão de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52590888"
-id_materia: "24729565"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 155915"
+id: "dou:52590888"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 155915"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Antônio Pedro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590888"
+id_materia: "24729565"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "70"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Antônio Pedro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

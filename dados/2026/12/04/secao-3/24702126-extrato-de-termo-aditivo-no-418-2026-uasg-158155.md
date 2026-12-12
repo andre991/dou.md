@@ -1,15 +1,20 @@
 ---
-id: "52504146"
-id_materia: "24702126"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 418/2026 - UASG 158155"
+id: "dou:52504146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 418/2026 - UASG 158155"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504146"
+id_materia: "24702126"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "58"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

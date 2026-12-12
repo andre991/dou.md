@@ -1,15 +1,20 @@
 ---
-id: "52560816"
-id_materia: "24725764"
-titulo: "DECISÃO SUFER Nº 155, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52560816"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUFER Nº 155, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560816"
+id_materia: "24725764"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "206"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52497605"
-id_materia: "24701992"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52497605"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Protocolo de Intenção"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497605"
+id_materia: "24701992"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "89"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Protocolo de Intenção — DOU 04/12/2026
 

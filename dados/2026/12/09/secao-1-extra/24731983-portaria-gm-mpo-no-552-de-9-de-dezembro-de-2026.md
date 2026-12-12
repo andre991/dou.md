@@ -1,16 +1,22 @@
 ---
-id: "52582832"
-id_materia: "24731983"
-titulo: "PORTARIA GM/MPO Nº 552, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52582832"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 552, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Adequa, nos Ministérios da Fazenda; da Saúde; e das Cidades, os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e suas alterações."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582832"
+id_materia: "24731983"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-A"
 pagina: "5"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Adequa, nos Ministérios da Fazenda; da Saúde; e das Cidades, os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e suas alterações."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

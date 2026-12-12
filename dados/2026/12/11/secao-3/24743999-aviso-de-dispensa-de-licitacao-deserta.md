@@ -1,15 +1,20 @@
 ---
-id: "52614256"
-id_materia: "24743999"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO DESERTA"
+id: "dou:52614256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO DESERTA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Andorinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614256"
+id_materia: "24743999"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "219"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Andorinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

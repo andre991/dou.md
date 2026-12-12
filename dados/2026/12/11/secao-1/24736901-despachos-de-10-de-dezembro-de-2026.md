@@ -1,15 +1,20 @@
 ---
-id: "52603198"
-id_materia: "24736901"
-titulo: "Despachos de 10 de dezembro de 2026"
+id: "dou:52603198"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despachos de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603198"
+id_materia: "24736901"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "191"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

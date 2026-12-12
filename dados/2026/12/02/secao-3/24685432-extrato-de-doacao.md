@@ -1,15 +1,20 @@
 ---
-id: "52437923"
-id_materia: "24685432"
-titulo: "EXTRATO  DE DOAÇÃO"
+id: "dou:52437923"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO  DE DOAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437923"
+id_materia: "24685432"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "166"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

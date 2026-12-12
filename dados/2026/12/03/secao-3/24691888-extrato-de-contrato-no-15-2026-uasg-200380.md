@@ -1,15 +1,20 @@
 ---
-id: "52479678"
-id_materia: "24691888"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 200380"
+id: "dou:52479678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 200380"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479678"
+id_materia: "24691888"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "149"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional no Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52482011"
-id_materia: "24691715"
-titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 130102"
+id: "dou:52482011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 24/2026 - UASG 130102"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária em São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482011"
+id_materia: "24691715"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária em São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

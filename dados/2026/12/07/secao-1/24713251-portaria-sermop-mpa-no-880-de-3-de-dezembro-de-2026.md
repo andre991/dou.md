@@ -1,16 +1,22 @@
 ---
-id: "52512986"
-id_materia: "24713251"
-titulo: "PORTARIA SERMOP/MPA Nº 880, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52512986"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 880, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Suspende a Autorização de Pesca da embarcação de pesca MARAMORES, inscrita no Registro Geral da Atividade Pesqueira n° RJ-0014127-7, na modalidade de permissionamento de Espinhel horizontal (superfície) - com isca-viva, Espinhel de Itaipava."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512986"
+id_materia: "24713251"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "139"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Suspende a Autorização de Pesca da embarcação de pesca MARAMORES, inscrita no Registro Geral da Atividade Pesqueira n° RJ-0014127-7, na modalidade de permissionamento de Espinhel horizontal (superfície) - com isca-viva, Espinhel de Itaipava."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

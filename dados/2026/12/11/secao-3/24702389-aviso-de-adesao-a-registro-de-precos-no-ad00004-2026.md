@@ -1,15 +1,20 @@
 ---
-id: "52607744"
-id_materia: "24702389"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº AD00004/2026"
+id: "dou:52607744"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº AD00004/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riachão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607744"
+id_materia: "24702389"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "265"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riachão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 11/12/2026
 

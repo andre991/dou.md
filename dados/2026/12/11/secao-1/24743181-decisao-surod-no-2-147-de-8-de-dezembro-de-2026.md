@@ -1,16 +1,22 @@
 ---
-id: "52612132"
-id_materia: "24743181"
-titulo: "DECISÃO SUROD Nº 2.147, DE 8 DE dezembro DE 2026"
+id: "dou:52612132"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.147, DE 8 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+resumo: "Aprova os modelos de Auditoria de Monitoração dos elementos físicos das rodovias federais concedidas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612132"
+id_materia: "24743181"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "193"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 ementa: "Aprova os modelos de Auditoria de Monitoração dos elementos físicos das rodovias federais concedidas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

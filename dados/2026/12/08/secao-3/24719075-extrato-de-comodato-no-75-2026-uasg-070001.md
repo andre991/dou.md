@@ -1,15 +1,20 @@
 ---
-id: "52550461"
-id_materia: "24719075"
-titulo: "EXTRATO DE COMODATO Nº 75/2026 - UASG 070001"
+id: "dou:52550461"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Comodato"
+titulo: "EXTRATO DE COMODATO Nº 75/2026 - UASG 070001"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550461"
+id_materia: "24719075"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "167"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Comodato — DOU 08/12/2026
 

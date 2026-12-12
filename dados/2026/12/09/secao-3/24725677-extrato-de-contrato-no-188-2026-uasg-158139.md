@@ -1,15 +1,20 @@
 ---
-id: "52569244"
-id_materia: "24725677"
-titulo: "EXTRATO DE CONTRATO Nº 188/2026 - UASG 158139"
+id: "dou:52569244"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 188/2026 - UASG 158139"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569244"
+id_materia: "24725677"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "104"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

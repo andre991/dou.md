@@ -1,15 +1,20 @@
 ---
-id: "52419649"
-id_materia: "24680893"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52419649"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419649"
+id_materia: "24680893"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 01/12/2026
 

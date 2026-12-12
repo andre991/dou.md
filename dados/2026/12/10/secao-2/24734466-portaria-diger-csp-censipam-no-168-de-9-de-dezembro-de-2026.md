@@ -1,15 +1,20 @@
 ---
-id: "52588801"
-id_materia: "24734466"
-titulo: "PORTARIA DIGER CSP-CENSIPAM Nº 168, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52588801"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIGER CSP-CENSIPAM Nº 168, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588801"
+id_materia: "24734466"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

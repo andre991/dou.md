@@ -1,16 +1,22 @@
 ---
-id: "52603444"
-id_materia: "24737170"
-titulo: "PORTARIA SRRF06 Nº 1, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52603444"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SRRF06 Nº 1, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
+resumo: "Suspende o expediente da Agência da Receita Federal do Brasil em São João del Rei, no dia 10/12/2026"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603444"
+id_materia: "24737170"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "126"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
 ementa: "Suspende o expediente da Agência da Receita Federal do Brasil em São João del Rei, no dia 10/12/2026"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

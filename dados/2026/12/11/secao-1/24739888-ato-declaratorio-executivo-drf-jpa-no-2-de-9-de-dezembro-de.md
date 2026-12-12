@@ -1,16 +1,22 @@
 ---
-id: "52610018"
-id_materia: "24739888"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/JPA Nº 2, DE 9 de dezembro de 2026"
+id: "dou:52610018"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/JPA Nº 2, DE 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Delegacia da Receita Federal do Brasil em João Pessoa"
+resumo: "Cancelamento de Registro Especial de Bebidas Alcoólicas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610018"
+id_materia: "24739888"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "125"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Delegacia da Receita Federal do Brasil em João Pessoa"
 ementa: "Cancelamento de Registro Especial de Bebidas Alcoólicas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52451967"
-id_materia: "24684633"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 170214"
+id: "dou:52451967"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 170214"
+data: "2026-12-02"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451967"
+id_materia: "24684633"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "148"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

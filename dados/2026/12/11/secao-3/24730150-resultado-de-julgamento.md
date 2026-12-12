@@ -1,15 +1,20 @@
 ---
-id: "52606192"
-id_materia: "24730150"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52606192"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Ibotirama"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606192"
+id_materia: "24730150"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "222"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Ibotirama"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 11/12/2026
 

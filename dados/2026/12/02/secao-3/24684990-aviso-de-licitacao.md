@@ -1,15 +1,20 @@
 ---
-id: "52453974"
-id_materia: "24684990"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52453974"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica de Itajubá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453974"
+id_materia: "24684990"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "45"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica de Itajubá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

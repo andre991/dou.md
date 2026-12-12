@@ -1,15 +1,20 @@
 ---
-id: "52603768"
-id_materia: "24736673"
-titulo: "PORTARIA SE/MTE Nº 2.235, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603768"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MTE Nº 2.235, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603768"
+id_materia: "24736673"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "64"
-orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

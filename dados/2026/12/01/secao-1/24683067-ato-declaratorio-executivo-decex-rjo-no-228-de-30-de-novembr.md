@@ -1,16 +1,22 @@
 ---
-id: "52424972"
-id_materia: "24683067"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/RJO Nº 228, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52424972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/RJO Nº 228, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil no Rio de Janeiro"
+resumo: "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424972"
+id_materia: "24683067"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "141"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil no Rio de Janeiro"
 ementa: "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 01/12/2026
 

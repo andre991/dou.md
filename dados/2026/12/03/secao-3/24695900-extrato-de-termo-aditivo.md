@@ -1,15 +1,20 @@
 ---
-id: "52472235"
-id_materia: "24695900"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52472235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472235"
+id_materia: "24695900"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "185"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52564075"
-id_materia: "24722936"
-titulo: "EXTRATO DO PRIMEIRO TERMO DE APOSTILAMENTO AO CONTRATO Nº 2/CE/2025"
+id: "dou:52564075"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DO PRIMEIRO TERMO DE APOSTILAMENTO AO CONTRATO Nº 2/CE/2025"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Lago dos Rodrigues"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564075"
+id_materia: "24722936"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "258"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Lago dos Rodrigues"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

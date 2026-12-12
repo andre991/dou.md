@@ -1,15 +1,20 @@
 ---
-id: "52592025"
-id_materia: "24730432"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52592025"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Técnica Militar/Escola de Sargentos das Armas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592025"
+id_materia: "24730432"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Técnica Militar/Escola de Sargentos das Armas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

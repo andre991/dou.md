@@ -1,15 +1,20 @@
 ---
-id: "52494367"
-id_materia: "24700418"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52494367"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Santana do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494367"
+id_materia: "24700418"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "242"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Santana do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

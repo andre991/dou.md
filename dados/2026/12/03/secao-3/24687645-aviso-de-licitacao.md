@@ -1,15 +1,20 @@
 ---
-id: "52463748"
-id_materia: "24687645"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52463748"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria do Desenvolvimento Urbano/SEDUR/Companhia de Desenvolvimento Urbano do Estado da Bahia/Comissao Permanente de Licitaçao"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463748"
+id_materia: "24687645"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "219"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria do Desenvolvimento Urbano/SEDUR/Companhia de Desenvolvimento Urbano do Estado da Bahia/Comissao Permanente de Licitaçao"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

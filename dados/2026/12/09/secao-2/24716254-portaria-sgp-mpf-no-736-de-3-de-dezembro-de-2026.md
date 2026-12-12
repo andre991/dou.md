@@ -1,15 +1,20 @@
 ---
-id: "52557251"
-id_materia: "24716254"
-titulo: "PORTARIA SGP/MPF Nº 736, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52557251"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGP/MPF Nº 736, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557251"
+id_materia: "24716254"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "55"
-orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

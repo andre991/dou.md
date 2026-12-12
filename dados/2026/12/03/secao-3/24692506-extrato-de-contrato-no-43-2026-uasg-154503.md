@@ -1,15 +1,20 @@
 ---
-id: "52480874"
-id_materia: "24692506"
-titulo: "EXTRATO DE CONTRATO Nº 43/2026 - UASG 154503"
+id: "dou:52480874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 43/2026 - UASG 154503"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal do ABC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480874"
+id_materia: "24692506"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "117"
-orgao: "Ministério da Educação/Fundação Universidade Federal do ABC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

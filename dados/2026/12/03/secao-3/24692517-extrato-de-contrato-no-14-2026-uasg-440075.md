@@ -1,15 +1,20 @@
 ---
-id: "52481042"
-id_materia: "24692517"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 440075"
+id: "dou:52481042"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 440075"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481042"
+id_materia: "24692517"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "156"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

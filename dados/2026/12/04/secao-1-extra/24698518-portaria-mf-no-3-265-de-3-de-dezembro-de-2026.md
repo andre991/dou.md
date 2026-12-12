@@ -1,16 +1,22 @@
 ---
-id: "52490147"
-id_materia: "24698518"
-titulo: "PORTARIA MF Nº 3.265, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52490147"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MF Nº 3.265, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+resumo: "Altera o § 6º do art. 13 da Portaria Normativa MF nº 1.583, de 13 de dezembro de 2023, para incluir, entre as finalidades de operações de crédito de entes da Federação submetidos ao Regime de Recuperação Fiscal elegíveis à concessão de garantia da União, aquela prevista no inciso VIII do art. 11 da Lei Complementar nº 159, de 19 de maio de 2017."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490147"
+id_materia: "24698518"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "11"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 ementa: "Altera o § 6º do art. 13 da Portaria Normativa MF nº 1.583, de 13 de dezembro de 2023, para incluir, entre as finalidades de operações de crédito de entes da Federação submetidos ao Regime de Recuperação Fiscal elegíveis à concessão de garantia da União, aquela prevista no inciso VIII do art. 11 da Lei Complementar nº 159, de 19 de maio de 2017."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

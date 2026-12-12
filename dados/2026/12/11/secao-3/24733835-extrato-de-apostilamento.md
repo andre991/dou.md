@@ -1,15 +1,20 @@
 ---
-id: "52614872"
-id_materia: "24733835"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52614872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614872"
+id_materia: "24733835"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "187"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

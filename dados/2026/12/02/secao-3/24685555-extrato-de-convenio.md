@@ -1,15 +1,20 @@
 ---
-id: "52438154"
-id_materia: "24685555"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52438154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Dois Vizinhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438154"
+id_materia: "24685555"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "106"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Dois Vizinhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 02/12/2026
 

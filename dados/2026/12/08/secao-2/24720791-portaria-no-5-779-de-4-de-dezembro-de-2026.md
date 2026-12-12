@@ -1,15 +1,20 @@
 ---
-id: "52540048"
-id_materia: "24720791"
-titulo: "PORTARIA Nº 5.779, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52540048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.779, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Gestão de Pessoas e Qualidade de Vida"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540048"
+id_materia: "24720791"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "21"
-orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Gestão de Pessoas e Qualidade de Vida"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

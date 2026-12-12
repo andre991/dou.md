@@ -1,15 +1,20 @@
 ---
-id: "52612576"
-id_materia: "24743346"
-titulo: "EDITAL DE INTIMAÇÃO Nº 37/2026"
+id: "dou:52612576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO Nº 37/2026"
+data: "2026-12-11"
+orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Diretoria Executiva de Contratação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612576"
+id_materia: "24743346"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "177"
-orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Diretoria Executiva de Contratação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 11/12/2026
 

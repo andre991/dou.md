@@ -1,15 +1,20 @@
 ---
-id: "52453854"
-id_materia: "24689874"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 150154"
+id: "dou:52453854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 150154"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Campina Grande/Centro de Educação e Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453854"
+id_materia: "24689874"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "88"
-orgao: "Ministério da Educação/Universidade Federal de Campina Grande/Centro de Educação e Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

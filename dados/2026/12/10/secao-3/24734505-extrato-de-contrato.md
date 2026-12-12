@@ -1,15 +1,20 @@
 ---
-id: "52589903"
-id_materia: "24734505"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52589903"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE NOVA GLÓRIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589903"
+id_materia: "24734505"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "203"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE NOVA GLÓRIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

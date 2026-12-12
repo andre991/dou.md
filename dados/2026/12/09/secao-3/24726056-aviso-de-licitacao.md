@@ -1,15 +1,20 @@
 ---
-id: "52561524"
-id_materia: "24726056"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52561524"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Castanhal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=271"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561524"
+id_materia: "24726056"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "271"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Castanhal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=271"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

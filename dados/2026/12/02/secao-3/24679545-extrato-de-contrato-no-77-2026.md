@@ -1,15 +1,20 @@
 ---
-id: "52436258"
-id_materia: "24679545"
-titulo: "EXTRATO DE CONTRATO Nº 77/2026"
+id: "dou:52436258"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 77/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lindóia do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436258"
+id_materia: "24679545"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "310"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lindóia do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

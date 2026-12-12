@@ -1,15 +1,20 @@
 ---
-id: "52605841"
-id_materia: "24737073"
-titulo: "AVISO DE ADJUDICAÇÃO e HOMOLOGAÇÃO"
+id: "dou:52605841"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO e HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605841"
+id_materia: "24737073"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "231"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

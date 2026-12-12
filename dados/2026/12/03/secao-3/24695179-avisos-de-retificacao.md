@@ -1,15 +1,20 @@
 ---
-id: "52470749"
-id_materia: "24695179"
-titulo: "AVISOS DE RETIFICAÇÃO"
+id: "dou:52470749"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISOS DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Presidente Juscelino"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470749"
+id_materia: "24695179"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "256"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Presidente Juscelino"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

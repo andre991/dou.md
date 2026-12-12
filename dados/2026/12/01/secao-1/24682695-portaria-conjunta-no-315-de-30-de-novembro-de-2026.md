@@ -1,15 +1,20 @@
 ---
-id: "52424048"
-id_materia: "24682695"
-titulo: "PORTARIA CONJUNTA Nº 315, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52424048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Conjunta"
+titulo: "PORTARIA CONJUNTA Nº 315, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Secretaria de Educação Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424048"
+id_materia: "24682695"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "122"
-orgao: "Ministério da Educação/Secretaria de Educação Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Conjunta — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52494091"
-id_materia: "24700308"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52494091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494091"
+id_materia: "24700308"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "114"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 04/12/2026
 

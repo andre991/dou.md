@@ -1,15 +1,20 @@
 ---
-id: "52423478"
-id_materia: "24682386"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52423478"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-RDC Eletrônico"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de São Félix"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423478"
+id_materia: "24682386"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "168"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de São Félix"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-RDC Eletrônico — DOU 01/12/2026
 

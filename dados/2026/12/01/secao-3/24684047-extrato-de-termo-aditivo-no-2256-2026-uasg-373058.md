@@ -1,15 +1,20 @@
 ---
-id: "52428638"
-id_materia: "24684047"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2256/2026 - UASG 373058"
+id: "dou:52428638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2256/2026 - UASG 373058"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428638"
+id_materia: "24684047"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "31"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

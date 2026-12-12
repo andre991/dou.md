@@ -1,15 +1,20 @@
 ---
-id: "52562533"
-id_materia: "24726495"
-titulo: "RETIFICAÇÃO"
+id: "dou:52562533"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562533"
+id_materia: "24726495"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "4"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

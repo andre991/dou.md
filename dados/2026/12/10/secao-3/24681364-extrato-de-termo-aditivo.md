@@ -1,15 +1,20 @@
 ---
-id: "52581409"
-id_materia: "24681364"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52581409"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-10"
+orgao: "Ineditoriais/Fundação de Apoio ao Desenvolvimento da Universidade Federal de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581409"
+id_materia: "24681364"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "176"
-orgao: "Ineditoriais/Fundação de Apoio ao Desenvolvimento da Universidade Federal de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

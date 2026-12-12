@@ -1,15 +1,20 @@
 ---
-id: "52453269"
-id_materia: "24683129"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52453269"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral/Secretaria da Administração/Subsecretaria de Material e Patrimônio/Divisão de Compras e Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453269"
+id_materia: "24683129"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "210"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral/Secretaria da Administração/Subsecretaria de Material e Patrimônio/Divisão de Compras e Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

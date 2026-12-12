@@ -1,15 +1,20 @@
 ---
-id: "52567121"
-id_materia: "24728584"
-titulo: "ATO Nº 14.839, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52567121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 14.839, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567121"
+id_materia: "24728584"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "12"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

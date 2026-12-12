@@ -1,15 +1,20 @@
 ---
-id: "52601643"
-id_materia: "24736516"
-titulo: "EXTRATO DE AJUSTE"
+id: "dou:52601643"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE AJUSTE"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601643"
+id_materia: "24736516"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "103"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 11/12/2026
 

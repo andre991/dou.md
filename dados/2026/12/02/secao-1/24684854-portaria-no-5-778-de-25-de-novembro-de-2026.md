@@ -1,15 +1,20 @@
 ---
-id: "52437119"
-id_materia: "24684854"
-titulo: "PORTARIA Nº 5.778, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52437119"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.778, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437119"
+id_materia: "24684854"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "172"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

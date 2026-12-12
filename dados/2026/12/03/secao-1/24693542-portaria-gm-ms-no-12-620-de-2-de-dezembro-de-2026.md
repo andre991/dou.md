@@ -1,16 +1,22 @@
 ---
-id: "52467793"
-id_materia: "24693542"
-titulo: "PORTARIA GM/MS Nº 12.620, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52467793"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.620, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467793"
+id_materia: "24693542"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "224"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

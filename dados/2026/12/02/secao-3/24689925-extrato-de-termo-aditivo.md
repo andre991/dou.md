@@ -1,15 +1,20 @@
 ---
-id: "52447987"
-id_materia: "24689925"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52447987"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Compras Públicas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447987"
+id_materia: "24689925"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "207"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Compras Públicas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

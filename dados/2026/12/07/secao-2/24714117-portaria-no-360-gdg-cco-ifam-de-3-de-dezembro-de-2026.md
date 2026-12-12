@@ -1,15 +1,20 @@
 ---
-id: "52515225"
-id_materia: "24714117"
-titulo: "PORTARIA Nº 360-GDG/CCO/IFAM, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52515225"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 360-GDG/CCO/IFAM, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Coari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515225"
+id_materia: "24714117"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "19"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Coari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

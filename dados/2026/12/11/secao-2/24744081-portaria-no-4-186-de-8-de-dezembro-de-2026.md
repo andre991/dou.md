@@ -1,15 +1,20 @@
 ---
-id: "52614235"
-id_materia: "24744081"
-titulo: "PORTARIA Nº 4.186, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52614235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.186, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614235"
+id_materia: "24744081"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "46"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

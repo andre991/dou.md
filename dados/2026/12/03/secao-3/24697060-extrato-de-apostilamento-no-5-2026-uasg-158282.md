@@ -1,15 +1,20 @@
 ---
-id: "52480624"
-id_materia: "24697060"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 158282"
+id: "dou:52480624"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 158282"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Pinheiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480624"
+id_materia: "24697060"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "75"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Pinheiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

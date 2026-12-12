@@ -1,15 +1,20 @@
 ---
-id: "52454634"
-id_materia: "24688581"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 244001"
+id: "dou:52454634"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 244001"
+data: "2026-12-02"
+orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454634"
+id_materia: "24688581"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "179"
-orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

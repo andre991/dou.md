@@ -1,15 +1,20 @@
 ---
-id: "52493418"
-id_materia: "24699819"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52493418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493418"
+id_materia: "24699819"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "147"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

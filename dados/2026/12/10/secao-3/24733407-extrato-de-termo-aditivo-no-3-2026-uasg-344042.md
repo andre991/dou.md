@@ -1,15 +1,20 @@
 ---
-id: "52591032"
-id_materia: "24733407"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 344042"
+id: "dou:52591032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 344042"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Fundação Biblioteca Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591032"
+id_materia: "24733407"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "20"
-orgao: "Ministério da Cultura/Fundação Biblioteca Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

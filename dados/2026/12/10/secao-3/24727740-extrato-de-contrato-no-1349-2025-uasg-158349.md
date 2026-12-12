@@ -1,15 +1,20 @@
 ---
-id: "52591980"
-id_materia: "24727740"
-titulo: "EXTRATO DE CONTRATO Nº 1349/2025 - UASG 158349"
+id: "dou:52591980"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 1349/2025 - UASG 158349"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Caraguatatuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591980"
+id_materia: "24727740"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "49"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Caraguatatuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52505497"
-id_materia: "24712029"
-titulo: "ATO Nº 1.652,  DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52505497"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 1.652,  DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505497"
+id_materia: "24712029"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "33"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

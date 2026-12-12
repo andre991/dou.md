@@ -1,15 +1,20 @@
 ---
-id: "52424210"
-id_materia: "24681732"
-titulo: "PORTARIA CRO-MT Nº 138, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52424210"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRO-MT Nº 138, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424210"
+id_materia: "24681732"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "97"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

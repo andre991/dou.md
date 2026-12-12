@@ -1,15 +1,20 @@
 ---
-id: "52580802"
-id_materia: "24722808"
-titulo: "Portaria PRES/DG/SGP/COEDE/SEGED Nº 948, de 1º de dezembro de 2026"
+id: "dou:52580802"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PRES/DG/SGP/COEDE/SEGED Nº 948, de 1º de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580802"
+id_materia: "24722808"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "63"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

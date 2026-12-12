@@ -1,15 +1,20 @@
 ---
-id: "52587404"
-id_materia: "24733941"
-titulo: "PORTARIA DIADI Nº 216, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52587404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIADI Nº 216, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Gestão de Pessoas/Diretoria de Análise de Direitos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587404"
+id_materia: "24733941"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "57"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Gestão de Pessoas/Diretoria de Análise de Direitos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

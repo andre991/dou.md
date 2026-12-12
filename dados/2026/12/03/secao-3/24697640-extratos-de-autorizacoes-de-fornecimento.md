@@ -1,15 +1,20 @@
 ---
-id: "52478334"
-id_materia: "24697640"
-titulo: "EXTRATOS DE AUTORIZAÇÕES DE FORNECIMENTO"
+id: "dou:52478334"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Fornecimento de Material"
+titulo: "EXTRATOS DE AUTORIZAÇÕES DE FORNECIMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Mandioca e Fruticultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478334"
+id_materia: "24697640"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Mandioca e Fruticultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Fornecimento de Material — DOU 03/12/2026
 

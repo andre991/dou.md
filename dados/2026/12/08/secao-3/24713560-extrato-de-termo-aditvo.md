@@ -1,15 +1,20 @@
 ---
-id: "52536684"
-id_materia: "24713560"
-titulo: "Extrato dE TERMO ADITVO"
+id: "dou:52536684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato dE TERMO ADITVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Cajuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536684"
+id_materia: "24713560"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Cajuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

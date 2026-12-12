@@ -1,16 +1,22 @@
 ---
-id: "52612729"
-id_materia: "24743489"
-titulo: "Deliberação Nº 1.032, DE 9 DE dezembro DE 2026"
+id: "dou:52612729"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "Deliberação Nº 1.032, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+resumo: "Prorroga os prazos para cumprimento das obrigações regulamentares com vencimento ocorrido entre 16 de novembro e 3 de dezembro de 2026, desde que seu atendimento dependa exclusivamente de acesso ao Sistema Integrado de Gestão de Barragens de Mineração (SIGBM)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612729"
+id_materia: "24743489"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "144"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 ementa: "Prorroga os prazos para cumprimento das obrigações regulamentares com vencimento ocorrido entre 16 de novembro e 3 de dezembro de 2026, desde que seu atendimento dependa exclusivamente de acesso ao Sistema Integrado de Gestão de Barragens de Mineração (SIGBM)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 11/12/2026
 

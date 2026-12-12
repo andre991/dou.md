@@ -1,15 +1,20 @@
 ---
-id: "52478667"
-id_materia: "24696874"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52478667"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Estado de Minas Gerais/Secretaria de Estado de Governo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478667"
+id_materia: "24696874"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "223"
-orgao: "Governo do Estado/Governo do Estado de Minas Gerais/Secretaria de Estado de Governo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52436324"
-id_materia: "24681513"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52436324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE PORTO SEGURO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436324"
+id_materia: "24681513"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "246"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE PORTO SEGURO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

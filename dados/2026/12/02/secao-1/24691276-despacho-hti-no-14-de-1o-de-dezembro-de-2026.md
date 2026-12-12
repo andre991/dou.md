@@ -1,15 +1,20 @@
 ---
-id: "52450768"
-id_materia: "24691276"
-titulo: "DESPACHO  - HTI Nº 14, de 1º de dezembro de 2026"
+id: "dou:52450768"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO  - HTI Nº 14, de 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450768"
+id_materia: "24691276"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "160"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52474038"
-id_materia: "24696563"
-titulo: "Despacho Nº 561/2026 - DNN_Perda_Nacionalidade/DNN_Nacionalidade/CPMIG/CGPMIG/DEMIG/SENAJUS"
+id: "dou:52474038"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Despacho Nº 561/2026 - DNN_Perda_Nacionalidade/DNN_Nacionalidade/CPMIG/CGPMIG/DEMIG/SENAJUS"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474038"
+id_materia: "24696563"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "163"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

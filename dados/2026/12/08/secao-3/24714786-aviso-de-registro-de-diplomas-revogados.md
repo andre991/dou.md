@@ -1,15 +1,20 @@
 ---
-id: "52536031"
-id_materia: "24714786"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS REVOGADOS"
+id: "dou:52536031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS REVOGADOS"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de São Paulo/Pró-Reitoria de Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536031"
+id_materia: "24714786"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "63"
-orgao: "Ministério da Educação/Universidade Federal de São Paulo/Pró-Reitoria de Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

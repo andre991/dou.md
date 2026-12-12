@@ -1,16 +1,22 @@
 ---
-id: "52472373"
-id_materia: "24695883"
-titulo: "COMUNICADO Nº 46.415, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52472373"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.415, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Banco Central do Brasil/Área de Organização do Sistema Financeiro e de Resolução/Departamento de Resolução e de Ação Sancionadora"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472373"
+id_materia: "24695883"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "198"
-orgao: "Banco Central do Brasil/Área de Organização do Sistema Financeiro e de Resolução/Departamento de Resolução e de Ação Sancionadora"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 03/12/2026
 

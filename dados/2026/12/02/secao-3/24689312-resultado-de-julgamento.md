@@ -1,15 +1,20 @@
 ---
-id: "52446428"
-id_materia: "24689312"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52446428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA/Secretaria Regional de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446428"
+id_materia: "24689312"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "154"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA/Secretaria Regional de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 02/12/2026
 

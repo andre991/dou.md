@@ -1,15 +1,20 @@
 ---
-id: "52506510"
-id_materia: "24701358"
-titulo: "EXTRATO DE CONTRATO Nº 74/2026 - UASG 323102"
+id: "dou:52506510"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 74/2026 - UASG 323102"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506510"
+id_materia: "24701358"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "126"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

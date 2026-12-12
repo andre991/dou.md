@@ -1,15 +1,20 @@
 ---
-id: "52519683"
-id_materia: "24715024"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52519683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Imperatriz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519683"
+id_materia: "24715024"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "204"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Imperatriz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 07/12/2026
 

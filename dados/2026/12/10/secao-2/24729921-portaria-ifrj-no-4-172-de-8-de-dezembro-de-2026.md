@@ -1,15 +1,20 @@
 ---
-id: "52579847"
-id_materia: "24729921"
-titulo: "PORTARIA IFRJ Nº 4.172, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52579847"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IFRJ Nº 4.172, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579847"
+id_materia: "24729921"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "23"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

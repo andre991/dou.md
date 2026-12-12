@@ -1,15 +1,20 @@
 ---
-id: "52466338"
-id_materia: "24692851"
-titulo: "EXTRATO DE CONTRATO ADMINISTRATIVO Nº 20042/2026"
+id: "dou:52466338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO ADMINISTRATIVO Nº 20042/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Maria das Barreiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466338"
+id_materia: "24692851"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "267"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Maria das Barreiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

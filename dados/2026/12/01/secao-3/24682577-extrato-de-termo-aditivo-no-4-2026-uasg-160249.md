@@ -1,15 +1,20 @@
 ---
-id: "52429625"
-id_materia: "24682577"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160249"
+id: "dou:52429625"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160249"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Academia Militar das Agulhas Negras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429625"
+id_materia: "24682577"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Academia Militar das Agulhas Negras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52453281"
-id_materia: "24685334"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 9/2026 - UASG 155910"
+id: "dou:52453281"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 9/2026 - UASG 155910"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Monsenhor João Batista de Carvalho Daltro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453281"
+id_materia: "24685334"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "112"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Monsenhor João Batista de Carvalho Daltro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

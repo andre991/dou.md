@@ -1,15 +1,20 @@
 ---
-id: "52520940"
-id_materia: "24716471"
-titulo: "Extrato de Adesão"
+id: "dou:52520940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "Extrato de Adesão"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Tarrafas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520940"
+id_materia: "24716471"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Tarrafas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 07/12/2026
 

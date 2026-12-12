@@ -1,15 +1,20 @@
 ---
-id: "52472109"
-id_materia: "24694064"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52472109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Acarape"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472109"
+id_materia: "24694064"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "234"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Acarape"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52427873"
-id_materia: "24683985"
-titulo: "Portaria GABREITOR/IFSUDMG nº 1.273, de 30 de Novembro de 2026"
+id: "dou:52427873"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GABREITOR/IFSUDMG nº 1.273, de 30 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427873"
+id_materia: "24683985"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "27"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

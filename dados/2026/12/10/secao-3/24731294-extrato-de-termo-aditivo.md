@@ -1,15 +1,20 @@
 ---
-id: "52581823"
-id_materia: "24731294"
-titulo: "extrato de termo aditivo"
+id: "dou:52581823"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "extrato de termo aditivo"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581823"
+id_materia: "24731294"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "157"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

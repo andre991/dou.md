@@ -1,15 +1,20 @@
 ---
-id: "52502296"
-id_materia: "24698333"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52502296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-04"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502296"
+id_materia: "24698333"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

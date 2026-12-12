@@ -1,15 +1,20 @@
 ---
-id: "52430084"
-id_materia: "24683670"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158565"
+id: "dou:52430084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158565"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430084"
+id_materia: "24683670"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "71"
-orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

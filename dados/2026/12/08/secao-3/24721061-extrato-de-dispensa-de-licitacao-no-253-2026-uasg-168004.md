@@ -1,15 +1,20 @@
 ---
-id: "52540654"
-id_materia: "24721061"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 253/2026 - UASG 168004"
+id: "dou:52540654"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 253/2026 - UASG 168004"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica Presidente Vargas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540654"
+id_materia: "24721061"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica Presidente Vargas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 08/12/2026
 

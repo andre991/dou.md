@@ -1,16 +1,22 @@
 ---
-id: "52469866"
-id_materia: "24692050"
-titulo: "RESOLUÇÃO CREF27/RR Nº 7, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52469866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF27/RR Nº 7, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+resumo: "Dispõe sobre os procedimentos para criação, instalação e funcionamento das Câmaras Permanentes e Temporárias do Conselho Regional de Educação Física da 27ª Região - CREF27/RR."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=310"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469866"
+id_materia: "24692050"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "310"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 ementa: "Dispõe sobre os procedimentos para criação, instalação e funcionamento das Câmaras Permanentes e Temporárias do Conselho Regional de Educação Física da 27ª Região - CREF27/RR."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=310"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

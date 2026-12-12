@@ -1,15 +1,20 @@
 ---
-id: "52546152"
-id_materia: "24724074"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+id: "dou:52546152"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Campinápolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546152"
+id_materia: "24724074"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "211"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Campinápolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52456203"
-id_materia: "24684529"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 200406"
+id: "dou:52456203"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 200406"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria Técnico-Científica/Instituto Nacional de Criminalística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456203"
+id_materia: "24684529"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "158"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria Técnico-Científica/Instituto Nacional de Criminalística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

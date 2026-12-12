@@ -1,15 +1,20 @@
 ---
-id: "52423403"
-id_materia: "24682458"
-titulo: "EDITAL Nº 27/2026 GAB-ACA/DG-ACA/ACARAU-IFCE"
+id: "dou:52423403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 27/2026 GAB-ACA/DG-ACA/ACARAU-IFCE"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Acaraú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423403"
+id_materia: "24682458"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "34"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Acaraú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

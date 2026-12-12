@@ -1,15 +1,20 @@
 ---
-id: "52514859"
-id_materia: "24713293"
-titulo: "RESOLUÇÃO CREF4/SP Nº 223, de 28 de novembro de 2026"
+id: "dou:52514859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF4/SP Nº 223, de 28 de novembro de 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=379"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514859"
+id_materia: "24713293"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "379"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=379"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

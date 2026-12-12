@@ -1,15 +1,20 @@
 ---
-id: "52544672"
-id_materia: "24722584"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52544672"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544672"
+id_materia: "24722584"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 08/12/2026
 

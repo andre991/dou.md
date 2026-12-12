@@ -1,15 +1,20 @@
 ---
-id: "52600695"
-id_materia: "24732371"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52600695"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/SECRETARIA MUNICIPAL DE HABITAÇÃO E REGULARIZAÇÃO FUNDIÁRIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600695"
+id_materia: "24732371"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "259"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/SECRETARIA MUNICIPAL DE HABITAÇÃO E REGULARIZAÇÃO FUNDIÁRIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 11/12/2026
 

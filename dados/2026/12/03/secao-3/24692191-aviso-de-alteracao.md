@@ -1,15 +1,20 @@
 ---
-id: "52479126"
-id_materia: "24692191"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52479126"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479126"
+id_materia: "24692191"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "32"
-orgao: "Ministério da Defesa/Comando do Exército/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

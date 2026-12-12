@@ -1,15 +1,20 @@
 ---
-id: "52495417"
-id_materia: "24701051"
-titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO"
+id: "dou:52495417"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495417"
+id_materia: "24701051"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 04/12/2026
 

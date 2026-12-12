@@ -1,15 +1,20 @@
 ---
-id: "52454526"
-id_materia: "24687004"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 155902"
+id: "dou:52454526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 155902"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/FILIAL HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO PARANÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454526"
+id_materia: "24687004"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "109"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/FILIAL HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO PARANÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

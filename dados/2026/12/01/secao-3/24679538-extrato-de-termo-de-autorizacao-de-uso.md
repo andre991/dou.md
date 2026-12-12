@@ -1,15 +1,20 @@
 ---
-id: "52415712"
-id_materia: "24679538"
-titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO DE USO"
+id: "dou:52415712"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Autorização"
+titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO DE USO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Guarapuava"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415712"
+id_materia: "24679538"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "72"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Guarapuava"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Autorização — DOU 01/12/2026
 

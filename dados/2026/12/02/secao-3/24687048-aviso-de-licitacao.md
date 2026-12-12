@@ -1,15 +1,20 @@
 ---
-id: "52442658"
-id_materia: "24687048"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52442658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442658"
+id_materia: "24687048"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "225"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

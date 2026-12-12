@@ -1,15 +1,20 @@
 ---
-id: "52436057"
-id_materia: "24676008"
-titulo: "Aviso de Licitação"
+id: "dou:52436057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "Aviso de Licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Marcos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436057"
+id_materia: "24676008"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "304"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Marcos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 02/12/2026
 

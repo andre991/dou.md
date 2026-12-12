@@ -1,15 +1,20 @@
 ---
-id: "52524872"
-id_materia: "24718113"
-titulo: "Aviso de Adjudicação e Homologação"
+id: "dou:52524872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Adjudicação e Homologação"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Taboão da Serra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524872"
+id_materia: "24718113"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "260"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Taboão da Serra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

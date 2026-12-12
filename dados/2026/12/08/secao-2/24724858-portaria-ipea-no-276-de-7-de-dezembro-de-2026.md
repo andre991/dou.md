@@ -1,15 +1,20 @@
 ---
-id: "52547853"
-id_materia: "24724858"
-titulo: "PORTARIA IPEA Nº 276, DE 7 DE DEZEMBRO DE  2026"
+id: "dou:52547853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IPEA Nº 276, DE 7 DE DEZEMBRO DE  2026"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547853"
+id_materia: "24724858"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "40"
-orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

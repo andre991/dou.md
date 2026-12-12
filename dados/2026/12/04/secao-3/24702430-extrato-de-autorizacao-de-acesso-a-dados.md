@@ -1,15 +1,20 @@
 ---
-id: "52498710"
-id_materia: "24702430"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS"
+id: "dou:52498710"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498710"
+id_materia: "24702430"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

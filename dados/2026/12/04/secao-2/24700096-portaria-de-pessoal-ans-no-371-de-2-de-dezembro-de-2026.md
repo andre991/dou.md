@@ -1,15 +1,20 @@
 ---
-id: "52493733"
-id_materia: "24700096"
-titulo: "PORTARIA DE PESSOAL ANS Nº 371, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52493733"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANS Nº 371, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493733"
+id_materia: "24700096"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

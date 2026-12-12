@@ -1,16 +1,22 @@
 ---
-id: "52478124"
-id_materia: "24697507"
-titulo: "PORTARIA MEC Nº 836, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52478124"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 836, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Estabelece procedimentos de supervisão dos cursos de graduação em Medicina com Conceito Enamed insatisfatório no âmbito do Sistema Federal de Ensino."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478124"
+id_materia: "24697507"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-B"
 pagina: "1"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Estabelece procedimentos de supervisão dos cursos de graduação em Medicina com Conceito Enamed insatisfatório no âmbito do Sistema Federal de Ensino."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

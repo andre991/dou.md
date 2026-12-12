@@ -1,15 +1,20 @@
 ---
-id: "52558322"
-id_materia: "24722121"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52558322"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Granja"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558322"
+id_materia: "24722121"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "250"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Granja"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 09/12/2026
 

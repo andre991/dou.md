@@ -1,15 +1,20 @@
 ---
-id: "52414745"
-id_materia: "24675842"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52414745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414745"
+id_materia: "24675842"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "149"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

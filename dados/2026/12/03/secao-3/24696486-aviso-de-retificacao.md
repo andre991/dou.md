@@ -1,15 +1,20 @@
 ---
-id: "52473741"
-id_materia: "24696486"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52473741"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE CASTANHAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473741"
+id_materia: "24696486"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "260"
-orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE CASTANHAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 03/12/2026
 

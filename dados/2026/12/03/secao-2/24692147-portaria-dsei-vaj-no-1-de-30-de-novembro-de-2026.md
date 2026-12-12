@@ -1,15 +1,20 @@
 ---
-id: "52465327"
-id_materia: "24692147"
-titulo: "PORTARIA  DSEI/VAJ Nº 1, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52465327"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  DSEI/VAJ Nº 1, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Vale do Javari/Serviço de Contratação de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465327"
+id_materia: "24692147"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "44"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Vale do Javari/Serviço de Contratação de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

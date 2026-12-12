@@ -1,15 +1,20 @@
 ---
-id: "52577407"
-id_materia: "24727956"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52577407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-10"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRANSPORTADORES AUTONOMOS DE CARGAS DE IJUI E REGIÃO DO NOROESTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577407"
+id_materia: "24727956"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRANSPORTADORES AUTONOMOS DE CARGAS DE IJUI E REGIÃO DO NOROESTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

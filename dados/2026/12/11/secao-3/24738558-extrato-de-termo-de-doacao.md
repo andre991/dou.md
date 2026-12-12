@@ -1,15 +1,20 @@
 ---
-id: "52608449"
-id_materia: "24738558"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52608449"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608449"
+id_materia: "24738558"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "149"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

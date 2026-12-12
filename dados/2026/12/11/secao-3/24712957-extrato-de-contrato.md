@@ -1,15 +1,20 @@
 ---
-id: "52601724"
-id_materia: "24712957"
-titulo: "Extrato de Contrato"
+id: "dou:52601724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601724"
+id_materia: "24712957"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "118"
-orgao: "Ministério da Fazenda/Casa da Moeda do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

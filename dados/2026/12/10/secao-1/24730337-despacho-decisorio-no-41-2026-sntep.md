@@ -1,15 +1,20 @@
 ---
-id: "52579060"
-id_materia: "24730337"
-titulo: "Despacho Decisório nº 41/2026/SNTEP"
+id: "dou:52579060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho Decisório nº 41/2026/SNTEP"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579060"
+id_materia: "24730337"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "121"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

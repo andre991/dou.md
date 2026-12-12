@@ -1,16 +1,22 @@
 ---
-id: "52544084"
-id_materia: "24722813"
-titulo: "Portaria GM - MPOR Nº 69, DE 30 DE novembro DE 2026"
+id: "dou:52544084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM - MPOR Nº 69, DE 30 DE novembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério de Portos e Aeroportos/Gabinete do Ministro"
+resumo: "Autoriza a celebração de contrato comercial que envolve a cessão de espaço no complexo aeroportuário, com prazo superior ao período de vigência da concessão, entre Concessionária do Bloco Central S.A. - Aeroporto de Goiânia/GO e VBR I Gestão e Projetos Ltda."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544084"
+id_materia: "24722813"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "7"
-orgao: "Ministério de Portos e Aeroportos/Gabinete do Ministro"
 ementa: "Autoriza a celebração de contrato comercial que envolve a cessão de espaço no complexo aeroportuário, com prazo superior ao período de vigência da concessão, entre Concessionária do Bloco Central S.A. - Aeroporto de Goiânia/GO e VBR I Gestão e Projetos Ltda."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

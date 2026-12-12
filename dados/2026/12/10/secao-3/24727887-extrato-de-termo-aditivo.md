@@ -1,15 +1,20 @@
 ---
-id: "52581301"
-id_materia: "24727887"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52581301"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO TOCANTINS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581301"
+id_materia: "24727887"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "173"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO TOCANTINS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

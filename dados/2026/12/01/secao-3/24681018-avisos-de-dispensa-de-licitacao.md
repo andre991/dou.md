@@ -1,15 +1,20 @@
 ---
-id: "52419994"
-id_materia: "24681018"
-titulo: "AVISOS DE DISPENSA  DE LICITAÇÃO"
+id: "dou:52419994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE DISPENSA  DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Santiago"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419994"
+id_materia: "24681018"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "218"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Santiago"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

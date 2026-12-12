@@ -1,15 +1,20 @@
 ---
-id: "52516170"
-id_materia: "24714111"
-titulo: "EXTRATO DE APOSTILAMENTOS"
+id: "dou:52516170"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Juarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516170"
+id_materia: "24714111"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "263"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Juarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

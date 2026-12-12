@@ -1,15 +1,20 @@
 ---
-id: "52427585"
-id_materia: "24683850"
-titulo: "EXTRATO DE EXTINÇÃO DE CONTRATO Nº 42/2026"
+id: "dou:52427585"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE EXTINÇÃO DE CONTRATO Nº 42/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE LUIZIÂNIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427585"
+id_materia: "24683850"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "227"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE LUIZIÂNIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

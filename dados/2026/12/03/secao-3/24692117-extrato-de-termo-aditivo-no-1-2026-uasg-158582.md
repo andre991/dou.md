@@ -1,15 +1,20 @@
 ---
-id: "52481768"
-id_materia: "24692117"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158582"
+id: "dou:52481768"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158582"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Avaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481768"
+id_materia: "24692117"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "87"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Avaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

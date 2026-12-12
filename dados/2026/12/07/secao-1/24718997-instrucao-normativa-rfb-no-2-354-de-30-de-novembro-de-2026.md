@@ -1,16 +1,22 @@
 ---
-id: "52529327"
-id_materia: "24718997"
-titulo: "INStrução normativa rfb Nº 2.354, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52529327"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INStrução normativa rfb Nº 2.354, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Altera a Instrução Normativa RFB nº 2.172, de 9 de janeiro de 2024, que dispõe sobre o Cadastro de Pessoas Físicas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529327"
+id_materia: "24718997"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "104"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Altera a Instrução Normativa RFB nº 2.172, de 9 de janeiro de 2024, que dispõe sobre o Cadastro de Pessoas Físicas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 07/12/2026
 

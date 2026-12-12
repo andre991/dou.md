@@ -1,15 +1,20 @@
 ---
-id: "52492655"
-id_materia: "24698965"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52492655"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Associação Nacional dos Servidores do Judiciário Federal - ANAJUSTRA FEDERAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492655"
+id_materia: "24698965"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "177"
-orgao: "Ineditoriais/Associação Nacional dos Servidores do Judiciário Federal - ANAJUSTRA FEDERAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 04/12/2026
 

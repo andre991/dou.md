@@ -1,15 +1,20 @@
 ---
-id: "52494916"
-id_materia: "24700770"
-titulo: "RETIFICAÇÃO"
+id: "dou:52494916"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494916"
+id_materia: "24700770"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "70"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

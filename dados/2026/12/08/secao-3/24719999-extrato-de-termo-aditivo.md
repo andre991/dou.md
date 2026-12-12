@@ -1,15 +1,20 @@
 ---
-id: "52538431"
-id_materia: "24719999"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52538431"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538431"
+id_materia: "24719999"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "62"
-orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Administração/Departamento de Licitações/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

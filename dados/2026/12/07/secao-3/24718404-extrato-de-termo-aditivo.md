@@ -1,15 +1,20 @@
 ---
-id: "52524665"
-id_materia: "24718404"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52524665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-07"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524665"
+id_materia: "24718404"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "97"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

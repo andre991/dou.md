@@ -1,15 +1,20 @@
 ---
-id: "52594302"
-id_materia: "24733603"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52594302"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594302"
+id_materia: "24733603"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52493142"
-id_materia: "24698684"
-titulo: "AVISO DE Adiamento da Chamada Pública Nº 15.002/2026-CHP"
+id: "dou:52493142"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE Adiamento da Chamada Pública Nº 15.002/2026-CHP"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ICÓ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493142"
+id_materia: "24698684"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "199"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ICÓ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 04/12/2026
 

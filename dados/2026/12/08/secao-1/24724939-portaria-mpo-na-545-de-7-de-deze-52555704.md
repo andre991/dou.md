@@ -1,15 +1,20 @@
 ---
-id: "52555704"
-id_materia: "24724939"
-titulo: "Portaria MPO nA 545 de 7 de deze"
+id: "dou:52555704"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO nA 545 de 7 de deze"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52555704"
+id_materia: "24724939"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "140"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52604647"
-id_materia: "24735805"
-titulo: "PORTARIA Nº 571/CPesFN, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52604647"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 571/CPesFN, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604647"
+id_materia: "24735805"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

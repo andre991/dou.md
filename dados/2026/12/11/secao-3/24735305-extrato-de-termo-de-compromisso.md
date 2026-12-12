@@ -1,15 +1,20 @@
 ---
-id: "52600179"
-id_materia: "24735305"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+id: "dou:52600179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Corte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600179"
+id_materia: "24735305"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Corte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 11/12/2026
 

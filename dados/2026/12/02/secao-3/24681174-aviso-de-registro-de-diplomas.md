@@ -1,15 +1,20 @@
 ---
-id: "52436123"
-id_materia: "24681174"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52436123"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-02"
+orgao: "Ineditoriais/SAINT PAUL EDUCACIONAL LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436123"
+id_materia: "24681174"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "229"
-orgao: "Ineditoriais/SAINT PAUL EDUCACIONAL LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 02/12/2026
 

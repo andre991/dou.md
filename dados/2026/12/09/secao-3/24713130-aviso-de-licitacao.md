@@ -1,15 +1,20 @@
 ---
-id: "52557761"
-id_materia: "24713130"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52557761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE VÁRZEA DA PALMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=269"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557761"
+id_materia: "24713130"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "269"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE VÁRZEA DA PALMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=269"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 09/12/2026
 

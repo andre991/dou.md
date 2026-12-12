@@ -1,15 +1,20 @@
 ---
-id: "52468228"
-id_materia: "24687703"
-titulo: "EDITAL DE CITAÇÃO/NOTIFICAÇÃO"
+id: "dou:52468228"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO/NOTIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 20ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468228"
+id_materia: "24687703"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "213"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 20ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 03/12/2026
 

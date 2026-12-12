@@ -1,15 +1,20 @@
 ---
-id: "52607990"
-id_materia: "24738139"
-titulo: "EXTRATO DE CONTRATO Nº 127-2025"
+id: "dou:52607990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE CONTRATO Nº 127-2025"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Muqui"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607990"
+id_materia: "24738139"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "231"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Muqui"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 11/12/2026
 

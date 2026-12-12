@@ -1,15 +1,20 @@
 ---
-id: "52470860"
-id_materia: "24695184"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52470860"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Eldorado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470860"
+id_materia: "24695184"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "248"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Eldorado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

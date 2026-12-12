@@ -1,15 +1,20 @@
 ---
-id: "52495318"
-id_materia: "24701017"
-titulo: "EXTRATOS DE CONVÊNIOS"
+id: "dou:52495318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATOS DE CONVÊNIOS"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495318"
+id_materia: "24701017"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "72"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

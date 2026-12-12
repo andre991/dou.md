@@ -1,15 +1,20 @@
 ---
-id: "52518409"
-id_materia: "24715545"
-titulo: "ATOS DECLARATÓRIOS CVM DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52518409"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATOS DECLARATÓRIOS CVM DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Supervisão de Investidores Institucionais/Gerência de Acompanhamento de Investidores Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518409"
+id_materia: "24715545"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "115"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Supervisão de Investidores Institucionais/Gerência de Acompanhamento de Investidores Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 07/12/2026
 

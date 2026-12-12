@@ -1,16 +1,22 @@
 ---
-id: "52579249"
-id_materia: "24729998"
-titulo: "ATO COTEPE/ICMS Nº 132, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52579249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Normativo"
+titulo: "ATO COTEPE/ICMS Nº 132, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
+resumo: "Altera o Ato COTEPE/ICMS nº 25, de 7 de junho de 2021, que divulga relação de contribuintes do ICMS, autores da encomenda e industrializadores, credenciados pelas unidades federadas para usufruírem do tratamento diferenciado previsto no Ajuste SINIEF 01/21."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579249"
+id_materia: "24729998"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "86"
-orgao: "Ministério da Fazenda/Conselho Nacional de Política Fazendária"
 ementa: "Altera o Ato COTEPE/ICMS nº 25, de 7 de junho de 2021, que divulga relação de contribuintes do ICMS, autores da encomenda e industrializadores, credenciados pelas unidades federadas para usufruírem do tratamento diferenciado previsto no Ajuste SINIEF 01/21."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Normativo — DOU 10/12/2026
 

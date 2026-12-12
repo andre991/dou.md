@@ -1,15 +1,20 @@
 ---
-id: "52609676"
-id_materia: "24737965"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52609676"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itaparica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609676"
+id_materia: "24737965"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "223"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itaparica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

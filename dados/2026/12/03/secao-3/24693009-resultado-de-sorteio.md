@@ -1,15 +1,20 @@
 ---
-id: "52466482"
-id_materia: "24693009"
-titulo: "RESULTADO DE SORTEIO"
+id: "dou:52466482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE SORTEIO"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Subsecretaria de Assuntos Administrativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466482"
+id_materia: "24693009"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "41"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Subsecretaria de Assuntos Administrativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

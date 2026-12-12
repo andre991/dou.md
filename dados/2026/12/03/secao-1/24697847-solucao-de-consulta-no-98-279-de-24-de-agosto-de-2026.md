@@ -1,15 +1,20 @@
 ---
-id: "52478949"
-id_materia: "24697847"
-titulo: "SOLUÇÃO DE CONSULTA Nº 98.279, DE 24 DE AGOSTO DE 2026"
+id: "dou:52478949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 98.279, DE 24 DE AGOSTO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478949"
+id_materia: "24697847"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "139"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 03/12/2026
 

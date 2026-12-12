@@ -1,15 +1,20 @@
 ---
-id: "52526570"
-id_materia: "24713554"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160529"
+id: "dou:52526570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160529"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Ciência e Tecnologia/Diretoria de Fabricação/Arsenal de Guerra de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526570"
+id_materia: "24713554"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Ciência e Tecnologia/Diretoria de Fabricação/Arsenal de Guerra de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

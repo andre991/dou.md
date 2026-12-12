@@ -1,15 +1,20 @@
 ---
-id: "52421926"
-id_materia: "24681885"
-titulo: "ATO  Nº 2, DE 11 DE AGOSTO DE 2026"
+id: "dou:52421926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO  Nº 2, DE 11 DE AGOSTO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Departamento de Engenharia de Saúde Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421926"
+id_materia: "24681885"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "70"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Departamento de Engenharia de Saúde Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

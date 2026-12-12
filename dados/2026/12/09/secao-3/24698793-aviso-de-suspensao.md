@@ -1,15 +1,20 @@
 ---
-id: "52558328"
-id_materia: "24698793"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52558328"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=297"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558328"
+id_materia: "24698793"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "297"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=297"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 09/12/2026
 

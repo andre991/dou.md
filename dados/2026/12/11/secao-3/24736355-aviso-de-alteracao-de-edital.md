@@ -1,15 +1,20 @@
 ---
-id: "52622082"
-id_materia: "24736355"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52622082"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Base Naval de Val-de-Cães"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622082"
+id_materia: "24736355"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Base Naval de Val-de-Cães"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

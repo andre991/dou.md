@@ -1,15 +1,20 @@
 ---
-id: "52544937"
-id_materia: "24723263"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº  16918/2026/SEABP/COAFO/CGARF/DASD"
+id: "dou:52544937"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº  16918/2026/SEABP/COAFO/CGARF/DASD"
+data: "2026-12-08"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento/Serviço de Apoio para Bolsas no País"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544937"
+id_materia: "24723263"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento/Serviço de Apoio para Bolsas no País"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

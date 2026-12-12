@@ -1,15 +1,20 @@
 ---
-id: "52493787"
-id_materia: "24700127"
-titulo: "PORTARIA Nº 6.930/PROGEP/IFNMG, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52493787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 6.930/PROGEP/IFNMG, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493787"
+id_materia: "24700127"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "24"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

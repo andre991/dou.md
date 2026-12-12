@@ -1,15 +1,20 @@
 ---
-id: "52559955"
-id_materia: "24725486"
-titulo: "ALVARÁ Nº 4.791, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52559955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Alvará"
+titulo: "ALVARÁ Nº 4.791, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559955"
+id_materia: "24725486"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "124"
-orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Alvará — DOU 09/12/2026
 

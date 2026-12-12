@@ -1,15 +1,20 @@
 ---
-id: "52493824"
-id_materia: "24700150"
-titulo: "EDITAL Nº 42, de 2 DE DEZEMBRO DE 2026"
+id: "dou:52493824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 42, de 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Araguatins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493824"
+id_materia: "24700150"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Araguatins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 04/12/2026
 

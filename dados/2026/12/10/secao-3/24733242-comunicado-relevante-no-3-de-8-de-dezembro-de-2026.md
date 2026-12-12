@@ -1,15 +1,20 @@
 ---
-id: "52585727"
-id_materia: "24733242"
-titulo: "COMUNICADO RELEVANTE Nº 3, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52585727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO RELEVANTE Nº 3, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585727"
+id_materia: "24733242"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "152"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 10/12/2026
 

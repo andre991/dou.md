@@ -1,16 +1,22 @@
 ---
-id: "52590723"
-id_materia: "24735062"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/BHE/MG Nº 74, De 9 de DEZEMBRO DE 2026"
+id: "dou:52590723"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/BHE/MG Nº 74, De 9 de DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Alfândega da Receita Federal do Brasil em Belo Horizonte"
+resumo: "Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590723"
+id_materia: "24735062"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "96"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Alfândega da Receita Federal do Brasil em Belo Horizonte"
 ementa: "Inclusão de interessados no Cadastro de Ajudante de Despachante Aduaneiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 10/12/2026
 

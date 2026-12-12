@@ -1,15 +1,20 @@
 ---
-id: "52560927"
-id_materia: "24725835"
-titulo: "PORTARIA Nº 96, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52560927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 96, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Secretaria de Educação Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560927"
+id_materia: "24725835"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "13"
-orgao: "Ministério da Educação/Secretaria de Educação Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52601601"
-id_materia: "24692950"
-titulo: "extrato de registro de preços"
+id: "dou:52601601"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "extrato de registro de preços"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601601"
+id_materia: "24692950"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "216"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 11/12/2026
 

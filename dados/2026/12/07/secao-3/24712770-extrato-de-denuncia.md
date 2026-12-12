@@ -1,15 +1,20 @@
 ---
-id: "52512044"
-id_materia: "24712770"
-titulo: "EXTRATO  DE DENÚNCIA"
+id: "dou:52512044"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Denúncia"
+titulo: "EXTRATO  DE DENÚNCIA"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512044"
+id_materia: "24712770"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "59"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Denúncia — DOU 07/12/2026
 

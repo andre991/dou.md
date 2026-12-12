@@ -1,15 +1,20 @@
 ---
-id: "52430201"
-id_materia: "24679344"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 240114"
+id: "dou:52430201"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 240114"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional do Semiárido"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430201"
+id_materia: "24679344"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional do Semiárido"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

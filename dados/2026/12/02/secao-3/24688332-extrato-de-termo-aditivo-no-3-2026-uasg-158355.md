@@ -1,15 +1,20 @@
 ---
-id: "52454202"
-id_materia: "24688332"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158355"
+id: "dou:52454202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158355"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454202"
+id_materia: "24688332"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "79"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

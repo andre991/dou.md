@@ -1,15 +1,20 @@
 ---
-id: "52567556"
-id_materia: "24728785"
-titulo: "PORTARIA Nº 128.450, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52567556"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.450, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Banco Central do Brasil/Área de Cidadania e Supervisão de Conduta/Departamento de Comunicação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567556"
+id_materia: "24728785"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "55"
-orgao: "Banco Central do Brasil/Área de Cidadania e Supervisão de Conduta/Departamento de Comunicação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

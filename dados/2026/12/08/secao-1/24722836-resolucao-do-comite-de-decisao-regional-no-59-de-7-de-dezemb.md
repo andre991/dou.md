@@ -1,16 +1,22 @@
 ---
-id: "52544144"
-id_materia: "24722836"
-titulo: "Resolução do Comitê de Decisão Regional  Nº 59, DE 7 DE dezembro DE 2026"
+id: "dou:52544144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução do Comitê de Decisão Regional  Nº 59, DE 7 DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Paraná/Comitê de Decisão Regional  do Paraná"
+resumo: "Regularização ocupacional em lotes de Projetos de Assentamento, no estado do Paraná."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544144"
+id_materia: "24722836"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "82"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Paraná/Comitê de Decisão Regional  do Paraná"
 ementa: "Regularização ocupacional em lotes de Projetos de Assentamento, no estado do Paraná."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 08/12/2026
 

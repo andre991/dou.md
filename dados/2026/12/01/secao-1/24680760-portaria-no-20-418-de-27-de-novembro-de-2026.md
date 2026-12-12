@@ -1,15 +1,20 @@
 ---
-id: "52419319"
-id_materia: "24680760"
-titulo: "PORTARIA Nº 20.418, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52419319"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.418, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Operadores 135"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419319"
+id_materia: "24680760"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "190"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Operadores 135"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

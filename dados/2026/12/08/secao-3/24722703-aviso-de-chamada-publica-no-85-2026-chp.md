@@ -1,15 +1,20 @@
 ---
-id: "52544684"
-id_materia: "24722703"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 85/2026-CHP"
+id: "dou:52544684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 85/2026-CHP"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544684"
+id_materia: "24722703"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 08/12/2026
 

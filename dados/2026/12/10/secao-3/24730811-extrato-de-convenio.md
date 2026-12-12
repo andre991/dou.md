@@ -1,15 +1,20 @@
 ---
-id: "52576903"
-id_materia: "24730811"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52576903"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576903"
+id_materia: "24730811"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "159"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

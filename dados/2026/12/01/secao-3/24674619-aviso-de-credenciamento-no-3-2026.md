@@ -1,15 +1,20 @@
 ---
-id: "52418323"
-id_materia: "24674619"
-titulo: "AVISO DE  CREDENCIAMENTO Nº 3/2026"
+id: "dou:52418323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE  CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Senador La Rocque"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418323"
+id_materia: "24674619"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "182"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Senador La Rocque"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 01/12/2026
 

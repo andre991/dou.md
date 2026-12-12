@@ -1,15 +1,20 @@
 ---
-id: "52577401"
-id_materia: "24729828"
-titulo: "RETIFICAÇÃO"
+id: "dou:52577401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Hospital Naval Marcílio Dias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577401"
+id_materia: "24729828"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "31"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Hospital Naval Marcílio Dias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 10/12/2026
 

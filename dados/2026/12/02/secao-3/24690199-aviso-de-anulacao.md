@@ -1,15 +1,20 @@
 ---
-id: "52448879"
-id_materia: "24690199"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52448879"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448879"
+id_materia: "24690199"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "270"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 02/12/2026
 

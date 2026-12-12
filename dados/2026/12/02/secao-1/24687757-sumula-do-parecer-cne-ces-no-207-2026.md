@@ -1,15 +1,20 @@
 ---
-id: "52443339"
-id_materia: "24687757"
-titulo: "SÚMULA DO PARECER CNE/CES nº 207/2026"
+id: "dou:52443339"
+fonte: "dou"
+categoria: "ato"
 tipo: "Súmula"
+titulo: "SÚMULA DO PARECER CNE/CES nº 207/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Conselho Nacional de Educação/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443339"
+id_materia: "24687757"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "96"
-orgao: "Ministério da Educação/Conselho Nacional de Educação/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Súmula — DOU 02/12/2026
 

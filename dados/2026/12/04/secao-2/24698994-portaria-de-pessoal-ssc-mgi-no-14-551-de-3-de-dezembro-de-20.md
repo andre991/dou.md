@@ -1,15 +1,20 @@
 ---
-id: "52491281"
-id_materia: "24698994"
-titulo: "PORTARIA DE PESSOAL SSC/MGI Nº 14.551, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52491281"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SSC/MGI Nº 14.551, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491281"
+id_materia: "24698994"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "52"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

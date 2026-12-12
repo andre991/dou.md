@@ -1,15 +1,20 @@
 ---
-id: "52438421"
-id_materia: "24685733"
-titulo: "ATO Nº 1.994, de 25 de novembro de 2026"
+id: "dou:52438421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 1.994, de 25 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438421"
+id_materia: "24685733"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "35"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

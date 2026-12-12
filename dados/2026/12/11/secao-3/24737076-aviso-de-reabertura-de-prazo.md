@@ -1,15 +1,20 @@
 ---
-id: "52606630"
-id_materia: "24737076"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52606630"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Reabertura de Prazo"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606630"
+id_materia: "24737076"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "120"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Empresa de Tecnologia e Informações da Previdência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Reabertura de Prazo — DOU 11/12/2026
 

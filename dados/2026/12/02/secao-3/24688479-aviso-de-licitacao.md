@@ -1,15 +1,20 @@
 ---
-id: "52446053"
-id_materia: "24688479"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52446053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Marataízes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446053"
+id_materia: "24688479"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "254"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Marataízes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

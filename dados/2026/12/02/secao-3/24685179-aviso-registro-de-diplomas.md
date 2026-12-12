@@ -1,15 +1,20 @@
 ---
-id: "52441125"
-id_materia: "24685179"
-titulo: "AVISO REGISTRO DE DIPLOMAS"
+id: "dou:52441125"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO REGISTRO DE DIPLOMAS"
+data: "2026-12-02"
+orgao: "Ineditoriais/AESO-ENSINO SUPERIOR DE OLINDA LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441125"
+id_materia: "24685179"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "228"
-orgao: "Ineditoriais/AESO-ENSINO SUPERIOR DE OLINDA LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 02/12/2026
 

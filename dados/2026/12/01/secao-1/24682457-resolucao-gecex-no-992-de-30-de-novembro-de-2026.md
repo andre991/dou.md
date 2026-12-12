@@ -1,16 +1,22 @@
 ---
-id: "52423406"
-id_materia: "24682457"
-titulo: "RESOLUÇÃO GECEX Nº 992, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52423406"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 992, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Altera o Anexo Único da Resolução Gecex nº 311, de 24 de fevereiro de 2022, para fins de concessão e revogação de Ex-tarifários para produtos automotivos grafados na Nomenclatura Comum do Mercosul como Bens de Capital."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423406"
+id_materia: "24682457"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Altera o Anexo Único da Resolução Gecex nº 311, de 24 de fevereiro de 2022, para fins de concessão e revogação de Ex-tarifários para produtos automotivos grafados na Nomenclatura Comum do Mercosul como Bens de Capital."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

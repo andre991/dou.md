@@ -1,15 +1,20 @@
 ---
-id: "52601019"
-id_materia: "24736488"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52601019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/Federação Nacional do Fisco Estadual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601019"
+id_materia: "24736488"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "199"
-orgao: "Ineditoriais/Federação Nacional do Fisco Estadual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 11/12/2026
 

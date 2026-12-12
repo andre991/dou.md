@@ -1,15 +1,20 @@
 ---
-id: "52622571"
-id_materia: "24739216"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52622571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622571"
+id_materia: "24739216"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "29"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

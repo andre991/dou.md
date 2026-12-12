@@ -1,16 +1,22 @@
 ---
-id: "52525318"
-id_materia: "24718662"
-titulo: "PORTARIA PRESI Nº 310, de 4 de dezembro de 2026"
+id: "dou:52525318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRESI Nº 310, de 4 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região/Presidência/Gabinete da Presidência"
+resumo: "Suspende, de 4 a 11 de dezembro de 2026, os prazos processuais nos processos em que a Caixa Econômica Federal figure como parte ou terceira interessada, em trâmite no Tribunal Regional Federal da 6ª Região e na Seção Judiciária de Minas Gerais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525318"
+id_materia: "24718662"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "369"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 6ª Região/Presidência/Gabinete da Presidência"
 ementa: "Suspende, de 4 a 11 de dezembro de 2026, os prazos processuais nos processos em que a Caixa Econômica Federal figure como parte ou terceira interessada, em trâmite no Tribunal Regional Federal da 6ª Região e na Seção Judiciária de Minas Gerais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

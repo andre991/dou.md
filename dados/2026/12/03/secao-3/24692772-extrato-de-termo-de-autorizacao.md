@@ -1,15 +1,20 @@
 ---
-id: "52466026"
-id_materia: "24692772"
-titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO"
+id: "dou:52466026"
+fonte: "dou"
+categoria: "ato"
 tipo: "Autorização"
+titulo: "EXTRATO DE TERMO DE AUTORIZAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Escola de Aprendizes-Marinheiros de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466026"
+id_materia: "24692772"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "33"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Escola de Aprendizes-Marinheiros de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Autorização — DOU 03/12/2026
 

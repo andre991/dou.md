@@ -1,15 +1,20 @@
 ---
-id: "52504455"
-id_materia: "24701601"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52504455"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504455"
+id_materia: "24701601"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "107"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

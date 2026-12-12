@@ -1,15 +1,20 @@
 ---
-id: "52566869"
-id_materia: "24727996"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52566869"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566869"
+id_materia: "24727996"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "245"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52445031"
-id_materia: "24688556"
-titulo: "ATOS DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52445031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Legislativo/Câmara dos Deputados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445031"
+id_materia: "24688556"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "66"
-orgao: "Poder Legislativo/Câmara dos Deputados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

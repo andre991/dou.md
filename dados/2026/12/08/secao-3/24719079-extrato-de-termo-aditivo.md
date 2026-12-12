@@ -1,15 +1,20 @@
 ---
-id: "52542878"
-id_materia: "24719079"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52542878"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542878"
+id_materia: "24719079"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "192"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52529976"
-id_materia: "24715364"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 41/2026 - UASG 403201"
+id: "dou:52529976"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 41/2026 - UASG 403201"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Fundação Nacional de Artes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529976"
+id_materia: "24715364"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "20"
-orgao: "Ministério da Cultura/Fundação Nacional de Artes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

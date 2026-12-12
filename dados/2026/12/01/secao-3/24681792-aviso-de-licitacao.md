@@ -1,15 +1,20 @@
 ---
-id: "52421992"
-id_materia: "24681792"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52421992"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Governador Mangabeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421992"
+id_materia: "24681792"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "166"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Governador Mangabeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 01/12/2026
 

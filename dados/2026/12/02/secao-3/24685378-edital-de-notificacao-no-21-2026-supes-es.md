@@ -1,15 +1,20 @@
 ---
-id: "52437839"
-id_materia: "24685378"
-titulo: "Edital de Notificação nº 21/2026 - Supes-ES"
+id: "dou:52437839"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Notificação nº 21/2026 - Supes-ES"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437839"
+id_materia: "24685378"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "166"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

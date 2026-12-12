@@ -1,15 +1,20 @@
 ---
-id: "52542845"
-id_materia: "24680758"
-titulo: "extrato DE TERMO ADITIVO"
+id: "dou:52542845"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "extrato DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542845"
+id_materia: "24680758"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "190"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

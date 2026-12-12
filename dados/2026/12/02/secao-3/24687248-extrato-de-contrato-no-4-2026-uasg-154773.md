@@ -1,15 +1,20 @@
 ---
-id: "52458078"
-id_materia: "24687248"
-titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 154773"
+id: "dou:52458078"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 154773"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Campus Santana do Livramento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458078"
+id_materia: "24687248"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "85"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Campus Santana do Livramento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

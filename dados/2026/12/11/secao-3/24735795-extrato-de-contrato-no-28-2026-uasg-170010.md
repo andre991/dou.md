@@ -1,15 +1,20 @@
 ---
-id: "52622784"
-id_materia: "24735795"
-titulo: "EXTRATO DE CONTRATO Nº 28/2026 - UASG 170010"
+id: "dou:52622784"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 28/2026 - UASG 170010"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Gestão Corporativa/Coordenação-Geral de Programação e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622784"
+id_materia: "24735795"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "110"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Gestão Corporativa/Coordenação-Geral de Programação e Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

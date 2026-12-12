@@ -1,15 +1,20 @@
 ---
-id: "52447729"
-id_materia: "24689456"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52447729"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447729"
+id_materia: "24689456"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "264"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 02/12/2026
 

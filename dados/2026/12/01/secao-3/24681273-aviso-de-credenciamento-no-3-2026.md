@@ -1,15 +1,20 @@
 ---
-id: "52420519"
-id_materia: "24681273"
-titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+id: "dou:52420519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CAMOCIM DE SÃO FÉLIX"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420519"
+id_materia: "24681273"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CAMOCIM DE SÃO FÉLIX"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

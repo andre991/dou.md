@@ -1,15 +1,20 @@
 ---
-id: "52538815"
-id_materia: "24720031"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52538815"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Bacabal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538815"
+id_materia: "24720031"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "208"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Bacabal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 08/12/2026
 

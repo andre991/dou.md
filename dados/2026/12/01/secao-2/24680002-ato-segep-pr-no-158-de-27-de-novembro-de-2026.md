@@ -1,15 +1,20 @@
 ---
-id: "52417166"
-id_materia: "24680002"
-titulo: "ATO SEGEP.PR Nº 158, de 27 de NOVEMBRO de 2026"
+id: "dou:52417166"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO SEGEP.PR Nº 158, de 27 de NOVEMBRO de 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 20ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417166"
+id_materia: "24680002"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "96"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 20ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52489535"
-id_materia: "24695735"
-titulo: "Extrato de Contrato  nº 73/2026"
+id: "dou:52489535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato  nº 73/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Paranaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489535"
+id_materia: "24695735"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "213"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Paranaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52540621"
-id_materia: "24719795"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52540621"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Laranjal do Jari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540621"
+id_materia: "24719795"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "193"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Laranjal do Jari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

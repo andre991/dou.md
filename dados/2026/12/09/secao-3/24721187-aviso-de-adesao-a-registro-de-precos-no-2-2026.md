@@ -1,15 +1,20 @@
 ---
-id: "52558247"
-id_materia: "24721187"
-titulo: "AVISO DE ADESÃO A  REGISTRO DE PREÇOS Nº 2/2026"
+id: "dou:52558247"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "AVISO DE ADESÃO A  REGISTRO DE PREÇOS Nº 2/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE SANTO EXPEDITO DO SUL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558247"
+id_materia: "24721187"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "286"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE SANTO EXPEDITO DO SUL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 09/12/2026
 

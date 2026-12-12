@@ -1,15 +1,20 @@
 ---
-id: "52479135"
-id_materia: "24693214"
-titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 786700"
+id: "dou:52479135"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 786700"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Hospital Naval de Ladário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479135"
+id_materia: "24693214"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "35"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Hospital Naval de Ladário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

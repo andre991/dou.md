@@ -1,15 +1,20 @@
 ---
-id: "52567547"
-id_materia: "24728789"
-titulo: "Portaria de Pessoal CGGP/FUNAI Nº 400, de 8 de dezembro de 2026"
+id: "dou:52567547"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal CGGP/FUNAI Nº 400, de 8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567547"
+id_materia: "24728789"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "48"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

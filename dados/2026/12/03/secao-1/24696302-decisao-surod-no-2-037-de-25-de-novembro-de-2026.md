@@ -1,15 +1,20 @@
 ---
-id: "52473228"
-id_materia: "24696302"
-titulo: "DECISÃO SUROD Nº 2.037, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52473228"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.037, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473228"
+id_materia: "24696302"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "242"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

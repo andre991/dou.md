@@ -1,15 +1,20 @@
 ---
-id: "52537374"
-id_materia: "24719516"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52537374"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Norte/Centro-Oeste/Gerência Executiva Rio Branco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537374"
+id_materia: "24719516"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "140"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Superintendência Regional Norte/Centro-Oeste/Gerência Executiva Rio Branco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

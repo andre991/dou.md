@@ -1,15 +1,20 @@
 ---
-id: "52601184"
-id_materia: "24727073"
-titulo: "EXTRATO DO TERMO DE COOPERAÇÃO Nº 131/2026"
+id: "dou:52601184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO TERMO DE COOPERAÇÃO Nº 131/2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601184"
+id_materia: "24727073"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "85"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

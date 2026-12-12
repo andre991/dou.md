@@ -1,15 +1,20 @@
 ---
-id: "52607308"
-id_materia: "24737796"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 11/2026"
+id: "dou:52607308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 11/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CRUZEIRO DA FORTALEZA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607308"
+id_materia: "24737796"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "242"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CRUZEIRO DA FORTALEZA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52477371"
-id_materia: "24697323"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52477371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria Executiva/Coordenação-Geral de Cooperação Técnica e Financeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477371"
+id_materia: "24697323"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "38"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria Executiva/Coordenação-Geral de Cooperação Técnica e Financeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52480642"
-id_materia: "24693221"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 19/2026 - UASG 393014"
+id: "dou:52480642"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 19/2026 - UASG 393014"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480642"
+id_materia: "24693221"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "196"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416358"
-id_materia: "24679726"
-titulo: "PORTARIA Nº 39, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52416358"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 39, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Comissão Nacional de Segurança Pública nos Portos, Terminais e Vias Navegáveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416358"
+id_materia: "24679726"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "52"
-orgao: "Ministério da Justiça e Segurança Pública/Comissão Nacional de Segurança Pública nos Portos, Terminais e Vias Navegáveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

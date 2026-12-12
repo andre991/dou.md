@@ -1,15 +1,20 @@
 ---
-id: "52609313"
-id_materia: "24738931"
-titulo: "PORTARIA PRR6 Nº 137, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52609313"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRR6 Nº 137, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria Regional da República da 6ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609313"
+id_materia: "24738931"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "67"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria Regional da República da 6ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

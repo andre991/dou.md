@@ -1,15 +1,20 @@
 ---
-id: "52567445"
-id_materia: "24728521"
-titulo: "AVISO DE ADESÃO DE REGISTRO DE PREÇOS  Nº 22/2026"
+id: "dou:52567445"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE ADESÃO DE REGISTRO DE PREÇOS  Nº 22/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Chapada Gaúcha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567445"
+id_materia: "24728521"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "263"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Chapada Gaúcha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 09/12/2026
 

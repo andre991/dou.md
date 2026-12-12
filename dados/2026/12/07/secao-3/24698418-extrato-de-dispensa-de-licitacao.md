@@ -1,15 +1,20 @@
 ---
-id: "52511488"
-id_materia: "24698418"
-titulo: "Extrato de dispensa de licitação"
+id: "dou:52511488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "Extrato de dispensa de licitação"
+data: "2026-12-07"
+orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511488"
+id_materia: "24698418"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "173"
-orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 07/12/2026
 

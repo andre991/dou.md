@@ -1,15 +1,20 @@
 ---
-id: "52586204"
-id_materia: "24733448"
-titulo: "PORTARIA Nº 128.479, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52586204"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.479, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586204"
+id_materia: "24733448"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "52"
-orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

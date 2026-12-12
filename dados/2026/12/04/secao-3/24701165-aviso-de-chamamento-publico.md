@@ -1,15 +1,20 @@
 ---
-id: "52498155"
-id_materia: "24701165"
-titulo: "Aviso de Chamamento Público"
+id: "dou:52498155"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamamento Público"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/PREFEITURA MUNICIPAL DE RIO DO FOGO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498155"
+id_materia: "24701165"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "243"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/PREFEITURA MUNICIPAL DE RIO DO FOGO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52560657"
-id_materia: "24725772"
-titulo: "PORTARIA DHN Nº 226, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52560657"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DHN Nº 226, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560657"
+id_materia: "24725772"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

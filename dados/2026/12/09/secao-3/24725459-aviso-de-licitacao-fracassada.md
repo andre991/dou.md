@@ -1,15 +1,20 @@
 ---
-id: "52561983"
-id_materia: "24725459"
-titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+id: "dou:52561983"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Fracassada"
+titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561983"
+id_materia: "24725459"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "272"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Fracassada — DOU 09/12/2026
 

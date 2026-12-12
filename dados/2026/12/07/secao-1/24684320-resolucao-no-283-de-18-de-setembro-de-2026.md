@@ -1,16 +1,22 @@
 ---
-id: "52520586"
-id_materia: "24684320"
-titulo: "RESOLUÇÃO Nº 283, DE 18 DE SETEMBRO DE 2026"
+id: "dou:52520586"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 283, DE 18 DE SETEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
+resumo: "Dispõe sobre anuidades e multas devidas aos Conselhos de Arquitetura e Urbanismo dos Estados e do Distrito Federal (CAU/UF), sua constituição, revisão, parcelamento, ressarcimento, gestão e cobrança administrativa e judicial, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=370"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520586"
+id_materia: "24684320"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "370"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
 ementa: "Dispõe sobre anuidades e multas devidas aos Conselhos de Arquitetura e Urbanismo dos Estados e do Distrito Federal (CAU/UF), sua constituição, revisão, parcelamento, ressarcimento, gestão e cobrança administrativa e judicial, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=370"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

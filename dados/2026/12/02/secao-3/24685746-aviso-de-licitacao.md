@@ -1,15 +1,20 @@
 ---
-id: "52457550"
-id_materia: "24685746"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52457550"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/5º Grupamento de Engenharia/Comissão Regional de Obras da 1ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457550"
+id_materia: "24685746"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/5º Grupamento de Engenharia/Comissão Regional de Obras da 1ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 02/12/2026
 

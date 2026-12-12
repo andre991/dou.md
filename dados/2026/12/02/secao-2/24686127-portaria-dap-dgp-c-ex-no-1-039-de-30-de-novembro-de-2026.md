@@ -1,15 +1,20 @@
 ---
-id: "52439435"
-id_materia: "24686127"
-titulo: "PORTARIA  DAP/DGP/C Ex Nº 1.039, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52439435"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  DAP/DGP/C Ex Nº 1.039, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal/Diretoria de Assistência ao Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439435"
+id_materia: "24686127"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal/Diretoria de Assistência ao Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

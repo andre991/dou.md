@@ -1,15 +1,20 @@
 ---
-id: "52592742"
-id_materia: "24731116"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2023 - UASG 413010"
+id: "dou:52592742"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2023 - UASG 413010"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Ceará, Rio Grande do Norte e Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592742"
+id_materia: "24731116"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "13"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Ceará, Rio Grande do Norte e Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

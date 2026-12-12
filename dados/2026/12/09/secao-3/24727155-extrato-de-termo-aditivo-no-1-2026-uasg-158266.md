@@ -1,15 +1,20 @@
 ---
-id: "52570512"
-id_materia: "24727155"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158266"
+id: "dou:52570512"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158266"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Santo Augusto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570512"
+id_materia: "24727155"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "104"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/Campus Santo Augusto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

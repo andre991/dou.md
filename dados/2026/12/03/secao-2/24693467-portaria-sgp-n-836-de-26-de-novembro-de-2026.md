@@ -1,15 +1,20 @@
 ---
-id: "52467817"
-id_materia: "24693467"
-titulo: "PORTARIA SGP N° 836, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52467817"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGP N° 836, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 1ª Região/Presidência/Gabinete da Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467817"
+id_materia: "24693467"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "57"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 1ª Região/Presidência/Gabinete da Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

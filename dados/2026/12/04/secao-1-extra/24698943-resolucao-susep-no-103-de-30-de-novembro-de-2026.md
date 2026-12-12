@@ -1,16 +1,22 @@
 ---
-id: "52491215"
-id_materia: "24698943"
-titulo: "RESOLUÇÃO SUSEP Nº 103, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52491215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO SUSEP Nº 103, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Dispõe sobre os requisitos de sustentabilidade a serem observados pelas sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, entidades abertas de previdência complementar e resseguradores locais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491215"
+id_materia: "24698943"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "14"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Dispõe sobre os requisitos de sustentabilidade a serem observados pelas sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, entidades abertas de previdência complementar e resseguradores locais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

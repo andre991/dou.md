@@ -1,16 +1,22 @@
 ---
-id: "52498017"
-id_materia: "24702166"
-titulo: "PORTARIA MAPA Nº 983, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52498017"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MAPA Nº 983, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
+resumo: "Designa autoridades para o desempenho nos procedimentos licitatórios na modalidade leilão e delega competência para a prática de atos relativos à formalização da transferência dos bens arrematados."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498017"
+id_materia: "24702166"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
 ementa: "Designa autoridades para o desempenho nos procedimentos licitatórios na modalidade leilão e delega competência para a prática de atos relativos à formalização da transferência dos bens arrematados."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

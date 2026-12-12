@@ -1,15 +1,20 @@
 ---
-id: "52490942"
-id_materia: "24696020"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52490942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Quixadá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490942"
+id_materia: "24696020"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Quixadá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 04/12/2026
 

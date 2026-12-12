@@ -1,16 +1,22 @@
 ---
-id: "52506109"
-id_materia: "24712336"
-titulo: "Portaria DRCI/MJSP Nº 32, DE 3 DE NOVEMBRO DE 2026"
+id: "dou:52506109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DRCI/MJSP Nº 32, DE 3 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional"
+resumo: "Dispõe sobre a renovação do credenciamento do organismo estrangeiro \"Confédération Française pour l'Adoption - COFA\" para atuar em matéria de adoção internacional no Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506109"
+id_materia: "24712336"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "71"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional"
 ementa: "Dispõe sobre a renovação do credenciamento do organismo estrangeiro \"Confédération Française pour l'Adoption - COFA\" para atuar em matéria de adoção internacional no Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

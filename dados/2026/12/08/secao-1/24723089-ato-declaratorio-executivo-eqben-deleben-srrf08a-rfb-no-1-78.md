@@ -1,16 +1,22 @@
 ---
-id: "52544570"
-id_materia: "24723089"
-titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.785, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52544570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.785, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Cancela a habilitação ao regime de suspensão do Imposto sobre Produtos Industrializados - IPI destinado à pessoa jurídica preponderantemente exportadora, de que trata o inciso II do § 1º do art. 29 da Lei nº 10.637, de 30 de dezembro de 2002."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544570"
+id_materia: "24723089"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "95"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Cancela a habilitação ao regime de suspensão do Imposto sobre Produtos Industrializados - IPI destinado à pessoa jurídica preponderantemente exportadora, de que trata o inciso II do § 1º do art. 29 da Lei nº 10.637, de 30 de dezembro de 2002."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

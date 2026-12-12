@@ -1,15 +1,20 @@
 ---
-id: "52619454"
-id_materia: "24743368"
-titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 153157"
+id: "dou:52619454"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 153157"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Tecnologia/Superintendência/Seção de Administração da Sede"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619454"
+id_materia: "24743368"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "88"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Tecnologia/Superintendência/Seção de Administração da Sede"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

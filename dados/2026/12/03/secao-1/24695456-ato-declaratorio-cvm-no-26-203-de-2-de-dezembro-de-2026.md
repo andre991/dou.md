@@ -1,15 +1,20 @@
 ---
-id: "52471250"
-id_materia: "24695456"
-titulo: "ATO DECLARATÓRIO CVM  Nº 26.203,  DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471250"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO CVM  Nº 26.203,  DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Registro de Valores Mobiliários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471250"
+id_materia: "24695456"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Registro de Valores Mobiliários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

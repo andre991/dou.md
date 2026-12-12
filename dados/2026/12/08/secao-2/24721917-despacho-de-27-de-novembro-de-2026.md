@@ -1,15 +1,20 @@
 ---
-id: "52547598"
-id_materia: "24721917"
-titulo: "DESPACHO DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52547598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547598"
+id_materia: "24721917"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "27"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

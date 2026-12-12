@@ -1,15 +1,20 @@
 ---
-id: "52421359"
-id_materia: "24681486"
-titulo: "extrato de contrato"
+id: "dou:52421359"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "extrato de contrato"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421359"
+id_materia: "24681486"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "187"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

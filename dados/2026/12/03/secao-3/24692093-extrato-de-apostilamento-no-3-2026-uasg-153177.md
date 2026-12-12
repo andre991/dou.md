@@ -1,15 +1,20 @@
 ---
-id: "52480841"
-id_materia: "24692093"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 153177"
+id: "dou:52480841"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 153177"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Pato Branco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480841"
+id_materia: "24692093"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "109"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Pato Branco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

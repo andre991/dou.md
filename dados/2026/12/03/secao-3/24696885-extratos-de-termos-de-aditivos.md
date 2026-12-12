@@ -1,15 +1,20 @@
 ---
-id: "52478028"
-id_materia: "24696885"
-titulo: "EXTRATOS DE TERMOS DE ADITIVOS"
+id: "dou:52478028"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATOS DE TERMOS DE ADITIVOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478028"
+id_materia: "24696885"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "262"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

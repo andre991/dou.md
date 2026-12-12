@@ -1,15 +1,20 @@
 ---
-id: "52498101"
-id_materia: "24702197"
-titulo: "EXTRATO DE Distrato de Termo de Compromisso"
+id: "dou:52498101"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE Distrato de Termo de Compromisso"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498101"
+id_materia: "24702197"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 04/12/2026
 

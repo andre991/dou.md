@@ -1,15 +1,20 @@
 ---
-id: "52558166"
-id_materia: "24714813"
-titulo: "EDITAL Nº 2811, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52558166"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL Nº 2811, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558166"
+id_materia: "24714813"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "134"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

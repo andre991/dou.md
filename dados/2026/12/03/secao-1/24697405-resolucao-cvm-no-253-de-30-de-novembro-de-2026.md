@@ -1,16 +1,22 @@
 ---
-id: "52477572"
-id_materia: "24697405"
-titulo: "Resolução CVM nº 253, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52477572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CVM nº 253, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
+resumo: "Altera a Resolução CVM nº 251, de 5 de novembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477572"
+id_materia: "24697405"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
 ementa: "Altera a Resolução CVM nº 251, de 5 de novembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52605382"
-id_materia: "24737205"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52605382"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria Regional da República da 1ª  Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605382"
+id_materia: "24737205"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "175"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria Regional da República da 1ª  Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

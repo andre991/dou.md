@@ -1,15 +1,20 @@
 ---
-id: "52464976"
-id_materia: "24691992"
-titulo: "EXTRATO DE TERMO DE RESCISÃO"
+id: "dou:52464976"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE TERMO DE RESCISÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464976"
+id_materia: "24691992"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "91"
-orgao: "Ministério da Educação/Universidade Federal do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 03/12/2026
 

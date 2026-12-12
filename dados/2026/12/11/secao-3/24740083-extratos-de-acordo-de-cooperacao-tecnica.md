@@ -1,15 +1,20 @@
 ---
-id: "52610084"
-id_materia: "24740083"
-titulo: "EXTRATOS DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52610084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATOS DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610084"
+id_materia: "24740083"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "122"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 11/12/2026
 

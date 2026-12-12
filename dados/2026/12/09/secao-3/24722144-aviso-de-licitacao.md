@@ -1,15 +1,20 @@
 ---
-id: "52558139"
-id_materia: "24722144"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52558139"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BANZAÊ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558139"
+id_materia: "24722144"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "244"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BANZAÊ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

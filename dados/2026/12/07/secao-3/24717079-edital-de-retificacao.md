@@ -1,15 +1,20 @@
 ---
-id: "52521553"
-id_materia: "24717079"
-titulo: "edital de  Retificação"
+id: "dou:52521553"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "edital de  Retificação"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Pró-Reitoria de Gestão de Pessoas/Diretora de Administração de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521553"
+id_materia: "24717079"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "52"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Pró-Reitoria de Gestão de Pessoas/Diretora de Administração de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 07/12/2026
 

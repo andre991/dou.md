@@ -1,15 +1,20 @@
 ---
-id: "52534214"
-id_materia: "24719120"
-titulo: "PORTARIA Nº 262, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52534214"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 262, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Presidência da República/Gabinete de Segurança Institucional/Secretaria Executiva/Departamento de Gestão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52534214"
+id_materia: "24719120"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "4"
-orgao: "Presidência da República/Gabinete de Segurança Institucional/Secretaria Executiva/Departamento de Gestão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

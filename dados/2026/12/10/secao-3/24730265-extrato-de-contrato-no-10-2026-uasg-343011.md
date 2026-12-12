@@ -1,15 +1,20 @@
 ---
-id: "52594245"
-id_materia: "24730265"
-titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 343011"
+id: "dou:52594245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 343011"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594245"
+id_materia: "24730265"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "20"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

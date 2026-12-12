@@ -1,15 +1,20 @@
 ---
-id: "52414547"
-id_materia: "24659818"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52414547"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-01"
+orgao: "Ineditoriais/UNIÃO SOCIAL CAMILIANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414547"
+id_materia: "24659818"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "155"
-orgao: "Ineditoriais/UNIÃO SOCIAL CAMILIANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52417930"
-id_materia: "24680265"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 16/2026"
+id: "dou:52417930"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 16/2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417930"
+id_materia: "24680265"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "145"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

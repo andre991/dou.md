@@ -1,15 +1,20 @@
 ---
-id: "52558526"
-id_materia: "24724915"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52558526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá/Superintendência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558526"
+id_materia: "24724915"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "143"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá/Superintendência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52483505"
-id_materia: "24691825"
-titulo: "EXTRATO DE CONTRATO Nº 253/2026 - UASG 155913"
+id: "dou:52483505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 253/2026 - UASG 155913"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Polydoro Ernani de São Thiago"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483505"
+id_materia: "24691825"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "114"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Professor Polydoro Ernani de São Thiago"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

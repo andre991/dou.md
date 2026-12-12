@@ -1,15 +1,20 @@
 ---
-id: "52530042"
-id_materia: "24712926"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52530042"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52530042"
+id_materia: "24712926"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "62"
-orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 07/12/2026
 

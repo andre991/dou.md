@@ -1,15 +1,20 @@
 ---
-id: "52604047"
-id_materia: "24714293"
-titulo: "Portaria CREF22 nº 74, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52604047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria CREF22 nº 74, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604047"
+id_materia: "24714293"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "79"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

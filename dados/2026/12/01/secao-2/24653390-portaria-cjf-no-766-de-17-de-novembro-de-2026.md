@@ -1,15 +1,20 @@
 ---
-id: "52413748"
-id_materia: "24653390"
-titulo: "PORTARIA CJF nº 766, DE 17 DE novembro DE 2026"
+id: "dou:52413748"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CJF nº 766, DE 17 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413748"
+id_materia: "24653390"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "82"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

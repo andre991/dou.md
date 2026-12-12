@@ -1,15 +1,20 @@
 ---
-id: "52438850"
-id_materia: "24684866"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52438850"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal São Felipe DOeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=308"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438850"
+id_materia: "24684866"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "308"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal São Felipe DOeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=308"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

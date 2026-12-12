@@ -1,15 +1,20 @@
 ---
-id: "52428773"
-id_materia: "24680150"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52428773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428773"
+id_materia: "24680150"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "134"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 01/12/2026
 

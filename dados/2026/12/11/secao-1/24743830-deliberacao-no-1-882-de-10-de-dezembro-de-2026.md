@@ -1,16 +1,22 @@
 ---
-id: "52613656"
-id_materia: "24743830"
-titulo: "DELIBERAÇÃO Nº 1.882, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52613656"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 1.882, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
+resumo: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2029 e 12/11/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613656"
+id_materia: "24743830"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "114"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
 ementa: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2029 e 12/11/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 11/12/2026
 

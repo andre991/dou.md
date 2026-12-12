@@ -1,16 +1,22 @@
 ---
-id: "52590137"
-id_materia: "24734963"
-titulo: "PORTARIA MCOM Nº 25.468, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52590137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 25.468, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+resumo: "Dispõe sobre a gestão, manutenção, utilização e exploração do Código de Endereçamento Postal (CEP) e do CEP Digital pela Empresa Brasileira de Correios e Telégrafos e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590137"
+id_materia: "24734963"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "1"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 ementa: "Dispõe sobre a gestão, manutenção, utilização e exploração do Código de Endereçamento Postal (CEP) e do CEP Digital pela Empresa Brasileira de Correios e Telégrafos e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

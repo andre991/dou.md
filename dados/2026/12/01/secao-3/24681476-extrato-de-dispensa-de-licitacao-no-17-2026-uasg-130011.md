@@ -1,15 +1,20 @@
 ---
-id: "52429334"
-id_materia: "24681476"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 17/2026 - UASG 130011"
+id: "dou:52429334"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 17/2026 - UASG 130011"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429334"
+id_materia: "24681476"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "1"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 01/12/2026
 

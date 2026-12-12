@@ -1,16 +1,22 @@
 ---
-id: "52579631"
-id_materia: "24729685"
-titulo: "PORTARIA SNAS Nº 152, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52579631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SNAS Nº 152, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Assistência Social"
+resumo: "Torna pública lista anexa das programações oriundas de emendas parlamentares, ou de programação orçamentária própria, executadas pelo Fundo Nacional de Assistência Social na modalidade fundo a fundo, por meio do Sistema Estrutura SUAS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579631"
+id_materia: "24729685"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "74"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Assistência Social"
 ementa: "Torna pública lista anexa das programações oriundas de emendas parlamentares, ou de programação orçamentária própria, executadas pelo Fundo Nacional de Assistência Social na modalidade fundo a fundo, por meio do Sistema Estrutura SUAS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

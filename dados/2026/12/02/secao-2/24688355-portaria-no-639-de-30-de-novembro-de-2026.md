@@ -1,15 +1,20 @@
 ---
-id: "52444473"
-id_materia: "24688355"
-titulo: "PORTARIA Nº 639, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52444473"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 639, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444473"
+id_materia: "24688355"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "71"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52423673"
-id_materia: "24682585"
-titulo: "PORTARIAs CADE de 23 de novembro de 2026"
+id: "dou:52423673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAs CADE de 23 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423673"
+id_materia: "24682585"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "55"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52525710"
-id_materia: "24718749"
-titulo: "EDITAL Nº 6/2026/PROGRAD/UNIR, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525710"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 6/2026/PROGRAD/UNIR, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-Reitoria de Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525710"
+id_materia: "24718749"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "81"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-Reitoria de Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

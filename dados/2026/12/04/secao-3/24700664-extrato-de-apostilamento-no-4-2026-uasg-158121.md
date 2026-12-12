@@ -1,15 +1,20 @@
 ---
-id: "52504143"
-id_materia: "24700664"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 158121"
+id: "dou:52504143"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 158121"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504143"
+id_materia: "24700664"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "55"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

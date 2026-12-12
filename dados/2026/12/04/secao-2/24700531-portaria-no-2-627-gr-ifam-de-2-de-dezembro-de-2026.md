@@ -1,15 +1,20 @@
 ---
-id: "52494463"
-id_materia: "24700531"
-titulo: "PORTARIA  Nº 2.627/GR/IFAM, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52494463"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  Nº 2.627/GR/IFAM, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494463"
+id_materia: "24700531"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "15"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

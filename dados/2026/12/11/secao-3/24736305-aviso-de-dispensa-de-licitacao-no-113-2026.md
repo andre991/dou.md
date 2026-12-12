@@ -1,15 +1,20 @@
 ---
-id: "52609259"
-id_materia: "24736305"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 113/2026"
+id: "dou:52609259"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 113/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Ponta Grossa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609259"
+id_materia: "24736305"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "268"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Ponta Grossa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52546872"
-id_materia: "24724530"
-titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 13.789, DE 16 DE NOVEMBRO DE 2026"
+id: "dou:52546872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 13.789, DE 16 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546872"
+id_materia: "24724530"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "28"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

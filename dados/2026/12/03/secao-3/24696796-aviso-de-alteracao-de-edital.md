@@ -1,15 +1,20 @@
 ---
-id: "52481234"
-id_materia: "24696796"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52481234"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Infectologia Evandro Chagas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481234"
+id_materia: "24696796"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "188"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Infectologia Evandro Chagas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

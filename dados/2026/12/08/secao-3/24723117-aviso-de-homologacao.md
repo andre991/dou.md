@@ -1,15 +1,20 @@
 ---
-id: "52544747"
-id_materia: "24723117"
-titulo: "AVISO DE HOMOLOGAÇÃO:"
+id: "dou:52544747"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO:"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira em Washington/Divisão de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544747"
+id_materia: "24723117"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "14"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira em Washington/Divisão de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 08/12/2026
 

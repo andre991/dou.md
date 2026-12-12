@@ -1,15 +1,20 @@
 ---
-id: "52449735"
-id_materia: "24690689"
-titulo: "Retificação"
+id: "dou:52449735"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificação"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449735"
+id_materia: "24690689"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

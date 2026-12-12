@@ -1,15 +1,20 @@
 ---
-id: "52547697"
-id_materia: "24724767"
-titulo: "AVISO DE COLETA DE PREÇOS Nº 3196/2026"
+id: "dou:52547697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE COLETA DE PREÇOS Nº 3196/2026"
+data: "2026-12-08"
+orgao: "Ineditoriais/SPDM  ASSOCIAÇÃO PAULISTA PARA O DESENVOLVIMENTO DA MEDICINA - PROGRAMA DE ATENCAO INTEGRAL A SAUDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547697"
+id_materia: "24724767"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "185"
-orgao: "Ineditoriais/SPDM  ASSOCIAÇÃO PAULISTA PARA O DESENVOLVIMENTO DA MEDICINA - PROGRAMA DE ATENCAO INTEGRAL A SAUDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

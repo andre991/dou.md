@@ -1,15 +1,20 @@
 ---
-id: "52557137"
-id_materia: "24718901"
-titulo: "Portaria STJ/GP Nº 1.037, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52557137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria STJ/GP Nº 1.037, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557137"
+id_materia: "24718901"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "59"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

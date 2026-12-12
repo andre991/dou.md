@@ -1,15 +1,20 @@
 ---
-id: "52529041"
-id_materia: "24712977"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52529041"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-07"
+orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Executiva/Assessoria Especial de Gestão Estratégica/Coordenação-Geral de Gestão/Coordenação de Acompanhamento de Projetos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529041"
+id_materia: "24712977"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "86"
-orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Executiva/Assessoria Especial de Gestão Estratégica/Coordenação-Geral de Gestão/Coordenação de Acompanhamento de Projetos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 07/12/2026
 

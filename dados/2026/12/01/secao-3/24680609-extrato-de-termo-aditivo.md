@@ -1,15 +1,20 @@
 ---
-id: "52421122"
-id_materia: "24680609"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52421122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421122"
+id_materia: "24680609"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "223"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

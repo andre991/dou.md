@@ -1,15 +1,20 @@
 ---
-id: "52584071"
-id_materia: "24731955"
-titulo: "Portaria MPO nA 549 de 09 de dez"
+id: "dou:52584071"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO nA 549 de 09 de dez"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584071"
+id_materia: "24731955"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "126"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

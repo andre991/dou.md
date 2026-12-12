@@ -1,15 +1,20 @@
 ---
-id: "52604764"
-id_materia: "24735317"
-titulo: "PORTARIA DE PESSOAL Nº 5.917/UFPEL, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 5.917/UFPEL, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Pelotas/Pró-Reitoria de Gestão com Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604764"
+id_materia: "24735317"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "36"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Pelotas/Pró-Reitoria de Gestão com Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

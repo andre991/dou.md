@@ -1,15 +1,20 @@
 ---
-id: "52525971"
-id_materia: "24718823"
-titulo: "Portaria CGGPD/SUSEP nº 460, de 3 de Dezembro de 2026"
+id: "dou:52525971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria CGGPD/SUSEP nº 460, de 3 de Dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Departamento de Administração e Tecnologia da Informação/Coordenação-Geral de Gestão de Pessoas e Documentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525971"
+id_materia: "24718823"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "42"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Departamento de Administração e Tecnologia da Informação/Coordenação-Geral de Gestão de Pessoas e Documentos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

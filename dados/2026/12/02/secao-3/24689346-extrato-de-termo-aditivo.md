@@ -1,15 +1,20 @@
 ---
-id: "52446632"
-id_materia: "24689346"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52446632"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos das Pessoas LGBTQIA+/Coordenação-Geral de Acompanhamento de Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446632"
+id_materia: "24689346"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "60"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos das Pessoas LGBTQIA+/Coordenação-Geral de Acompanhamento de Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

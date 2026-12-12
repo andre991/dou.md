@@ -1,15 +1,20 @@
 ---
-id: "52536891"
-id_materia: "24668698"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52536891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536891"
+id_materia: "24668698"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "177"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

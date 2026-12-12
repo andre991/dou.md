@@ -1,15 +1,20 @@
 ---
-id: "52457928"
-id_materia: "24685832"
-titulo: "EXTRATO DE CONTRATO Nº 81/2026 - UASG 110511"
+id: "dou:52457928"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 81/2026 - UASG 110511"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457928"
+id_materia: "24685832"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "51"
-orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52580663"
-id_materia: "24730369"
-titulo: "PORTARIA SVP 8 Nº 144, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52580663"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SVP 8 Nº 144, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580663"
+id_materia: "24730369"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "11"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52560045"
-id_materia: "24725533"
-titulo: "Resolução CONDRAF Nº 43, DE 7 de dezembro DE 2026"
+id: "dou:52560045"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CONDRAF Nº 43, DE 7 de dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Conselho Nacional de Desenvolvimento Rural Sustentável"
+resumo: "Revalida a homologação de 5 (cinco) Territórios Rurais e reconfigura 2 (dois) Territórios Rurais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560045"
+id_materia: "24725533"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "74"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Conselho Nacional de Desenvolvimento Rural Sustentável"
 ementa: "Revalida a homologação de 5 (cinco) Territórios Rurais e reconfigura 2 (dois) Territórios Rurais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506900"
-id_materia: "24699726"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52506900"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de América Latina e Caribe/Primeira Comissão Brasileira Demarcadora de Limites"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506900"
+id_materia: "24699726"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "134"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de América Latina e Caribe/Primeira Comissão Brasileira Demarcadora de Limites"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

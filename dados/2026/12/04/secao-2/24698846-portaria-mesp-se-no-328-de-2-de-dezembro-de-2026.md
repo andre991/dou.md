@@ -1,15 +1,20 @@
 ---
-id: "52490990"
-id_materia: "24698846"
-titulo: "PORTARIA MESP/SE Nº 328, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52490990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MESP/SE Nº 328, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490990"
+id_materia: "24698846"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "36"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

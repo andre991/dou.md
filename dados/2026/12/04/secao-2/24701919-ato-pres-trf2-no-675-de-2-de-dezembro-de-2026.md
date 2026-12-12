@@ -1,15 +1,20 @@
 ---
-id: "52497560"
-id_materia: "24701919"
-titulo: "Ato PRES/TRF2 Nº 675, DE 2 DE dezembro DE 2026"
+id: "dou:52497560"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato PRES/TRF2 Nº 675, DE 2 DE dezembro DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 2ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497560"
+id_materia: "24701919"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 2ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52555662"
-id_materia: "24724938"
-titulo: "PORTARIA GM/MPO Nº 548, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52555662"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 548, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal, crédito suplementar no valor de R$ 135.518.615,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52555662"
+id_materia: "24724938"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "145"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal, crédito suplementar no valor de R$ 135.518.615,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

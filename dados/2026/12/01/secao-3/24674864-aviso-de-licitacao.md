@@ -1,15 +1,20 @@
 ---
-id: "52415484"
-id_materia: "24674864"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52415484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado do Acre/Secretaria de Estado da Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415484"
+id_materia: "24674864"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "158"
-orgao: "Governo do Estado/Governo do Estado do Acre/Secretaria de Estado da Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

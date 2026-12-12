@@ -1,16 +1,22 @@
 ---
-id: "52493697"
-id_materia: "24699209"
-titulo: "PORTARIA GM/MPO Nº 533, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52493697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 533, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor das Justiças Federal, e do Distrito Federal e dos Territórios; e dos Ministérios da Educação, da Previdência Social, do Trabalho e Emprego, e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 2.382.558.117,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493697"
+id_materia: "24699209"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "26"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor das Justiças Federal, e do Distrito Federal e dos Territórios; e dos Ministérios da Educação, da Previdência Social, do Trabalho e Emprego, e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 2.382.558.117,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

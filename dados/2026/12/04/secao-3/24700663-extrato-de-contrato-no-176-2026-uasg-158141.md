@@ -1,15 +1,20 @@
 ---
-id: "52506879"
-id_materia: "24700663"
-titulo: "EXTRATO DE CONTRATO Nº 176/2026 - UASG 158141"
+id: "dou:52506879"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 176/2026 - UASG 158141"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Erechim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506879"
+id_materia: "24700663"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "59"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Erechim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

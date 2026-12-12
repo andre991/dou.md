@@ -1,15 +1,20 @@
 ---
-id: "52568688"
-id_materia: "24721600"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158317"
+id: "dou:52568688"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158317"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Sobral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568688"
+id_materia: "24721600"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "103"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Sobral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

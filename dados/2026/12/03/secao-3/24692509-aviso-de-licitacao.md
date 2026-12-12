@@ -1,15 +1,20 @@
 ---
-id: "52482086"
-id_materia: "24692509"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52482086"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482086"
+id_materia: "24692509"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "115"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

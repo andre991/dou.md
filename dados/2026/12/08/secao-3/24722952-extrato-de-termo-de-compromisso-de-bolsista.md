@@ -1,15 +1,20 @@
 ---
-id: "52544384"
-id_materia: "24722952"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO DE BOLSISTA"
+id: "dou:52544384"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO DE BOLSISTA"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544384"
+id_materia: "24722952"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Suínos e Aves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 08/12/2026
 

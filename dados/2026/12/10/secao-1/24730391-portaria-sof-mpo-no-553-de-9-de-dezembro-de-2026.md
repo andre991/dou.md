@@ -1,16 +1,22 @@
 ---
-id: "52579408"
-id_materia: "24730391"
-titulo: "PORTARIA SOF/MPO Nº 553, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52579408"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 553, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Altera grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor da Presidência da República e do Ministério da Defesa, no valor de R$ 574.327.670,00."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579408"
+id_materia: "24730391"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "127"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Altera grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor da Presidência da República e do Ministério da Defesa, no valor de R$ 574.327.670,00."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

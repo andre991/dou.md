@@ -1,15 +1,20 @@
 ---
-id: "52443828"
-id_materia: "24688011"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52443828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria de Ciência e Tecnologia para o Desenvolvimento Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443828"
+id_materia: "24688011"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "13"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria de Ciência e Tecnologia para o Desenvolvimento Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

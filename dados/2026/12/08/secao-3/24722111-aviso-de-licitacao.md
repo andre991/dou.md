@@ -1,15 +1,20 @@
 ---
-id: "52550203"
-id_materia: "24722111"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52550203"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550203"
+id_materia: "24722111"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "99"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

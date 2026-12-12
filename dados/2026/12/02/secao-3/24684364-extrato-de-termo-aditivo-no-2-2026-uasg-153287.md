@@ -1,15 +1,20 @@
 ---
-id: "52452216"
-id_materia: "24684364"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153287"
+id: "dou:52452216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153287"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452216"
+id_materia: "24684364"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "94"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

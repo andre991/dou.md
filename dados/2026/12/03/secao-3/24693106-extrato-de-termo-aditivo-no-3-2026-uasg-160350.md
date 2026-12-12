@@ -1,15 +1,20 @@
 ---
-id: "52480439"
-id_materia: "24693106"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160350"
+id: "dou:52480439"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160350"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/17ª Brigada de Infantaria de Selva/17º Batalhão Logístico de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480439"
+id_materia: "24693106"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/17ª Brigada de Infantaria de Selva/17º Batalhão Logístico de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

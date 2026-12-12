@@ -1,15 +1,20 @@
 ---
-id: "52536681"
-id_materia: "24716460"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52536681"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Coaraci"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536681"
+id_materia: "24716460"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Coaraci"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

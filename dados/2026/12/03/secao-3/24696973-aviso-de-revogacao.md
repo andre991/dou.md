@@ -1,15 +1,20 @@
 ---
-id: "52477791"
-id_materia: "24696973"
-titulo: "Aviso de Revogação"
+id: "dou:52477791"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Revogação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cordeirópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477791"
+id_materia: "24696973"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "294"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cordeirópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

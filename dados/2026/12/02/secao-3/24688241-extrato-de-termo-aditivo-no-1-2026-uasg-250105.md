@@ -1,15 +1,20 @@
 ---
-id: "52452369"
-id_materia: "24688241"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 250105"
+id: "dou:52452369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 250105"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal da Lagoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452369"
+id_materia: "24688241"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "182"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro/Hospital Federal da Lagoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

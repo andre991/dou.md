@@ -1,15 +1,20 @@
 ---
-id: "52543880"
-id_materia: "24722669"
-titulo: "Extrato de Adesão"
+id: "dou:52543880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "Extrato de Adesão"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Camocim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543880"
+id_materia: "24722669"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Camocim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 08/12/2026
 

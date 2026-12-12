@@ -1,15 +1,20 @@
 ---
-id: "52494763"
-id_materia: "24700683"
-titulo: "RESULTADOS DE JULGAMENTO"
+id: "dou:52494763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADOS DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Academia da Força Aérea"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494763"
+id_materia: "24700683"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "17"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Academia da Força Aérea"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52426620"
-id_materia: "24683657"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52426620"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Olímpia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426620"
+id_materia: "24683657"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "183"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Olímpia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

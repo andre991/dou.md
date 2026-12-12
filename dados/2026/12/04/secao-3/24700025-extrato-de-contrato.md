@@ -1,15 +1,20 @@
 ---
-id: "52498959"
-id_materia: "24700025"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52498959"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE CRATO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498959"
+id_materia: "24700025"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "178"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE CRATO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

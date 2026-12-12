@@ -1,15 +1,20 @@
 ---
-id: "52579360"
-id_materia: "24730084"
-titulo: "PORTARIA Nº 20.461, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52579360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.461, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Infraestrutura Aeroportuária/Gerência de Certificação e Segurança Operacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579360"
+id_materia: "24730084"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "128"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Infraestrutura Aeroportuária/Gerência de Certificação e Segurança Operacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

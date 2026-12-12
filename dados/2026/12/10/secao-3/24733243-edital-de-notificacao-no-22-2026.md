@@ -1,15 +1,20 @@
 ---
-id: "52585733"
-id_materia: "24733243"
-titulo: "Edital  de notificação Nº 22/2026"
+id: "dou:52585733"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital  de notificação Nº 22/2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência em Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585733"
+id_materia: "24733243"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "112"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência em Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

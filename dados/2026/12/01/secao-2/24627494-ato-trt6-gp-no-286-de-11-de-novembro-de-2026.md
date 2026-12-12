@@ -1,15 +1,20 @@
 ---
-id: "52413943"
-id_materia: "24627494"
-titulo: "ATO TRT6-GP nº 286, de 11 de novembro de 2026"
+id: "dou:52413943"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT6-GP nº 286, de 11 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 6ª Região/Presidência/Diretoria-Geral/Secretaria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413943"
+id_materia: "24627494"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "92"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 6ª Região/Presidência/Diretoria-Geral/Secretaria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

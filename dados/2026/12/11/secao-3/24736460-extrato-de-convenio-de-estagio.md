@@ -1,15 +1,20 @@
 ---
-id: "52602072"
-id_materia: "24736460"
-titulo: "EXTRATO DE CONVÊNIO DE ESTÁGIO"
+id: "dou:52602072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO DE ESTÁGIO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602072"
+id_materia: "24736460"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "97"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

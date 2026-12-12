@@ -1,15 +1,20 @@
 ---
-id: "52609505"
-id_materia: "24739235"
-titulo: "extrato de termo aditivo"
+id: "dou:52609505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "extrato de termo aditivo"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609505"
+id_materia: "24739235"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "79"
-orgao: "Ministério da Educação/Universidade Federal da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

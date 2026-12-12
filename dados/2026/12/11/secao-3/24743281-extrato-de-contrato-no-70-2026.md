@@ -1,15 +1,20 @@
 ---
-id: "52613674"
-id_materia: "24743281"
-titulo: "EXTRATO DE CONTRATO Nº 70/2026"
+id: "dou:52613674"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 70/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santo Antônio do Rio Abaixo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613674"
+id_materia: "24743281"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santo Antônio do Rio Abaixo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

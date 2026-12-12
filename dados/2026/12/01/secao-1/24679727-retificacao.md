@@ -1,15 +1,20 @@
 ---
-id: "52416370"
-id_materia: "24679727"
-titulo: "RETIFICAÇÃO"
+id: "dou:52416370"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416370"
+id_materia: "24679727"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "190"
-orgao: "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

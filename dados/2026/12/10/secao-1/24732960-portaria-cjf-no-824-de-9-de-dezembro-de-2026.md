@@ -1,16 +1,22 @@
 ---
-id: "52585108"
-id_materia: "24732960"
-titulo: "PORTARIA CJF nº 824, DE 9 DE dezembro DE 2026"
+id: "dou:52585108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CJF nº 824, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
+resumo: "Dispõe sobre os prazos processuais e estabelece o horário de expediente no âmbito do Conselho da Justiça Federal durante o recesso forense."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585108"
+id_materia: "24732960"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
 ementa: "Dispõe sobre os prazos processuais e estabelece o horário de expediente no âmbito do Conselho da Justiça Federal durante o recesso forense."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

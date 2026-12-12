@@ -1,15 +1,20 @@
 ---
-id: "52506759"
-id_materia: "24699170"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 110245"
+id: "dou:52506759"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 110245"
+data: "2026-12-04"
+orgao: "Presidência da República/Casa Civil/Imprensa Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506759"
+id_materia: "24699170"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Imprensa Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

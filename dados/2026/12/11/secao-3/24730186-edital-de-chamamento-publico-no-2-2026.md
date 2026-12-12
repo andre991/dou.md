@@ -1,15 +1,20 @@
 ---
-id: "52600296"
-id_materia: "24730186"
-titulo: "EDITAL de CHAMAMENTO PÚBLICO nº 2/2026"
+id: "dou:52600296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "EDITAL de CHAMAMENTO PÚBLICO nº 2/2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600296"
+id_materia: "24730186"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "195"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52543976"
-id_materia: "24722755"
-titulo: "DESPACHO N° 148, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52543976"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO N° 148, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos Derivados ou Não do Tabaco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543976"
+id_materia: "24722755"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "165"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos Derivados ou Não do Tabaco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

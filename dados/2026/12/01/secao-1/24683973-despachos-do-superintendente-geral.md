@@ -1,15 +1,20 @@
 ---
-id: "52427738"
-id_materia: "24683973"
-titulo: "DESPACHOs do superintendente-geral"
+id: "dou:52427738"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOs do superintendente-geral"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427738"
+id_materia: "24683973"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "146"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

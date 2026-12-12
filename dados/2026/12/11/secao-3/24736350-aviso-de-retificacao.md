@@ -1,15 +1,20 @@
 ---
-id: "52607972"
-id_materia: "24736350"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52607972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Ourinhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607972"
+id_materia: "24736350"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "287"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Ourinhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

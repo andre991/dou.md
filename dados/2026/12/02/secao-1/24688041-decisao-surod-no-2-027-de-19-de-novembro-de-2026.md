@@ -1,15 +1,20 @@
 ---
-id: "52443912"
-id_materia: "24688041"
-titulo: "DECISÃO SUROD Nº 2.027, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52443912"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.027, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443912"
+id_materia: "24688041"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "171"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

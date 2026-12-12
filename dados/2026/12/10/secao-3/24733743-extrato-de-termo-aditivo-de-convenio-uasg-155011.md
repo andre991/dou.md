@@ -1,15 +1,20 @@
 ---
-id: "52586984"
-id_materia: "24733743"
-titulo: "EXTRATO DE TERMO ADITIVO DE CONVÊNIO - UASG 155011"
+id: "dou:52586984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO DE CONVÊNIO - UASG 155011"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586984"
+id_materia: "24733743"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "71"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

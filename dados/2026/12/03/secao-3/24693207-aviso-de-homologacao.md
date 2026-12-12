@@ -1,15 +1,20 @@
 ---
-id: "52467337"
-id_materia: "24693207"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52467337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=269"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467337"
+id_materia: "24693207"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "269"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=269"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 03/12/2026
 

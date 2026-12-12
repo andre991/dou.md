@@ -1,15 +1,20 @@
 ---
-id: "52520199"
-id_materia: "24716405"
-titulo: "PORTARIA PR/RS Nº 583, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52520199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PR/RS Nº 583, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520199"
+id_materia: "24716405"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "70"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541242"
-id_materia: "24714001"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52541242"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541242"
+id_materia: "24714001"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "240"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 08/12/2026
 

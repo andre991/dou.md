@@ -1,15 +1,20 @@
 ---
-id: "52464517"
-id_materia: "24691793"
-titulo: "Edital Nº 82, de 1º de dezembro de 2026"
+id: "dou:52464517"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital Nº 82, de 1º de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Coronel Vivida/Seção de Gestão  de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464517"
+id_materia: "24691793"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "79"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Coronel Vivida/Seção de Gestão  de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

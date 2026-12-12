@@ -1,15 +1,20 @@
 ---
-id: "52489442"
-id_materia: "24698226"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52489442"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Maternidade Escola Januário Cicco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489442"
+id_materia: "24698226"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "84"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Maternidade Escola Januário Cicco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52442826"
-id_materia: "24687510"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52442826"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442826"
+id_materia: "24687510"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "210"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

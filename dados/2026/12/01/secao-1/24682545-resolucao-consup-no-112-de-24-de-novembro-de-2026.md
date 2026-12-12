@@ -1,15 +1,20 @@
 ---
-id: "52423625"
-id_materia: "24682545"
-titulo: "RESOLUÇÃO CONSUP Nº 112, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52423625"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CONSUP Nº 112, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423625"
+id_materia: "24682545"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "128"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

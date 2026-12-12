@@ -1,15 +1,20 @@
 ---
-id: "52607209"
-id_materia: "24737657"
-titulo: "EXTRATO DE CONTRATO Nº 2026.12.08.001-SAS"
+id: "dou:52607209"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EXTRATO DE CONTRATO Nº 2026.12.08.001-SAS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibicuitinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607209"
+id_materia: "24737657"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "229"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibicuitinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

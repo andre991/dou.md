@@ -1,15 +1,20 @@
 ---
-id: "52551148"
-id_materia: "24721816"
-titulo: "EXTRATO DE CONTRATO Nº 3533/2025 - UASG 373083"
+id: "dou:52551148"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 3533/2025 - UASG 373083"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa/Coordenação-Geral de Administração e Serviços Gerais/Divisão de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551148"
+id_materia: "24721816"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "26"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa/Coordenação-Geral de Administração e Serviços Gerais/Divisão de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

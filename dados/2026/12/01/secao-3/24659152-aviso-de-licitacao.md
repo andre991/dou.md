@@ -1,15 +1,20 @@
 ---
-id: "52415285"
-id_materia: "24659152"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52415285"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Seleção"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ineditoriais/Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415285"
+id_materia: "24659152"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "152"
-orgao: "Ineditoriais/Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Seleção — DOU 01/12/2026
 

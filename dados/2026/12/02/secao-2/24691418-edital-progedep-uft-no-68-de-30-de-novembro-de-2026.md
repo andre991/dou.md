@@ -1,15 +1,20 @@
 ---
-id: "52451332"
-id_materia: "24691418"
-titulo: "Edital PROGEDEP/UFT nº 68, de 30 de Novembro de 2026"
+id: "dou:52451332"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital PROGEDEP/UFT nº 68, de 30 de Novembro de 2026"
+data: "2026-12-02"
+orgao: "Editais e Avisos/Ministério da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451332"
+id_materia: "24691418"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "78"
-orgao: "Editais e Avisos/Ministério da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

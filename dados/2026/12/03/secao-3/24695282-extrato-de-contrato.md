@@ -1,15 +1,20 @@
 ---
-id: "52471788"
-id_materia: "24695282"
-titulo: "Extrato de Contrato"
+id: "dou:52471788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Abaiara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471788"
+id_materia: "24695282"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "234"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Abaiara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

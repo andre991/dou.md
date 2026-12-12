@@ -1,15 +1,20 @@
 ---
-id: "52543121"
-id_materia: "24713831"
-titulo: "RETIFICAÇÃO"
+id: "dou:52543121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543121"
+id_materia: "24713831"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "223"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 08/12/2026
 

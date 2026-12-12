@@ -1,15 +1,20 @@
 ---
-id: "52449221"
-id_materia: "24690463"
-titulo: "EDITAL Nº 204, DE 21 DE OUTUBRO DE 2026"
+id: "dou:52449221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 204, DE 21 DE OUTUBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449221"
+id_materia: "24690463"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "118"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

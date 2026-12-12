@@ -1,15 +1,20 @@
 ---
-id: "52441806"
-id_materia: "24686901"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52441806"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Administração e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441806"
+id_materia: "24686901"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "121"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Administração e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 02/12/2026
 

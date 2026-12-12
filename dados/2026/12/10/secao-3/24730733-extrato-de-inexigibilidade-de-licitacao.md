@@ -1,15 +1,20 @@
 ---
-id: "52578811"
-id_materia: "24730733"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52578811"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ineditoriais/Fundação de Apoio Institucional ao Desenvolvimento Científico e Tecnológico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578811"
+id_materia: "24730733"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "176"
-orgao: "Ineditoriais/Fundação de Apoio Institucional ao Desenvolvimento Científico e Tecnológico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

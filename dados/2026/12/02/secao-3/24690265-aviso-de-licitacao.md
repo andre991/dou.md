@@ -1,15 +1,20 @@
 ---
-id: "52449137"
-id_materia: "24690265"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52449137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Reduto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449137"
+id_materia: "24690265"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "274"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Reduto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

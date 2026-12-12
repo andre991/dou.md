@@ -1,15 +1,20 @@
 ---
-id: "52541335"
-id_materia: "24721402"
-titulo: "PORTARIAS DE PESSOAL SRRF01 Nº 276, DE 4 DEZEMBRO DE 2026"
+id: "dou:52541335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE PESSOAL SRRF01 Nº 276, DE 4 DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541335"
+id_materia: "24721402"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "26"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

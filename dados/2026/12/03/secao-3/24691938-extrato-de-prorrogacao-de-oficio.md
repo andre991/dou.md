@@ -1,15 +1,20 @@
 ---
-id: "52479120"
-id_materia: "24691938"
-titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+id: "dou:52479120"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479120"
+id_materia: "24691938"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

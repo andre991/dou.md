@@ -1,15 +1,20 @@
 ---
-id: "52493013"
-id_materia: "24699671"
-titulo: "ATO Nº 773, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52493013"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 773, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493013"
+id_materia: "24699671"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "72"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52424715"
-id_materia: "24681618"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52424715"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Bom Jesus do Itabapoana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424715"
+id_materia: "24681618"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "219"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Bom Jesus do Itabapoana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 01/12/2026
 

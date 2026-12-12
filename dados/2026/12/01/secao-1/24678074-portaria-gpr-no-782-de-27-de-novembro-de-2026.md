@@ -1,15 +1,20 @@
 ---
-id: "52413436"
-id_materia: "24678074"
-titulo: "PORTARIA GPR Nº 782, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52413436"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GPR Nº 782, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413436"
+id_materia: "24678074"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "215"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

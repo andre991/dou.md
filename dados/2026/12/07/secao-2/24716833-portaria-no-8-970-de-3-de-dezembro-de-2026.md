@@ -1,15 +1,20 @@
 ---
-id: "52521195"
-id_materia: "24716833"
-titulo: "Portaria Nº 8.970,  de 3 de Dezembro de 2026"
+id: "dou:52521195"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 8.970,  de 3 de Dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521195"
+id_materia: "24716833"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "29"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

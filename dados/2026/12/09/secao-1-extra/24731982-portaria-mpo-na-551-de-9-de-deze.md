@@ -1,15 +1,20 @@
 ---
-id: "52584086"
-id_materia: "24731982"
-titulo: "Portaria MPO NA 551 de 9 de deze"
+id: "dou:52584086"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO NA 551 de 9 de deze"
+data: "2026-12-09"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584086"
+id_materia: "24731982"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-A"
 pagina: "3"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

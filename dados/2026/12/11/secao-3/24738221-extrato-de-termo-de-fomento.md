@@ -1,15 +1,20 @@
 ---
-id: "52621044"
-id_materia: "24738221"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52621044"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-11"
+orgao: "Ministério do Trabalho e Emprego"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621044"
+id_materia: "24738221"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "170"
-orgao: "Ministério do Trabalho e Emprego"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

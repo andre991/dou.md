@@ -1,15 +1,20 @@
 ---
-id: "52545363"
-id_materia: "24723627"
-titulo: "PAUTA DE JULGAMENTO"
+id: "dou:52545363"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 08/Nona Turma"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545363"
+id_materia: "24723627"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "91"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 08/Nona Turma"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 08/12/2026
 

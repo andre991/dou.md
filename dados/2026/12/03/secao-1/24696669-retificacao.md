@@ -1,15 +1,20 @@
 ---
-id: "52474299"
-id_materia: "24696669"
-titulo: "RETIFICAÇÃO"
+id: "dou:52474299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474299"
+id_materia: "24696669"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "172"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

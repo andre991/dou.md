@@ -1,15 +1,20 @@
 ---
-id: "52547871"
-id_materia: "24724888"
-titulo: "EDITAL Nº 40, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 40, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro/Campus Uberaba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547871"
+id_materia: "24724888"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "45"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro/Campus Uberaba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 08/12/2026
 

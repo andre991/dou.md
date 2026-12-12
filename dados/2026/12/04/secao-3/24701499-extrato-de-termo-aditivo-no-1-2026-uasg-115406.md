@@ -1,15 +1,20 @@
 ---
-id: "52503957"
-id_materia: "24701499"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 115406"
+id: "dou:52503957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 115406"
+data: "2026-12-04"
+orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503957"
+id_materia: "24701499"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

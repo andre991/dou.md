@@ -1,15 +1,20 @@
 ---
-id: "52492145"
-id_materia: "24671640"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52492145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492145"
+id_materia: "24671640"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "188"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52415261"
-id_materia: "24669815"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52415261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patos de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415261"
+id_materia: "24669815"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "192"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Patos de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 01/12/2026
 

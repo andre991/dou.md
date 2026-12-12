@@ -1,15 +1,20 @@
 ---
-id: "52449810"
-id_materia: "24690706"
-titulo: "PORTARIA GM/MS Nº 996, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52449810"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 996, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449810"
+id_materia: "24690706"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "56"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

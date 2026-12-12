@@ -1,15 +1,20 @@
 ---
-id: "52420741"
-id_materia: "24680382"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+id: "dou:52420741"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+data: "2026-12-01"
+orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420741"
+id_materia: "24680382"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "152"
-orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

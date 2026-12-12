@@ -1,15 +1,20 @@
 ---
-id: "52499067"
-id_materia: "24698397"
-titulo: "EXTRATO De CONTRATO ADMINISTRATIVO Nº 50/2026"
+id: "dou:52499067"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO De CONTRATO ADMINISTRATIVO Nº 50/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499067"
+id_materia: "24698397"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "242"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

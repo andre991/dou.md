@@ -1,15 +1,20 @@
 ---
-id: "52614391"
-id_materia: "24737108"
-titulo: "RETIFICAÇÃO"
+id: "dou:52614391"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Secretaria Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614391"
+id_materia: "24737108"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "117"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Secretaria Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

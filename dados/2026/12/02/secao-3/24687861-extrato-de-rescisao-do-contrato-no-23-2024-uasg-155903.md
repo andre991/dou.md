@@ -1,15 +1,20 @@
 ---
-id: "52457580"
-id_materia: "24687861"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 23/2024 - UASG 155903"
+id: "dou:52457580"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 23/2024 - UASG 155903"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Juiz de Fora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457580"
+id_materia: "24687861"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "111"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Juiz de Fora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 02/12/2026
 

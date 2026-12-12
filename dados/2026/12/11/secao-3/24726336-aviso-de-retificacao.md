@@ -1,15 +1,20 @@
 ---
-id: "52610746"
-id_materia: "24726336"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52610746"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Vicente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610746"
+id_materia: "24726336"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "289"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Vicente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

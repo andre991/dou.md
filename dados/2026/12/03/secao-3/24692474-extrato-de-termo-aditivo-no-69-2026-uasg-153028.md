@@ -1,15 +1,20 @@
 ---
-id: "52483781"
-id_materia: "24692474"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 69/2026 - UASG 153028"
+id: "dou:52483781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 69/2026 - UASG 153028"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Alfenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483781"
+id_materia: "24692474"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "90"
-orgao: "Ministério da Educação/Universidade Federal de Alfenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

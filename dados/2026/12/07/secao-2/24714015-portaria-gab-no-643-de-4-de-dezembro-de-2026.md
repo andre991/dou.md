@@ -1,15 +1,20 @@
 ---
-id: "52514952"
-id_materia: "24714015"
-titulo: "PORTARIA GAB Nº 643, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52514952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GAB Nº 643, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514952"
+id_materia: "24714015"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

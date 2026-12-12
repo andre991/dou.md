@@ -1,15 +1,20 @@
 ---
-id: "52438592"
-id_materia: "24685900"
-titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 13-066/2026"
+id: "dou:52438592"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 13-066/2026"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438592"
+id_materia: "24685900"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "200"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 02/12/2026
 

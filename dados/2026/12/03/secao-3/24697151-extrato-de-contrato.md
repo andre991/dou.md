@@ -1,15 +1,20 @@
 ---
-id: "52476600"
-id_materia: "24697151"
-titulo: "Extrato de Contrato"
+id: "dou:52476600"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476600"
+id_materia: "24697151"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "93"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

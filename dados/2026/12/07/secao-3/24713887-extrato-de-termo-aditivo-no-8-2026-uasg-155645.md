@@ -1,15 +1,20 @@
 ---
-id: "52527850"
-id_materia: "24713887"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 8/2026 - UASG 155645"
+id: "dou:52527850"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 8/2026 - UASG 155645"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Santa Luzia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527850"
+id_materia: "24713887"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "42"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Campus Santa Luzia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

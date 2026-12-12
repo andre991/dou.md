@@ -1,15 +1,20 @@
 ---
-id: "52495751"
-id_materia: "24701237"
-titulo: "Portaria SERES/MEC Nº 643, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52495751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SERES/MEC Nº 643, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495751"
+id_materia: "24701237"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

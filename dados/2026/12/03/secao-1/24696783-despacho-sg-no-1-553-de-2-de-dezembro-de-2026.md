@@ -1,15 +1,20 @@
 ---
-id: "52474527"
-id_materia: "24696783"
-titulo: "DESPACHO SG Nº 1.553, de  2 de dezembro de 2026"
+id: "dou:52474527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO SG Nº 1.553, de  2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474527"
+id_materia: "24696783"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "163"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

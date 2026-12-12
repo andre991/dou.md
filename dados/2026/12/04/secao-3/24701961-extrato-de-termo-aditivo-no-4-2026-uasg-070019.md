@@ -1,15 +1,20 @@
 ---
-id: "52507410"
-id_materia: "24701961"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 070019"
+id: "dou:52507410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 070019"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507410"
+id_materia: "24701961"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "156"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

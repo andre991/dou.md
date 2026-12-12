@@ -1,15 +1,20 @@
 ---
-id: "52416532"
-id_materia: "24604824"
-titulo: "AVISO REGISTRO DE DIPLOMAS"
+id: "dou:52416532"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO REGISTRO DE DIPLOMAS"
+data: "2026-12-01"
+orgao: "Ineditoriais/EDUCACIONAL MARTINS ANDRADE LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416532"
+id_materia: "24604824"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "153"
-orgao: "Ineditoriais/EDUCACIONAL MARTINS ANDRADE LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 01/12/2026
 

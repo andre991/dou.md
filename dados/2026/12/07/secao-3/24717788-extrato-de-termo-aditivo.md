@@ -1,15 +1,20 @@
 ---
-id: "52523153"
-id_materia: "24717788"
-titulo: "EXTRATO DE termo aditivo"
+id: "dou:52523153"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE termo aditivo"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523153"
+id_materia: "24717788"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "132"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 07/12/2026
 

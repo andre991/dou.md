@@ -1,15 +1,20 @@
 ---
-id: "52546896"
-id_materia: "24724522"
-titulo: "DESPACHOS DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546896"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546896"
+id_materia: "24724522"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

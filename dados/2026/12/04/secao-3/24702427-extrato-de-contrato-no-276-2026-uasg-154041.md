@@ -1,15 +1,20 @@
 ---
-id: "52503229"
-id_materia: "24702427"
-titulo: "EXTRATO DE CONTRATO Nº 276/2026 - UASG 154041"
+id: "dou:52503229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 276/2026 - UASG 154041"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Administração e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503229"
+id_materia: "24702427"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "88"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Administração e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

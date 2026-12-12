@@ -1,15 +1,20 @@
 ---
-id: "52620243"
-id_materia: "24737419"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 200111"
+id: "dou:52620243"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 200111"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620243"
+id_materia: "24737419"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

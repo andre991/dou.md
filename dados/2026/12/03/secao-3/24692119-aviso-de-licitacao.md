@@ -1,15 +1,20 @@
 ---
-id: "52483838"
-id_materia: "24692119"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52483838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483838"
+id_materia: "24692119"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "111"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

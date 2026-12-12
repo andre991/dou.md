@@ -1,15 +1,20 @@
 ---
-id: "52477091"
-id_materia: "24697254"
-titulo: "extrato de contrato"
+id: "dou:52477091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "extrato de contrato"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Catalão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477091"
+id_materia: "24697254"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "91"
-orgao: "Ministério da Educação/Universidade Federal de Catalão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

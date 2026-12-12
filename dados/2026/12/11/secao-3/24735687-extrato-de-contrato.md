@@ -1,15 +1,20 @@
 ---
-id: "52609211"
-id_materia: "24735687"
-titulo: "extrato de contrato"
+id: "dou:52609211"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "extrato de contrato"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609211"
+id_materia: "24735687"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "213"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

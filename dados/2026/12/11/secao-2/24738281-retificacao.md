@@ -1,15 +1,20 @@
 ---
-id: "52607921"
-id_materia: "24738281"
-titulo: "RETIFICAÇÃO"
+id: "dou:52607921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607921"
+id_materia: "24738281"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

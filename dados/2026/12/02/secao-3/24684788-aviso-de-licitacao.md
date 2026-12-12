@@ -1,15 +1,20 @@
 ---
-id: "52456926"
-id_materia: "24684788"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52456926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário da UFS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456926"
+id_materia: "24684788"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "110"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário da UFS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

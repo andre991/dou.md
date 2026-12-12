@@ -1,15 +1,20 @@
 ---
-id: "52426317"
-id_materia: "24683337"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52426317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Catalão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426317"
+id_materia: "24683337"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "176"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Catalão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

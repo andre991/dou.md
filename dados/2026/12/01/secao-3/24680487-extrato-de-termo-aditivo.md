@@ -1,15 +1,20 @@
 ---
-id: "52421293"
-id_materia: "24680487"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52421293"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riacho de Santo Antonio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421293"
+id_materia: "24680487"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "205"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riacho de Santo Antonio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

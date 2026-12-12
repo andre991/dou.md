@@ -1,15 +1,20 @@
 ---
-id: "52583021"
-id_materia: "24732016"
-titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+id: "dou:52583021"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Memorando de Entendimento"
+titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+data: "2026-12-10"
+orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão/Coordenação-Geral de Administração, Orçamento e Finanças/Coordenação de Administração e Finanças/Divisão de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583021"
+id_materia: "24732016"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "142"
-orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão/Coordenação-Geral de Administração, Orçamento e Finanças/Coordenação de Administração e Finanças/Divisão de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Memorando de Entendimento — DOU 10/12/2026
 

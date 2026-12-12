@@ -1,15 +1,20 @@
 ---
-id: "52440109"
-id_materia: "24685185"
-titulo: "EXTRATO DO CONTRATO Nº 2026.11.19.2"
+id: "dou:52440109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 2026.11.19.2"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440109"
+id_materia: "24685185"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "252"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

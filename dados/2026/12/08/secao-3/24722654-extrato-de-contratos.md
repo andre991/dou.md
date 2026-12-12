@@ -1,15 +1,20 @@
 ---
-id: "52543844"
-id_materia: "24722654"
-titulo: "Extrato dE Contratos"
+id: "dou:52543844"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato dE Contratos"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Novo Oriente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543844"
+id_materia: "24722654"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "203"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Novo Oriente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

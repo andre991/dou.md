@@ -1,15 +1,20 @@
 ---
-id: "52481972"
-id_materia: "24691218"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 170177"
+id: "dou:52481972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 170177"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481972"
+id_materia: "24691218"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "130"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

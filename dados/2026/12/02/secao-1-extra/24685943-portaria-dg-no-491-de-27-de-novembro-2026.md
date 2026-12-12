@@ -1,15 +1,20 @@
 ---
-id: "52438754"
-id_materia: "24685943"
-titulo: "PORTARIA DG Nº 491, de  27 DE NOVEMBRO 2026"
+id: "dou:52438754"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG Nº 491, de  27 DE NOVEMBRO 2026"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438754"
+id_materia: "24685943"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "3"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

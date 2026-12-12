@@ -1,15 +1,20 @@
 ---
-id: "52612231"
-id_materia: "24731206"
-titulo: "ACÓRDÃOS DE 21 DE MAIO DE 2026"
+id: "dou:52612231"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACÓRDÃOS DE 21 DE MAIO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612231"
+id_materia: "24731206"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "216"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52614229"
-id_materia: "24744076"
-titulo: "PORTARIA Nº 7.207, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52614229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 7.207, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614229"
+id_materia: "24744076"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "144"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

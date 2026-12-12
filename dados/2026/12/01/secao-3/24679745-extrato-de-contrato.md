@@ -1,15 +1,20 @@
 ---
-id: "52417659"
-id_materia: "24679745"
-titulo: "Extrato de contrato"
+id: "dou:52417659"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de contrato"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de São Félix do Xingu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417659"
+id_materia: "24679745"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "201"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de São Félix do Xingu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

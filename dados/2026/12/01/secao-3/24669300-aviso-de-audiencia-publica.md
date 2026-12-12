@@ -1,15 +1,20 @@
 ---
-id: "52415255"
-id_materia: "24669300"
-titulo: "AVISO DE AUDIÊNCIA PÚBLICA"
+id: "dou:52415255"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Audiência Pública"
+titulo: "AVISO DE AUDIÊNCIA PÚBLICA"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado de Santa Catarina/FUNDO PENITENCIÁRIO NO ESTADO DE SANTA CATARINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415255"
+id_materia: "24669300"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "161"
-orgao: "Governo do Estado/Governo do Estado de Santa Catarina/FUNDO PENITENCIÁRIO NO ESTADO DE SANTA CATARINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Audiência Pública — DOU 01/12/2026
 

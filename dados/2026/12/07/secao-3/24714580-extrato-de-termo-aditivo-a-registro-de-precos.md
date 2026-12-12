@@ -1,15 +1,20 @@
 ---
-id: "52519857"
-id_materia: "24714580"
-titulo: "EXTRATO DE TERMO ADITIVO A REGISTRO DE PREÇOS"
+id: "dou:52519857"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO A REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL NORTE E LESTE MARANHENSE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519857"
+id_materia: "24714580"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "175"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL NORTE E LESTE MARANHENSE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

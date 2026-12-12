@@ -1,15 +1,20 @@
 ---
-id: "52538329"
-id_materia: "24719964"
-titulo: "EXTRATO DE TERMO DE PARCELAMENTO DE DÉBITO"
+id: "dou:52538329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EXTRATO DE TERMO DE PARCELAMENTO DE DÉBITO"
+data: "2026-12-08"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538329"
+id_materia: "24719964"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "94"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

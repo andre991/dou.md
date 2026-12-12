@@ -1,15 +1,20 @@
 ---
-id: "52468753"
-id_materia: "24694091"
-titulo: "RESULTADO DA CHAMADA PÚBLICA"
+id: "dou:52468753"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DA CHAMADA PÚBLICA"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Cooperação Institucional, Internacional e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468753"
+id_materia: "24694091"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "14"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Cooperação Institucional, Internacional e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 03/12/2026
 

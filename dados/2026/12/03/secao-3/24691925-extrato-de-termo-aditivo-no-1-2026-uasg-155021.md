@@ -1,15 +1,20 @@
 ---
-id: "52480284"
-id_materia: "24691925"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155021"
+id: "dou:52480284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155021"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital das Clínicas da UFMG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480284"
+id_materia: "24691925"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "110"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital das Clínicas da UFMG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

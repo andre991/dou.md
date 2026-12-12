@@ -1,15 +1,20 @@
 ---
-id: "52540243"
-id_materia: "24720149"
-titulo: "RESULTADO DE HABILITAÇÃO"
+id: "dou:52540243"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE HABILITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Mucajaí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540243"
+id_materia: "24720149"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "239"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Mucajaí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 08/12/2026
 

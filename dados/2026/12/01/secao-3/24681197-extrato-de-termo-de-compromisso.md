@@ -1,15 +1,20 @@
 ---
-id: "52420306"
-id_materia: "24681197"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+id: "dou:52420306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420306"
+id_materia: "24681197"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "20"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52579634"
-id_materia: "24729916"
-titulo: "PORTARIA ICMBIO Nº 5.410, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52579634"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ICMBIO Nº 5.410, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+resumo: "Cria a Reserva Particular do Patrimônio Natural - RPPN Chácara  dos Horizontes (processo ICMBio n°  2070.015693/2026-84)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579634"
+id_materia: "24729916"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "117"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 ementa: "Cria a Reserva Particular do Patrimônio Natural - RPPN Chácara  dos Horizontes (processo ICMBio n°  2070.015693/2026-84)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52592199"
-id_materia: "24733344"
-titulo: "EXTRATO DE NOTA DE EMPENHO Nº 2026NE000147 - UASG 130011"
+id: "dou:52592199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO Nº 2026NE000147 - UASG 130011"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592199"
+id_materia: "24733344"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 10/12/2026
 

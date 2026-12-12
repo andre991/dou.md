@@ -1,15 +1,20 @@
 ---
-id: "52602861"
-id_materia: "24732503"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52602861"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/SECRETARIA MUNICIPAL DE HABITAÇÃO E REGULARIZAÇÃO FUNDIÁRIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602861"
+id_materia: "24732503"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "259"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/SECRETARIA MUNICIPAL DE HABITAÇÃO E REGULARIZAÇÃO FUNDIÁRIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

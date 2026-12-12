@@ -1,15 +1,20 @@
 ---
-id: "52604038"
-id_materia: "24736715"
-titulo: "ATO CGQP Nº 59, de 9 de dezembro de 2026"
+id: "dou:52604038"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO CGQP Nº 59, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604038"
+id_materia: "24736715"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

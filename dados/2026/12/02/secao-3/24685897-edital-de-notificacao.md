@@ -1,15 +1,20 @@
 ---
-id: "52442724"
-id_materia: "24685897"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52442724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Auto de Infração"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442724"
+id_materia: "24685897"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "215"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Auto de Infração — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52488335"
-id_materia: "24679822"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52488335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Leilão"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Empresa Gerencial de Projetos Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488335"
+id_materia: "24679822"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando da Marinha/Empresa Gerencial de Projetos Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Leilão — DOU 04/12/2026
 

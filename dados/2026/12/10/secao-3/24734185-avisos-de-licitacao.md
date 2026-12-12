@@ -1,15 +1,20 @@
 ---
-id: "52588199"
-id_materia: "24734185"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52588199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE TAQUARANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588199"
+id_materia: "24734185"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "186"
-orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE TAQUARANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

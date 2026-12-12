@@ -1,16 +1,22 @@
 ---
-id: "52440335"
-id_materia: "24686384"
-titulo: "PORTARIA ALF/URA Nº 57, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52440335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ALF/URA Nº 57, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Uruguaiana"
+resumo: "Estabelece regras para prestação de informações sobre operações de transporte internacional no Módulo CCT - Importação do Portal Único do Comércio Exterior (PUCOMEX)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440335"
+id_materia: "24686384"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "128"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Uruguaiana"
 ementa: "Estabelece regras para prestação de informações sobre operações de transporte internacional no Módulo CCT - Importação do Portal Único do Comércio Exterior (PUCOMEX)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

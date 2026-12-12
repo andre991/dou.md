@@ -1,15 +1,20 @@
 ---
-id: "52483799"
-id_materia: "24693021"
-titulo: "EXTRATO DE APOSTILAMENTO AO CONTRATO Nº 9/2026"
+id: "dou:52483799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE APOSTILAMENTO AO CONTRATO Nº 9/2026"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483799"
+id_materia: "24693021"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "155"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 03/12/2026
 

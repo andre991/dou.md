@@ -1,15 +1,20 @@
 ---
-id: "52543955"
-id_materia: "24722789"
-titulo: "Extrato de Termo de Compromisso"
+id: "dou:52543955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de Termo de Compromisso"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543955"
+id_materia: "24722789"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "127"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

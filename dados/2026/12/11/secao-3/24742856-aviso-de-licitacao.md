@@ -1,15 +1,20 @@
 ---
-id: "52611553"
-id_materia: "24742856"
-titulo: "Aviso de Licitação"
+id: "dou:52611553"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Santana do Cariri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611553"
+id_materia: "24742856"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "230"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Santana do Cariri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

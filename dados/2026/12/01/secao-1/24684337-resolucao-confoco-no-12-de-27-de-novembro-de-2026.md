@@ -1,16 +1,22 @@
 ---
-id: "52434590"
-id_materia: "24684337"
-titulo: "RESOLUÇÃO CONFOCO Nº 12, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52434590"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CONFOCO Nº 12, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Secretaria-Geral/Conselho Nacional de Fomento e Colaboração"
+resumo: "Altera a Resolução nº 5, de 24 de fevereiro de 2026, que estabelece o calendário de reuniões do Confoco para o exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52434590"
+id_materia: "24684337"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "5"
-orgao: "Presidência da República/Secretaria-Geral/Conselho Nacional de Fomento e Colaboração"
 ementa: "Altera a Resolução nº 5, de 24 de fevereiro de 2026, que estabelece o calendário de reuniões do Confoco para o exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

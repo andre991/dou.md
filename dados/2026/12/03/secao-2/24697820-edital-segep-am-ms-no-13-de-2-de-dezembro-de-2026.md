@@ -1,15 +1,20 @@
 ---
-id: "52478880"
-id_materia: "24697820"
-titulo: "Edital SEGEP/AM/MS nº 13, de 2 de Dezembro de 2026"
+id: "dou:52478880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital SEGEP/AM/MS nº 13, de 2 de Dezembro de 2026"
+data: "2026-12-03"
+orgao: "Editais e Avisos/Ministério da Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478880"
+id_materia: "24697820"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "61"
-orgao: "Editais e Avisos/Ministério da Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

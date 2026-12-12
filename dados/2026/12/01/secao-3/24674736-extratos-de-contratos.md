@@ -1,15 +1,20 @@
 ---
-id: "52414916"
-id_materia: "24674736"
-titulo: "EXTRATOs DE CONTRATOs"
+id: "dou:52414916"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOs DE CONTRATOs"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414916"
+id_materia: "24674736"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "162"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

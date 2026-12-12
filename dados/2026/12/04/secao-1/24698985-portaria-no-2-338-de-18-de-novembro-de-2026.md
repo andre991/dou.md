@@ -1,16 +1,22 @@
 ---
-id: "52491338"
-id_materia: "24698985"
-titulo: "Portaria Nº 2.338, DE 18 DE novembro DE 2026"
+id: "dou:52491338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 2.338, DE 18 DE novembro DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Retifica área e a capacidade de Projeto de Assentamento BOJUI, código PGT MT0076000, localizado no município de Diamantino, no estado de Mato Grosso."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491338"
+id_materia: "24698985"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Retifica área e a capacidade de Projeto de Assentamento BOJUI, código PGT MT0076000, localizado no município de Diamantino, no estado de Mato Grosso."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

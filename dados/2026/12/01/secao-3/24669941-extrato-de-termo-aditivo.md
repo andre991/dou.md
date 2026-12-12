@@ -1,15 +1,20 @@
 ---
-id: "52421047"
-id_materia: "24669941"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52421047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ponte Nova"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421047"
+id_materia: "24669941"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "193"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ponte Nova"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

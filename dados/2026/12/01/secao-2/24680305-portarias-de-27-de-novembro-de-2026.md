@@ -1,15 +1,20 @@
 ---
-id: "52418113"
-id_materia: "24680305"
-titulo: "PORTARIAS DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52418113"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal do ABC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418113"
+id_materia: "24680305"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "39"
-orgao: "Ministério da Educação/Fundação Universidade Federal do ABC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

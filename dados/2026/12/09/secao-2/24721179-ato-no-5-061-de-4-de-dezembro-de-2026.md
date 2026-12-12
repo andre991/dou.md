@@ -1,15 +1,20 @@
 ---
-id: "52557047"
-id_materia: "24721179"
-titulo: "Ato Nº 5.061, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52557047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato Nº 5.061, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557047"
+id_materia: "24721179"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "61"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

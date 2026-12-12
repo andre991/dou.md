@@ -1,15 +1,20 @@
 ---
-id: "52614469"
-id_materia: "24737047"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52614469"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Contratações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614469"
+id_materia: "24737047"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "114"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Contratações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

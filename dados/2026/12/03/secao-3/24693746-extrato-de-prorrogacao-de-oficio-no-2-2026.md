@@ -1,15 +1,20 @@
 ---
-id: "52468255"
-id_materia: "24693746"
-titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO Nº 2/2026"
+id: "dou:52468255"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Prorrogação de Ofício"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO Nº 2/2026"
+data: "2026-12-03"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468255"
+id_materia: "24693746"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "42"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral de Acompanhamento de Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Prorrogação de Ofício — DOU 03/12/2026
 

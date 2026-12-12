@@ -1,15 +1,20 @@
 ---
-id: "52576237"
-id_materia: "24729804"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52576237"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576237"
+id_materia: "24729804"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "31"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 10/12/2026
 

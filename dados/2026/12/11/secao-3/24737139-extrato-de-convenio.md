@@ -1,15 +1,20 @@
 ---
-id: "52621941"
-id_materia: "24737139"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52621941"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais/Diretoria de Políticas Penitenciárias/Coordenação-Geral de Gestão de Instrumentos de Repasse/Coordenação de Acompanhamento e Fiscalização de Instrumentos de Repasse/Divisão de Acompanhamento e Fiscalização de instrumentos de Repasse"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621941"
+id_materia: "24737139"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "130"
-orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais/Diretoria de Políticas Penitenciárias/Coordenação-Geral de Gestão de Instrumentos de Repasse/Coordenação de Acompanhamento e Fiscalização de Instrumentos de Repasse/Divisão de Acompanhamento e Fiscalização de instrumentos de Repasse"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52474788"
-id_materia: "24696893"
-titulo: "PAUTA DA 96ª SESSÃO ORDINÁRIA A SER REALIZADA EM 9 de dezembro de 2026"
+id: "dou:52474788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DA 96ª SESSÃO ORDINÁRIA A SER REALIZADA EM 9 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474788"
+id_materia: "24696893"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "257"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 03/12/2026
 

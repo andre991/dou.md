@@ -1,15 +1,20 @@
 ---
-id: "52473495"
-id_materia: "24696412"
-titulo: "PORTARIA PRES/DG/SGP/COPES Nº 937, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52473495"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRES/DG/SGP/COPES Nº 937, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473495"
+id_materia: "24696412"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "56"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

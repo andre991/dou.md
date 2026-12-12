@@ -1,15 +1,20 @@
 ---
-id: "52581757"
-id_materia: "24728376"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52581757"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Fátima do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581757"
+id_materia: "24728376"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "211"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Fátima do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 10/12/2026
 

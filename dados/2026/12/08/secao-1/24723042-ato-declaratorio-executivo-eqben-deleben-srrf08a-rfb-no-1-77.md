@@ -1,16 +1,22 @@
 ---
-id: "52544567"
-id_materia: "24723042"
-titulo: "Ato Declaratório Executivo EQBEN/DELEBEN/SRRF08ª/RFB nº 1.777, de 7 de dezembro de 2026"
+id: "dou:52544567"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "Ato Declaratório Executivo EQBEN/DELEBEN/SRRF08ª/RFB nº 1.777, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Cancela a habilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) da pessoa jurídica que menciona."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544567"
+id_materia: "24723042"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "94"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Cancela a habilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) da pessoa jurídica que menciona."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

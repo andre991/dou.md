@@ -1,15 +1,20 @@
 ---
-id: "52475811"
-id_materia: "24686216"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52475811"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-03"
+orgao: "Ineditoriais/ASSOCIACAO DE ENSINO SUPERIOR DE NOVA IGUACU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52475811"
+id_materia: "24686216"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "215"
-orgao: "Ineditoriais/ASSOCIACAO DE ENSINO SUPERIOR DE NOVA IGUACU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 03/12/2026
 

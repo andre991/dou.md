@@ -1,15 +1,20 @@
 ---
-id: "52506933"
-id_materia: "24698734"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158145"
+id: "dou:52506933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158145"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Gabinete Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506933"
+id_materia: "24698734"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "48"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Gabinete Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506459"
-id_materia: "24701224"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153065"
+id: "dou:52506459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153065"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506459"
+id_materia: "24701224"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

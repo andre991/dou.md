@@ -1,15 +1,20 @@
 ---
-id: "52448107"
-id_materia: "24690071"
-titulo: "PORTARIA UFRB Nº 1.263, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52448107"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA UFRB Nº 1.263, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448107"
+id_materia: "24690071"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "30"
-orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

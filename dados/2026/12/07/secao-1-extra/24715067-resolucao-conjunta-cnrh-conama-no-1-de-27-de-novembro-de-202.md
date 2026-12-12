@@ -1,16 +1,22 @@
 ---
-id: "52518490"
-id_materia: "24715067"
-titulo: "RESOLUÇÃO CONJUNTA CNRH/CONAMA Nº 1, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52518490"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução Conjunta "
+titulo: "RESOLUÇÃO CONJUNTA CNRH/CONAMA Nº 1, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Conselho Nacional de Recursos Hídricos"
+resumo: "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518490"
+id_materia: "24715067"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "38"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Conselho Nacional de Recursos Hídricos"
 ementa: "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução Conjunta  — DOU 07/12/2026
 

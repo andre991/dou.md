@@ -1,15 +1,20 @@
 ---
-id: "52576351"
-id_materia: "24730011"
-titulo: "EDITAL AGEUFMA  Nº 36/2026"
+id: "dou:52576351"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL AGEUFMA  Nº 36/2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576351"
+id_materia: "24730011"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

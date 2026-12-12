@@ -1,15 +1,20 @@
 ---
-id: "52488716"
-id_materia: "24670771"
-titulo: "Aviso de Licitação"
+id: "dou:52488716"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de São José dos Pinhais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488716"
+id_materia: "24670771"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "237"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de São José dos Pinhais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

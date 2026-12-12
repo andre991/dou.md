@@ -1,15 +1,20 @@
 ---
-id: "52601631"
-id_materia: "24732466"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52601631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Trabalho e Assistência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601631"
+id_materia: "24732466"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "259"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Trabalho e Assistência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 11/12/2026
 

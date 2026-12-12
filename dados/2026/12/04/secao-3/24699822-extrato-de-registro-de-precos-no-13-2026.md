@@ -1,15 +1,20 @@
 ---
-id: "52494199"
-id_materia: "24699822"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 13/2026"
+id: "dou:52494199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 13/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL SÃO BENTO DO TOCANTINS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494199"
+id_materia: "24699822"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "259"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL SÃO BENTO DO TOCANTINS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

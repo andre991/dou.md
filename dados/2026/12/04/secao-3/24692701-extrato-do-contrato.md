@@ -1,15 +1,20 @@
 ---
-id: "52496966"
-id_materia: "24692701"
-titulo: "Extrato do Contrato"
+id: "dou:52496966"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato do Contrato"
+data: "2026-12-04"
+orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496966"
+id_materia: "24692701"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "179"
-orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

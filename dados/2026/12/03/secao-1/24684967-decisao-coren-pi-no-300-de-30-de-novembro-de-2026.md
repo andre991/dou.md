@@ -1,16 +1,22 @@
 ---
-id: "52478402"
-id_materia: "24684967"
-titulo: "Decisão COREN-PI Nº 300, de 30 de novembro de 2026"
+id: "dou:52478402"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "Decisão COREN-PI Nº 300, de 30 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENFERMAGEM DO PIAUÍ"
+resumo: "Dispõe sobre a Interdição Ética Parcial das atividades de Enfermagem na Sala de Esterilização/CME Simplificada, na Sala de Procedimentos e Coleta de Exames e no Consultório de Enfermagem (Saúde da Mulher/Ginecologia) da Unidade Básica de Saúde (UBS) Vila Confiança, no município de Teresina-PI."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=327"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478402"
+id_materia: "24684967"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "327"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENFERMAGEM DO PIAUÍ"
 ementa: "Dispõe sobre a Interdição Ética Parcial das atividades de Enfermagem na Sala de Esterilização/CME Simplificada, na Sala de Procedimentos e Coleta de Exames e no Consultório de Enfermagem (Saúde da Mulher/Ginecologia) da Unidade Básica de Saúde (UBS) Vila Confiança, no município de Teresina-PI."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=327"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

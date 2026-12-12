@@ -1,15 +1,20 @@
 ---
-id: "52480164"
-id_materia: "24693825"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 120638"
+id: "dou:52480164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 120638"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/IV Comando Aéreo Regional/Base Aérea de Campo Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480164"
+id_materia: "24693825"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/IV Comando Aéreo Regional/Base Aérea de Campo Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

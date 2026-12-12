@@ -1,15 +1,20 @@
 ---
-id: "52449311"
-id_materia: "24690536"
-titulo: "EDITAL DE CHAMAMENTO PÚBLICO Nº 2/2026"
+id: "dou:52449311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "EDITAL DE CHAMAMENTO PÚBLICO Nº 2/2026"
+data: "2026-12-02"
+orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449311"
+id_materia: "24690536"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "130"
-orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 02/12/2026
 

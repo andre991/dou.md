@@ -1,15 +1,20 @@
 ---
-id: "52580880"
-id_materia: "24731254"
-titulo: "Extrato de Contrato"
+id: "dou:52580880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580880"
+id_materia: "24731254"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "53"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

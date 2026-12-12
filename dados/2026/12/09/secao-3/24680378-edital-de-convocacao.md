@@ -1,15 +1,20 @@
 ---
-id: "52558692"
-id_materia: "24680378"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52558692"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-09"
+orgao: "Ineditoriais/COMISSÃO PRÓ-FUNDAÇÃO DO SINDICATO DOS TRABALHADORES RURAIS AGRICULTORES E AGRICULTORAS FAMILIARES DE ÁGUA PRETA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558692"
+id_materia: "24680378"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "238"
-orgao: "Ineditoriais/COMISSÃO PRÓ-FUNDAÇÃO DO SINDICATO DOS TRABALHADORES RURAIS AGRICULTORES E AGRICULTORAS FAMILIARES DE ÁGUA PRETA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 09/12/2026
 

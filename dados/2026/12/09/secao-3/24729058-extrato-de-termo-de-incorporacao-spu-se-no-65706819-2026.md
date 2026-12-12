@@ -1,15 +1,20 @@
 ---
-id: "52567994"
-id_materia: "24729058"
-titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-SE Nº 65706819/2026"
+id: "dou:52567994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-SE Nº 65706819/2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567994"
+id_materia: "24729058"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "155"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

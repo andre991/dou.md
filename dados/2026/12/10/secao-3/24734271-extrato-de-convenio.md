@@ -1,15 +1,20 @@
 ---
-id: "52588256"
-id_materia: "24734271"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52588256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588256"
+id_materia: "24734271"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "104"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

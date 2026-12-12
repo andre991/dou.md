@@ -1,15 +1,20 @@
 ---
-id: "52417761"
-id_materia: "24680040"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52417761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/FUNDO MUNICIPAL DE SAÚDE DE RONDON DO PARÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417761"
+id_materia: "24680040"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "201"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/FUNDO MUNICIPAL DE SAÚDE DE RONDON DO PARÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

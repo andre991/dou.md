@@ -1,15 +1,20 @@
 ---
-id: "52559370"
-id_materia: "24725275"
-titulo: "EDITAL Nº 24/2026/DNO/REI/IFTO, DE 30 DE JUNHO 2026"
+id: "dou:52559370"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "EDITAL Nº 24/2026/DNO/REI/IFTO, DE 30 DE JUNHO 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Dianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559370"
+id_materia: "24725275"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "126"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Dianópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 09/12/2026
 

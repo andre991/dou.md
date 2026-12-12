@@ -1,15 +1,20 @@
 ---
-id: "52498968"
-id_materia: "24701868"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52498968"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498968"
+id_materia: "24701868"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "177"
-orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 04/12/2026
 

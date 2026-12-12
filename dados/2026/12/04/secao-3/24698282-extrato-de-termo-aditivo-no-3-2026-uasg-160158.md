@@ -1,15 +1,20 @@
 ---
-id: "52503283"
-id_materia: "24698282"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160158"
+id: "dou:52503283"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160158"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503283"
+id_materia: "24698282"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

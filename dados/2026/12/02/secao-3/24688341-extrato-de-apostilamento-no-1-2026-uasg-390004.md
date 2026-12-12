@@ -1,15 +1,20 @@
 ---
-id: "52456272"
-id_materia: "24688341"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 390004"
+id: "dou:52456272"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 390004"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456272"
+id_materia: "24688341"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "192"
-orgao: "Ministério dos Transportes/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

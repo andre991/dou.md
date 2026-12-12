@@ -1,15 +1,20 @@
 ---
-id: "52450893"
-id_materia: "24691267"
-titulo: "PORTARIA PRFN4/MF N° 3.547, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52450893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRFN4/MF N° 3.547, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional/Procuradoria Regional da Fazenda Nacional na 4ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450893"
+id_materia: "24691267"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "38"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional/Procuradoria Regional da Fazenda Nacional na 4ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

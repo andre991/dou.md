@@ -1,16 +1,22 @@
 ---
-id: "52568445"
-id_materia: "24729352"
-titulo: "Portaria GM/ms Nº 12.680, DE 8 de DEZEMBRO DE 2026"
+id: "dou:52568445"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.680, DE 8 de DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Exclui proposta do Anexo da Portaria GM/MS nº 12.081 de 06 de agosto de 2026, que autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568445"
+id_materia: "24729352"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "191"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Exclui proposta do Anexo da Portaria GM/MS nº 12.081 de 06 de agosto de 2026, que autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52422043"
-id_materia: "24681918"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52422043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422043"
+id_materia: "24681918"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "131"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

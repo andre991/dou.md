@@ -1,15 +1,20 @@
 ---
-id: "52540102"
-id_materia: "24720779"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52540102"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando da Força de Fuzileiros da Esquadra/Comando da Divisão Anfíbia/Base de Fuzileiros Navais da Ilha do Governador"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540102"
+id_materia: "24720779"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando da Força de Fuzileiros da Esquadra/Comando da Divisão Anfíbia/Base de Fuzileiros Navais da Ilha do Governador"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 08/12/2026
 

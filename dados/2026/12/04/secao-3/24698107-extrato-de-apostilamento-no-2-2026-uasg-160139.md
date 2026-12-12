@@ -1,15 +1,20 @@
 ---
-id: "52503202"
-id_materia: "24698107"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160139"
+id: "dou:52503202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160139"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar/Hospital de Guarnição de João Pessoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503202"
+id_materia: "24698107"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar/Hospital de Guarnição de João Pessoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

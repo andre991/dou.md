@@ -1,15 +1,20 @@
 ---
-id: "52566508"
-id_materia: "24728353"
-titulo: "Aviso de Anulação"
+id: "dou:52566508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "Aviso de Anulação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Assaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566508"
+id_materia: "24728353"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "248"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Assaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 09/12/2026
 

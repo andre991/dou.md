@@ -1,15 +1,20 @@
 ---
-id: "52430330"
-id_materia: "24682631"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2025 - UASG 193126"
+id: "dou:52430330"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2025 - UASG 193126"
+data: "2026-12-01"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430330"
+id_materia: "24682631"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "100"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

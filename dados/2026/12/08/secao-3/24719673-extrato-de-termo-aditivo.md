@@ -1,15 +1,20 @@
 ---
-id: "52545780"
-id_materia: "24719673"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52545780"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545780"
+id_materia: "24719673"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "233"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52521486"
-id_materia: "24716423"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52521486"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Rio de Contas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521486"
+id_materia: "24716423"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "190"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Rio de Contas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

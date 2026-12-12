@@ -1,15 +1,20 @@
 ---
-id: "52593498"
-id_materia: "24735198"
-titulo: "PORTARIA IPHAN/MINC Nº 530, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52593498"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IPHAN/MINC Nº 530, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593498"
+id_materia: "24735198"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "8"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

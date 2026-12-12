@@ -1,15 +1,20 @@
 ---
-id: "52472505"
-id_materia: "24696016"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52472505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472505"
+id_materia: "24696016"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "145"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

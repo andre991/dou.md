@@ -1,16 +1,22 @@
 ---
-id: "52516380"
-id_materia: "24714628"
-titulo: "PORTARIA GM-MD N° 5.810, de 3 de dezembro de 2026"
+id: "dou:52516380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD N° 5.810, de 3 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+resumo: "Delega competência ao Diretor-Geral do Centro Gestor e Operacional do Sistema de Proteção da Amazônia da Secretaria-Geral do Ministério da Defesa, para, em observância às disposições legais e regulamentares, representando o Ministro de Estado da Defesa, assinar o Acordo de Cooperação Técnica CENSIPAM - THI nº 01/2026 entre o Centro Gestor e Operacional do Sistema de Proteção da Amazônia da Secretaria-Geral do Ministério da Defesa e a Technische Hochschule Ingolstadt (THI), Universidade Técnica Alemã, no âmbito do Projeto BRIDGES, em conformidade com os respectivos ordenamentos jurídicos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516380"
+id_materia: "24714628"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "57"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 ementa: "Delega competência ao Diretor-Geral do Centro Gestor e Operacional do Sistema de Proteção da Amazônia da Secretaria-Geral do Ministério da Defesa, para, em observância às disposições legais e regulamentares, representando o Ministro de Estado da Defesa, assinar o Acordo de Cooperação Técnica CENSIPAM - THI nº 01/2026 entre o Centro Gestor e Operacional do Sistema de Proteção da Amazônia da Secretaria-Geral do Ministério da Defesa e a Technische Hochschule Ingolstadt (THI), Universidade Técnica Alemã, no âmbito do Projeto BRIDGES, em conformidade com os respectivos ordenamentos jurídicos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

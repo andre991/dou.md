@@ -1,15 +1,20 @@
 ---
-id: "52602879"
-id_materia: "24734678"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 2/2026"
+id: "dou:52602879"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 2/2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602879"
+id_materia: "24734678"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

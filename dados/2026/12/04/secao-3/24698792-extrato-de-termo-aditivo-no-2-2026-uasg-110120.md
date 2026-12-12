@@ -1,15 +1,20 @@
 ---
-id: "52503580"
-id_materia: "24698792"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 110120"
+id: "dou:52503580"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 110120"
+data: "2026-12-04"
+orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503580"
+id_materia: "24698792"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "2"
-orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52467847"
-id_materia: "24693564"
-titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.639, DE 1º de dezembro de 2026"
+id: "dou:52467847"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.639, DE 1º de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467847"
+id_materia: "24693564"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469623"
-id_materia: "24694570"
-titulo: "PORTARIA Nº 1.036, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52469623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.036, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Cariri/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469623"
+id_materia: "24694570"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "19"
-orgao: "Ministério da Educação/Universidade Federal do Cariri/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

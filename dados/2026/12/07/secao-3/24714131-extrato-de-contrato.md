@@ -1,15 +1,20 @@
 ---
-id: "52516410"
-id_materia: "24714131"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52516410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Francisco Macedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516410"
+id_materia: "24714131"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "239"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Francisco Macedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

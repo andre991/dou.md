@@ -1,15 +1,20 @@
 ---
-id: "52544690"
-id_materia: "24723075"
-titulo: "EDITAL DE CITAÇÃO DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52544690"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria de Prêmios e Apostas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544690"
+id_materia: "24723075"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "95"
-orgao: "Ministério da Fazenda/Secretaria de Prêmios e Apostas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 08/12/2026
 

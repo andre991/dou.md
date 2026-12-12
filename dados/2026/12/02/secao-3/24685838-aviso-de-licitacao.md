@@ -1,15 +1,20 @@
 ---
-id: "52452771"
-id_materia: "24685838"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52452771"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452771"
+id_materia: "24685838"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "118"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52437764"
-id_materia: "24683341"
-titulo: "EXTRATO DO CONTRATO Nº 127/2026"
+id: "dou:52437764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 127/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Benedito Leite"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437764"
+id_materia: "24683341"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "258"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Benedito Leite"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

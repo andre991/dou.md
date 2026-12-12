@@ -1,15 +1,20 @@
 ---
-id: "52513250"
-id_materia: "24699631"
-titulo: "EXTRATO DE CONTRATO Nº 256/2026 - SESAM"
+id: "dou:52513250"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 256/2026 - SESAM"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/FUNDO MUNICIPAL DE SAUDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513250"
+id_materia: "24699631"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "241"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/FUNDO MUNICIPAL DE SAUDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

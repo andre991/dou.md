@@ -1,15 +1,20 @@
 ---
-id: "52479294"
-id_materia: "24693920"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 57/2026 - UASG 154046"
+id: "dou:52479294"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 57/2026 - UASG 154046"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479294"
+id_materia: "24693920"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "120"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52544315"
-id_materia: "24720047"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52544315"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Biritiba Mirim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544315"
+id_materia: "24720047"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "240"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Biritiba Mirim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

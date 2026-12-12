@@ -1,15 +1,20 @@
 ---
-id: "52466650"
-id_materia: "24693111"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 149338830/2026"
+id: "dou:52466650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 149338830/2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466650"
+id_materia: "24693111"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "149"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

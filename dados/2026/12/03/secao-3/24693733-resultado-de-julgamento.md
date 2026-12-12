@@ -1,15 +1,20 @@
 ---
-id: "52468183"
-id_materia: "24693733"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52468183"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468183"
+id_materia: "24693733"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "207"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 03/12/2026
 

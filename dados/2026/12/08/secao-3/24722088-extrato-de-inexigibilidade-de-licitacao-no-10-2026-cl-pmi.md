@@ -1,15 +1,20 @@
 ---
-id: "52544495"
-id_materia: "24722088"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 10/2026-CL/PMI"
+id: "dou:52544495"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 10/2026-CL/PMI"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Itaubal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544495"
+id_materia: "24722088"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "193"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Itaubal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

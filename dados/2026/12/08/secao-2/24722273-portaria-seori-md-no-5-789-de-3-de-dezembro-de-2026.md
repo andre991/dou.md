@@ -1,15 +1,20 @@
 ---
-id: "52542893"
-id_materia: "24722273"
-titulo: "PORTARIA SEORI-MD Nº 5.789, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52542893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEORI-MD Nº 5.789, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542893"
+id_materia: "24722273"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

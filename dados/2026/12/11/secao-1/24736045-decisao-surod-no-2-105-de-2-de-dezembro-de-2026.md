@@ -1,15 +1,20 @@
 ---
-id: "52602982"
-id_materia: "24736045"
-titulo: "DECISÃO SUROD Nº 2.105, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52602982"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.105, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602982"
+id_materia: "24736045"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "196"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

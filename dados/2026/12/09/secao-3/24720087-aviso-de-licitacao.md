@@ -1,15 +1,20 @@
 ---
-id: "52557626"
-id_materia: "24720087"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52557626"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE NOVA CANTU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=279"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557626"
+id_materia: "24720087"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "279"
-orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE NOVA CANTU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=279"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52514985"
-id_materia: "24698682"
-titulo: "DELIBERAÇÃO CRF-SP Nº 15, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52514985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO CRF-SP Nº 15, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de São Paulo"
+resumo: "Dá publicidade aos valores das anuidades devidas ao CRF-SP, em cumprimento à determinação contida na Resolução nº 19, de 12 de novembro de 2026, do Conselho Federal de Farmácia."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=379"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514985"
+id_materia: "24698682"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "379"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de São Paulo"
 ementa: "Dá publicidade aos valores das anuidades devidas ao CRF-SP, em cumprimento à determinação contida na Resolução nº 19, de 12 de novembro de 2026, do Conselho Federal de Farmácia."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=379"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 07/12/2026
 

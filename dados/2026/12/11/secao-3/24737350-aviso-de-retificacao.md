@@ -1,15 +1,20 @@
 ---
-id: "52610042"
-id_materia: "24737350"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52610042"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/CONSÓRCIO INTERFEDERATIVO MINAS GERAIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610042"
+id_materia: "24737350"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "204"
-orgao: "Ineditoriais/CONSÓRCIO INTERFEDERATIVO MINAS GERAIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

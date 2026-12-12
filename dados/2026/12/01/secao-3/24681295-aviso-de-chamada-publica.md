@@ -1,15 +1,20 @@
 ---
-id: "52420573"
-id_materia: "24681295"
-titulo: "AVISO DE CHAMADA PÚBLICA"
+id: "dou:52420573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMADA PÚBLICA"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Diamantina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420573"
+id_materia: "24681295"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Diamantina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

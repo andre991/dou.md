@@ -1,15 +1,20 @@
 ---
-id: "52414553"
-id_materia: "24662788"
-titulo: "AVISO DE licitação"
+id: "dou:52414553"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414553"
+id_materia: "24662788"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "229"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

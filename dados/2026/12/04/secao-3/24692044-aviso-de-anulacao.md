@@ -1,15 +1,20 @@
 ---
-id: "52494406"
-id_materia: "24692044"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52494406"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494406"
+id_materia: "24692044"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "250"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 04/12/2026
 

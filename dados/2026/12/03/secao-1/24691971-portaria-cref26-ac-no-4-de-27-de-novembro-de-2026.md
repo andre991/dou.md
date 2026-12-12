@@ -1,16 +1,22 @@
 ---
-id: "52469686"
-id_materia: "24691971"
-titulo: "PORTARIA CREF26/AC Nº 4, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52469686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CREF26/AC Nº 4, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+resumo: "Define o procedimento para o fornecimento de cópia de documentos e vista de autos no âmbito do Conselho Regional de Educação Física da 26ª Região - CREF26/AC."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=302"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469686"
+id_materia: "24691971"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "302"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 ementa: "Define o procedimento para o fornecimento de cópia de documentos e vista de autos no âmbito do Conselho Regional de Educação Física da 26ª Região - CREF26/AC."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=302"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

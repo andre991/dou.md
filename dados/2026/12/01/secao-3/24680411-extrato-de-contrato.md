@@ -1,15 +1,20 @@
 ---
-id: "52418344"
-id_materia: "24680411"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52418344"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418344"
+id_materia: "24680411"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "202"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Tucumã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

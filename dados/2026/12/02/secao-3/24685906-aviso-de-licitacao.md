@@ -1,15 +1,20 @@
 ---
-id: "52438652"
-id_materia: "24685906"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52438652"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul/Serviço de Cadastro e Licitações -RS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438652"
+id_materia: "24685906"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "201"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio Grande do Sul/Serviço de Cadastro e Licitações -RS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52605418"
-id_materia: "24737257"
-titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+id: "dou:52605418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Fracassada"
+titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Marapanim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605418"
+id_materia: "24737257"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "257"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Marapanim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Fracassada — DOU 11/12/2026
 

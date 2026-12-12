@@ -1,15 +1,20 @@
 ---
-id: "52535962"
-id_materia: "24631123"
-titulo: "PORTARIA Nº 327, DE 6 DE NOVEMBRO DE 2026"
+id: "dou:52535962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 327, DE 6 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535962"
+id_materia: "24631123"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "50"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

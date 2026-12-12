@@ -1,15 +1,20 @@
 ---
-id: "52565057"
-id_materia: "24727767"
-titulo: "PORTARIA Nº 19.112, DE 6 DE DEZEMBRO DE 2026"
+id: "dou:52565057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 19.112, DE 6 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565057"
+id_materia: "24727767"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

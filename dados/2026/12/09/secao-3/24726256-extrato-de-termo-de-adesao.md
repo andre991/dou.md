@@ -1,15 +1,20 @@
 ---
-id: "52562148"
-id_materia: "24726256"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52562148"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Ibiraçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562148"
+id_materia: "24726256"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "253"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Ibiraçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 09/12/2026
 

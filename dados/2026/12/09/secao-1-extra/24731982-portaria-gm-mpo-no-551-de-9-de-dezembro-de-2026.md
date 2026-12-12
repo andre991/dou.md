@@ -1,16 +1,22 @@
 ---
-id: "52584083"
-id_materia: "24731982"
-titulo: "PORTARIA GM/MPO Nº 551, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 551, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor do Ministério da Fazenda e do Ministério da Saúde, crédito suplementar no valor de R$ 537.483.709,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584083"
+id_materia: "24731982"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-A"
 pagina: "1"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor do Ministério da Fazenda e do Ministério da Saúde, crédito suplementar no valor de R$ 537.483.709,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

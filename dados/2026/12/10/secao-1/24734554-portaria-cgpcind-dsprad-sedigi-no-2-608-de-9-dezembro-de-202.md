@@ -1,15 +1,20 @@
 ---
-id: "52589143"
-id_materia: "24734554"
-titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.608, DE 9 DEZEMBRO DE 2026"
+id: "dou:52589143"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.608, DE 9 DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=108"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589143"
+id_materia: "24734554"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "108"
-orgao: "Ministério da Justiça/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=108"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

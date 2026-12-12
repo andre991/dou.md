@@ -1,16 +1,22 @@
 ---
-id: "52608962"
-id_materia: "24738720"
-titulo: "MEDIDA PROVISÓRIA Nº 1.407, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52608962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Medida Provisória"
+titulo: "MEDIDA PROVISÓRIA Nº 1.407, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à Agência Brasileira de Promoção Internacional do Turismo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608962"
+id_materia: "24738720"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-B"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à Agência Brasileira de Promoção Internacional do Turismo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Medida Provisória — DOU 10/12/2026
 

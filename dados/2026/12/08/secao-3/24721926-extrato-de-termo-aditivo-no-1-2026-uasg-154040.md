@@ -1,15 +1,20 @@
 ---
-id: "52550239"
-id_materia: "24721926"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154040"
+id: "dou:52550239"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154040"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550239"
+id_materia: "24721926"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "85"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52489634"
-id_materia: "24698326"
-titulo: "EXTRATO  DE COOPERAÇÃO"
+id: "dou:52489634"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Cooperação Técnica"
+titulo: "EXTRATO  DE COOPERAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489634"
+id_materia: "24698326"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "78"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Cooperação Técnica — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52585096"
-id_materia: "24732211"
-titulo: "RESOLUÇÃO-COFECI Nº 1.582, de 26 de novembro de 2026"
+id: "dou:52585096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-COFECI Nº 1.582, de 26 de novembro de 2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Corretores de Imóveis"
+resumo: "Altera dispositivos das Resoluções-Cofeci nºs 327/1992 e 1.555/2025 e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585096"
+id_materia: "24732211"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Corretores de Imóveis"
 ementa: "Altera dispositivos das Resoluções-Cofeci nºs 327/1992 e 1.555/2025 e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

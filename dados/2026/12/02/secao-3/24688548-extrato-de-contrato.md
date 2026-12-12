@@ -1,15 +1,20 @@
 ---
-id: "52445202"
-id_materia: "24688548"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52445202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445202"
+id_materia: "24688548"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "101"
-orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

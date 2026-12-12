@@ -1,16 +1,22 @@
 ---
-id: "52611313"
-id_materia: "24742898"
-titulo: "PORTARIA SERMOP/MPA Nº 884, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52611313"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 884, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Suspende a Autorização de Pesca da embarcação de pesca DECISÃO, inscrita no Registro Geral da Atividade Pesqueira n° ES-0017158-0, na modalidade de permissionamento de Espinhel horizontal (superfície) - com isca-viva, Espinhel de Itaipava."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611313"
+id_materia: "24742898"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "163"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Suspende a Autorização de Pesca da embarcação de pesca DECISÃO, inscrita no Registro Geral da Atividade Pesqueira n° ES-0017158-0, na modalidade de permissionamento de Espinhel horizontal (superfície) - com isca-viva, Espinhel de Itaipava."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52446500"
-id_materia: "24689320"
-titulo: "PORTARIA DE PESSOAL UFU Nº 6.808, DE 10 DE NOVEMBRO DE 2026"
+id: "dou:52446500"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL UFU Nº 6.808, DE 10 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446500"
+id_materia: "24689320"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "37"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

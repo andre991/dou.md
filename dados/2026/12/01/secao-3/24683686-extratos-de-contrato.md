@@ -1,15 +1,20 @@
 ---
-id: "52426686"
-id_materia: "24683686"
-titulo: "EXTRATOS DE CONTRATO"
+id: "dou:52426686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EXTRATOS DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Envira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426686"
+id_materia: "24683686"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "163"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Envira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

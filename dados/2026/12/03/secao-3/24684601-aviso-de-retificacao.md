@@ -1,15 +1,20 @@
 ---
-id: "52469746"
-id_materia: "24684601"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52469746"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Empresa Baiana de Águas e Saneamento S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=220"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469746"
+id_materia: "24684601"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "220"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Empresa Baiana de Águas e Saneamento S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=220"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

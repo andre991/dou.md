@@ -1,15 +1,20 @@
 ---
-id: "52425179"
-id_materia: "24683170"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52425179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério das Cidades/Companhia Brasileira de Trens Urbanos/Superintendência Regional I - Recife"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425179"
+id_materia: "24683170"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "10"
-orgao: "Ministério das Cidades/Companhia Brasileira de Trens Urbanos/Superintendência Regional I - Recife"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

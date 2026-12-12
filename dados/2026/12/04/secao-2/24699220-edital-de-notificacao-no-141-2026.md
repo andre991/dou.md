@@ -1,15 +1,20 @@
 ---
-id: "52491701"
-id_materia: "24699220"
-titulo: "Edital DE NOTIFICAÇÃO Nº 141/2026"
+id: "dou:52491701"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "Edital DE NOTIFICAÇÃO Nº 141/2026"
+data: "2026-12-04"
+orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491701"
+id_materia: "24699220"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "79"
-orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

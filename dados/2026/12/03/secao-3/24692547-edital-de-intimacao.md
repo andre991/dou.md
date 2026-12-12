@@ -1,15 +1,20 @@
 ---
-id: "52465723"
-id_materia: "24692547"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52465723"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Criação e Manejo de Unidades de Conservação/Coordenação-Geral de Proteção/Coordenação de Apuração de Infrações Ambientais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465723"
+id_materia: "24692547"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "161"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Criação e Manejo de Unidades de Conservação/Coordenação-Geral de Proteção/Coordenação de Apuração de Infrações Ambientais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 03/12/2026
 

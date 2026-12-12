@@ -1,16 +1,22 @@
 ---
-id: "52450300"
-id_materia: "24691026"
-titulo: "PORTARIA Nº 2.609/GR/IFAM, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52450300"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.609/GR/IFAM, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
+resumo: "Cria na Estrutura Organizacional do Campus Boca do Acre (CBDA) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) as Coordenações, conforme os autos do Processo nº 23443.015962/2026-05."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450300"
+id_materia: "24691026"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "99"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
 ementa: "Cria na Estrutura Organizacional do Campus Boca do Acre (CBDA) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) as Coordenações, conforme os autos do Processo nº 23443.015962/2026-05."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

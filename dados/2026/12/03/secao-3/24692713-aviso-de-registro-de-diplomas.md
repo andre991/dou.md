@@ -1,15 +1,20 @@
 ---
-id: "52465903"
-id_materia: "24692713"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52465903"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Pró-Reitoria de Ensino de Graduação/Diretoria de Administração Acadêmica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465903"
+id_materia: "24692713"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "121"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Pró-Reitoria de Ensino de Graduação/Diretoria de Administração Acadêmica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 03/12/2026
 

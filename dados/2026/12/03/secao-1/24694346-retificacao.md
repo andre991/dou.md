@@ -1,15 +1,20 @@
 ---
-id: "52469287"
-id_materia: "24694346"
-titulo: "RETIFICAÇÃO"
+id: "dou:52469287"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469287"
+id_materia: "24694346"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "130"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

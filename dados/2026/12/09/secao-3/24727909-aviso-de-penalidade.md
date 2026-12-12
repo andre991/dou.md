@@ -1,15 +1,20 @@
 ---
-id: "52565231"
-id_materia: "24727909"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52565231"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-09"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565231"
+id_materia: "24727909"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 09/12/2026
 

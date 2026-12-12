@@ -1,15 +1,20 @@
 ---
-id: "52497059"
-id_materia: "24701749"
-titulo: "PORTARIA INTERMINISTERIAL MF/AGU Nº 82, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52497059"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Interministerial"
+titulo: "PORTARIA INTERMINISTERIAL MF/AGU Nº 82, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497059"
+id_materia: "24701749"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "36"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Interministerial — DOU 04/12/2026
 

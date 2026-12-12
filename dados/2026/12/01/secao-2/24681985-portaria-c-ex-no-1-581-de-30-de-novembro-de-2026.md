@@ -1,15 +1,20 @@
 ---
-id: "52422214"
-id_materia: "24681985"
-titulo: "PORTARIA  C Ex Nº 1.581, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422214"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  C Ex Nº 1.581, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422214"
+id_materia: "24681985"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "12"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

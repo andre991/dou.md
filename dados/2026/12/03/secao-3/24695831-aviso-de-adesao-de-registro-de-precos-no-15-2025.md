@@ -1,15 +1,20 @@
 ---
-id: "52472160"
-id_materia: "24695831"
-titulo: "AVISO DE ADESÃO DE REGISTRO DE PREÇOS Nº 15/2025"
+id: "dou:52472160"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADESÃO DE REGISTRO DE PREÇOS Nº 15/2025"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Xavantina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472160"
+id_materia: "24695831"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "247"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Xavantina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

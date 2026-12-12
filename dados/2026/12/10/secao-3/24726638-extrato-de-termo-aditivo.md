@@ -1,15 +1,20 @@
 ---
-id: "52576606"
-id_materia: "24726638"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52576606"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santos Dumont"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576606"
+id_materia: "24726638"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "219"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santos Dumont"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

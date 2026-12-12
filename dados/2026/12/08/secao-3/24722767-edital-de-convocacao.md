@@ -1,15 +1,20 @@
 ---
-id: "52546593"
-id_materia: "24722767"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52546593"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/FEDERAÇÃO NACIONAL DAS EMPRESAS DE SEGUROS PRIVADOS, DE CAPITALIZAÇÃO E DE PREVIDÊNCIA COMPLEMENTAR ABERTA FENASEG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546593"
+id_materia: "24722767"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "180"
-orgao: "Ineditoriais/FEDERAÇÃO NACIONAL DAS EMPRESAS DE SEGUROS PRIVADOS, DE CAPITALIZAÇÃO E DE PREVIDÊNCIA COMPLEMENTAR ABERTA FENASEG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

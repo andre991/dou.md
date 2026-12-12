@@ -1,15 +1,20 @@
 ---
-id: "52602564"
-id_materia: "24730870"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52602564"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602564"
+id_materia: "24730870"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "209"
-orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

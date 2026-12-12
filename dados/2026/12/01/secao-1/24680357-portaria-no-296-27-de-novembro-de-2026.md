@@ -1,16 +1,22 @@
 ---
-id: "52418206"
-id_materia: "24680357"
-titulo: "PORTARIA Nº 296, 27 DE NOVEMBRO DE 2026"
+id: "dou:52418206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 296, 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Administração Tributária da Receita Federal do Brasil  em São Paulo"
+resumo: "Exclui pessoa jurídica do REFIS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418206"
+id_materia: "24680357"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Administração Tributária da Receita Federal do Brasil  em São Paulo"
 ementa: "Exclui pessoa jurídica do REFIS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

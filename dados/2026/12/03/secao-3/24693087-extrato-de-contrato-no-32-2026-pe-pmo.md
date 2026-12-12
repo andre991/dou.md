@@ -1,15 +1,20 @@
 ---
-id: "52467199"
-id_materia: "24693087"
-titulo: "EXTRATO DE CONTRATO Nº 32/2026/PE/PMO"
+id: "dou:52467199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 32/2026/PE/PMO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467199"
+id_materia: "24693087"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "264"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Óbidos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

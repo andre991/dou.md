@@ -1,15 +1,20 @@
 ---
-id: "52422527"
-id_materia: "24682118"
-titulo: "ATOS DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422527"
+id_materia: "24682118"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

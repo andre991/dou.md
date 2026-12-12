@@ -1,15 +1,20 @@
 ---
-id: "52496459"
-id_materia: "24680913"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52496459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496459"
+id_materia: "24680913"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "227"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

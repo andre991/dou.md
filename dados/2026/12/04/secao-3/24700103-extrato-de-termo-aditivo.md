@@ -1,15 +1,20 @@
 ---
-id: "52493757"
-id_materia: "24700103"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52493757"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 1ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493757"
+id_materia: "24700103"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "151"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 1ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

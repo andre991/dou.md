@@ -1,15 +1,20 @@
 ---
-id: "52470692"
-id_materia: "24695142"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52470692"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470692"
+id_materia: "24695142"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "189"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Parceria — DOU 03/12/2026
 

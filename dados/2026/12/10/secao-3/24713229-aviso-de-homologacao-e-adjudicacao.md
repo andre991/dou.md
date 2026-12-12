@@ -1,15 +1,20 @@
 ---
-id: "52581709"
-id_materia: "24713229"
-titulo: "AVISO DE HOMOLOGAÇÃO  E ADJUDICAÇÃO"
+id: "dou:52581709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO  E ADJUDICAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Novo Hamburgo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581709"
+id_materia: "24713229"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "250"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Novo Hamburgo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 10/12/2026
 

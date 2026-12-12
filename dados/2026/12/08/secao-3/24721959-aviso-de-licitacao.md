@@ -1,15 +1,20 @@
 ---
-id: "52545003"
-id_materia: "24721959"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52545003"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Pinheiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545003"
+id_materia: "24721959"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "204"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Pinheiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

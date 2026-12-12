@@ -1,15 +1,20 @@
 ---
-id: "52456947"
-id_materia: "24685302"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 781600"
+id: "dou:52456947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 781600"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Escola de Aprendizes-Marinheiros do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456947"
+id_materia: "24685302"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "46"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Escola de Aprendizes-Marinheiros do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52542803"
-id_materia: "24722205"
-titulo: "PORTARIA GP Nº 1.575, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52542803"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GP Nº 1.575, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542803"
+id_materia: "24722205"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "50"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

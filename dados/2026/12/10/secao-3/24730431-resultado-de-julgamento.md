@@ -1,15 +1,20 @@
 ---
-id: "52576420"
-id_materia: "24730431"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52576420"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Administração/Gerência de Licitação de Obras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576420"
+id_materia: "24730431"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Administração/Gerência de Licitação de Obras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 10/12/2026
 

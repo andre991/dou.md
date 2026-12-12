@@ -1,15 +1,20 @@
 ---
-id: "52425602"
-id_materia: "24683356"
-titulo: "EXTRATO DE CONTRATO Nº 170/2026"
+id: "dou:52425602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 170/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BARREIRAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425602"
+id_materia: "24683356"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "165"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE BARREIRAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

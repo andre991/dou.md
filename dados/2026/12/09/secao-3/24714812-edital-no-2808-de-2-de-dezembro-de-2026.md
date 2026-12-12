@@ -1,15 +1,20 @@
 ---
-id: "52558875"
-id_materia: "24714812"
-titulo: "EDITAL Nº 2808, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52558875"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 2808, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558875"
+id_materia: "24714812"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "134"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

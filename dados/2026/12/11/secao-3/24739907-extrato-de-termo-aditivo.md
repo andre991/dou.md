@@ -1,15 +1,20 @@
 ---
-id: "52610574"
-id_materia: "24739907"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52610574"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Brejo Grande do Araguaia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610574"
+id_materia: "24739907"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "254"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Brejo Grande do Araguaia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

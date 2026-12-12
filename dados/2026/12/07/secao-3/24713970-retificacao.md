@@ -1,15 +1,20 @@
 ---
-id: "52514790"
-id_materia: "24713970"
-titulo: "RETIFICAÇÃO"
+id: "dou:52514790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514790"
+id_materia: "24713970"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "145"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 07/12/2026
 

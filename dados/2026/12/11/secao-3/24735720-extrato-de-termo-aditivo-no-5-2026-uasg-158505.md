@@ -1,15 +1,20 @@
 ---
-id: "52622394"
-id_materia: "24735720"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158505"
+id: "dou:52622394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158505"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/CAMPUS PANAMBI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622394"
+id_materia: "24735720"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "68"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha/CAMPUS PANAMBI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

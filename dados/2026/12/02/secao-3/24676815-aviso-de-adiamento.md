@@ -1,15 +1,20 @@
 ---
-id: "52435547"
-id_materia: "24676815"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52435547"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pombal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435547"
+id_materia: "24676815"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "288"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pombal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 02/12/2026
 

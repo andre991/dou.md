@@ -1,15 +1,20 @@
 ---
-id: "52467949"
-id_materia: "24693603"
-titulo: "ATA Nº 155, DE 29 DE OUTUBRO DE 2026"
+id: "dou:52467949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA Nº 155, DE 29 DE OUTUBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Amazônia Azul Tecnologias de Defesa S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467949"
+id_materia: "24693603"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "43"
-orgao: "Ministério da Defesa/Comando da Marinha/Amazônia Azul Tecnologias de Defesa S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 03/12/2026
 

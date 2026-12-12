@@ -1,15 +1,20 @@
 ---
-id: "52451197"
-id_materia: "24691347"
-titulo: "EDITAL DE INTIMAÇÃO Nº 43/2026/CGPAR-ACESSO RESTRITO/CGPAR/DIREP/SIPRI"
+id: "dou:52451197"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE INTIMAÇÃO Nº 43/2026/CGPAR-ACESSO RESTRITO/CGPAR/DIREP/SIPRI"
+data: "2026-12-02"
+orgao: "Controladoria-Geral da União/Secretaria de Integridade Privada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451197"
+id_materia: "24691347"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "206"
-orgao: "Controladoria-Geral da União/Secretaria de Integridade Privada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

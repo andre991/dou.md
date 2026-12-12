@@ -1,15 +1,20 @@
 ---
-id: "52417677"
-id_materia: "24680211"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52417677"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Nacional de Inclusão Socioprodutiva, Artesanato e Microempreendedor Individual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417677"
+id_materia: "24680211"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "85"
-orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Secretaria Nacional de Inclusão Socioprodutiva, Artesanato e Microempreendedor Individual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 01/12/2026
 

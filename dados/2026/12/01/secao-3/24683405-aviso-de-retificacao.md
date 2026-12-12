@@ -1,15 +1,20 @@
 ---
-id: "52425770"
-id_materia: "24683405"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52425770"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425770"
+id_materia: "24683405"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "190"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 01/12/2026
 

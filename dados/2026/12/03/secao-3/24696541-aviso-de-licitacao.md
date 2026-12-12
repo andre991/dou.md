@@ -1,15 +1,20 @@
 ---
-id: "52473933"
-id_materia: "24696541"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52473933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CRUZ DAS ALMAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473933"
+id_materia: "24696541"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "229"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CRUZ DAS ALMAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

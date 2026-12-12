@@ -1,15 +1,20 @@
 ---
-id: "52413925"
-id_materia: "24661483"
-titulo: "PORTARIA DE PESSOAL ANS Nº 348, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52413925"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANS Nº 348, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413925"
+id_materia: "24661483"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

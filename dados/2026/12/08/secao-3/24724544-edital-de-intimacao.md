@@ -1,15 +1,20 @@
 ---
-id: "52546914"
-id_materia: "24724544"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52546914"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras/Diretoria de Supervisão/Coordenação-Geral de Processo Administrativo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546914"
+id_materia: "24724544"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "162"
-orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras/Diretoria de Supervisão/Coordenação-Geral de Processo Administrativo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 08/12/2026
 

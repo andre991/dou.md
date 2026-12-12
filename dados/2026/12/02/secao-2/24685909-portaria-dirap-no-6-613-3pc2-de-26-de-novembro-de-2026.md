@@ -1,15 +1,20 @@
 ---
-id: "52438670"
-id_materia: "24685909"
-titulo: "PORTARIA DIRAP Nº 6.613/3PC2, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52438670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIRAP Nº 6.613/3PC2, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438670"
+id_materia: "24685909"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

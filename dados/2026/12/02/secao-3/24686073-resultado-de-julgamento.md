@@ -1,15 +1,20 @@
 ---
-id: "52439087"
-id_materia: "24686073"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52439087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria Administrativa, Financeira e de Fiscalização/Superintendência de Contratações/Gerência de Gestão de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439087"
+id_materia: "24686073"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "56"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria Administrativa, Financeira e de Fiscalização/Superintendência de Contratações/Gerência de Gestão de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 02/12/2026
 

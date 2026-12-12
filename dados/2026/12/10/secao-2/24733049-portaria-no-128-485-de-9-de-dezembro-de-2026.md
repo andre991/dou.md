@@ -1,15 +1,20 @@
 ---
-id: "52585195"
-id_materia: "24733049"
-titulo: "PORTARIA Nº 128.485, de 9 de dezembro de 2026"
+id: "dou:52585195"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.485, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Banco Central do Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585195"
+id_materia: "24733049"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "52"
-orgao: "Banco Central do Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

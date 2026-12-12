@@ -1,15 +1,20 @@
 ---
-id: "52538338"
-id_materia: "24719933"
-titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 20/2026"
+id: "dou:52538338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 20/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538338"
+id_materia: "24719933"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "211"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

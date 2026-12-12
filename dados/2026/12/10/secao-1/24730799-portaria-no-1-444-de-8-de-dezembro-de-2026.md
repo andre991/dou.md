@@ -1,15 +1,20 @@
 ---
-id: "52579066"
-id_materia: "24730799"
-titulo: "PORTARIA Nº 1.444, de  8 DE DEZEMBRO DE 2026"
+id: "dou:52579066"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.444, de  8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579066"
+id_materia: "24730799"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

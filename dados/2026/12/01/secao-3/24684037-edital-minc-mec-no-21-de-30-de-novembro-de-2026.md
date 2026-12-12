@@ -1,15 +1,20 @@
 ---
-id: "52428011"
-id_materia: "24684037"
-titulo: "EDITAL MINC/MEC Nº 21, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52428011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL MINC/MEC Nº 21, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428011"
+id_materia: "24684037"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "19"
-orgao: "Ministério da Cultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

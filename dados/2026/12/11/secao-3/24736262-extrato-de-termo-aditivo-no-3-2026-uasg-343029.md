@@ -1,15 +1,20 @@
 ---
-id: "52622469"
-id_materia: "24736262"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 343029"
+id: "dou:52622469"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 343029"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência no Distrito Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622469"
+id_materia: "24736262"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência no Distrito Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52611181"
-id_materia: "24742867"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52611181"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611181"
+id_materia: "24742867"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

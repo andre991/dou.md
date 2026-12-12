@@ -1,15 +1,20 @@
 ---
-id: "52570065"
-id_materia: "24720763"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52570065"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570065"
+id_materia: "24720763"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "88"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/1ª Brigada de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52427663"
-id_materia: "24682650"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52427663"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Boa Vista das Missões"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427663"
+id_materia: "24682650"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "216"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Boa Vista das Missões"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

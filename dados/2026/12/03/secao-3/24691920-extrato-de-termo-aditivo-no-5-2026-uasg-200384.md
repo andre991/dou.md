@@ -1,15 +1,20 @@
 ---
-id: "52483604"
-id_materia: "24691920"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 200384"
+id: "dou:52483604"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 200384"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483604"
+id_materia: "24691920"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

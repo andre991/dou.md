@@ -1,15 +1,20 @@
 ---
-id: "52543892"
-id_materia: "24720352"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52543892"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE SANTA MARIA DO TOCANTINS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543892"
+id_materia: "24720352"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "247"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE SANTA MARIA DO TOCANTINS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612177"
-id_materia: "24737492"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52612177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura municipal de São Vicente de Férrer"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612177"
+id_materia: "24737492"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "237"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura municipal de São Vicente de Férrer"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

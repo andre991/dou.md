@@ -1,15 +1,20 @@
 ---
-id: "52578493"
-id_materia: "24731003"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 17/2026"
+id: "dou:52578493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 17/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE NOVA ESPERANÇA DO PIRIÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578493"
+id_materia: "24731003"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "227"
-orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE NOVA ESPERANÇA DO PIRIÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

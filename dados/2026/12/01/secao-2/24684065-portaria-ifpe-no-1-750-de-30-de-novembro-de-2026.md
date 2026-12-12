@@ -1,15 +1,20 @@
 ---
-id: "52428176"
-id_materia: "24684065"
-titulo: "Portaria IFPE nº 1.750, de 30 de Novembro de 2026"
+id: "dou:52428176"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria IFPE nº 1.750, de 30 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428176"
+id_materia: "24684065"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "24"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

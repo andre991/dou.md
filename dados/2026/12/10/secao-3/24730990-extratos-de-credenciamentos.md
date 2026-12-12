@@ -1,15 +1,20 @@
 ---
-id: "52586552"
-id_materia: "24730990"
-titulo: "EXTRATOS DE CREDENCIAMENTOS"
+id: "dou:52586552"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Credenciamento"
+titulo: "EXTRATOS DE CREDENCIAMENTOS"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Saúde Caixa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586552"
+id_materia: "24730990"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "107"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Saúde Caixa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Credenciamento — DOU 10/12/2026
 

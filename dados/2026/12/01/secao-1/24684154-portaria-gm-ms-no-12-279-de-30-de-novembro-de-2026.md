@@ -1,16 +1,22 @@
 ---
-id: "52428326"
-id_materia: "24684154"
-titulo: "Portaria GM/ms Nº 12.279, DE 30 de novemBRO DE 2026"
+id: "dou:52428326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.279, DE 30 de novemBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Torna público o código homologado referente ao Identificador Nacional de Equipe - INE da equipe da Atenção Primária à Saúde - APS credenciada e cadastrada no Sistema de Cadastro Nacional de Estabelecimentos de Saúde - SCNES."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428326"
+id_materia: "24684154"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "198"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Torna público o código homologado referente ao Identificador Nacional de Equipe - INE da equipe da Atenção Primária à Saúde - APS credenciada e cadastrada no Sistema de Cadastro Nacional de Estabelecimentos de Saúde - SCNES."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

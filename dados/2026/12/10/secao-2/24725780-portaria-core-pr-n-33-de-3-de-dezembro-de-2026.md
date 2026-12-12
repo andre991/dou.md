@@ -1,15 +1,20 @@
 ---
-id: "52594536"
-id_materia: "24725780"
-titulo: "PORTARIA CORE-PR N° 33, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52594536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CORE-PR N° 33, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional dos Representantes Comerciais no Estado do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594536"
+id_materia: "24725780"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "67"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional dos Representantes Comerciais no Estado do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

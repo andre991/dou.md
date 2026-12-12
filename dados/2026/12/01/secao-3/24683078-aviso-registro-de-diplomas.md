@@ -1,15 +1,20 @@
 ---
-id: "52427179"
-id_materia: "24683078"
-titulo: "AVISO REGISTRO DE DIPLOMAS"
+id: "dou:52427179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO REGISTRO DE DIPLOMAS"
+data: "2026-12-01"
+orgao: "Ineditoriais/Escolas Padre Anchieta Ltda"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427179"
+id_materia: "24683078"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "153"
-orgao: "Ineditoriais/Escolas Padre Anchieta Ltda"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

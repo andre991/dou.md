@@ -1,16 +1,22 @@
 ---
-id: "52445824"
-id_materia: "24689040"
-titulo: "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52445824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Regulamenta o Programa Nacional de Conformidade Tributária - PNCT, aplicável ao período de transição do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS no exercício de 2027, e estabelece diretrizes para prevenção de litígios, harmonização interpretativa, autorregularização e assistência técnica à conformidade fiscal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445824"
+id_materia: "24689040"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "119"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Regulamenta o Programa Nacional de Conformidade Tributária - PNCT, aplicável ao período de transição do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS no exercício de 2027, e estabelece diretrizes para prevenção de litígios, harmonização interpretativa, autorregularização e assistência técnica à conformidade fiscal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

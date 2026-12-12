@@ -1,15 +1,20 @@
 ---
-id: "52602651"
-id_materia: "24736518"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52602651"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602651"
+id_materia: "24736518"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "169"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

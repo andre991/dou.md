@@ -1,15 +1,20 @@
 ---
-id: "52445523"
-id_materia: "24688684"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52445523"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445523"
+id_materia: "24688684"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "105"
-orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 02/12/2026
 

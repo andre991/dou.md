@@ -1,15 +1,20 @@
 ---
-id: "52546929"
-id_materia: "24724235"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+id: "dou:52546929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE MATHIAS LOBATO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546929"
+id_materia: "24724235"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "216"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE MATHIAS LOBATO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 08/12/2026
 

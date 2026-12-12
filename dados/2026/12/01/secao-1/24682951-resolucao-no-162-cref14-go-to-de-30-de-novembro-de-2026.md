@@ -1,15 +1,20 @@
 ---
-id: "52427366"
-id_materia: "24682951"
-titulo: "Resolução Nº 162/CREF14/GO-TO, de 30 de novembro de 2026"
+id: "dou:52427366"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução Nº 162/CREF14/GO-TO, de 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 14ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427366"
+id_materia: "24682951"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "222"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 14ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

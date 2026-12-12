@@ -1,15 +1,20 @@
 ---
-id: "52488137"
-id_materia: "24668940"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52488137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488137"
+id_materia: "24668940"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "177"
-orgao: "Ineditoriais/Associação Pró-Gestão das Águas da Bacia Hidrográfica do Rio Paraíba do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

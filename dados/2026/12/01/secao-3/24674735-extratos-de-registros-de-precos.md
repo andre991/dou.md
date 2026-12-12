@@ -1,15 +1,20 @@
 ---
-id: "52414820"
-id_materia: "24674735"
-titulo: "EXTRATOs  DE REGISTROs DE PREÇOs"
+id: "dou:52414820"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "EXTRATOs  DE REGISTROs DE PREÇOs"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414820"
+id_materia: "24674735"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "162"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 01/12/2026
 

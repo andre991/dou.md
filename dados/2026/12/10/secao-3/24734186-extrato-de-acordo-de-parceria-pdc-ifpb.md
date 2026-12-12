@@ -1,15 +1,20 @@
 ---
-id: "52588193"
-id_materia: "24734186"
-titulo: "Extrato de Acordo de Parceria PDC/IFPB"
+id: "dou:52588193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Parceria"
+titulo: "Extrato de Acordo de Parceria PDC/IFPB"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588193"
+id_materia: "24734186"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "45"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Parceria — DOU 10/12/2026
 

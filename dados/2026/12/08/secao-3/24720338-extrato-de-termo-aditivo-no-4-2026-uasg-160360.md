@@ -1,15 +1,20 @@
 ---
-id: "52549660"
-id_materia: "24720338"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160360"
+id: "dou:52549660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160360"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/6ª Divisão de Exército/6º Batalhão de Comunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549660"
+id_materia: "24720338"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/6ª Divisão de Exército/6º Batalhão de Comunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

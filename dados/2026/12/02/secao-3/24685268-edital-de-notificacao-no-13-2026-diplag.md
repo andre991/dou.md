@@ -1,15 +1,20 @@
 ---
-id: "52437707"
-id_materia: "24685268"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 13/2026/DIPLAG"
+id: "dou:52437707"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 13/2026/DIPLAG"
+data: "2026-12-02"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Compras Públicas/Diretoria de Planejamento e Gestão de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437707"
+id_materia: "24685268"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "207"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Compras Públicas/Diretoria de Planejamento e Gestão de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

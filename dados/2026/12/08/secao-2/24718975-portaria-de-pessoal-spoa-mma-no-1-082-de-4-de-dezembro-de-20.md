@@ -1,15 +1,20 @@
 ---
-id: "52535407"
-id_materia: "24718975"
-titulo: "PORTARIA DE PESSOAL SPOA/MMA Nº 1.082, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52535407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SPOA/MMA Nº 1.082, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535407"
+id_materia: "24718975"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "36"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

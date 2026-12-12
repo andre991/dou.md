@@ -1,16 +1,22 @@
 ---
-id: "52451100"
-id_materia: "24691224"
-titulo: "PORTARIA SOF/MPO Nº 534, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52451100"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 534, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Altera grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor dos Ministérios da Fazenda, e da Integração e do Desenvolvimento Regional; e de Transferências a Estados, Distrito Federal e Municípios, no valor de R$ 22.771.656,00."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451100"
+id_materia: "24691224"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "153"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Altera grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor dos Ministérios da Fazenda, e da Integração e do Desenvolvimento Regional; e de Transferências a Estados, Distrito Federal e Municípios, no valor de R$ 22.771.656,00."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

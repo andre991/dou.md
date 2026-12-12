@@ -1,15 +1,20 @@
 ---
-id: "52541011"
-id_materia: "24721123"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52541011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/INSTITUTO DE CIÊNCIA E TECNOLOGIA EM BIOMODELOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541011"
+id_materia: "24721123"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "150"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/INSTITUTO DE CIÊNCIA E TECNOLOGIA EM BIOMODELOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 08/12/2026
 

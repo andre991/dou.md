@@ -1,15 +1,20 @@
 ---
-id: "52420510"
-id_materia: "24681177"
-titulo: "PORTARIA SEPROD-MD NA 5717_006"
+id: "dou:52420510"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEPROD-MD NA 5717_006"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Produtos de Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420510"
+id_materia: "24681177"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "5"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Produtos de Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

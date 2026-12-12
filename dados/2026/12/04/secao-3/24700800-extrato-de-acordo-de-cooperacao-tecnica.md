@@ -1,15 +1,20 @@
 ---
-id: "52495150"
-id_materia: "24700800"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52495150"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495150"
+id_materia: "24700800"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "128"
-orgao: "Ministério de Minas e Energia/Empresa de Pesquisa Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 04/12/2026
 

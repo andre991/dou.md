@@ -1,15 +1,20 @@
 ---
-id: "52417091"
-id_materia: "24679972"
-titulo: "EXTRATO DE CONTRATO Nº 4280/2022"
+id: "dou:52417091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 4280/2022"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417091"
+id_materia: "24679972"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "121"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

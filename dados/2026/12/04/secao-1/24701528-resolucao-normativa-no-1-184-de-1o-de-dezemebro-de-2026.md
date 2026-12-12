@@ -1,16 +1,22 @@
 ---
-id: "52496603"
-id_materia: "24701528"
-titulo: "RESOLUÇÃO NORMATIVA Nº 1.184, DE 1º DE DEZEMEBRO DE 2026"
+id: "dou:52496603"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA Nº 1.184, DE 1º DE DEZEMEBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Altera o Módulo 4 dos Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação - PROPDI e o Plano Estratégico Quinquenal de Inovação - PEQuI 2024-2028, aprovados pelas Resoluções Normativas ANEEL nº 1.074, de 19 de setembro de 2023, e nº 1.118, de 15 de abril de 2025, para alterar a periodicidade do Prêmio ANEEL de Inovação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496603"
+id_materia: "24701528"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Altera o Módulo 4 dos Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação - PROPDI e o Plano Estratégico Quinquenal de Inovação - PEQuI 2024-2028, aprovados pelas Resoluções Normativas ANEEL nº 1.074, de 19 de setembro de 2023, e nº 1.118, de 15 de abril de 2025, para alterar a periodicidade do Prêmio ANEEL de Inovação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

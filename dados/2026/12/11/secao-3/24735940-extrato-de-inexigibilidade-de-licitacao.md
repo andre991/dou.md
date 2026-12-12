@@ -1,15 +1,20 @@
 ---
-id: "52601463"
-id_materia: "24735940"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52601463"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Água Azul do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601463"
+id_materia: "24735940"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "252"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Água Azul do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 11/12/2026
 

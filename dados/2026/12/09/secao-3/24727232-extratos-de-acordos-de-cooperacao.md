@@ -1,15 +1,20 @@
 ---
-id: "52563736"
-id_materia: "24727232"
-titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO"
+id: "dou:52563736"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563736"
+id_materia: "24727232"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "150"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

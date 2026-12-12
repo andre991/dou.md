@@ -1,15 +1,20 @@
 ---
-id: "52527164"
-id_materia: "24714026"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158131"
+id: "dou:52527164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158131"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527164"
+id_materia: "24714026"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "48"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

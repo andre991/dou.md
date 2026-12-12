@@ -1,15 +1,20 @@
 ---
-id: "52477623"
-id_materia: "24697290"
-titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+id: "dou:52477623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Vicentinópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477623"
+id_materia: "24697290"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "243"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Vicentinópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

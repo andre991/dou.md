@@ -1,15 +1,20 @@
 ---
-id: "52467058"
-id_materia: "24693200"
-titulo: "EDITAL Nº 254, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52467058"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 254, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Salinas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467058"
+id_materia: "24693200"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "77"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais/Campus Salinas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 03/12/2026
 

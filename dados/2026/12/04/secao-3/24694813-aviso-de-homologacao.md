@@ -1,15 +1,20 @@
 ---
-id: "52488287"
-id_materia: "24694813"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52488287"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488287"
+id_materia: "24694813"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "131"
-orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 04/12/2026
 

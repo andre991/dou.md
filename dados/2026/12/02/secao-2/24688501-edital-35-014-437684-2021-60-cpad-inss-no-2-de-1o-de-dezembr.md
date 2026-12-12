@@ -1,15 +1,20 @@
 ---
-id: "52444893"
-id_materia: "24688501"
-titulo: "EDITAL 35.014.437684/2021-60 - CPAD/INSS Nº 2, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52444893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL 35.014.437684/2021-60 - CPAD/INSS Nº 2, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Editais e Avisos/Ministério da Previdência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444893"
+id_materia: "24688501"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "79"
-orgao: "Editais e Avisos/Ministério da Previdência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52557791"
-id_materia: "24694273"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52557791"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-09"
+orgao: "Ineditoriais/Fundação de Amparo e Desenvolvimento da Pesquisa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557791"
+id_materia: "24694273"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "235"
-orgao: "Ineditoriais/Fundação de Amparo e Desenvolvimento da Pesquisa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

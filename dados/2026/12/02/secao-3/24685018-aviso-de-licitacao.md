@@ -1,15 +1,20 @@
 ---
-id: "52439141"
-id_materia: "24685018"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52439141"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Nova Mamoré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=307"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439141"
+id_materia: "24685018"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "307"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Nova Mamoré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=307"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52495465"
-id_materia: "24699446"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52495465"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE NATUBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495465"
+id_materia: "24699446"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "233"
-orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE NATUBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52619709"
-id_materia: "24736310"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 290002"
+id: "dou:52619709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 290002"
+data: "2026-12-11"
+orgao: "Defensoria Pública da União/Secretaria-Geral Executiva/Coordenação Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619709"
+id_materia: "24736310"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "177"
-orgao: "Defensoria Pública da União/Secretaria-Geral Executiva/Coordenação Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

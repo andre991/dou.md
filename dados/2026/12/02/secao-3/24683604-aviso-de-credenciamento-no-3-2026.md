@@ -1,15 +1,20 @@
 ---
-id: "52426488"
-id_materia: "24683604"
-titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+id: "dou:52426488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 3/2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Secretaria de Contratações e Gestão de Materiais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426488"
+id_materia: "24683604"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "213"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Secretaria de Contratações e Gestão de Materiais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Credenciamento — DOU 02/12/2026
 

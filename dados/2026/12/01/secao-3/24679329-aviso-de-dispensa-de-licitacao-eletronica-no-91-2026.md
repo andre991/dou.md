@@ -1,15 +1,20 @@
 ---
-id: "52420894"
-id_materia: "24679329"
-titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 91/2026"
+id: "dou:52420894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 91/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Pouso Alto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420894"
+id_materia: "24679329"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "193"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Pouso Alto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 01/12/2026
 

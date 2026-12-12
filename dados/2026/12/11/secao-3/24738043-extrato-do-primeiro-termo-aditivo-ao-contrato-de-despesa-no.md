@@ -1,15 +1,20 @@
 ---
-id: "52622979"
-id_materia: "24738043"
-titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 31/BANT-NuHANT/2025"
+id: "dou:52622979"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 31/BANT-NuHANT/2025"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622979"
+id_materia: "24738043"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

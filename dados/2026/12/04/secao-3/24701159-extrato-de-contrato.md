@@ -1,15 +1,20 @@
 ---
-id: "52495923"
-id_materia: "24701159"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52495923"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Dirce Reis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495923"
+id_materia: "24701159"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "252"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Dirce Reis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

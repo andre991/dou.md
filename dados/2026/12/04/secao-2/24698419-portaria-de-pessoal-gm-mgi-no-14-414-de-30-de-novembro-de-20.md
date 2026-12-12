@@ -1,15 +1,20 @@
 ---
-id: "52489868"
-id_materia: "24698419"
-titulo: "PORTARIA DE PESSOAL GM/MGI Nº 14.414, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52489868"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GM/MGI Nº 14.414, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489868"
+id_materia: "24698419"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "37"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

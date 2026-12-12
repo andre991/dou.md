@@ -1,15 +1,20 @@
 ---
-id: "52580558"
-id_materia: "24715914"
-titulo: "PORTARIA TRE-BA N° 1.889, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52580558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA TRE-BA N° 1.889, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580558"
+id_materia: "24715914"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "63"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

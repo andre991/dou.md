@@ -1,15 +1,20 @@
 ---
-id: "52620696"
-id_materia: "24739300"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 154048"
+id: "dou:52620696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 154048"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Pró-Reitoria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620696"
+id_materia: "24739300"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "103"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Pró-Reitoria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

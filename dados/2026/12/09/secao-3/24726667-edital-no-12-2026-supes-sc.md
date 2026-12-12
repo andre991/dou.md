@@ -1,15 +1,20 @@
 ---
-id: "52562911"
-id_materia: "24726667"
-titulo: "EDITAL Nº 12/2026 - SUPES-SC"
+id: "dou:52562911"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 12/2026 - SUPES-SC"
+data: "2026-12-09"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562911"
+id_materia: "24726667"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "191"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

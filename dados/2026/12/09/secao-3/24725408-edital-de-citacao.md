@@ -1,15 +1,20 @@
 ---
-id: "52559781"
-id_materia: "24725408"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52559781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Corregedoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559781"
+id_materia: "24725408"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "14"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Corregedoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 09/12/2026
 

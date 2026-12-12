@@ -1,15 +1,20 @@
 ---
-id: "52567913"
-id_materia: "24728934"
-titulo: "AVISO DE DISPENSA ELETRÔNICA COM DISPUTA Nº 4/2026"
+id: "dou:52567913"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA ELETRÔNICA COM DISPUTA Nº 4/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Tabatinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567913"
+id_materia: "24728934"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "294"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Tabatinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

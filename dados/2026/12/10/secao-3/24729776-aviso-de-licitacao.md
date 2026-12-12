@@ -1,15 +1,20 @@
 ---
-id: "52592673"
-id_materia: "24729776"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52592673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592673"
+id_materia: "24729776"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "84"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

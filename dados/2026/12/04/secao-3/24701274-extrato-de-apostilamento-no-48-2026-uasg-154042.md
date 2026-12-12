@@ -1,15 +1,20 @@
 ---
-id: "52507383"
-id_materia: "24701274"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 48/2026 - UASG 154042"
+id: "dou:52507383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 48/2026 - UASG 154042"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507383"
+id_materia: "24701274"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "96"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52586009"
-id_materia: "24733345"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52586009"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586009"
+id_materia: "24733345"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "126"
-orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 10/12/2026
 

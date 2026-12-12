@@ -1,15 +1,20 @@
 ---
-id: "52593552"
-id_materia: "24729781"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 789000"
+id: "dou:52593552"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 789000"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/8º Distrito Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593552"
+id_materia: "24729781"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/8º Distrito Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

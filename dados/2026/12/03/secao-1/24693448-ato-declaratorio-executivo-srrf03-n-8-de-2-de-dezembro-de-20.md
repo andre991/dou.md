@@ -1,16 +1,22 @@
 ---
-id: "52467544"
-id_materia: "24693448"
-titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF03 N° 8, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52467544"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF03 N° 8, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal"
+resumo: "Declara a prorrogação do prazo do alfandegamento do Terminal de Cobre, localizado no município de São Luís, Estado do Maranhão, administrado pela empresa VALE S.A., nos termos e condições normativos vigentes."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467544"
+id_materia: "24693448"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "145"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal"
 ementa: "Declara a prorrogação do prazo do alfandegamento do Terminal de Cobre, localizado no município de São Luís, Estado do Maranhão, administrado pela empresa VALE S.A., nos termos e condições normativos vigentes."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

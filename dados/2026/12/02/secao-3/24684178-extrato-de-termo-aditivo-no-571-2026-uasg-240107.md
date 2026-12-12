@@ -1,15 +1,20 @@
 ---
-id: "52451862"
-id_materia: "24684178"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 571/2026 - UASG 240107"
+id: "dou:52451862"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 571/2026 - UASG 240107"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais/Coordenação-Geral de Gestão Organizacional/Coordenação Espacial do Nordeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451862"
+id_materia: "24684178"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "12"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais/Coordenação-Geral de Gestão Organizacional/Coordenação Espacial do Nordeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52442943"
-id_materia: "24687610"
-titulo: "EXTRATO DE ACORDO DE ADESÃO/INCRA nº 109/2026"
+id: "dou:52442943"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ACORDO DE ADESÃO/INCRA nº 109/2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Rio Grande do Sul/Divisão de Governança da Terra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442943"
+id_materia: "24687610"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "53"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Rio Grande do Sul/Divisão de Governança da Terra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 02/12/2026
 

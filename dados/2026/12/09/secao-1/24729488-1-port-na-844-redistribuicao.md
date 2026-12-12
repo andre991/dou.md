@@ -1,15 +1,20 @@
 ---
-id: "52574835"
-id_materia: "24729488"
-titulo: "1 Port. nA 844 - Redistribuicao "
+id: "dou:52574835"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "1 Port. nA 844 - Redistribuicao "
+data: "2026-12-09"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52574835"
+id_materia: "24729488"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "83"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

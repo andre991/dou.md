@@ -1,15 +1,20 @@
 ---
-id: "52604146"
-id_materia: "24736676"
-titulo: "PORTARIA Nº 1.279, de 26 de novembro de 2026"
+id: "dou:52604146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.279, de 26 de novembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Pesquisa e Pós-Graduação/Diretoria de Pós-Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604146"
+id_materia: "24736676"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "28"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Pesquisa e Pós-Graduação/Diretoria de Pós-Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

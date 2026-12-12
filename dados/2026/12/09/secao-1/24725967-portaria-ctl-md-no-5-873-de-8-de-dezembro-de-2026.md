@@ -1,15 +1,20 @@
 ---
-id: "52561308"
-id_materia: "24725967"
-titulo: "PORTARIA CTL-MD Nº 5.873, de 8 de dezembro de 2026"
+id: "dou:52561308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CTL-MD Nº 5.873, de 8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Logística e Mobilização/Centro e Apoio a Sistemas Logísticos de Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561308"
+id_materia: "24725967"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "73"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Logística e Mobilização/Centro e Apoio a Sistemas Logísticos de Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

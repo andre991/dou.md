@@ -1,15 +1,20 @@
 ---
-id: "52503442"
-id_materia: "24698457"
-titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 783800"
+id: "dou:52503442"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 783800"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503442"
+id_materia: "24698457"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "40"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

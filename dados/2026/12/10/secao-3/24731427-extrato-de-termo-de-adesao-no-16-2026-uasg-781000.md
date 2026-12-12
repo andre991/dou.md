@@ -1,15 +1,20 @@
 ---
-id: "52592268"
-id_materia: "24731427"
-titulo: "EXTRATO DE TERMO DE ADESãO Nº 16/2026 - UASG 781000"
+id: "dou:52592268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESãO Nº 16/2026 - UASG 781000"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592268"
+id_materia: "24731427"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 10/12/2026
 

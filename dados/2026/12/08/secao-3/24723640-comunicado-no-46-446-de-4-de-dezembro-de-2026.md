@@ -1,16 +1,22 @@
 ---
-id: "52547556"
-id_materia: "24723640"
-titulo: "COMUNICADO Nº 46.446, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52547556"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.446, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
+resumo: "Divulga condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547556"
+id_materia: "24723640"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "160"
-orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
 ementa: "Divulga condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 08/12/2026
 

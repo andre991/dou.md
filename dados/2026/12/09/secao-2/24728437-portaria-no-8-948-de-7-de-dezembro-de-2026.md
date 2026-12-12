@@ -1,15 +1,20 @@
 ---
-id: "52566649"
-id_materia: "24728437"
-titulo: "PORTARIA Nº 8.948, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52566649"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 8.948, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566649"
+id_materia: "24728437"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "20"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

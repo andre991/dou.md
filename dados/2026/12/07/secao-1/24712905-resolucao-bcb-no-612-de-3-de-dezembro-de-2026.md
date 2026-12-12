@@ -1,16 +1,22 @@
 ---
-id: "52512329"
-id_materia: "24712905"
-titulo: "RESOLUÇÃO BCB Nº 612, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52512329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO BCB Nº 612, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Banco Central do Brasil/Diretoria Colegiada"
+resumo: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512329"
+id_materia: "24712905"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "365"
-orgao: "Banco Central do Brasil/Diretoria Colegiada"
 ementa: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

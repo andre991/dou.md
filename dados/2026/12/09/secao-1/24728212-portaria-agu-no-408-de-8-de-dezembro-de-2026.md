@@ -1,15 +1,20 @@
 ---
-id: "52565898"
-id_materia: "24728212"
-titulo: "PORTARIA AGU Nº 408, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565898"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA AGU Nº 408, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Presidência da República/Advocacia-Geral da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565898"
+id_materia: "24728212"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "3"
-orgao: "Presidência da República/Advocacia-Geral da União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

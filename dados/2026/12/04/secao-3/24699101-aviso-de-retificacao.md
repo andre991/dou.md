@@ -1,15 +1,20 @@
 ---
-id: "52492514"
-id_materia: "24699101"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52492514"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Prainha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492514"
+id_materia: "24699101"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "227"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Prainha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

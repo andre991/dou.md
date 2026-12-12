@@ -1,16 +1,22 @@
 ---
-id: "52618318"
-id_materia: "24744466"
-titulo: "PORTARIA GM/MS Nº 12.699, DE 9 DE dezembro DE 2026"
+id: "dou:52618318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.699, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Suspende a transferência de recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Município de Porto Alegre, no Estado do Rio Grande do Sul."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618318"
+id_materia: "24744466"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "174"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Suspende a transferência de recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Município de Porto Alegre, no Estado do Rio Grande do Sul."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

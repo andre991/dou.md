@@ -1,15 +1,20 @@
 ---
-id: "52562893"
-id_materia: "24726544"
-titulo: "Edital de intimacao - itaituba.r"
+id: "dou:52562893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "Edital de intimacao - itaituba.r"
+data: "2026-12-09"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Norte/Coordenação Territorial de Itaituba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562893"
+id_materia: "24726544"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "195"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Norte/Coordenação Territorial de Itaituba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 09/12/2026
 

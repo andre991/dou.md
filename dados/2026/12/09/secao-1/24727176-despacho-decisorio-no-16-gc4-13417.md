@@ -1,15 +1,20 @@
 ---
-id: "52563730"
-id_materia: "24727176"
-titulo: "DESPACHO DECISÓRIO Nº 16/GC4/13417"
+id: "dou:52563730"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO Nº 16/GC4/13417"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Logística, Patrimônio e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563730"
+id_materia: "24727176"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "73"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Logística, Patrimônio e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

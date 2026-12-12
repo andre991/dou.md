@@ -1,15 +1,20 @@
 ---
-id: "52518415"
-id_materia: "24715621"
-titulo: "PORTARIA DE PESSOAL GM/MGI Nº 14.536, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52518415"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GM/MGI Nº 14.536, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518415"
+id_materia: "24715621"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "42"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52577389"
-id_materia: "24715142"
-titulo: "EXTRATO DE TERMO DE ADESÃO Nº 26/SEJURI/2026"
+id: "dou:52577389"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO Nº 26/SEJURI/2026"
+data: "2026-12-10"
+orgao: "Governo do Estado/Governo do Estado de Santa Catarina/FUNDO PENITENCIÁRIO NO ESTADO DE SANTA CATARINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577389"
+id_materia: "24715142"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "185"
-orgao: "Governo do Estado/Governo do Estado de Santa Catarina/FUNDO PENITENCIÁRIO NO ESTADO DE SANTA CATARINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52565805"
-id_materia: "24713195"
-titulo: "DECISÃO CFO nº 63, de 4 de dezembro de 2026"
+id: "dou:52565805"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO CFO nº 63, de 4 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia"
+resumo: "Julga a Prestação de Contas do Conselho Regional de Odontologia de Goiás referente ao exercício de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565805"
+id_materia: "24713195"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "209"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia"
 ementa: "Julga a Prestação de Contas do Conselho Regional de Odontologia de Goiás referente ao exercício de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

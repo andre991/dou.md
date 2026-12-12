@@ -1,15 +1,20 @@
 ---
-id: "52414619"
-id_materia: "24676294"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº CMP-2026-0062 - UASG 135007"
+id: "dou:52414619"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº CMP-2026-0062 - UASG 135007"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Pesca e Aquicultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414619"
+id_materia: "24676294"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Pesca e Aquicultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 01/12/2026
 

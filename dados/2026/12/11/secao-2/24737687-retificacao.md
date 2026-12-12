@@ -1,15 +1,20 @@
 ---
-id: "52606990"
-id_materia: "24737687"
-titulo: "RETIFICAÇÃO"
+id: "dou:52606990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Administração e de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606990"
+id_materia: "24737687"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional/Departamento de Administração e de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

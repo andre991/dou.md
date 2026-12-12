@@ -1,15 +1,20 @@
 ---
-id: "52493613"
-id_materia: "24700065"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52493613"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Centro de Ciências da Saúde/Maternidade Escola Januário Cicco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493613"
+id_materia: "24700065"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Centro de Ciências da Saúde/Maternidade Escola Januário Cicco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 04/12/2026
 

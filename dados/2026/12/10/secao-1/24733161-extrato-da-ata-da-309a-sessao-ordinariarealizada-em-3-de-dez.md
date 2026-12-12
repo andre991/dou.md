@@ -1,15 +1,20 @@
 ---
-id: "52585493"
-id_materia: "24733161"
-titulo: "EXTRATO DA ATA DA 309ª SESSÃO ORDINÁRIAREALIZADA EM 3 DE DEZEMBRO DE 2026"
+id: "dou:52585493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DA ATA DA 309ª SESSÃO ORDINÁRIAREALIZADA EM 3 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585493"
+id_materia: "24733161"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "169"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

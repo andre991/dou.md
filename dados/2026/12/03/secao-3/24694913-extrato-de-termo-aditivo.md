@@ -1,15 +1,20 @@
 ---
-id: "52470410"
-id_materia: "24694913"
-titulo: "EXTRATO de termo aditivo"
+id: "dou:52470410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO de termo aditivo"
+data: "2026-12-03"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Pesca Industrial, Amadora e Esportiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470410"
+id_materia: "24694913"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "168"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Pesca Industrial, Amadora e Esportiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

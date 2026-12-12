@@ -1,15 +1,20 @@
 ---
-id: "52622379"
-id_materia: "24738132"
-titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 34/BANT/2025"
+id: "dou:52622379"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 34/BANT/2025"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622379"
+id_materia: "24738132"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "17"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

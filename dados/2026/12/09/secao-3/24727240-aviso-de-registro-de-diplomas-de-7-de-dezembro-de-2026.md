@@ -1,15 +1,20 @@
 ---
-id: "52563763"
-id_materia: "24727240"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52563763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563763"
+id_materia: "24727240"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "133"
-orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52589632"
-id_materia: "24732039"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Eletrônica nº 2/2026"
+id: "dou:52589632"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Eletrônica nº 2/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Várzea Nova"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589632"
+id_materia: "24732039"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Várzea Nova"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

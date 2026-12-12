@@ -1,15 +1,20 @@
 ---
-id: "52579760"
-id_materia: "24730033"
-titulo: "PORTARIA DE PESSOAL Nº 942, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52579760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 942, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579760"
+id_materia: "24730033"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "48"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

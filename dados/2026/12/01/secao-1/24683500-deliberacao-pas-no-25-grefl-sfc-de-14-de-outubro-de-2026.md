@@ -1,15 +1,20 @@
 ---
-id: "52426047"
-id_materia: "24683500"
-titulo: "DELIBERAÇÃO PAS Nº 25/GREFL/SFC, DE 14 DE OUTUBRO DE 2026"
+id: "dou:52426047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO PAS Nº 25/GREFL/SFC, DE 14 DE OUTUBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Florianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426047"
+id_materia: "24683500"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "196"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência Regional de Florianópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52591497"
-id_materia: "24730373"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52591497"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591497"
+id_materia: "24730373"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "142"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

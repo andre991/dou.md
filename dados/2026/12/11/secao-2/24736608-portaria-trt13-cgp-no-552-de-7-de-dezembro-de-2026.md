@@ -1,15 +1,20 @@
 ---
-id: "52604653"
-id_materia: "24736608"
-titulo: "PORTARIA TRT13 CGP Nº 552, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52604653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "PORTARIA TRT13 CGP Nº 552, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 13ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604653"
+id_materia: "24736608"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 13ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

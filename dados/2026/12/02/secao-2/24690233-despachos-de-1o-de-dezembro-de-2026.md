@@ -1,15 +1,20 @@
 ---
-id: "52448643"
-id_materia: "24690233"
-titulo: "DESPACHOS DE 1º de dezembro de 2026"
+id: "dou:52448643"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DESPACHOS DE 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Gabinete do Reitor/Divisão de Expediente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448643"
+id_materia: "24690233"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "29"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Gabinete do Reitor/Divisão de Expediente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

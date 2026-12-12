@@ -1,15 +1,20 @@
 ---
-id: "52622142"
-id_materia: "24739885"
-titulo: "EXTRATO DE CONTRATO Nº 102/2026 - UASG 255015"
+id: "dou:52622142"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 102/2026 - UASG 255015"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622142"
+id_materia: "24739885"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52448598"
-id_materia: "24690160"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52448598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pedro Osório"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=303"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448598"
+id_materia: "24690160"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "303"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pedro Osório"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=303"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

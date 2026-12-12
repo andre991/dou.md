@@ -1,15 +1,20 @@
 ---
-id: "52472610"
-id_materia: "24696078"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 6/2026/SPRF-PI"
+id: "dou:52472610"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 6/2026/SPRF-PI"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472610"
+id_materia: "24696078"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52466686"
-id_materia: "24693092"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52466686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Lagoa Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466686"
+id_materia: "24693092"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "280"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Lagoa Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

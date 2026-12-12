@@ -1,16 +1,22 @@
 ---
-id: "52471647"
-id_materia: "24693615"
-titulo: "RESOLUÇÃO CFN Nº 870, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52471647"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFN Nº 870, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
+resumo: "Fixa os valores de anuidades devidas pelas pessoas jurídicas aos Conselhos Regionais de Nutrição (CRN) da 1ª Região (CRN-1), da 2ª Região (CRN-2), da 3ª Região (CRN-3), da 4ª Região (CRN-4), da 5ª Região (CRN-5), da 6ª Região (CRN-6), da 7ª Região (CRN-7), da 8ª Região (CRN-8), da 10ª Região (CRN-10) e da 11ª Região (CRN-11) para o exercício de 2027, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=324"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471647"
+id_materia: "24693615"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "324"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
 ementa: "Fixa os valores de anuidades devidas pelas pessoas jurídicas aos Conselhos Regionais de Nutrição (CRN) da 1ª Região (CRN-1), da 2ª Região (CRN-2), da 3ª Região (CRN-3), da 4ª Região (CRN-4), da 5ª Região (CRN-5), da 6ª Região (CRN-6), da 7ª Região (CRN-7), da 8ª Região (CRN-8), da 10ª Região (CRN-10) e da 11ª Região (CRN-11) para o exercício de 2027, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=324"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

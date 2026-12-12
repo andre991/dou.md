@@ -1,15 +1,20 @@
 ---
-id: "52495932"
-id_materia: "24701340"
-titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52495932"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495932"
+id_materia: "24701340"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "87"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 04/12/2026
 

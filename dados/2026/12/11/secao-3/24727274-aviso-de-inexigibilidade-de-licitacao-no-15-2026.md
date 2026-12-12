@@ -1,15 +1,20 @@
 ---
-id: "52602243"
-id_materia: "24727274"
-titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 15/2026"
+id: "dou:52602243"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 15/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602243"
+id_materia: "24727274"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "238"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 11/12/2026
 

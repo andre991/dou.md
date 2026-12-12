@@ -1,15 +1,20 @@
 ---
-id: "52491866"
-id_materia: "24699256"
-titulo: "PORTARIA MCOM Nº 410, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52491866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 410, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério das Comunicações/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491866"
+id_materia: "24699256"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "6"
-orgao: "Ministério das Comunicações/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

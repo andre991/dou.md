@@ -1,15 +1,20 @@
 ---
-id: "52580456"
-id_materia: "24730704"
-titulo: "ATO TRT7/GP Nº 135, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52580456"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT7/GP Nº 135, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 7ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580456"
+id_materia: "24730704"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "65"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 7ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

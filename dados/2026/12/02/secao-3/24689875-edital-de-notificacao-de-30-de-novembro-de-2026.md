@@ -1,15 +1,20 @@
 ---
-id: "52447702"
-id_materia: "24689875"
-titulo: "EDITAL DE NOTIFICAÇÃO DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52447702"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447702"
+id_materia: "24689875"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "206"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

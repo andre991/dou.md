@@ -1,15 +1,20 @@
 ---
-id: "52470791"
-id_materia: "24693431"
-titulo: "aviso de licitação"
+id: "dou:52470791"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "aviso de licitação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Vicência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=279"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470791"
+id_materia: "24693431"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "279"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Vicência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=279"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52425227"
-id_materia: "24683186"
-titulo: "PORTARIA SDIC/MDIC Nº 352, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52425227"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SDIC/MDIC Nº 352, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços"
+resumo: "Restabelece habilitação no âmbito do Programa Mobilidade Verde e Inovação - MOVER."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425227"
+id_materia: "24683186"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "121"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços"
 ementa: "Restabelece habilitação no âmbito do Programa Mobilidade Verde e Inovação - MOVER."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52563586"
-id_materia: "24727051"
-titulo: "PORTARIA GM-MD Nº 5.860, de 7 de dezembro de 2026"
+id: "dou:52563586"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD Nº 5.860, de 7 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+resumo: "Aprova a Estratégia de Inteligência Artificial de Defesa."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563586"
+id_materia: "24727051"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "3"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 ementa: "Aprova a Estratégia de Inteligência Artificial de Defesa."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

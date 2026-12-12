@@ -1,15 +1,20 @@
 ---
-id: "52606129"
-id_materia: "24729622"
-titulo: "Extrato do Contrato nº 374/2026"
+id: "dou:52606129"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Extrato do Contrato nº 374/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Junqueirópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606129"
+id_materia: "24729622"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "286"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Junqueirópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52562716"
-id_materia: "24726016"
-titulo: "EXTRATO DE CONTRATO Nº 47/2026 - CC"
+id: "dou:52562716"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 47/2026 - CC"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Porto Alegre do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562716"
+id_materia: "24726016"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "282"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Porto Alegre do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

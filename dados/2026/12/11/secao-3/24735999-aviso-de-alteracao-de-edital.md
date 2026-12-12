@@ -1,15 +1,20 @@
 ---
-id: "52620219"
-id_materia: "24735999"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52620219"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620219"
+id_materia: "24735999"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

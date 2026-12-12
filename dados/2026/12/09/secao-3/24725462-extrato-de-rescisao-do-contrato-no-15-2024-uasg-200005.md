@@ -1,15 +1,20 @@
 ---
-id: "52569828"
-id_materia: "24725462"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 15/2024 - UASG 200005"
+id: "dou:52569828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 15/2024 - UASG 200005"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569828"
+id_materia: "24725462"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "161"
-orgao: "Ministério da Justiça/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52548157"
-id_materia: "24722297"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 550009"
+id: "dou:52548157"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 550009"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548157"
+id_materia: "24722297"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "32"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

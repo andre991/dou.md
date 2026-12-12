@@ -1,16 +1,22 @@
 ---
-id: "52584029"
-id_materia: "24731827"
-titulo: "RESOLUÇÃO CER/PROAGRO Nº 354, DE 8 DE DEZEMBRO DE 2026."
+id: "dou:52584029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CER/PROAGRO Nº 354, DE 8 DE DEZEMBRO DE 2026."
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro"
+resumo: "Divulga resultado do julgamento de recursos da Comissão Especial de Recursos (CER) do Programa de  Garantia da Atividade Agropecuária (PROAGRO)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584029"
+id_materia: "24731827"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro"
 ementa: "Divulga resultado do julgamento de recursos da Comissão Especial de Recursos (CER) do Programa de  Garantia da Atividade Agropecuária (PROAGRO)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

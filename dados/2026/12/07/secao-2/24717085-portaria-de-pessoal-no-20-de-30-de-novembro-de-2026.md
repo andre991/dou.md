@@ -1,15 +1,20 @@
 ---
-id: "52521589"
-id_materia: "24717085"
-titulo: "PORTARIA DE PESSOAL Nº 20, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52521589"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 20, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521589"
+id_materia: "24717085"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "15"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

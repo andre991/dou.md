@@ -1,15 +1,20 @@
 ---
-id: "52451007"
-id_materia: "24674001"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 6/PMJ/2026"
+id: "dou:52451007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 6/PMJ/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Jaru/Setor de Licitacao"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=307"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451007"
+id_materia: "24674001"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "307"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Jaru/Setor de Licitacao"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=307"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

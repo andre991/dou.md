@@ -1,15 +1,20 @@
 ---
-id: "52515144"
-id_materia: "24714082"
-titulo: "PORTARIA SGA/SE/MEC Nº 371, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52515144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGA/SE/MEC Nº 371, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515144"
+id_materia: "24714082"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "18"
-orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

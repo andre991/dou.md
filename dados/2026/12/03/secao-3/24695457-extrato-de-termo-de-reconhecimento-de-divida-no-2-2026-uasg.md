@@ -1,15 +1,20 @@
 ---
-id: "52484269"
-id_materia: "24695457"
-titulo: "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 2/2026 - UASG 130058 - LFDA-MG/SDA/MAPA"
+id: "dou:52484269"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Execução Descentralizada"
+titulo: "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 2/2026 - UASG 130058 - LFDA-MG/SDA/MAPA"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52484269"
+id_materia: "24695457"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Serviços Técnicos/Coordenação-Geral de Apoio Laboratorial/Laboratório Federal de Defesa Agropecuária em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Execução Descentralizada — DOU 03/12/2026
 

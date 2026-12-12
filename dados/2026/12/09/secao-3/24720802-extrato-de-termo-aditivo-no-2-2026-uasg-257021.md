@@ -1,15 +1,20 @@
 ---
-id: "52569060"
-id_materia: "24720802"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 257021"
+id: "dou:52569060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 257021"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Alto Rio Juruá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569060"
+id_materia: "24720802"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "211"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Alto Rio Juruá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

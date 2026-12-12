@@ -1,16 +1,22 @@
 ---
-id: "52493812"
-id_materia: "24699573"
-titulo: "PORTARIA SDA/MAPA Nº 1.704, DE 2 DE DEZEMBRODE 2026"
+id: "dou:52493812"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SDA/MAPA Nº 1.704, DE 2 DE DEZEMBRODE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+resumo: "Altera a Instrução Normativa Conjunta nº 2, de 12 de julho de 2013, que estabelece as especificações de referência de produtos fitossanitários com uso aprovado para a agricultura orgânica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493812"
+id_materia: "24699573"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "39"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 ementa: "Altera a Instrução Normativa Conjunta nº 2, de 12 de julho de 2013, que estabelece as especificações de referência de produtos fitossanitários com uso aprovado para a agricultura orgânica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

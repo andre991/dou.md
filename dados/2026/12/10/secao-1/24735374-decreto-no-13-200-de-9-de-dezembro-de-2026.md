@@ -1,16 +1,22 @@
 ---
-id: "52598380"
-id_materia: "24735374"
-titulo: "DECRETO Nº 13.200, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52598380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.200, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Atos do Poder Executivo"
+resumo: "Prorroga os prazos de redução das alíquotas da Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público - PIS/Pasep, da Contribuição para o Financiamento da Seguridade Social - Cofins e da Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de gasolina e suas correntes - Cide-Combustíveis incidentes sobre a gasolina e as suas correntes, exceto a gasolina de aviação, e da Contribuição para o PIS/Pasep e da Cofins incidentes sobre o etanol hidratado combustível."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598380"
+id_materia: "24735374"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Prorroga os prazos de redução das alíquotas da Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público - PIS/Pasep, da Contribuição para o Financiamento da Seguridade Social - Cofins e da Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de gasolina e suas correntes - Cide-Combustíveis incidentes sobre a gasolina e as suas correntes, exceto a gasolina de aviação, e da Contribuição para o PIS/Pasep e da Cofins incidentes sobre o etanol hidratado combustível."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 10/12/2026
 

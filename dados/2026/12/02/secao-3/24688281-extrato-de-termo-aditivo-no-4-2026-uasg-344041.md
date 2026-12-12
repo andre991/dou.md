@@ -1,15 +1,20 @@
 ---
-id: "52453458"
-id_materia: "24688281"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 344041"
+id: "dou:52453458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 344041"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Fundação Cultural Palmares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453458"
+id_materia: "24688281"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "28"
-orgao: "Ministério da Cultura/Fundação Cultural Palmares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

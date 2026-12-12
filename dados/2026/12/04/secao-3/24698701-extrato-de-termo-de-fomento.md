@@ -1,15 +1,20 @@
 ---
-id: "52490585"
-id_materia: "24698701"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52490585"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-04"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos das Pessoas LGBTQIA+/Coordenação-Geral de Acompanhamento de Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490585"
+id_materia: "24698701"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "45"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos das Pessoas LGBTQIA+/Coordenação-Geral de Acompanhamento de Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Fomento — DOU 04/12/2026
 

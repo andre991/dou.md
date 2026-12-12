@@ -1,15 +1,20 @@
 ---
-id: "52559154"
-id_materia: "24725142"
-titulo: "AVISO de suspensão"
+id: "dou:52559154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO de suspensão"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria Administrativa, Financeira e de Fiscalização/Superintendência de Contratações/Gerência de Gestão de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559154"
+id_materia: "24725142"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "96"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Diretoria Administrativa, Financeira e de Fiscalização/Superintendência de Contratações/Gerência de Gestão de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 09/12/2026
 

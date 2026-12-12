@@ -1,15 +1,20 @@
 ---
-id: "52525339"
-id_materia: "24717001"
-titulo: "AVISOS DE CONTRATAÇÃO DIRETA"
+id: "dou:52525339"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE CONTRATAÇÃO DIRETA"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Piraúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525339"
+id_materia: "24717001"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "216"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Piraúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

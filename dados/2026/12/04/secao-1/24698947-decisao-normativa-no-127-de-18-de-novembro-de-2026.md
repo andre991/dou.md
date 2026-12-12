@@ -1,16 +1,22 @@
 ---
-id: "52491932"
-id_materia: "24698947"
-titulo: "DECISÃO NORMATIVA Nº 127, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52491932"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO NORMATIVA Nº 127, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+resumo: "Institui a Política de Ouvidorias do Sistema Confea/Crea e Mútua e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491932"
+id_materia: "24698947"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 ementa: "Institui a Política de Ouvidorias do Sistema Confea/Crea e Mútua e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 04/12/2026
 

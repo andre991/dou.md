@@ -1,15 +1,20 @@
 ---
-id: "52560915"
-id_materia: "24725825"
-titulo: "EXTRATO DO CONTRATO Nº 835/2026/CAFIN"
+id: "dou:52560915"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 835/2026/CAFIN"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560915"
+id_materia: "24725825"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "152"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

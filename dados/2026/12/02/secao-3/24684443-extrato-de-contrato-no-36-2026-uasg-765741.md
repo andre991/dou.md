@@ -1,15 +1,20 @@
 ---
-id: "52455627"
-id_materia: "24684443"
-titulo: "EXTRATO DE CONTRATO Nº 36/2026 - UASG 765741"
+id: "dou:52455627"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 36/2026 - UASG 765741"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455627"
+id_materia: "24684443"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "49"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

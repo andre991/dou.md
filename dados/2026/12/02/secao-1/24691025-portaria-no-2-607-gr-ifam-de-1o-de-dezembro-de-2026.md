@@ -1,16 +1,22 @@
 ---
-id: "52450309"
-id_materia: "24691025"
-titulo: "PORTARIA Nº 2.607/GR/IFAM, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52450309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.607/GR/IFAM, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
+resumo: "Cria na Estrutura Organizacional do Campus Manicoré (CMANI) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) as Coordenações e Núcleos, conforme os autos do Processo nº 23443.015834/2026-53."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450309"
+id_materia: "24691025"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "99"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
 ementa: "Cria na Estrutura Organizacional do Campus Manicoré (CMANI) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) as Coordenações e Núcleos, conforme os autos do Processo nº 23443.015834/2026-53."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

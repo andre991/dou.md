@@ -1,15 +1,20 @@
 ---
-id: "52568277"
-id_materia: "24728943"
-titulo: "AVISO DE CHAMADA PÚBLICA nº 10/2026"
+id: "dou:52568277"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA nº 10/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Goiandira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568277"
+id_materia: "24728943"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "254"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Goiandira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

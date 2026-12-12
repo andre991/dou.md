@@ -1,15 +1,20 @@
 ---
-id: "52604245"
-id_materia: "24737230"
-titulo: "PORTARIA FBN Nº 112, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52604245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA FBN Nº 112, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Fundação Biblioteca Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604245"
+id_materia: "24737230"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "4"
-orgao: "Ministério da Cultura/Fundação Biblioteca Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

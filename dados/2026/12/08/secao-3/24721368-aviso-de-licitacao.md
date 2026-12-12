@@ -1,15 +1,20 @@
 ---
-id: "52541842"
-id_materia: "24721368"
-titulo: "AVISO DE  licitação"
+id: "dou:52541842"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE  licitação"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541842"
+id_materia: "24721368"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "170"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

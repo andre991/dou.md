@@ -1,15 +1,20 @@
 ---
-id: "52506001"
-id_materia: "24711994"
-titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+id: "dou:52506001"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ANHANGUERA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506001"
+id_materia: "24711994"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "203"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ANHANGUERA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

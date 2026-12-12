@@ -1,15 +1,20 @@
 ---
-id: "52604284"
-id_materia: "24737199"
-titulo: "PORTARIA Nº 385, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 385, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604284"
+id_materia: "24737199"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "69"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52538404"
-id_materia: "24719799"
-titulo: "EXTRATO DE CONTRATO Nº 140/2026"
+id: "dou:52538404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 140/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Cachoeirinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538404"
+id_materia: "24719799"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "245"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Cachoeirinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

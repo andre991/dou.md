@@ -1,16 +1,22 @@
 ---
-id: "52560957"
-id_materia: "24725858"
-titulo: "PORTARIA CONJUNTA Nº 6, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52560957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Conjunta"
+titulo: "PORTARIA CONJUNTA Nº 6, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Gabinete da Ministra"
+resumo: "Altera a Portaria Conjunta MDHC/MTE nº 4, de 21 de outubro de 2025, que institui o Plano Nacional de Trabalho Digno LGBTQIA+, para alterar a governança ministerial e instituir o Plano de Ação para sua implementação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560957"
+id_materia: "24725858"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "6"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Gabinete da Ministra"
 ementa: "Altera a Portaria Conjunta MDHC/MTE nº 4, de 21 de outubro de 2025, que institui o Plano Nacional de Trabalho Digno LGBTQIA+, para alterar a governança ministerial e instituir o Plano de Ação para sua implementação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Conjunta — DOU 10/12/2026
 

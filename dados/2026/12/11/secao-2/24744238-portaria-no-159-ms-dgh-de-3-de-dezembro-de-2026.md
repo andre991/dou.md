@@ -1,15 +1,20 @@
 ---
-id: "52614921"
-id_materia: "24744238"
-titulo: "Portaria Nº 159/MS/DGH, de 3 de dezembro de 2026"
+id: "dou:52614921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 159/MS/DGH, de 3 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614921"
+id_materia: "24744238"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "59"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Departamento de Gestão Hospitalar no Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

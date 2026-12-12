@@ -1,15 +1,20 @@
 ---
-id: "52535653"
-id_materia: "24719309"
-titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 158407"
+id: "dou:52535653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 158407"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Simões Filho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535653"
+id_materia: "24719309"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "36"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Simões Filho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

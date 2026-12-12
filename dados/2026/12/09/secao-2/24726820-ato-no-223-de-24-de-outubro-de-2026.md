@@ -1,15 +1,20 @@
 ---
-id: "52563149"
-id_materia: "24726820"
-titulo: "ATO Nº 223, de 24 de outubro de 2026"
+id: "dou:52563149"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 223, de 24 de outubro de 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563149"
+id_materia: "24726820"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "63"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

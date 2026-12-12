@@ -1,15 +1,20 @@
 ---
-id: "52504503"
-id_materia: "24698718"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 250029"
+id: "dou:52504503"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 250029"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Pernambuco/Serviço de Gestão de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504503"
+id_materia: "24698718"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "136"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Pernambuco/Serviço de Gestão de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

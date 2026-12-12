@@ -1,16 +1,22 @@
 ---
-id: "52544597"
-id_materia: "24723098"
-titulo: "Ato Declaratório Executivo DECEX/SPO nº 130, de 7 de dezembro de 2026"
+id: "dou:52544597"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "Ato Declaratório Executivo DECEX/SPO nº 130, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo"
+resumo: "Certifica como Operador Econômico Autorizado a empresa que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544597"
+id_materia: "24723098"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo"
 ementa: "Certifica como Operador Econômico Autorizado a empresa que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

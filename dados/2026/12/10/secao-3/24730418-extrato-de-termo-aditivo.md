@@ -1,15 +1,20 @@
 ---
-id: "52582907"
-id_materia: "24730418"
-titulo: "extrato de termo aditivo"
+id: "dou:52582907"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "extrato de termo aditivo"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Macaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582907"
+id_materia: "24730418"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "246"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Macaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

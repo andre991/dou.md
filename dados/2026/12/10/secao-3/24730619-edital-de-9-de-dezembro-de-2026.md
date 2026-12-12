@@ -1,15 +1,20 @@
 ---
-id: "52578628"
-id_materia: "24730619"
-titulo: "EDITAL DE  9 de dezembro de 2026"
+id: "dou:52578628"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE  9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578628"
+id_materia: "24730619"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

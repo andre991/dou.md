@@ -1,15 +1,20 @@
 ---
-id: "52438316"
-id_materia: "24685710"
-titulo: "PORTARIA SPE/MF N° 3.540, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52438316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SPE/MF N° 3.540, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria de Política Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438316"
+id_materia: "24685710"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "39"
-orgao: "Ministério da Fazenda/Secretaria de Política Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

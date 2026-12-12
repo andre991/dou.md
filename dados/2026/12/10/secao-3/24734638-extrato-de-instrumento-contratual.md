@@ -1,15 +1,20 @@
 ---
-id: "52589026"
-id_materia: "24734638"
-titulo: "EXTRATO DE INSTRUMENTO CONTRATUAL"
+id: "dou:52589026"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "EXTRATO DE INSTRUMENTO CONTRATUAL"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589026"
+id_materia: "24734638"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "156"
-orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 10/12/2026
 

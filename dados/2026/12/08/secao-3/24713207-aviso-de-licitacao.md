@@ -1,15 +1,20 @@
 ---
-id: "52539601"
-id_materia: "24713207"
-titulo: "Aviso de Licitação"
+id: "dou:52539601"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Campo Maior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539601"
+id_materia: "24713207"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "230"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Campo Maior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

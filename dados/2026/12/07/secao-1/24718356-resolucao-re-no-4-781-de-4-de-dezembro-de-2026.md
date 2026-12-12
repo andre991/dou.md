@@ -1,15 +1,20 @@
 ---
-id: "52524521"
-id_materia: "24718356"
-titulo: "RESOLUÇÃO-RE nº 4.781, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52524521"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 4.781, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência de Laboratórios de Saúde Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=359"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524521"
+id_materia: "24718356"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "359"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência de Laboratórios de Saúde Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=359"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

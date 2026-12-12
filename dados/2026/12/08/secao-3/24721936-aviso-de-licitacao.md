@@ -1,15 +1,20 @@
 ---
-id: "52543202"
-id_materia: "24721936"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52543202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Palmeira do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543202"
+id_materia: "24721936"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "231"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Palmeira do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 08/12/2026
 

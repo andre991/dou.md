@@ -1,15 +1,20 @@
 ---
-id: "52579252"
-id_materia: "24728865"
-titulo: "PORTARIA CGAUT/SUSEP nº 292, de 8 De DEZEMBRO de 2026"
+id: "dou:52579252"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGAUT/SUSEP nº 292, de 8 De DEZEMBRO de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579252"
+id_materia: "24728865"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "103"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52522138"
-id_materia: "24717246"
-titulo: "Extrato de termo de fomento"
+id: "dou:52522138"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Fomento"
+titulo: "Extrato de termo de fomento"
+data: "2026-12-07"
+orgao: "Ministério das Cidades/Secretaria Nacional de Periferias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522138"
+id_materia: "24717246"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "11"
-orgao: "Ministério das Cidades/Secretaria Nacional de Periferias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Fomento — DOU 07/12/2026
 

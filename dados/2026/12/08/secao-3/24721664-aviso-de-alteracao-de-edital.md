@@ -1,15 +1,20 @@
 ---
-id: "52551037"
-id_materia: "24721664"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52551037"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Guamá-Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551037"
+id_materia: "24721664"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "147"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Guamá-Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 08/12/2026
 

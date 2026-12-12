@@ -1,15 +1,20 @@
 ---
-id: "52547389"
-id_materia: "24724640"
-titulo: "PORTARIA STN/MF Nº 3.562, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52547389"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STN/MF Nº 3.562, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional/Coordenação-Geral de Gestão Estratégica e de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547389"
+id_materia: "24724640"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "26"
-orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional/Coordenação-Geral de Gestão Estratégica e de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

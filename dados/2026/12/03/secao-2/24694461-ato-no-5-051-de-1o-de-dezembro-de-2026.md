@@ -1,15 +1,20 @@
 ---
-id: "52469470"
-id_materia: "24694461"
-titulo: "Ato Nº 5.051, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52469470"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato Nº 5.051, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469470"
+id_materia: "24694461"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "54"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

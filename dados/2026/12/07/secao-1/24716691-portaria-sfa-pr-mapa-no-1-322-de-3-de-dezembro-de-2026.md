@@ -1,15 +1,20 @@
 ---
-id: "52520661"
-id_materia: "24716691"
-titulo: "PORTARIA SFA-PR/MAPA Nº 1.322, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52520661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SFA-PR/MAPA Nº 1.322, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520661"
+id_materia: "24716691"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "13"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

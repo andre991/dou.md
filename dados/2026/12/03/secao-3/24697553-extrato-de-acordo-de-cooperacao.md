@@ -1,15 +1,20 @@
 ---
-id: "52478151"
-id_materia: "24697553"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52478151"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Extraordinária de Controle do Desmatamento e Ordenamento Ambiental Territorial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478151"
+id_materia: "24697553"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "155"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Extraordinária de Controle do Desmatamento e Ordenamento Ambiental Territorial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

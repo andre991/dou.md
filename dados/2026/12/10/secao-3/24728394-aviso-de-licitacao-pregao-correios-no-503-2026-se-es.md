@@ -1,15 +1,20 @@
 ---
-id: "52578412"
-id_materia: "24728394"
-titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 503/2026 SE/ES"
+id: "dou:52578412"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 503/2026 SE/ES"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N3 ES"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578412"
+id_materia: "24728394"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N3 ES"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52486747"
-id_materia: "24698077"
-titulo: "PORTARIA Nº 44, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52486747"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 44, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Gabinete de Segurança Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52486747"
+id_materia: "24698077"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Presidência da República/Gabinete de Segurança Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

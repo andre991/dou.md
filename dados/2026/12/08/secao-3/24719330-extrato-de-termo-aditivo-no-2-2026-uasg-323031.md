@@ -1,15 +1,20 @@
 ---
-id: "52535641"
-id_materia: "24719330"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 323031"
+id: "dou:52535641"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 323031"
+data: "2026-12-08"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535641"
+id_materia: "24719330"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "132"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

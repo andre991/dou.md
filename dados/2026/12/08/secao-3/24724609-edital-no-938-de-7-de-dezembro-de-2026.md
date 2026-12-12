@@ -1,15 +1,20 @@
 ---
-id: "52547070"
-id_materia: "24724609"
-titulo: "EDITAL Nº 938, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547070"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 938, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547070"
+id_materia: "24724609"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "113"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

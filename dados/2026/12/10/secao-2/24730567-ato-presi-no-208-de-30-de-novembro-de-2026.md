@@ -1,15 +1,20 @@
 ---
-id: "52579952"
-id_materia: "24730567"
-titulo: "ATO PRESI Nº 208, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52579952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO PRESI Nº 208, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579952"
+id_materia: "24730567"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "65"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

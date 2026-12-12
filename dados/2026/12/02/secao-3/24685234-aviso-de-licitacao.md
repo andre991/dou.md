@@ -1,15 +1,20 @@
 ---
-id: "52437575"
-id_materia: "24685234"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52437575"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437575"
+id_materia: "24685234"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "154"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/6ª Superintendência Regional - Juazeiro/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

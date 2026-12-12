@@ -1,15 +1,20 @@
 ---
-id: "52482485"
-id_materia: "24697222"
-titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 170058"
+id: "dou:52482485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 170058"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482485"
+id_materia: "24697222"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "129"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

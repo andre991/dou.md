@@ -1,15 +1,20 @@
 ---
-id: "52457811"
-id_materia: "24686042"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 443033"
+id: "dou:52457811"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 443033"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Finanças e Arrecadação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457811"
+id_materia: "24686042"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "167"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Finanças e Arrecadação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

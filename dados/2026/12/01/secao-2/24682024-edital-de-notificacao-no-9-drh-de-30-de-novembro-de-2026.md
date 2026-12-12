@@ -1,15 +1,20 @@
 ---
-id: "52422358"
-id_materia: "24682024"
-titulo: "EDITAL DE NOTIFICAÇÃO nº 9/DRH, de 30 de novembro de 2026"
+id: "dou:52422358"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO nº 9/DRH, de 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Editais e Avisos/Ministério da Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422358"
+id_materia: "24682024"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "100"
-orgao: "Editais e Avisos/Ministério da Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

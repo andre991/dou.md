@@ -1,15 +1,20 @@
 ---
-id: "52466068"
-id_materia: "24692809"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52466068"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Secretaria Executiva/Subsecretaria de Espaços e Equipamentos Culturais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466068"
+id_materia: "24692809"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "17"
-orgao: "Ministério da Cultura/Secretaria Executiva/Subsecretaria de Espaços e Equipamentos Culturais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 03/12/2026
 

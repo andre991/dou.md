@@ -1,16 +1,22 @@
 ---
-id: "52465231"
-id_materia: "24692130"
-titulo: "RESOLUÇÃO CIG-SC/MGI Nº 3, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52465231"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIG-SC/MGI Nº 3, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
+resumo: "Recomenda a utilização do Guia de Comunicação Pública para Igualdade de Gênero e Raça como referencial teórico-metodológico para as ações e os instrumentos do Centro de Serviços Compartilhados -ColaboraGov."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465231"
+id_materia: "24692130"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "17"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados"
 ementa: "Recomenda a utilização do Guia de Comunicação Pública para Igualdade de Gênero e Raça como referencial teórico-metodológico para as ações e os instrumentos do Centro de Serviços Compartilhados -ColaboraGov."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

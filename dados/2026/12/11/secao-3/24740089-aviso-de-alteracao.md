@@ -1,15 +1,20 @@
 ---
-id: "52610081"
-id_materia: "24740089"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52610081"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Executiva/Coordenação-Geral de Cadastro e Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610081"
+id_materia: "24740089"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "172"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Executiva/Coordenação-Geral de Cadastro e Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

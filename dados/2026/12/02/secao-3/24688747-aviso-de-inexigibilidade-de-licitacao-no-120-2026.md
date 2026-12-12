@@ -1,15 +1,20 @@
 ---
-id: "52447408"
-id_materia: "24688747"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 120/2026"
+id: "dou:52447408"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 120/2026"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Companhia das Docas do Estado da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447408"
+id_materia: "24688747"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "175"
-orgao: "Ministério de Portos e Aeroportos/Companhia das Docas do Estado da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

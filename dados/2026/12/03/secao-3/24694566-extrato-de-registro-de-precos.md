@@ -1,15 +1,20 @@
 ---
-id: "52470169"
-id_materia: "24694566"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52470169"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Russas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470169"
+id_materia: "24694566"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "238"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Russas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 03/12/2026
 

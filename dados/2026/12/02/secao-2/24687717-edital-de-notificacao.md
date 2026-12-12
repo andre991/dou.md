@@ -1,15 +1,20 @@
 ---
-id: "52443258"
-id_materia: "24687717"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52443258"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Editais e Avisos/Ministério da Previdência Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443258"
+id_materia: "24687717"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "79"
-orgao: "Editais e Avisos/Ministério da Previdência Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

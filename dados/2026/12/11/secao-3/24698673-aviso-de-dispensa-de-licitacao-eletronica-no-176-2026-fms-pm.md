@@ -1,15 +1,20 @@
 ---
-id: "52601652"
-id_materia: "24698673"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 176/2026-FMS/PMT"
+id: "dou:52601652"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 176/2026-FMS/PMT"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601652"
+id_materia: "24698673"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "275"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

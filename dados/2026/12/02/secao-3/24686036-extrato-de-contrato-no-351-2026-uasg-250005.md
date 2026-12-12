@@ -1,15 +1,20 @@
 ---
-id: "52456110"
-id_materia: "24686036"
-titulo: "EXTRATO DE CONTRATO Nº 351/2026 - UASG 250005"
+id: "dou:52456110"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 351/2026 - UASG 250005"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456110"
+id_materia: "24686036"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "180"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde/Coordenação-Geral de Licitações e Contratos de Insumos Estratégicos para Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

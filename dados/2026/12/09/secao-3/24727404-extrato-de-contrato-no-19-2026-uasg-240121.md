@@ -1,15 +1,20 @@
 ---
-id: "52570641"
-id_materia: "24727404"
-titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 240121"
+id: "dou:52570641"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 240121"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Brasileiro de Informação em Ciência e Tecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570641"
+id_materia: "24727404"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Brasileiro de Informação em Ciência e Tecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

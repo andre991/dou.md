@@ -1,15 +1,20 @@
 ---
-id: "52589176"
-id_materia: "24734647"
-titulo: "PORTARIA DE PESSOAL COAF Nº 221, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589176"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL COAF Nº 221, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589176"
+id_materia: "24734647"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "53"
-orgao: "Banco Central do Brasil/Conselho de Controle de Atividades Financeiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

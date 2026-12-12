@@ -1,15 +1,20 @@
 ---
-id: "52488527"
-id_materia: "24696894"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52488527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária do Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488527"
+id_materia: "24696894"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "159"
-orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária do Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

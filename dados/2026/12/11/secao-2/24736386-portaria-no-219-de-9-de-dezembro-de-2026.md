@@ -1,15 +1,20 @@
 ---
-id: "52604701"
-id_materia: "24736386"
-titulo: "Portaria nº 219, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604701"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 219, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604701"
+id_materia: "24736386"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "44"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Nordeste/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

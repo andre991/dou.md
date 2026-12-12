@@ -1,15 +1,20 @@
 ---
-id: "52469332"
-id_materia: "24694384"
-titulo: "Extrato de Convênio nº 96/2026"
+id: "dou:52469332"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de Convênio nº 96/2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469332"
+id_materia: "24694384"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "98"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

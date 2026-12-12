@@ -1,15 +1,20 @@
 ---
-id: "52602783"
-id_materia: "24736366"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52602783"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa/Secretaria Administrativa/Serviço de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602783"
+id_materia: "24736366"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "181"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa/Secretaria Administrativa/Serviço de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 11/12/2026
 

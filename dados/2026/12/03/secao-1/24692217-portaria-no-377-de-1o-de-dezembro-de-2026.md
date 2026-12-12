@@ -1,15 +1,20 @@
 ---
-id: "52465429"
-id_materia: "24692217"
-titulo: "PORTARIA Nº 377, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52465429"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 377, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Assessoria Especial de Defesa da Democracia, Memória e Verdade/Coordenação-Geral da Comissão de Anistia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465429"
+id_materia: "24692217"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "130"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Assessoria Especial de Defesa da Democracia, Memória e Verdade/Coordenação-Geral da Comissão de Anistia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

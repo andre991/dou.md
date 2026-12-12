@@ -1,15 +1,20 @@
 ---
-id: "52540123"
-id_materia: "24720848"
-titulo: "Portaria Nº 1.325, de 7 de dezembro de 2026"
+id: "dou:52540123"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.325, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540123"
+id_materia: "24720848"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "46"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

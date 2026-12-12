@@ -1,15 +1,20 @@
 ---
-id: "52490546"
-id_materia: "24698657"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52490546"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490546"
+id_materia: "24698657"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "116"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

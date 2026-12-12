@@ -1,15 +1,20 @@
 ---
-id: "52470091"
-id_materia: "24694723"
-titulo: "EXTRATO DE  TERMO DE PERMISSÃO ESPECIAL DE USO TPEU Nº 7-687/2026"
+id: "dou:52470091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE  TERMO DE PERMISSÃO ESPECIAL DE USO TPEU Nº 7-687/2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470091"
+id_materia: "24694723"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "196"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 03/12/2026
 

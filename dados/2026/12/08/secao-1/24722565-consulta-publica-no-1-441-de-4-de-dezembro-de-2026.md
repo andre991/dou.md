@@ -1,15 +1,20 @@
 ---
-id: "52543565"
-id_materia: "24722565"
-titulo: "Consulta Pública nº 1.441, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52543565"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "Consulta Pública nº 1.441, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Toxicologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543565"
+id_materia: "24722565"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "165"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Toxicologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52427894"
-id_materia: "24683999"
-titulo: "PORTARIA DIAP/INCA/MS Nº 560, DE 22 DE OUTUBRO DE 2026"
+id: "dou:52427894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIAP/INCA/MS Nº 560, DE 22 DE OUTUBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427894"
+id_materia: "24683999"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "68"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer/Coordenação de Gestão de Pessoas/Divisão de Administração de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

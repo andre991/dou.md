@@ -1,15 +1,20 @@
 ---
-id: "52579342"
-id_materia: "24730772"
-titulo: "Portaria  Nº 108, de 7  DE DEZEMBRO DE 2026"
+id: "dou:52579342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria  Nº 108, de 7  DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais/Divisão de Defesa Agropecuária/Serviço de Fiscalização de Insumos e Sanidade Vegetal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579342"
+id_materia: "24730772"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Minas Gerais/Divisão de Defesa Agropecuária/Serviço de Fiscalização de Insumos e Sanidade Vegetal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52477629"
-id_materia: "24697270"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52477629"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DE SAÚDE PARA GERENCIAMENTO DO SAMU MACRORREGIONAL DA MACRORREGIÃO CENTO NORTE DE GOIÁS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477629"
+id_materia: "24697270"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "219"
-orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DE SAÚDE PARA GERENCIAMENTO DO SAMU MACRORREGIONAL DA MACRORREGIÃO CENTO NORTE DE GOIÁS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

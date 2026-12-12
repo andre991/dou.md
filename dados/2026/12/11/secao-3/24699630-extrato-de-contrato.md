@@ -1,15 +1,20 @@
 ---
-id: "52612291"
-id_materia: "24699630"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52612291"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Itabaiana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612291"
+id_materia: "24699630"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "264"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Itabaiana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

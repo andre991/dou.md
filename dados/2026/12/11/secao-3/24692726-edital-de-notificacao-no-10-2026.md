@@ -1,15 +1,20 @@
 ---
-id: "52602459"
-id_materia: "24692726"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 10/2026"
+id: "dou:52602459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 10/2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602459"
+id_materia: "24692726"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "185"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

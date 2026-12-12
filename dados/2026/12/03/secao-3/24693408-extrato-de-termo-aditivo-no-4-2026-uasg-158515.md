@@ -1,15 +1,20 @@
 ---
-id: "52483658"
-id_materia: "24693408"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158515"
+id: "dou:52483658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158515"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483658"
+id_materia: "24693408"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "97"
-orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

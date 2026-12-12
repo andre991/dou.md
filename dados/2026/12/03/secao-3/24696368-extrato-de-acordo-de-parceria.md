@@ -1,15 +1,20 @@
 ---
-id: "52473516"
-id_materia: "24696368"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52473516"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473516"
+id_materia: "24696368"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "47"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498200"
-id_materia: "24702252"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52498200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Izabel do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498200"
+id_materia: "24702252"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "228"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Izabel do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 04/12/2026
 

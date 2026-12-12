@@ -1,15 +1,20 @@
 ---
-id: "52609190"
-id_materia: "24738693"
-titulo: "EDITAL Nº 1, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52609190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609190"
+id_materia: "24738693"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "105"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

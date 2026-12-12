@@ -1,15 +1,20 @@
 ---
-id: "52489805"
-id_materia: "24698379"
-titulo: "Extrato de termo aditivo"
+id: "dou:52489805"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de termo aditivo"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489805"
+id_materia: "24698379"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "76"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

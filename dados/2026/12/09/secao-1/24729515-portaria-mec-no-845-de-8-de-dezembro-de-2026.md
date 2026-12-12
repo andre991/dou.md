@@ -1,16 +1,22 @@
 ---
-id: "52574838"
-id_materia: "24729515"
-titulo: "PORTARIA MEC Nº 845, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52574838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 845, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Dispõe sobre o remanejamento e a redistribuição de cargos e códigos de vagas entre o Ministério da Educação e as Instituições Federais de Ensino Superior - Ifes."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52574838"
+id_materia: "24729515"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "83"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Dispõe sobre o remanejamento e a redistribuição de cargos e códigos de vagas entre o Ministério da Educação e as Instituições Federais de Ensino Superior - Ifes."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52571349"
-id_materia: "24729110"
-titulo: "Portaria GM/MS Nº 12.645, DE 8 DE dezembro DE 2026"
+id: "dou:52571349"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.645, DE 8 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Dispõe sobre os valores referentes à décima terceira parcela do exercício de 2026, de que trata o Título IX-A da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, relativos ao repasse da assistência financeira complementar."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571349"
+id_materia: "24729110"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "156"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Dispõe sobre os valores referentes à décima terceira parcela do exercício de 2026, de que trata o Título IX-A da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, relativos ao repasse da assistência financeira complementar."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

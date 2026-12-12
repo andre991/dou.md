@@ -1,15 +1,20 @@
 ---
-id: "52448927"
-id_materia: "24690223"
-titulo: "PORTARIA SAV/MINC Nº 67, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SAV/MINC Nº 67, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Secretaria do Audiovisual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448927"
+id_materia: "24690223"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "63"
-orgao: "Ministério da Cultura/Secretaria do Audiovisual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

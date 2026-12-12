@@ -1,15 +1,20 @@
 ---
-id: "52441035"
-id_materia: "24686587"
-titulo: "EXTRATO DE ACORDO"
+id: "dou:52441035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441035"
+id_materia: "24686587"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "122"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul/Pró-Reitoria de Administração e Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

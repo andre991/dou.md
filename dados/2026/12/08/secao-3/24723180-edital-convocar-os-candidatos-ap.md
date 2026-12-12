@@ -1,15 +1,20 @@
 ---
-id: "52545201"
-id_materia: "24723180"
-titulo: "Edital Convocar os candidatos ap"
+id: "dou:52545201"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital Convocar os candidatos ap"
+data: "2026-12-08"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545201"
+id_materia: "24723180"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "136"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

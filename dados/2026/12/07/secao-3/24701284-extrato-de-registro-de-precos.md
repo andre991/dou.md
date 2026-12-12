@@ -1,15 +1,20 @@
 ---
-id: "52514937"
-id_materia: "24701284"
-titulo: "EXTRATO De registro de preços"
+id: "dou:52514937"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO De registro de preços"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PAU DARCO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514937"
+id_materia: "24701284"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "264"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PAU DARCO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52447777"
-id_materia: "24689722"
-titulo: "AVISO DE ADIAMENTO  DE LICITAÇÃO"
+id: "dou:52447777"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO  DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Valença do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447777"
+id_materia: "24689722"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "299"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Valença do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 02/12/2026
 

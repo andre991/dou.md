@@ -1,15 +1,20 @@
 ---
-id: "52513697"
-id_materia: "24713465"
-titulo: "Portaria ICMBio Nº 5.407, de 30 de novembro de 2026"
+id: "dou:52513697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria ICMBio Nº 5.407, de 30 de novembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513697"
+id_materia: "24713465"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "124"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52529610"
-id_materia: "24718235"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52529610"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade do Amazonas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529610"
+id_materia: "24718235"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "68"
-orgao: "Ministério da Educação/Fundação Universidade do Amazonas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

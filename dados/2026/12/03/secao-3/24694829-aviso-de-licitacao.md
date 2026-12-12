@@ -1,15 +1,20 @@
 ---
-id: "52481891"
-id_materia: "24694829"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52481891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária em São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481891"
+id_materia: "24694829"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "208"
-orgao: "Poder Judiciário/Justiça Federal/3ª Região/Seção Judiciária em São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

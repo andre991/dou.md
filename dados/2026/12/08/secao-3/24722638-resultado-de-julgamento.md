@@ -1,15 +1,20 @@
 ---
-id: "52543814"
-id_materia: "24722638"
-titulo: "RESULTADO DE Julgamento"
+id: "dou:52543814"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "RESULTADO DE Julgamento"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Camocim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543814"
+id_materia: "24722638"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Camocim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52449401"
-id_materia: "24690500"
-titulo: "AVISOS DE ADIAMENTO"
+id: "dou:52449401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE ADIAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mundo Novo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449401"
+id_materia: "24690500"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "256"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mundo Novo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

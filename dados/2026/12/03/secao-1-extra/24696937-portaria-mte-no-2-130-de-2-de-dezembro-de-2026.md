@@ -1,16 +1,22 @@
 ---
-id: "52474875"
-id_materia: "24696937"
-titulo: "PORTARIA MTE Nº 2.130, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52474875"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTE Nº 2.130, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+resumo: "Altera o Anexo I da Portaria MTE nº 1.107, de 27 de junho de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474875"
+id_materia: "24696937"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "107"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 ementa: "Altera o Anexo I da Portaria MTE nº 1.107, de 27 de junho de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

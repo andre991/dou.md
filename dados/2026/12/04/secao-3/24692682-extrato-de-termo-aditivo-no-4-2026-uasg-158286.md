@@ -1,15 +1,20 @@
 ---
-id: "52507128"
-id_materia: "24692682"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158286"
+id: "dou:52507128"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158286"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus São Luis - Monte Castelo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507128"
+id_materia: "24692682"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "53"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus São Luis - Monte Castelo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

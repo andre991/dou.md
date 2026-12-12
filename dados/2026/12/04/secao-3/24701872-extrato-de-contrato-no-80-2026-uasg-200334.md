@@ -1,15 +1,20 @@
 ---
-id: "52502527"
-id_materia: "24701872"
-titulo: "EXTRATO DE CONTRATO Nº 80/2026 - UASG 200334"
+id: "dou:52502527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 80/2026 - UASG 200334"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502527"
+id_materia: "24701872"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "117"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

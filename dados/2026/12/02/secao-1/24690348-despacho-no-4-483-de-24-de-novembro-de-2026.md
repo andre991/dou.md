@@ -1,15 +1,20 @@
 ---
-id: "52448942"
-id_materia: "24690348"
-titulo: "DESPACHO Nº 4.483, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52448942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.483, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448942"
+id_materia: "24690348"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "150"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

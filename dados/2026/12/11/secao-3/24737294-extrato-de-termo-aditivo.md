@@ -1,15 +1,20 @@
 ---
-id: "52606072"
-id_materia: "24737294"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52606072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606072"
+id_materia: "24737294"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52546686"
-id_materia: "24724310"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52546686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PORANGATU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546686"
+id_materia: "24724310"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "208"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PORANGATU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52609631"
-id_materia: "24737682"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52609631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/Consórcio Intermunicipal de Saúde Alto das Vertentes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609631"
+id_materia: "24737682"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "204"
-orgao: "Ineditoriais/Consórcio Intermunicipal de Saúde Alto das Vertentes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 11/12/2026
 

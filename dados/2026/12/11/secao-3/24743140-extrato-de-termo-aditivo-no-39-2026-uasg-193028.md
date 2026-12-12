@@ -1,15 +1,20 @@
 ---
-id: "52620882"
-id_materia: "24743140"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 39/2026 - UASG 193028"
+id: "dou:52620882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 39/2026 - UASG 193028"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Superintendência-Adjunta de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620882"
+id_materia: "24743140"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "36"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Superintendência-Adjunta de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

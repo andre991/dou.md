@@ -1,15 +1,20 @@
 ---
-id: "52526600"
-id_materia: "24714023"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 130005"
+id: "dou:52526600"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 130005"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições/Coordenação-Geral de Aquisições"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526600"
+id_materia: "24714023"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições/Coordenação-Geral de Aquisições"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

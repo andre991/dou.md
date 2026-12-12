@@ -1,15 +1,20 @@
 ---
-id: "52545384"
-id_materia: "24723643"
-titulo: "EDITAL SDA/MAPA Nº 28, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52545384"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL SDA/MAPA Nº 28, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545384"
+id_materia: "24723643"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

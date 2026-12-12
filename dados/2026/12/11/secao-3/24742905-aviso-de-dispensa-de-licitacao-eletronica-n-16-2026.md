@@ -1,15 +1,20 @@
 ---
-id: "52611353"
-id_materia: "24742905"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA N° 16/2026"
+id: "dou:52611353"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA N° 16/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE SÃO JOSÉ DO PIAUÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611353"
+id_materia: "24742905"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "274"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE SÃO JOSÉ DO PIAUÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

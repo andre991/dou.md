@@ -1,15 +1,20 @@
 ---
-id: "52444206"
-id_materia: "24687266"
-titulo: "AVISO DE ADJUDICAÇÃO"
+id: "dou:52444206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "AVISO DE ADJUDICAÇÃO"
+data: "2026-12-02"
+orgao: "Governo do Estado/Governo do Estado do Espírito Santo/Secretaria de Estado da Fazenda"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444206"
+id_materia: "24687266"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "233"
-orgao: "Governo do Estado/Governo do Estado do Espírito Santo/Secretaria de Estado da Fazenda"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 02/12/2026
 

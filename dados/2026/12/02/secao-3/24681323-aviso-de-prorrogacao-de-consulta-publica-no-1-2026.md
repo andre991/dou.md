@@ -1,15 +1,20 @@
 ---
-id: "52436036"
-id_materia: "24681323"
-titulo: "AVISO DE PRORROGAÇÃO DE CONSULTA PÚBLICA Nº 1/2026"
+id: "dou:52436036"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "AVISO DE PRORROGAÇÃO DE CONSULTA PÚBLICA Nº 1/2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436036"
+id_materia: "24681323"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "44"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 02/12/2026
 

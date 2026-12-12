@@ -1,15 +1,20 @@
 ---
-id: "52449587"
-id_materia: "24690133"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52449587"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Papagaios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449587"
+id_materia: "24690133"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "273"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Papagaios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

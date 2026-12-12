@@ -1,15 +1,20 @@
 ---
-id: "52414538"
-id_materia: "24676861"
-titulo: "Ata De Reunião De Sócios"
+id: "dou:52414538"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Ata De Reunião De Sócios"
+data: "2026-12-01"
+orgao: "Ineditoriais/TAPECOL SINASA INDÚSTRIA E COMÉRCIO LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414538"
+id_materia: "24676861"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "157"
-orgao: "Ineditoriais/TAPECOL SINASA INDÚSTRIA E COMÉRCIO LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

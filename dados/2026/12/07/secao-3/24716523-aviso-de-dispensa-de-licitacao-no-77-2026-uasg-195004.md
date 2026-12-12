@@ -1,15 +1,20 @@
 ---
-id: "52520418"
-id_materia: "24716523"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 77/2026 - UASG 195004"
+id: "dou:52520418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 77/2026 - UASG 195004"
+data: "2026-12-07"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520418"
+id_materia: "24716523"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "95"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 07/12/2026
 

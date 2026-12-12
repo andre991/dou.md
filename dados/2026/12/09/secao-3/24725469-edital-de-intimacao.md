@@ -1,15 +1,20 @@
 ---
-id: "52559808"
-id_materia: "24725469"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52559808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/6ª Brigada de Infantaria Blindada/4º Regimento de Carros de Combate"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559808"
+id_materia: "24725469"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "91"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/6ª Brigada de Infantaria Blindada/4º Regimento de Carros de Combate"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

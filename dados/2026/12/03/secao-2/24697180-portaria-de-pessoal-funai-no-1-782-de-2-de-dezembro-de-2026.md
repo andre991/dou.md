@@ -1,15 +1,20 @@
 ---
-id: "52476934"
-id_materia: "24697180"
-titulo: "PORTARIA DE PESSOAL FUNAI Nº 1.782, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52476934"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL FUNAI Nº 1.782, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476934"
+id_materia: "24697180"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "42"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

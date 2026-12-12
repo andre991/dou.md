@@ -1,15 +1,20 @@
 ---
-id: "52415742"
-id_materia: "24679570"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52415742"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415742"
+id_materia: "24679570"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "93"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

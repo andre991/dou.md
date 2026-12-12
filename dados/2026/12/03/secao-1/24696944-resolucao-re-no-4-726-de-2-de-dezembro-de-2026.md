@@ -1,15 +1,20 @@
 ---
-id: "52475034"
-id_materia: "24696944"
-titulo: "RESOLUÇÃO-RE nº 4.726, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52475034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 4.726, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52475034"
+id_materia: "24696944"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "240"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

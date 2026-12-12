@@ -1,15 +1,20 @@
 ---
-id: "52563329"
-id_materia: "24726915"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52563329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563329"
+id_materia: "24726915"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "158"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 09/12/2026
 

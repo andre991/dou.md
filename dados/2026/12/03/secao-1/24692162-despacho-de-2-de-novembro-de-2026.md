@@ -1,15 +1,20 @@
 ---
-id: "52465372"
-id_materia: "24692162"
-titulo: "DESPACHO DE 2 de novembro de 2026"
+id: "dou:52465372"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 2 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465372"
+id_materia: "24692162"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "241"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

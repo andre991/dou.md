@@ -1,15 +1,20 @@
 ---
-id: "52421380"
-id_materia: "24681615"
-titulo: "Aviso de Registro de Preços"
+id: "dou:52421380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "Aviso de Registro de Preços"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421380"
+id_materia: "24681615"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "146"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 01/12/2026
 

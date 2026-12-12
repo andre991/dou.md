@@ -1,15 +1,20 @@
 ---
-id: "52539595"
-id_materia: "24702303"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52539595"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539595"
+id_materia: "24702303"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "97"
-orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

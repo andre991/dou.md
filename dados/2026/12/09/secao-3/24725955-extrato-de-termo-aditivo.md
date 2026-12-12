@@ -1,15 +1,20 @@
 ---
-id: "52570962"
-id_materia: "24725955"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52570962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570962"
+id_materia: "24725955"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "156"
-orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

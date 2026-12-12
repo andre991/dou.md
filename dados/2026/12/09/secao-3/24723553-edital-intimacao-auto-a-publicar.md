@@ -1,15 +1,20 @@
 ---
-id: "52565955"
-id_materia: "24723553"
-titulo: "Edital_intimacao_Auto_a_publicar"
+id: "dou:52565955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "Edital_intimacao_Auto_a_publicar"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565955"
+id_materia: "24723553"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "231"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 09/12/2026
 

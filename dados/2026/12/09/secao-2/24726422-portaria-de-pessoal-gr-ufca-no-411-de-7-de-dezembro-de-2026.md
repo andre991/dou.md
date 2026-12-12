@@ -1,15 +1,20 @@
 ---
-id: "52562371"
-id_materia: "24726422"
-titulo: "PORTARIA DE PESSOAL GR/UFCA Nº 411, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52562371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GR/UFCA Nº 411, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Cariri/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562371"
+id_materia: "24726422"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "18"
-orgao: "Ministério da Educação/Universidade Federal do Cariri/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

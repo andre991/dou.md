@@ -1,15 +1,20 @@
 ---
-id: "52416860"
-id_materia: "24679886"
-titulo: "DECISÃO Nº 66, de  29 de outubro de 2026"
+id: "dou:52416860"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 66, de  29 de outubro de 2026"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria de Infraestrutura Aquaviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416860"
+id_materia: "24679886"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria de Infraestrutura Aquaviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 01/12/2026
 

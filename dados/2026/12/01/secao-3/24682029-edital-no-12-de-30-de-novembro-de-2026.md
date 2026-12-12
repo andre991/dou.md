@@ -1,15 +1,20 @@
 ---
-id: "52422256"
-id_materia: "24682029"
-titulo: "EDITAL Nº 12, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 12, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Campus Professora Cinobelina Elvas - Bom Jesus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422256"
+id_materia: "24682029"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Campus Professora Cinobelina Elvas - Bom Jesus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

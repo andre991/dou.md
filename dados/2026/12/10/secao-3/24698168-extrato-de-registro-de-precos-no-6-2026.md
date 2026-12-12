@@ -1,15 +1,20 @@
 ---
-id: "52576759"
-id_materia: "24698168"
-titulo: "EXTRATO  DE REGISTRO DE PREÇOS Nº 6/2026"
+id: "dou:52576759"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO  DE REGISTRO DE PREÇOS Nº 6/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de João Neiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576759"
+id_materia: "24698168"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "201"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de João Neiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52420633"
-id_materia: "24681280"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52420633"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Leilão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420633"
+id_materia: "24681280"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Leilão — DOU 01/12/2026
 

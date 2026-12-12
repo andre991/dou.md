@@ -1,15 +1,20 @@
 ---
-id: "52587572"
-id_materia: "24733982"
-titulo: "PORTARIA DE PESSOAL ANS Nº 373, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52587572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANS Nº 373, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587572"
+id_materia: "24733982"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "51"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

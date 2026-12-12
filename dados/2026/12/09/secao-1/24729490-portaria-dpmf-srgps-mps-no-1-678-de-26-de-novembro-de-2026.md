@@ -1,16 +1,22 @@
 ---
-id: "52572085"
-id_materia: "24729490"
-titulo: "PORTARIA DPMF/SRGPS/MPS Nº 1.678, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52572085"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DPMF/SRGPS/MPS Nº 1.678, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Previdência Social/Secretaria de Regime Geral de Previdência Social/Departamento de Perícia Médica Federal"
+resumo: "Estabelece diretrizes gerais para a realização de perícia médica externa, nas modalidades domiciliar ou hospitalar, ao segurado com dificuldades de locomoção, em razão de sua limitação funcional e de condições de acessibilidade."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52572085"
+id_materia: "24729490"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "155"
-orgao: "Ministério da Previdência Social/Secretaria de Regime Geral de Previdência Social/Departamento de Perícia Médica Federal"
 ementa: "Estabelece diretrizes gerais para a realização de perícia médica externa, nas modalidades domiciliar ou hospitalar, ao segurado com dificuldades de locomoção, em razão de sua limitação funcional e de condições de acessibilidade."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52429463"
-id_materia: "24681206"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52429463"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Secretaria de Telecomunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429463"
+id_materia: "24681206"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "18"
-orgao: "Ministério das Comunicações/Secretaria de Telecomunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 01/12/2026
 

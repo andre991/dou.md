@@ -1,15 +1,20 @@
 ---
-id: "52604794"
-id_materia: "24735553"
-titulo: "PORTARIA DE PESSOAL Nº 1.248, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 1.248, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604794"
+id_materia: "24735553"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

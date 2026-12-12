@@ -1,15 +1,20 @@
 ---
-id: "52590777"
-id_materia: "24735063"
-titulo: "SOLUÇÃO DE CONSULTA Nº 6.026, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52590777"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 6.026, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Divisão de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590777"
+id_materia: "24735063"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "98"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Divisão de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 10/12/2026
 

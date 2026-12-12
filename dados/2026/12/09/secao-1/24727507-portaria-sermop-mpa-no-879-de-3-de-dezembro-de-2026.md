@@ -1,16 +1,22 @@
 ---
-id: "52564436"
-id_materia: "24727507"
-titulo: "PORTARIA SERMOP/MPA Nº 879, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52564436"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 879, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Suspende, em cumprimento à decisão judicial, os efeitos da Portaria SERMOP/MPA nº 552, de 1º de junho de 2026, que suspendeu a Autorização de Pesca da embarcação ATENA F, inscrita no Registro Geral da Atividade Pesqueira sob o nº SC-0001260-5."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564436"
+id_materia: "24727507"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "153"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Suspende, em cumprimento à decisão judicial, os efeitos da Portaria SERMOP/MPA nº 552, de 1º de junho de 2026, que suspendeu a Autorização de Pesca da embarcação ATENA F, inscrita no Registro Geral da Atividade Pesqueira sob o nº SC-0001260-5."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

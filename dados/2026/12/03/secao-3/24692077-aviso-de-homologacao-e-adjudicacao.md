@@ -1,15 +1,20 @@
 ---
-id: "52465867"
-id_materia: "24692077"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52465867"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Análise"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belterra/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465867"
+id_materia: "24692077"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "261"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belterra/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Análise — DOU 03/12/2026
 

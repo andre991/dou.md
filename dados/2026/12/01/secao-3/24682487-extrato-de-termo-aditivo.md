@@ -1,15 +1,20 @@
 ---
-id: "52423532"
-id_materia: "24682487"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52423532"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CACIQUE DOBLE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423532"
+id_materia: "24682487"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "216"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CACIQUE DOBLE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

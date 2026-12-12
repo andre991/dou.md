@@ -1,15 +1,20 @@
 ---
-id: "52507745"
-id_materia: "24698723"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 13/2026 - UASG 158409"
+id: "dou:52507745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 13/2026 - UASG 158409"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Vitória da Conquista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507745"
+id_materia: "24698723"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "49"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Vitória da Conquista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

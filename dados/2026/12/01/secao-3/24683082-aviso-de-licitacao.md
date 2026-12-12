@@ -1,15 +1,20 @@
 ---
-id: "52427191"
-id_materia: "24683082"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52427191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CONTABILIDADE DO PIAUÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427191"
+id_materia: "24683082"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "148"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CONTABILIDADE DO PIAUÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

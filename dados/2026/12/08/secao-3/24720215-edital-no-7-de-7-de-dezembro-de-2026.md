@@ -1,15 +1,20 @@
 ---
-id: "52539739"
-id_materia: "24720215"
-titulo: "EDITAL Nº 7, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52539739"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 7, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539739"
+id_materia: "24720215"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "88"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 08/12/2026
 

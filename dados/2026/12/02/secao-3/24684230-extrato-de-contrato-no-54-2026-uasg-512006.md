@@ -1,15 +1,20 @@
 ---
-id: "52456818"
-id_materia: "24684230"
-titulo: "EXTRATO DE CONTRATO Nº 54/2026 - UASG 512006"
+id: "dou:52456818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 54/2026 - UASG 512006"
+data: "2026-12-02"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Orçamento, Finanças e Logística/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456818"
+id_materia: "24684230"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "177"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Orçamento, Finanças e Logística/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

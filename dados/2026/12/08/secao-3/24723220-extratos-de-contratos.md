@@ -1,15 +1,20 @@
 ---
-id: "52545234"
-id_materia: "24723220"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52545234"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE SÍTIO NOVO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545234"
+id_materia: "24723220"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "210"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE SÍTIO NOVO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

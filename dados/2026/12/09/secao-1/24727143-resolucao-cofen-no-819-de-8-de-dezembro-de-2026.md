@@ -1,16 +1,22 @@
 ---
-id: "52565141"
-id_materia: "24727143"
-titulo: "RESOLUÇÃO COFEN Nº 819, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565141"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO COFEN Nº 819, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
+resumo: "Altera o § 2º do art. 47 e o art. 51 do Código Eleitoral do Sistema Cofen/Conselhos Regionais de Enfermagem, aprovado pela Resolução Cofen nº 791/2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565141"
+id_materia: "24727143"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "208"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
 ementa: "Altera o § 2º do art. 47 e o art. 51 do Código Eleitoral do Sistema Cofen/Conselhos Regionais de Enfermagem, aprovado pela Resolução Cofen nº 791/2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

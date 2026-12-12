@@ -1,16 +1,22 @@
 ---
-id: "52468894"
-id_materia: "24694172"
-titulo: "PORTARIA-TCU Nº 178, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52468894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA-TCU Nº 178, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Tribunal de Contas da União/Gabinete do Presidente"
+resumo: "Restabelece parcialmente limite para empenho e movimentação financeira nos termos do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000, combinado com o art. 73 da Lei nº 15.321, de 31 de dezembro de 2025 (LDO 2026), e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468894"
+id_materia: "24694172"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "260"
-orgao: "Tribunal de Contas da União/Gabinete do Presidente"
 ementa: "Restabelece parcialmente limite para empenho e movimentação financeira nos termos do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000, combinado com o art. 73 da Lei nº 15.321, de 31 de dezembro de 2025 (LDO 2026), e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

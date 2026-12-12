@@ -1,15 +1,20 @@
 ---
-id: "52491104"
-id_materia: "24698908"
-titulo: "ATOS DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52491104"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491104"
+id_materia: "24698908"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "70"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

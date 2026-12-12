@@ -1,15 +1,20 @@
 ---
-id: "52471310"
-id_materia: "24695475"
-titulo: "PORTARIA MCOM Nº 24.812, DE 27 DE OUTUBRO DE 2026"
+id: "dou:52471310"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 24.812, DE 27 DE OUTUBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471310"
+id_materia: "24695475"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

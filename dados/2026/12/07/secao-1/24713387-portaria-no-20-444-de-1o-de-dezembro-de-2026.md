@@ -1,15 +1,20 @@
 ---
-id: "52513352"
-id_materia: "24713387"
-titulo: "PORTARIA Nº 20.444, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52513352"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.444, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Operações da Aviação Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513352"
+id_materia: "24713387"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "147"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Operações da Aviação Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

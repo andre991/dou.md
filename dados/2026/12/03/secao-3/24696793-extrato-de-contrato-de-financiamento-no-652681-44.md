@@ -1,15 +1,20 @@
 ---
-id: "52476468"
-id_materia: "24696793"
-titulo: "EXTRATO DE CONTRATO DE FINANCIAMENTO Nº 652681-44"
+id: "dou:52476468"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO DE FINANCIAMENTO Nº 652681-44"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Itapecerica da Serra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=295"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476468"
+id_materia: "24696793"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "295"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Itapecerica da Serra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=295"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

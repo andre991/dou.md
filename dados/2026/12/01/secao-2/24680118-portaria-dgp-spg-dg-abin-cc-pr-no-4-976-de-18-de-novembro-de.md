@@ -1,15 +1,20 @@
 ---
-id: "52417455"
-id_materia: "24680118"
-titulo: "Portaria DGP/SPG/DG/ABIN/CC/PR Nº 4.976, DE 18 DE novembro DE 2026"
+id: "dou:52417455"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DGP/SPG/DG/ABIN/CC/PR Nº 4.976, DE 18 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência/Secretaria de Planejamento e Gestão/Departamento de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417455"
+id_materia: "24680118"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "4"
-orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência/Secretaria de Planejamento e Gestão/Departamento de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

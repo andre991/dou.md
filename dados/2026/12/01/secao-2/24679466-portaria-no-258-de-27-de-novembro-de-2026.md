@@ -1,15 +1,20 @@
 ---
-id: "52415577"
-id_materia: "24679466"
-titulo: "PORTARIA Nº 258, de 27 de novembro de 2026"
+id: "dou:52415577"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 258, de 27 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Centro de Desenvolvimento da Tecnologia Nuclear"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415577"
+id_materia: "24679466"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Centro de Desenvolvimento da Tecnologia Nuclear"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

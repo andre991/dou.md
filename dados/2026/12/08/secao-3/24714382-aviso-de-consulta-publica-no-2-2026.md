@@ -1,15 +1,20 @@
 ---
-id: "52536543"
-id_materia: "24714382"
-titulo: "AVISO DE CONSULTA PÚBLICA Nº 2/2026"
+id: "dou:52536543"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "AVISO DE CONSULTA PÚBLICA Nº 2/2026"
+data: "2026-12-08"
+orgao: "Ineditoriais/Agência Brasileira de Desenvolvimento Indústrial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536543"
+id_materia: "24714382"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "178"
-orgao: "Ineditoriais/Agência Brasileira de Desenvolvimento Indústrial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 08/12/2026
 

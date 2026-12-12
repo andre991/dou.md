@@ -1,15 +1,20 @@
 ---
-id: "52525105"
-id_materia: "24717913"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52525105"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Aurora do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525105"
+id_materia: "24717913"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "221"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Aurora do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

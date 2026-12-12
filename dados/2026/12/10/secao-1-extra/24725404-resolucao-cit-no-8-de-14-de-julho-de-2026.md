@@ -1,16 +1,22 @@
 ---
-id: "52559766"
-id_materia: "24725404"
-titulo: "RESOLUÇÃO CIT Nº 8, DE 14 DE JULHO DE 2026"
+id: "dou:52559766"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIT Nº 8, DE 14 DE JULHO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro/Comissão Intergestores Tripartite"
+resumo: "Revoga a Seção II, Capítulo I, Título II da Resolução CIT nº 1, de 30 de março de 2021, para dispor do Conjunto Mínimo de Dados da Atenção à Saúde em Portaria específica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559766"
+id_materia: "24725404"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "12"
-orgao: "Ministério da Saúde/Gabinete do Ministro/Comissão Intergestores Tripartite"
 ementa: "Revoga a Seção II, Capítulo I, Título II da Resolução CIT nº 1, de 30 de março de 2021, para dispor do Conjunto Mínimo de Dados da Atenção à Saúde em Portaria específica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

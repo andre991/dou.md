@@ -1,15 +1,20 @@
 ---
-id: "52498539"
-id_materia: "24694425"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52498539"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal da Estância Turística de Batatais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498539"
+id_materia: "24694425"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "252"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal da Estância Turística de Batatais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

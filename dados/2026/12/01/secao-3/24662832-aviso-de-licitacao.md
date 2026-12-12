@@ -1,15 +1,20 @@
 ---
-id: "52414964"
-id_materia: "24662832"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52414964"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Cidade Gaúcha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414964"
+id_materia: "24662832"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "206"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Cidade Gaúcha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

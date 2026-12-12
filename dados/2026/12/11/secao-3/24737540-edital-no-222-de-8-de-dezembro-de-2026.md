@@ -1,15 +1,20 @@
 ---
-id: "52606561"
-id_materia: "24737540"
-titulo: "EDITAL Nº 222, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52606561"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 222, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Palmas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606561"
+id_materia: "24737540"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "73"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Palmas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

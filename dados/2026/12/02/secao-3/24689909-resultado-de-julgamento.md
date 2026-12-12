@@ -1,15 +1,20 @@
 ---
-id: "52447828"
-id_materia: "24689909"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52447828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447828"
+id_materia: "24689909"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "186"
-orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 02/12/2026
 

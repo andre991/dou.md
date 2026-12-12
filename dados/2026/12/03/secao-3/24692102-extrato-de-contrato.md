@@ -1,15 +1,20 @@
 ---
-id: "52465684"
-id_materia: "24692102"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52465684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Nazaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=301"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465684"
+id_materia: "24692102"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "301"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Nazaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=301"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

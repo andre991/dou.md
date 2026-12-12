@@ -1,15 +1,20 @@
 ---
-id: "52479108"
-id_materia: "24696534"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52479108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479108"
+id_materia: "24696534"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "202"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

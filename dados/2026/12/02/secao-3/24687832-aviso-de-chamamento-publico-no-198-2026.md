@@ -1,15 +1,20 @@
 ---
-id: "52443576"
-id_materia: "24687832"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 198/2026"
+id: "dou:52443576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 198/2026"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443576"
+id_materia: "24687832"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "189"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

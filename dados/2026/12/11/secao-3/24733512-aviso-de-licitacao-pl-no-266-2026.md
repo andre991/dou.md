@@ -1,15 +1,20 @@
 ---
-id: "52605964"
-id_materia: "24733512"
-titulo: "Aviso de Licitação  PL Nº 266/2026"
+id: "dou:52605964"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação  PL Nº 266/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Cajuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605964"
+id_materia: "24733512"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "241"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Carmo do Cajuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

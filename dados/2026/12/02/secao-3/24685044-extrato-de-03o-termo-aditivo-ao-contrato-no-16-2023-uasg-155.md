@@ -1,15 +1,20 @@
 ---
-id: "52455645"
-id_materia: "24685044"
-titulo: "EXTRATO DE 03º TERMO ADITIVO AO CONTRATO Nº 16/2023 - UASG 155019"
+id: "dou:52455645"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE 03º TERMO ADITIVO AO CONTRATO Nº 16/2023 - UASG 155019"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Júlio Muller"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455645"
+id_materia: "24685044"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "111"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Júlio Muller"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

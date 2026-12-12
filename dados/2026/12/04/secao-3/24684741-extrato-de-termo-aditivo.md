@@ -1,15 +1,20 @@
 ---
-id: "52487648"
-id_materia: "24684741"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52487648"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Empresa Brasileira de Hemoderivados e Biotecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487648"
+id_materia: "24684741"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "144"
-orgao: "Ministério da Saúde/Empresa Brasileira de Hemoderivados e Biotecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

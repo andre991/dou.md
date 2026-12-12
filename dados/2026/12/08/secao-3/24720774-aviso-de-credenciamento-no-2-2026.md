@@ -1,15 +1,20 @@
 ---
-id: "52546413"
-id_materia: "24720774"
-titulo: "AVISO DE CREDENCIAMENTO Nº 2/2026"
+id: "dou:52546413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 2/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Colorado do Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546413"
+id_materia: "24720774"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "237"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Colorado do Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 08/12/2026
 

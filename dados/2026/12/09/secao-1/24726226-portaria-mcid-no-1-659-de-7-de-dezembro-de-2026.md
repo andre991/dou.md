@@ -1,16 +1,22 @@
 ---
-id: "52562022"
-id_materia: "24726226"
-titulo: "PORTARIA MCID Nº 1.659, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52562022"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.659, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga a seleção de proposta do Programa Novo PAC - Mobilidade Urbana, Subeixo Renovação de Frota, setor privado, a ser implementada com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562022"
+id_materia: "24726226"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "7"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga a seleção de proposta do Programa Novo PAC - Mobilidade Urbana, Subeixo Renovação de Frota, setor privado, a ser implementada com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

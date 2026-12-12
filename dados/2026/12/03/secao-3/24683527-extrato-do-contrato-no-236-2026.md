@@ -1,15 +1,20 @@
 ---
-id: "52463964"
-id_materia: "24683527"
-titulo: "EXTRATO DO CONTRATO Nº 236/2026"
+id: "dou:52463964"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "EXTRATO DO CONTRATO Nº 236/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Mutum"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463964"
+id_materia: "24683527"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Mutum"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52576096"
-id_materia: "24727806"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO - UASG 255016"
+id: "dou:52576096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO - UASG 255016"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576096"
+id_materia: "24727806"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "150"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 10/12/2026
 

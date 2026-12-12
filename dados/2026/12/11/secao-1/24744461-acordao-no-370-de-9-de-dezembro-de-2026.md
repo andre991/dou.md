@@ -1,15 +1,20 @@
 ---
-id: "52618285"
-id_materia: "24744461"
-titulo: "ACÓRDÃO Nº 370, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52618285"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACÓRDÃO Nº 370, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618285"
+id_materia: "24744461"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "17"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 11/12/2026
 

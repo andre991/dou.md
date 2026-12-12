@@ -1,15 +1,20 @@
 ---
-id: "52607696"
-id_materia: "24731989"
-titulo: "RETIFICAÇÃO"
+id: "dou:52607696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL MULTIFINALITÁRIO DO ALTO RIO PARDO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607696"
+id_materia: "24731989"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "204"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL MULTIFINALITÁRIO DO ALTO RIO PARDO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

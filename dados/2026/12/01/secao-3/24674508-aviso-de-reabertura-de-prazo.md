@@ -1,15 +1,20 @@
 ---
-id: "52422154"
-id_materia: "24674508"
-titulo: "AVISO DE REABERTURA de prazo"
+id: "dou:52422154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Reabertura de Prazo"
+titulo: "AVISO DE REABERTURA de prazo"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Empresa Brasileira de Hemoderivados e Biotecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422154"
+id_materia: "24674508"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "131"
-orgao: "Ministério da Saúde/Empresa Brasileira de Hemoderivados e Biotecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Reabertura de Prazo — DOU 01/12/2026
 

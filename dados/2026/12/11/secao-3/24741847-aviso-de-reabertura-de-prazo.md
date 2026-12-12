@@ -1,15 +1,20 @@
 ---
-id: "52620783"
-id_materia: "24741847"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52620783"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Piaui"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620783"
+id_materia: "24741847"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "173"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Piaui"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

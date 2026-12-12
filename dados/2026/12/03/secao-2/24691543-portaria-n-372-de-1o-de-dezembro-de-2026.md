@@ -1,15 +1,20 @@
 ---
-id: "52463105"
-id_materia: "24691543"
-titulo: "PORTARIA N° 372, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52463105"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 372, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Fundação Nacional de Artes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463105"
+id_materia: "24691543"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "4"
-orgao: "Ministério da Cultura/Fundação Nacional de Artes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52434822"
-id_materia: "24684399"
-titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52434822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Assessoria Especial do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52434822"
+id_materia: "24684399"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "6"
-orgao: "Presidência da República/Assessoria Especial do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52544847"
-id_materia: "24723058"
-titulo: "Portaria de Pessoal Funai Nº 1.789, de 4 de dezembro de 2026"
+id: "dou:52544847"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal Funai Nº 1.789, de 4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544847"
+id_materia: "24723058"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "40"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

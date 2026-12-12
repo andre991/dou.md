@@ -1,16 +1,22 @@
 ---
-id: "52610282"
-id_materia: "24740695"
-titulo: "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 208, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52610282"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Interministerial"
+titulo: "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 208, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
+resumo: "Altera o Processo Produtivo Básico para o produto CATETER DESCARTÁVEL DE PLÁSTICO, industrializado na Zona Franca de Manaus."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610282"
+id_materia: "24740695"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "71"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
 ementa: "Altera o Processo Produtivo Básico para o produto CATETER DESCARTÁVEL DE PLÁSTICO, industrializado na Zona Franca de Manaus."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Interministerial — DOU 11/12/2026
 

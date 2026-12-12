@@ -1,15 +1,20 @@
 ---
-id: "52584804"
-id_materia: "24730043"
-titulo: "Extrato DE Termo de Contrato nº 136/PMT/2026"
+id: "dou:52584804"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato DE Termo de Contrato nº 136/PMT/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Tijucas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584804"
+id_materia: "24730043"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "255"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Tijucas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

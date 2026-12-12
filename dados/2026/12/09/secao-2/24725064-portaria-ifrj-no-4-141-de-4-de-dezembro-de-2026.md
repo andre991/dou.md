@@ -1,15 +1,20 @@
 ---
-id: "52557173"
-id_materia: "24725064"
-titulo: "PORTARIA IFRJ Nº 4.141, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52557173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IFRJ Nº 4.141, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557173"
+id_materia: "24725064"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "17"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52593525"
-id_materia: "24735110"
-titulo: "2026-12-09 - Transformacao de ca"
+id: "dou:52593525"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "2026-12-09 - Transformacao de ca"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=603&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593525"
+id_materia: "24735110"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-D"
 pagina: "3"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=603&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

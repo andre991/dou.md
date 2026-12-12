@@ -1,15 +1,20 @@
 ---
-id: "52605910"
-id_materia: "24736173"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52605910"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Sabará/Secretaria Municipal de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605910"
+id_materia: "24736173"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Sabará/Secretaria Municipal de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 11/12/2026
 

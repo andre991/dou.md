@@ -1,15 +1,20 @@
 ---
-id: "52504079"
-id_materia: "24700334"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 155012"
+id: "dou:52504079"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 4/2026 - UASG 155012"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504079"
+id_materia: "24700334"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "82"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

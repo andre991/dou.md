@@ -1,15 +1,20 @@
 ---
-id: "52469614"
-id_materia: "24694551"
-titulo: "ATA DA ASSEMBLEIA GERAL EXTRAORDINÁRIA Nº 5 REALIZADA EM 27 DE NOVEMBRO DE 2026"
+id: "dou:52469614"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA DA ASSEMBLEIA GERAL EXTRAORDINÁRIA Nº 5 REALIZADA EM 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Assembleia Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469614"
+id_materia: "24694551"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Assembleia Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 03/12/2026
 

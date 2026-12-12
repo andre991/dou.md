@@ -1,15 +1,20 @@
 ---
-id: "52592421"
-id_materia: "24730081"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 321/2026 - UASG 158373"
+id: "dou:52592421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 321/2026 - UASG 158373"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus João Câmara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592421"
+id_materia: "24730081"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "46"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus João Câmara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

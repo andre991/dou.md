@@ -1,15 +1,20 @@
 ---
-id: "52498266"
-id_materia: "24702013"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52498266"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Morrinhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498266"
+id_materia: "24702013"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Morrinhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

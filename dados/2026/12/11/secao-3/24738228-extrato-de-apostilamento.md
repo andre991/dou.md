@@ -1,15 +1,20 @@
 ---
-id: "52608722"
-id_materia: "24738228"
-titulo: "EXTRATO  DE APOSTILAMENTO"
+id: "dou:52608722"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO  DE APOSTILAMENTO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608722"
+id_materia: "24738228"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "163"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

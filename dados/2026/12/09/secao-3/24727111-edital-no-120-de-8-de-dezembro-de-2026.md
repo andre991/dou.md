@@ -1,15 +1,20 @@
 ---
-id: "52563631"
-id_materia: "24727111"
-titulo: "EDITAL Nº 120, de 8 de Dezembro de 2026"
+id: "dou:52563631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 120, de 8 de Dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Ivaiporã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563631"
+id_materia: "24727111"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "106"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Ivaiporã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52610995"
-id_materia: "24734336"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 12/2026"
+id: "dou:52610995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 12/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Cáceres"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610995"
+id_materia: "24734336"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "238"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Cáceres"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52479732"
-id_materia: "24693023"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 240120"
+id: "dou:52479732"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 240120"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Brasileiro de Pesquisas Físicas/Coordenação de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479732"
+id_materia: "24693023"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "12"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Brasileiro de Pesquisas Físicas/Coordenação de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

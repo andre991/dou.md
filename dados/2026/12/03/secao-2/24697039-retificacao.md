@@ -1,15 +1,20 @@
 ---
-id: "52476444"
-id_materia: "24697039"
-titulo: "RETIFICAÇÃO"
+id: "dou:52476444"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476444"
+id_materia: "24697039"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "53"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

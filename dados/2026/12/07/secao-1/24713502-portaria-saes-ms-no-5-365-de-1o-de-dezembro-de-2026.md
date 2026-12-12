@@ -1,16 +1,22 @@
 ---
-id: "52515873"
-id_materia: "24713502"
-titulo: "Portaria SAES/MS Nº 5.365, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52515873"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.365, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Inclui procedimentos de avaliação clínica para diagnóstico de Doenças Raras e altera procedimentos na Tabela de Procedimentos Medicamentos, Órteses, Próteses e Materiais Especiais do SUS - Tabela de Procedimentos do SUS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515873"
+id_materia: "24713502"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "158"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Inclui procedimentos de avaliação clínica para diagnóstico de Doenças Raras e altera procedimentos na Tabela de Procedimentos Medicamentos, Órteses, Próteses e Materiais Especiais do SUS - Tabela de Procedimentos do SUS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

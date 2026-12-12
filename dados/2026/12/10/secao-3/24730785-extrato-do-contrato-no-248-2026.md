@@ -1,15 +1,20 @@
 ---
-id: "52578982"
-id_materia: "24730785"
-titulo: "EXTRATO DO CONTRATO Nº 248/2026"
+id: "dou:52578982"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 248/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578982"
+id_materia: "24730785"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "207"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

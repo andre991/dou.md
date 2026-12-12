@@ -1,15 +1,20 @@
 ---
-id: "52446839"
-id_materia: "24689445"
-titulo: "PORTARIA CGQP Nº 202, de 1º de dezembro de 2026"
+id: "dou:52446839"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGQP Nº 202, de 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral/Secretaria de Gestão de Pessoas/Coordenadoria de Gestão do Quadro de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446839"
+id_materia: "24689445"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "75"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral/Secretaria de Gestão de Pessoas/Coordenadoria de Gestão do Quadro de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

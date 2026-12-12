@@ -1,16 +1,22 @@
 ---
-id: "52523635"
-id_materia: "24717926"
-titulo: "PORTARIA SECEX Nº  556,  DE  4  DE  DEZEMBRO  DE  2026"
+id: "dou:52523635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECEX Nº  556,  DE  4  DE  DEZEMBRO  DE  2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+resumo: "Estabelece critérios para alocação de cotas para importação determinadas pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 996, de 2 de dezembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523635"
+id_materia: "24717926"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "18"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 ementa: "Estabelece critérios para alocação de cotas para importação determinadas pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 996, de 2 de dezembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52518788"
-id_materia: "24715696"
-titulo: "PORTARIA GM/MS Nº 12.649, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52518788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.649, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518788"
+id_materia: "24715696"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "150"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

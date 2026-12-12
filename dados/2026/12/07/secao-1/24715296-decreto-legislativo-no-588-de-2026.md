@@ -1,16 +1,22 @@
 ---
-id: "52517605"
-id_materia: "24715296"
-titulo: "DECRETO LEGISLATIVO Nº 588, DE 2026"
+id: "dou:52517605"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto Legislativo"
+titulo: "DECRETO LEGISLATIVO Nº 588, DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Congresso Nacional"
+resumo: "Aprova o ato que renova a autorização outorgada à Associação Comunitária de Comunicação de Barro Duro para executar serviço de radiodifusão comunitária no Município de Barro Duro, Estado do Piauí."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517605"
+id_materia: "24715296"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "5"
-orgao: "Atos do Congresso Nacional"
 ementa: "Aprova o ato que renova a autorização outorgada à Associação Comunitária de Comunicação de Barro Duro para executar serviço de radiodifusão comunitária no Município de Barro Duro, Estado do Piauí."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto Legislativo — DOU 07/12/2026
 

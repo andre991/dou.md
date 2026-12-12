@@ -1,15 +1,20 @@
 ---
-id: "52505608"
-id_materia: "24712003"
-titulo: "EXTRATO DE INEXIBILIDADE DE LICITAÇÃO"
+id: "dou:52505608"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIBILIDADE DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505608"
+id_materia: "24712003"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "12"
-orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 04/12/2026
 

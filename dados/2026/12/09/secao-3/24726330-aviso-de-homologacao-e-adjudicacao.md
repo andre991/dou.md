@@ -1,15 +1,20 @@
 ---
-id: "52562614"
-id_materia: "24726330"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52562614"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Alegre dos Parecis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562614"
+id_materia: "24726330"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "287"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Alegre dos Parecis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 09/12/2026
 

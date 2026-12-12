@@ -1,15 +1,20 @@
 ---
-id: "52416274"
-id_materia: "24679643"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52416274"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-01"
+orgao: "Ineditoriais/SEAZONE INVESTIMENTOS LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416274"
+id_materia: "24679643"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "156"
-orgao: "Ineditoriais/SEAZONE INVESTIMENTOS LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 01/12/2026
 

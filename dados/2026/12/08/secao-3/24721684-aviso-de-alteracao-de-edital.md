@@ -1,15 +1,20 @@
 ---
-id: "52550851"
-id_materia: "24721684"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52550851"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550851"
+id_materia: "24721684"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "93"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 08/12/2026
 

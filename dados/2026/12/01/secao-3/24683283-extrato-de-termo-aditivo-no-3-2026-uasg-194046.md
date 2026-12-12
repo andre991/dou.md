@@ -1,15 +1,20 @@
 ---
-id: "52430558"
-id_materia: "24683283"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 194046"
+id: "dou:52430558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 194046"
+data: "2026-12-01"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Litoral Sudeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430558"
+id_materia: "24683283"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "119"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Litoral Sudeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

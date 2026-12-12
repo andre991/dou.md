@@ -1,15 +1,20 @@
 ---
-id: "52428764"
-id_materia: "24679981"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 10/2026 - UASG 160487"
+id: "dou:52428764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 10/2026 - UASG 160487"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Centro de Preparação de Oficiais da Reserva de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428764"
+id_materia: "24679981"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação Superior Militar/Centro de Preparação de Oficiais da Reserva de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

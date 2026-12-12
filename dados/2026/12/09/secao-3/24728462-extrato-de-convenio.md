@@ -1,15 +1,20 @@
 ---
-id: "52570146"
-id_materia: "24728462"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52570146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-09"
+orgao: "Ministério do Turismo/Secretaria Nacional de Políticas de Turismo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570146"
+id_materia: "24728462"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "218"
-orgao: "Ministério do Turismo/Secretaria Nacional de Políticas de Turismo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

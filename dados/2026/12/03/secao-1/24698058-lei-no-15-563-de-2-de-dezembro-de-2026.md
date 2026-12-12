@@ -1,16 +1,22 @@
 ---
-id: "52487411"
-id_materia: "24698058"
-titulo: "LEI Nº 15.563, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52487411"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.563, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Atos do Poder Legislativo"
+resumo: "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013; altera o disciplinamento da vantagem; altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487411"
+id_materia: "24698058"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013; altera o disciplinamento da vantagem; altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 03/12/2026
 

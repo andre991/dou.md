@@ -1,15 +1,20 @@
 ---
-id: "52585264"
-id_materia: "24731094"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52585264"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585264"
+id_materia: "24731094"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "221"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

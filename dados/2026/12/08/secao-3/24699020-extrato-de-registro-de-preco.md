@@ -1,15 +1,20 @@
 ---
-id: "52536064"
-id_materia: "24699020"
-titulo: "EXTRATO DE  REGISTRO DE PREÇO"
+id: "dou:52536064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE  REGISTRO DE PREÇO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tutóia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536064"
+id_materia: "24699020"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "211"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tutóia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 08/12/2026
 

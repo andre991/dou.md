@@ -1,15 +1,20 @@
 ---
-id: "52476576"
-id_materia: "24693636"
-titulo: "Retificação"
+id: "dou:52476576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Retificação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476576"
+id_materia: "24693636"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "224"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

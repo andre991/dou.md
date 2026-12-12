@@ -1,15 +1,20 @@
 ---
-id: "52492562"
-id_materia: "24699571"
-titulo: "RETIFICAÇÃO"
+id: "dou:52492562"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492562"
+id_materia: "24699571"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "54"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

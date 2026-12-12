@@ -1,16 +1,22 @@
 ---
-id: "52563086"
-id_materia: "24726696"
-titulo: "RECOMENDAÇÃO Nº 1, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52563086"
+fonte: "dou"
+categoria: "ato"
 tipo: "Recomendação"
+titulo: "RECOMENDAÇÃO Nº 1, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Centro de Intendência da Marinha em Belém"
+resumo: "Regularização de Armas de Fogo Registradas em Nome de Militares Falecidos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563086"
+id_materia: "24726696"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "73"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Centro de Intendência da Marinha em Belém"
 ementa: "Regularização de Armas de Fogo Registradas em Nome de Militares Falecidos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Recomendação — DOU 09/12/2026
 

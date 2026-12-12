@@ -1,15 +1,20 @@
 ---
-id: "52558809"
-id_materia: "24713863"
-titulo: "AVISO DE CREDENCIAMENTO Nº 42/2026"
+id: "dou:52558809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 42/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Coité"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558809"
+id_materia: "24713863"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "244"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Coité"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 09/12/2026
 

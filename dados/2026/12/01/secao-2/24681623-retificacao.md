@@ -1,15 +1,20 @@
 ---
-id: "52421494"
-id_materia: "24681623"
-titulo: "RETIFICAÇÃO"
+id: "dou:52421494"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Pernambuco/Serviço de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421494"
+id_materia: "24681623"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "66"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Pernambuco/Serviço de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

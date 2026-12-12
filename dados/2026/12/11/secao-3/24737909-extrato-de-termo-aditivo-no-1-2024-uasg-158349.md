@@ -1,15 +1,20 @@
 ---
-id: "52622892"
-id_materia: "24737909"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2024 - UASG 158349"
+id: "dou:52622892"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2024 - UASG 158349"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Caraguatatuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622892"
+id_materia: "24737909"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "77"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Caraguatatuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

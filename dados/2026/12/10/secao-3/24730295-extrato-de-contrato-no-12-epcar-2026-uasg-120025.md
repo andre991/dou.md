@@ -1,15 +1,20 @@
 ---
-id: "52595083"
-id_materia: "24730295"
-titulo: "EXTRATO DE CONTRATO Nº 12/EPCAR/2026 - UASG 120025"
+id: "dou:52595083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/EPCAR/2026 - UASG 120025"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola Preparatória de Cadetes do Ar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52595083"
+id_materia: "24730295"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola Preparatória de Cadetes do Ar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

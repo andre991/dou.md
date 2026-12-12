@@ -1,15 +1,20 @@
 ---
-id: "52466311"
-id_materia: "24692922"
-titulo: "RESOLUÇÃO CEFONTE Nº 12, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52466311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CEFONTE Nº 12, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466311"
+id_materia: "24692922"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "37"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

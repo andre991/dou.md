@@ -1,15 +1,20 @@
 ---
-id: "52543490"
-id_materia: "24720760"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52543490"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Vale do Paraíso/Secretaria Municipal de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543490"
+id_materia: "24720760"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "238"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Vale do Paraíso/Secretaria Municipal de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

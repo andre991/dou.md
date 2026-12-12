@@ -1,15 +1,20 @@
 ---
-id: "52536594"
-id_materia: "24661654"
-titulo: "AVISO DE LICENÇA"
+id: "dou:52536594"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licença"
+titulo: "AVISO DE LICENÇA"
+data: "2026-12-08"
+orgao: "Ineditoriais/BP Energy do Brasil Ltda."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536594"
+id_materia: "24661654"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "178"
-orgao: "Ineditoriais/BP Energy do Brasil Ltda."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licença — DOU 08/12/2026
 

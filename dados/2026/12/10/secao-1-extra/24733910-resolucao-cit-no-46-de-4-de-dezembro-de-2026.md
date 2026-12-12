@@ -1,16 +1,22 @@
 ---
-id: "52587236"
-id_materia: "24733910"
-titulo: "RESOLUÇÃO CIT Nº 46, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52587236"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIT Nº 46, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Comissão Intergestores Tripartite do Sistema Único de Assistência Social"
+resumo: "Dispõe sobre o uso dos recursos do Programa Nacional de Promoção do Acesso ao Mundo do Trabalho - ACESSUAS TRABALHO e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587236"
+id_materia: "24733910"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "1"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Comissão Intergestores Tripartite do Sistema Único de Assistência Social"
 ementa: "Dispõe sobre o uso dos recursos do Programa Nacional de Promoção do Acesso ao Mundo do Trabalho - ACESSUAS TRABALHO e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

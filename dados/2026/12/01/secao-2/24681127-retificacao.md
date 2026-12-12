@@ -1,15 +1,20 @@
 ---
-id: "52420216"
-id_materia: "24681127"
-titulo: "Retificação"
+id: "dou:52420216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificação"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça/Corregedoria Nacional de Justiça"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420216"
+id_materia: "24681127"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "79"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça/Corregedoria Nacional de Justiça"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

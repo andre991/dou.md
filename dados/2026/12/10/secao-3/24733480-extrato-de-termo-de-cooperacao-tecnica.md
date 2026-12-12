@@ -1,15 +1,20 @@
 ---
-id: "52586309"
-id_materia: "24733480"
-titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52586309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Justiça Federal/2ª Região/Seção Judiciária do Rio de Janeiro/Diretoria do Foro/Secretaria-Geral/Subsecretaria de Contratações e Material"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586309"
+id_materia: "24733480"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "163"
-orgao: "Poder Judiciário/Justiça Federal/2ª Região/Seção Judiciária do Rio de Janeiro/Diretoria do Foro/Secretaria-Geral/Subsecretaria de Contratações e Material"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 10/12/2026
 

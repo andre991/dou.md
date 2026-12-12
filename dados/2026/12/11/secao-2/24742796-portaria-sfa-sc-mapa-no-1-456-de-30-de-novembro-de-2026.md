@@ -1,15 +1,20 @@
 ---
-id: "52611085"
-id_materia: "24742796"
-titulo: "Portaria SFA-SC/MAPA Nº 1.456, DE 30 de NOVEMBRO DE 2026"
+id: "dou:52611085"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SFA-SC/MAPA Nº 1.456, DE 30 de NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Santa Catarina/Coordenação de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611085"
+id_materia: "24742796"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Santa Catarina/Coordenação de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

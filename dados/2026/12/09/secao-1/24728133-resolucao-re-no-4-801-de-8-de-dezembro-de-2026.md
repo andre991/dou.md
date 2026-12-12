@@ -1,15 +1,20 @@
 ---
-id: "52565766"
-id_materia: "24728133"
-titulo: "RESOLUÇÃO-RE nº 4.801, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565766"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 4.801, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565766"
+id_materia: "24728133"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "205"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

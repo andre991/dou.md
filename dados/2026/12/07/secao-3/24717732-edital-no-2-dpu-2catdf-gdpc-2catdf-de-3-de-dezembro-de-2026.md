@@ -1,15 +1,20 @@
 ---
-id: "52523045"
-id_materia: "24717732"
-titulo: "Edital Nº 2 - DPU-2CatDF/GDPC 2CATDF, DE 3 DE dezembro DE 2026"
+id: "dou:52523045"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital Nº 2 - DPU-2CatDF/GDPC 2CATDF, DE 3 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Defensoria Pública da União/Defensoria Pública da União de Segunda Categoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523045"
+id_materia: "24717732"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "149"
-orgao: "Defensoria Pública da União/Defensoria Pública da União de Segunda Categoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52454070"
-id_materia: "24684876"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 10/2026 - UASG 170607"
+id: "dou:52454070"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 10/2026 - UASG 170607"
+data: "2026-12-02"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Administração e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454070"
+id_materia: "24684876"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "146"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Administração e Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

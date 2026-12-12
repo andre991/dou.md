@@ -1,15 +1,20 @@
 ---
-id: "52549552"
-id_materia: "24720697"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 26/2025 - UASG 160215"
+id: "dou:52549552"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 26/2025 - UASG 160215"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549552"
+id_materia: "24720697"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "18"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 08/12/2026
 

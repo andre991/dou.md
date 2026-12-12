@@ -1,15 +1,20 @@
 ---
-id: "52561692"
-id_materia: "24725951"
-titulo: "Edital_IF_Sudeste_MG_DOU_V03_INT"
+id: "dou:52561692"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "Edital_IF_Sudeste_MG_DOU_V03_INT"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561692"
+id_materia: "24725951"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "116"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 09/12/2026
 

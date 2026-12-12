@@ -1,15 +1,20 @@
 ---
-id: "52612606"
-id_materia: "24743308"
-titulo: "AVISO DE TOMADA DE SUBSÍDIOS Nº 6/2026"
+id: "dou:52612606"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE TOMADA DE SUBSÍDIOS Nº 6/2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Política Regulatória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612606"
+id_materia: "24743308"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "139"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Política Regulatória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

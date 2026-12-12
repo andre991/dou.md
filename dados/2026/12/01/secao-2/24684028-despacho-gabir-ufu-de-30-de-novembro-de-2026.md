@@ -1,15 +1,20 @@
 ---
-id: "52427879"
-id_materia: "24684028"
-titulo: "Despacho GABIR/UFU de 30 de Novembro de 2026"
+id: "dou:52427879"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho GABIR/UFU de 30 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427879"
+id_materia: "24684028"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "43"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

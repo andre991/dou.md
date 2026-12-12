@@ -1,15 +1,20 @@
 ---
-id: "52508990"
-id_materia: "24712570"
-titulo: "RETIFICAÇÃO"
+id: "dou:52508990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Presidência da República/Secretaria-Geral/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52508990"
+id_materia: "24712570"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Secretaria-Geral/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

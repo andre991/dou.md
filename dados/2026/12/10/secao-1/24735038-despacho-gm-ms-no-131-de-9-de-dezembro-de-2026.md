@@ -1,15 +1,20 @@
 ---
-id: "52590617"
-id_materia: "24735038"
-titulo: "Despacho GM/MS Nº 131, DE 9 DE dezembro DE 2026"
+id: "dou:52590617"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho GM/MS Nº 131, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590617"
+id_materia: "24735038"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "149"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52443543"
-id_materia: "24687870"
-titulo: "EDITAL Nº 244, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52443543"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 244, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443543"
+id_materia: "24687870"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "127"
-orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

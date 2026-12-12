@@ -1,15 +1,20 @@
 ---
-id: "52415466"
-id_materia: "24673366"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52415466"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Jauru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415466"
+id_materia: "24673366"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "183"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Jauru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

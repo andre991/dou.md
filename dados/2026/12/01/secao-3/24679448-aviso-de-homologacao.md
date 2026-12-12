@@ -1,15 +1,20 @@
 ---
-id: "52417960"
-id_materia: "24679448"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52417960"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Ipameri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417960"
+id_materia: "24679448"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "177"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Ipameri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 01/12/2026
 

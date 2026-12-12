@@ -1,15 +1,20 @@
 ---
-id: "52613863"
-id_materia: "24743509"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52613863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Juruti"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613863"
+id_materia: "24743509"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "256"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Juruti"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

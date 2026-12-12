@@ -1,15 +1,20 @@
 ---
-id: "52621032"
-id_materia: "24744307"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 490011"
+id: "dou:52621032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 490011"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia/Secretaria Especial de Agricultura Familiar e Desenvolvimento Agrário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621032"
+id_materia: "24744307"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia/Secretaria Especial de Agricultura Familiar e Desenvolvimento Agrário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

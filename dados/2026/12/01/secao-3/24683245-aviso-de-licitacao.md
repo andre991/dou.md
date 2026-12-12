@@ -1,15 +1,20 @@
 ---
-id: "52426182"
-id_materia: "24683245"
-titulo: "Aviso de Licitação"
+id: "dou:52426182"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ataléia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426182"
+id_materia: "24683245"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "186"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ataléia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

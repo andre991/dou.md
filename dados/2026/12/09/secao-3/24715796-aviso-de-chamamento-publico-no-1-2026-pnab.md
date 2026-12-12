@@ -1,15 +1,20 @@
 ---
-id: "52557890"
-id_materia: "24715796"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026 - PNAB"
+id: "dou:52557890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026 - PNAB"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santo Antônio do Aracanguá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557890"
+id_materia: "24715796"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "294"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Santo Antônio do Aracanguá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 09/12/2026
 

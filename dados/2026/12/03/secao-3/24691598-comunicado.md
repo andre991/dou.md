@@ -1,15 +1,20 @@
 ---
-id: "52463607"
-id_materia: "24691598"
-titulo: "COMUNICADO"
+id: "dou:52463607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Normas e Habilitação das Operadoras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463607"
+id_materia: "24691598"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "183"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Normas e Habilitação das Operadoras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 03/12/2026
 

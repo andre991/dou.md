@@ -1,15 +1,20 @@
 ---
-id: "52593726"
-id_materia: "24732514"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 12/2026 - UASG 114604"
+id: "dou:52593726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 12/2026 - UASG 114604"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual no Amazonas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593726"
+id_materia: "24732514"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "139"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual no Amazonas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52422091"
-id_materia: "24681927"
-titulo: "Portaria SAES/MS Nº 5.441, DE 26 DE novembro DE 2026"
+id: "dou:52422091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.441, DE 26 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Associação Rogacionista Evangélica de Assistência à Saúde, com sede em Abelardo Luiz (SC)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422091"
+id_materia: "24681927"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "199"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Associação Rogacionista Evangélica de Assistência à Saúde, com sede em Abelardo Luiz (SC)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

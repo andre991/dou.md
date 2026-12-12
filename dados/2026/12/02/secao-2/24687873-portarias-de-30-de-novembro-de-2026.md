@@ -1,15 +1,20 @@
 ---
-id: "52443594"
-id_materia: "24687873"
-titulo: "Portarias de  30 de novembro de 2026"
+id: "dou:52443594"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias de  30 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443594"
+id_materia: "24687873"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "67"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

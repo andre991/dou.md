@@ -1,15 +1,20 @@
 ---
-id: "52584413"
-id_materia: "24729617"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52584413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Espirito Santo do Dourado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584413"
+id_materia: "24729617"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Espirito Santo do Dourado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

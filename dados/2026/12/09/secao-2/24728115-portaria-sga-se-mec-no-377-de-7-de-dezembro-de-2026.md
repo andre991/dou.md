@@ -1,15 +1,20 @@
 ---
-id: "52565778"
-id_materia: "24728115"
-titulo: "PORTARIA SGA/SE/MEC Nº 377, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52565778"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGA/SE/MEC Nº 377, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565778"
+id_materia: "24728115"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "13"
-orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

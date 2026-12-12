@@ -1,15 +1,20 @@
 ---
-id: "52492926"
-id_materia: "24699636"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52492926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492926"
+id_materia: "24699636"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "113"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

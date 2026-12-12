@@ -1,15 +1,20 @@
 ---
-id: "52557455"
-id_materia: "24725044"
-titulo: "PORTARIA DGP/PF Nº 4.615, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52557455"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF Nº 4.615, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Aposentadorias e Pensões"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557455"
+id_materia: "24725044"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "45"
-orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Aposentadorias e Pensões"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

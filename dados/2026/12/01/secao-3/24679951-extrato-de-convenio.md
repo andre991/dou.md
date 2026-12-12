@@ -1,15 +1,20 @@
 ---
-id: "52417058"
-id_materia: "24679951"
-titulo: "EXTRATO DE  CONVÊNIO"
+id: "dou:52417058"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE  CONVÊNIO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417058"
+id_materia: "24679951"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550215"
-id_materia: "24722262"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160395"
+id: "dou:52550215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160395"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/Comando do Comando Militar do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550215"
+id_materia: "24722262"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "19"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/Comando do Comando Militar do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

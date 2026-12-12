@@ -1,15 +1,20 @@
 ---
-id: "52564505"
-id_materia: "24727558"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 10/2026/REI/IFTO"
+id: "dou:52564505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 10/2026/REI/IFTO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564505"
+id_materia: "24727558"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "126"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612465"
-id_materia: "24739166"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52612465"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Planura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612465"
+id_materia: "24739166"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "248"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Planura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

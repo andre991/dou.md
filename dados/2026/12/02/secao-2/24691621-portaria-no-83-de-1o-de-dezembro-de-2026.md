@@ -1,15 +1,20 @@
 ---
-id: "52462035"
-id_materia: "24691621"
-titulo: "PORTARIA Nº 83, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52462035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 83, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Gabinete Pessoal do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462035"
+id_materia: "24691621"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "2"
-orgao: "Presidência da República/Gabinete Pessoal do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

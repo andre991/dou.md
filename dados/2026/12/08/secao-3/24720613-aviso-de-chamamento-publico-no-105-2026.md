@@ -1,15 +1,20 @@
 ---
-id: "52539790"
-id_materia: "24720613"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO   Nº 105/2026"
+id: "dou:52539790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO   Nº 105/2026"
+data: "2026-12-08"
+orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539790"
+id_materia: "24720613"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "178"
-orgao: "Ineditoriais/Consirc Consórcio Público Intermunicipal de Saúde da Região de Catanduva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 08/12/2026
 

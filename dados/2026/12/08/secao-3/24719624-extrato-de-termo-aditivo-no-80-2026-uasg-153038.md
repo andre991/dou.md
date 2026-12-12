@@ -1,15 +1,20 @@
 ---
-id: "52548259"
-id_materia: "24719624"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 80/2026 - UASG 153038"
+id: "dou:52548259"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 80/2026 - UASG 153038"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548259"
+id_materia: "24719624"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

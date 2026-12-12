@@ -1,15 +1,20 @@
 ---
-id: "52600758"
-id_materia: "24718397"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52600758"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-11"
+orgao: "Ineditoriais/CONVENÇÃO NACIONAL DAS ASSEMBLEIAS DE DEUS NO BRASIL MINISTÉRIO MADUREIRA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600758"
+id_materia: "24718397"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "199"
-orgao: "Ineditoriais/CONVENÇÃO NACIONAL DAS ASSEMBLEIAS DE DEUS NO BRASIL MINISTÉRIO MADUREIRA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 11/12/2026
 

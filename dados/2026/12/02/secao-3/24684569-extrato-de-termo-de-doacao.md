@@ -1,15 +1,20 @@
 ---
-id: "52436684"
-id_materia: "24684569"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52436684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436684"
+id_materia: "24684569"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "151"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 02/12/2026
 

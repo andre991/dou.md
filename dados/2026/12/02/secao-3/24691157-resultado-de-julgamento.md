@@ -1,15 +1,20 @@
 ---
-id: "52450622"
-id_materia: "24691157"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52450622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Marcelândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450622"
+id_materia: "24691157"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "263"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Marcelândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 02/12/2026
 

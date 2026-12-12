@@ -1,15 +1,20 @@
 ---
-id: "52587626"
-id_materia: "24733652"
-titulo: "Aviso de Licitação"
+id: "dou:52587626"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587626"
+id_materia: "24733652"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

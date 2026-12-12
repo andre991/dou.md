@@ -1,15 +1,20 @@
 ---
-id: "52567235"
-id_materia: "24728626"
-titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAGBE/2026"
+id: "dou:52567235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAGBE/2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567235"
+id_materia: "24728626"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "99"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Fomento — DOU 09/12/2026
 

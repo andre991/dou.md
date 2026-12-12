@@ -1,15 +1,20 @@
 ---
-id: "52550068"
-id_materia: "24720914"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 721000"
+id: "dou:52550068"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 721000"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada/Escola de Guerra Naval"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550068"
+id_materia: "24720914"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada/Escola de Guerra Naval"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

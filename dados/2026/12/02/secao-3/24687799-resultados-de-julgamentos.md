@@ -1,15 +1,20 @@
 ---
-id: "52446335"
-id_materia: "24687799"
-titulo: "RESULTADOS DE JULGAMENTOS"
+id: "dou:52446335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADOS DE JULGAMENTOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Colider"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446335"
+id_materia: "24687799"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "262"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Colider"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52622847"
-id_materia: "24739547"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52622847"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação  Preparatória e Assistencial/Colégio Militar de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622847"
+id_materia: "24739547"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Educação e Cultura do Exército/Diretoria de Educação  Preparatória e Assistencial/Colégio Militar de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

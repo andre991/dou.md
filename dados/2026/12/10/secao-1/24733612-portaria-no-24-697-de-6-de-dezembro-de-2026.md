@@ -1,15 +1,20 @@
 ---
-id: "52586706"
-id_materia: "24733612"
-titulo: "PORTARIA Nº 24.697, DE 6 DE DEZEMBRO DE 2026"
+id: "dou:52586706"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 24.697, DE 6 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586706"
+id_materia: "24733612"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "18"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

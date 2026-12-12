@@ -1,15 +1,20 @@
 ---
-id: "52613746"
-id_materia: "24743432"
-titulo: "FNDE_3 Extrato de Publicacao de "
+id: "dou:52613746"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "FNDE_3 Extrato de Publicacao de "
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613746"
+id_materia: "24743432"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "54"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

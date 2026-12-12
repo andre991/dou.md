@@ -1,15 +1,20 @@
 ---
-id: "52437089"
-id_materia: "24684747"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52437089"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437089"
+id_materia: "24684747"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "175"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 02/12/2026
 

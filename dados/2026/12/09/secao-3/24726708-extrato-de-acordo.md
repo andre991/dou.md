@@ -1,15 +1,20 @@
 ---
-id: "52563137"
-id_materia: "24726708"
-titulo: "EXTRATO DE ACORDO"
+id: "dou:52563137"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro/Campus Uberaba Parque Tecnológico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563137"
+id_materia: "24726708"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "127"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro/Campus Uberaba Parque Tecnológico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 09/12/2026
 

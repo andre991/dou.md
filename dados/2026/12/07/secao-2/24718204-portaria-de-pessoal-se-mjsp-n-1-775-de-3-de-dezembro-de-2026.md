@@ -1,15 +1,20 @@
 ---
-id: "52524169"
-id_materia: "24718204"
-titulo: "PORTARIA DE PESSOAL SE/MJSP N° 1.775, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52524169"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/MJSP N° 1.775, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524169"
+id_materia: "24718204"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "50"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

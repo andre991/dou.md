@@ -1,15 +1,20 @@
 ---
-id: "52417770"
-id_materia: "24680221"
-titulo: "RETIFICAÇÃO"
+id: "dou:52417770"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417770"
+id_materia: "24680221"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "57"
-orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

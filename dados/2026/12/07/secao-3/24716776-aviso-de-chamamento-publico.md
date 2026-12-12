@@ -1,15 +1,20 @@
 ---
-id: "52521108"
-id_materia: "24716776"
-titulo: "Aviso de Chamamento Público"
+id: "dou:52521108"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Chamamento Público"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CACHOEIRA ALTA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521108"
+id_materia: "24716776"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "199"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CACHOEIRA ALTA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

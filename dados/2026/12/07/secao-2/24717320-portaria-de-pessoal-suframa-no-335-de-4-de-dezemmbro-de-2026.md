@@ -1,15 +1,20 @@
 ---
-id: "52522009"
-id_materia: "24717320"
-titulo: "PORTARIA DE PESSOAL SUFRAMA Nº 335, DE 4 DE DEZEMMBRO DE 2026"
+id: "dou:52522009"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SUFRAMA Nº 335, DE 4 DE DEZEMMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522009"
+id_materia: "24717320"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "17"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52437326"
-id_materia: "24685006"
-titulo: "EDITAL  PROGEP de 15 de outubro de 2026"
+id: "dou:52437326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL  PROGEP de 15 de outubro de 2026"
+data: "2026-12-02"
+orgao: "Editais e Avisos/Ministério da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437326"
+id_materia: "24685006"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "78"
-orgao: "Editais e Avisos/Ministério da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52539667"
-id_materia: "24714230"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52539667"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Pedro do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539667"
+id_materia: "24714230"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "235"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Pedro do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 08/12/2026
 

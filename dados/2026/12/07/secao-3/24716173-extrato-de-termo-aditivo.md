@@ -1,15 +1,20 @@
 ---
-id: "52530186"
-id_materia: "24716173"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52530186"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52530186"
+id_materia: "24716173"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "30"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 07/12/2026
 

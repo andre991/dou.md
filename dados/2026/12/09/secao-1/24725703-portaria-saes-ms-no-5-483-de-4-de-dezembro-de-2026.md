@@ -1,16 +1,22 @@
 ---
-id: "52560450"
-id_materia: "24725703"
-titulo: "Portaria SAES/MS Nº 5.483, DE 4 DE dezembro DE 2026"
+id: "dou:52560450"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.483, DE 4 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Habilita estabelecimento para atuação no componente créditos financeiros do Programa Agora Tem Especialistas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560450"
+id_materia: "24725703"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "192"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Habilita estabelecimento para atuação no componente créditos financeiros do Programa Agora Tem Especialistas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

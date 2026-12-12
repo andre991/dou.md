@@ -1,15 +1,20 @@
 ---
-id: "52546542"
-id_materia: "24724327"
-titulo: "PORTARIA COGEP-RR/DECIPEX/SGP/MGI Nº 9.978, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546542"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COGEP-RR/DECIPEX/SGP/MGI Nº 9.978, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Divisão de Pessoal no Ex-Território Federal de Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546542"
+id_materia: "24724327"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "30"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Divisão de Pessoal no Ex-Território Federal de Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

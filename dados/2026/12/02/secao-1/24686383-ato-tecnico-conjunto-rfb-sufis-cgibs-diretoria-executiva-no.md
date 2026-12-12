@@ -1,16 +1,22 @@
 ---
-id: "52440326"
-id_materia: "24686383"
-titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52440326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
+resumo: "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil e pelo Comitê Gestor do Imposto sobre Bens e Serviços, da documentação técnica dos documentos fiscais eletrônicos que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=120"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440326"
+id_materia: "24686383"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "120"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização"
 ementa: "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil e pelo Comitê Gestor do Imposto sobre Bens e Serviços, da documentação técnica dos documentos fiscais eletrônicos que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=120"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

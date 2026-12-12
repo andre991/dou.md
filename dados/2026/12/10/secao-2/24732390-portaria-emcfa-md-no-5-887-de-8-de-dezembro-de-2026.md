@@ -1,15 +1,20 @@
 ---
-id: "52583999"
-id_materia: "24732390"
-titulo: "PORTARIA EMCFA-MD Nº 5.887, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52583999"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA EMCFA-MD Nº 5.887, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Gabinete do Estado-Maior Conjunto das Forças Armadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583999"
+id_materia: "24732390"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Gabinete do Estado-Maior Conjunto das Forças Armadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

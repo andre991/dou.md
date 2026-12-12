@@ -1,16 +1,22 @@
 ---
-id: "52556466"
-id_materia: "24725012"
-titulo: "DESPACHO DO PRESIDENTE DA REPÚBLICA"
+id: "dou:52556466"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DO PRESIDENTE DA REPÚBLICA"
+data: "2026-12-08"
+orgao: "Presidência da República/Despachos do Presidente da República"
+resumo: "Aprova o Plano Nacional de Transição Energética - Plante e institui o Grupo Técnico do Plano Nacional de Transição Energética - GT Plante para apoio à implementação do plano, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556466"
+id_materia: "24725012"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "5"
-orgao: "Presidência da República/Despachos do Presidente da República"
 ementa: "Aprova o Plano Nacional de Transição Energética - Plante e institui o Grupo Técnico do Plano Nacional de Transição Energética - GT Plante para apoio à implementação do plano, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

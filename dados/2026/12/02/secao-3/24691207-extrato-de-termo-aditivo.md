@@ -1,15 +1,20 @@
 ---
-id: "52450460"
-id_materia: "24691207"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52450460"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Presidência da República/Secretaria de Comunicação Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450460"
+id_materia: "24691207"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "3"
-orgao: "Presidência da República/Secretaria de Comunicação Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52557494"
-id_materia: "24717350"
-titulo: "PORTARIA Nº 229, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52557494"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 229, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Supremo Tribunal Federal/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557494"
+id_materia: "24717350"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "58"
-orgao: "Poder Judiciário/Supremo Tribunal Federal/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

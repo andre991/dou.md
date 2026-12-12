@@ -1,15 +1,20 @@
 ---
-id: "52464952"
-id_materia: "24668861"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52464952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Nova Friburgo/Secretaria-Geral/Secretaria de Comunicação Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464952"
+id_materia: "24668861"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "287"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Nova Friburgo/Secretaria-Geral/Secretaria de Comunicação Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52421917"
-id_materia: "24681856"
-titulo: "EDITAL Nº 32, DE 12 DE NOVEMBRO DE 2026"
+id: "dou:52421917"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "EDITAL Nº 32, DE 12 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus São Mateus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421917"
+id_materia: "24681856"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "35"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Campus São Mateus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 01/12/2026
 

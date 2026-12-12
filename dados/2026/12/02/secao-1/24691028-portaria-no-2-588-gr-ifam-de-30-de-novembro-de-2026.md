@@ -1,16 +1,22 @@
 ---
-id: "52450306"
-id_materia: "24691028"
-titulo: "PORTARIA Nº 2.588/GR/IFAM, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52450306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.588/GR/IFAM, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
+resumo: "Altera a Estrutura Organizacional da Pró-Reitoria de Administração (PROAD) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM), conforme solicitado nos autos do Processo nº 23443.016017/2026-12."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450306"
+id_materia: "24691028"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "98"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Reitoria"
 ementa: "Altera a Estrutura Organizacional da Pró-Reitoria de Administração (PROAD) do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM), conforme solicitado nos autos do Processo nº 23443.016017/2026-12."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

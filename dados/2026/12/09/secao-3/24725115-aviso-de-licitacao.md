@@ -1,15 +1,20 @@
 ---
-id: "52562226"
-id_materia: "24725115"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52562226"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Cerro Corá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562226"
+id_materia: "24725115"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "282"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Cerro Corá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 09/12/2026
 

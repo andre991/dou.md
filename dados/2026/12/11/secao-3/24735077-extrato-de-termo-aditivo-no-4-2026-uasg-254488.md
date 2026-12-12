@@ -1,15 +1,20 @@
 ---
-id: "52621242"
-id_materia: "24735077"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 254488"
+id: "dou:52621242"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 254488"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Casa de Oswaldo Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621242"
+id_materia: "24735077"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Casa de Oswaldo Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

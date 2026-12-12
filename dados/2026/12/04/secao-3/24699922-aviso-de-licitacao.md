@@ -1,15 +1,20 @@
 ---
-id: "52494520"
-id_materia: "24699922"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52494520"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/CONSÓRCIO INTERFEDERATIVO MINAS GERAIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494520"
+id_materia: "24699922"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "181"
-orgao: "Ineditoriais/CONSÓRCIO INTERFEDERATIVO MINAS GERAIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52440395"
-id_materia: "24686461"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 16/2026"
+id: "dou:52440395"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 16/2026"
+data: "2026-12-02"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440395"
+id_materia: "24686461"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "207"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

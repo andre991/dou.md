@@ -1,15 +1,20 @@
 ---
-id: "52507209"
-id_materia: "24698624"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158134"
+id: "dou:52507209"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 158134"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Sergipe/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507209"
+id_materia: "24698624"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "60"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Sergipe/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

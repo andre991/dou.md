@@ -1,15 +1,20 @@
 ---
-id: "52480493"
-id_materia: "24693099"
-titulo: "EXTRATO DE CONTRATO Nº 69/2026 - UASG 156403"
+id: "dou:52480493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 69/2026 - UASG 156403"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria/Secretaria-Geral de Informática"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480493"
+id_materia: "24693099"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "122"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria/Secretaria-Geral de Informática"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

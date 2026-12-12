@@ -1,15 +1,20 @@
 ---
-id: "52474635"
-id_materia: "24696810"
-titulo: "RETIFICAÇÃO"
+id: "dou:52474635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474635"
+id_materia: "24696810"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "61"
-orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 03/12/2026
 

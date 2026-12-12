@@ -1,15 +1,20 @@
 ---
-id: "52579574"
-id_materia: "24730530"
-titulo: "PORTARIA MCOM Nº 25.168, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52579574"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 25.168, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579574"
+id_materia: "24730530"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "16"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

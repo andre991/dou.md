@@ -1,15 +1,20 @@
 ---
-id: "52441299"
-id_materia: "24686792"
-titulo: "EXTRATO de termo  ADITIVO"
+id: "dou:52441299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO de termo  ADITIVO"
+data: "2026-12-02"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441299"
+id_materia: "24686792"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "208"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

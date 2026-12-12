@@ -1,15 +1,20 @@
 ---
-id: "52589287"
-id_materia: "24734685"
-titulo: "PORTARIA SEFIC/MINC Nº 846, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589287"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEFIC/MINC Nº 846, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589287"
+id_materia: "24734685"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "73"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

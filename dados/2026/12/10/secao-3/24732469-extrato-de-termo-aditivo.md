@@ -1,15 +1,20 @@
 ---
-id: "52586697"
-id_materia: "24732469"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52586697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Catolé do Rocha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586697"
+id_materia: "24732469"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "232"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Catolé do Rocha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

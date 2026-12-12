@@ -1,15 +1,20 @@
 ---
-id: "52423763"
-id_materia: "24682089"
-titulo: "Aviso de Chamada Pública Nº 2026.11.30.1"
+id: "dou:52423763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 2026.11.30.1"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Deputado Irapuan Pinheiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423763"
+id_materia: "24682089"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "171"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Deputado Irapuan Pinheiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

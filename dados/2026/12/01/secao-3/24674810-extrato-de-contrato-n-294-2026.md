@@ -1,15 +1,20 @@
 ---
-id: "52417647"
-id_materia: "24674810"
-titulo: "EXTRATO DE CONTRATO N° 294/2026"
+id: "dou:52417647"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO N° 294/2026"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado do Piauí/COORDENADORIA DA JUVENTUDE DO ESTADO DO PIAUÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417647"
+id_materia: "24674810"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "160"
-orgao: "Governo do Estado/Governo do Estado do Piauí/COORDENADORIA DA JUVENTUDE DO ESTADO DO PIAUÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

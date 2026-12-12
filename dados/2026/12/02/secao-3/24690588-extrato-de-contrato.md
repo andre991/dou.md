@@ -1,15 +1,20 @@
 ---
-id: "52449524"
-id_materia: "24690588"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52449524"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449524"
+id_materia: "24690588"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "115"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

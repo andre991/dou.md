@@ -1,15 +1,20 @@
 ---
-id: "52444905"
-id_materia: "24688513"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52444905"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444905"
+id_materia: "24688513"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "182"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 02/12/2026
 

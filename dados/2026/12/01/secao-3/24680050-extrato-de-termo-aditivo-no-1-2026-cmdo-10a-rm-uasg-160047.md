@@ -1,15 +1,20 @@
 ---
-id: "52417250"
-id_materia: "24680050"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026-CMDO 10ª RM - UASG 160047"
+id: "dou:52417250"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026-CMDO 10ª RM - UASG 160047"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417250"
+id_materia: "24680050"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

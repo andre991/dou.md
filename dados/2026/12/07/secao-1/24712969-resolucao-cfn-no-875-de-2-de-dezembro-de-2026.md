@@ -1,16 +1,22 @@
 ---
-id: "52513037"
-id_materia: "24712969"
-titulo: "RESOLUÇÃO CFN Nº 875, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52513037"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFN Nº 875, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
+resumo: "Homologa a 2ª Reformulação Orçamentária do Conselho Regional de Nutrição da 5ª Região (CRN-5) para o exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513037"
+id_materia: "24712969"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "378"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
 ementa: "Homologa a 2ª Reformulação Orçamentária do Conselho Regional de Nutrição da 5ª Região (CRN-5) para o exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

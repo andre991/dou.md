@@ -1,15 +1,20 @@
 ---
-id: "52604212"
-id_materia: "24736579"
-titulo: "PORTARIA N° 1.899, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604212"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.899, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604212"
+id_materia: "24736579"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "67"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

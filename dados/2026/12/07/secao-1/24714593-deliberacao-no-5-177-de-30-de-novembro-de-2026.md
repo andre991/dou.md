@@ -1,16 +1,22 @@
 ---
-id: "52523513"
-id_materia: "24714593"
-titulo: "DELIBERAÇÃO Nº 5.177, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52523513"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 5.177, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Economia"
+resumo: "Homologa os processos administrativos apreciados na 756ª Sessão Plenária Ordinária do Conselho Federal de Economia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523513"
+id_materia: "24714593"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "378"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Economia"
 ementa: "Homologa os processos administrativos apreciados na 756ª Sessão Plenária Ordinária do Conselho Federal de Economia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 07/12/2026
 

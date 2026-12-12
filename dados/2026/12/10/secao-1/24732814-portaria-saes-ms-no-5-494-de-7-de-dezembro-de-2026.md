@@ -1,16 +1,22 @@
 ---
-id: "52584940"
-id_materia: "24732814"
-titulo: "Portaria SAES/MS Nº 5.494, DE 7 DE dezembro DE 2026"
+id: "dou:52584940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.494, DE 7 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Indefere a Renovação do CEBAS da Santa Casa de Caridade e Maternidade de Ibitinga, com sede em Ibitinga (SP)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584940"
+id_materia: "24732814"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "153"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Indefere a Renovação do CEBAS da Santa Casa de Caridade e Maternidade de Ibitinga, com sede em Ibitinga (SP)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

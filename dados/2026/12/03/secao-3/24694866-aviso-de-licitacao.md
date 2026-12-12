@@ -1,15 +1,20 @@
 ---
-id: "52470953"
-id_materia: "24694866"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52470953"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SALINAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470953"
+id_materia: "24694866"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "256"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SALINAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

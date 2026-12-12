@@ -1,15 +1,20 @@
 ---
-id: "52537320"
-id_materia: "24719475"
-titulo: "ATOS DE 6 DE NOVEMBRO DE 2026"
+id: "dou:52537320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 6 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537320"
+id_materia: "24719475"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "10"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

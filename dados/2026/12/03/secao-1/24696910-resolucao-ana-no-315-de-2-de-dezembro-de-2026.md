@@ -1,16 +1,22 @@
 ---
-id: "52474755"
-id_materia: "24696910"
-titulo: "RESOLUÇÃO ANA Nº 315, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52474755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO ANA Nº 315, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretor-Presidente"
+resumo: "Declara situação crítica de escassez quantitativa dos recursos hídricos no rio Purus e em seus afluentes, rio Acre e rio Iaco, e no rio Juruá."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474755"
+id_materia: "24696910"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "151"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretor-Presidente"
 ementa: "Declara situação crítica de escassez quantitativa dos recursos hídricos no rio Purus e em seus afluentes, rio Acre e rio Iaco, e no rio Juruá."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

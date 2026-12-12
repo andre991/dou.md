@@ -1,15 +1,20 @@
 ---
-id: "52489877"
-id_materia: "24698444"
-titulo: "EXTRATO DE ORDEM DE FORNECIMENTO"
+id: "dou:52489877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ordem de Fornecimento"
+titulo: "EXTRATO DE ORDEM DE FORNECIMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489877"
+id_materia: "24698444"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/1ª Superintendência Regional - Montes Claros/MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ordem de Fornecimento — DOU 04/12/2026
 

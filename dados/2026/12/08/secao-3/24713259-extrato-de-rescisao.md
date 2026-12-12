@@ -1,15 +1,20 @@
 ---
-id: "52539430"
-id_materia: "24713259"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52539430"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE NATUBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539430"
+id_materia: "24713259"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "226"
-orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE NATUBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

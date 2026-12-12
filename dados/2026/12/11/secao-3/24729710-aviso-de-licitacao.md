@@ -1,15 +1,20 @@
 ---
-id: "52601826"
-id_materia: "24729710"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52601826"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Câmara Municipal de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601826"
+id_materia: "24729710"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "240"
-orgao: "Prefeituras/Estado de Minas Gerais/Câmara Municipal de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

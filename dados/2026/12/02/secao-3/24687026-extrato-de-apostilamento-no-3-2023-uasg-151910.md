@@ -1,15 +1,20 @@
 ---
-id: "52456530"
-id_materia: "24687026"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2023 - UASG 151910"
+id: "dou:52456530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2023 - UASG 151910"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Garanhuns"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456530"
+id_materia: "24687026"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "77"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Garanhuns"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

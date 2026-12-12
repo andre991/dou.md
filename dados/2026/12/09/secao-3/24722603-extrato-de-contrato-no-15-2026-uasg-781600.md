@@ -1,15 +1,20 @@
 ---
-id: "52569223"
-id_materia: "24722603"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 781600"
+id: "dou:52569223"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 781600"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Escola de Aprendizes-Marinheiros do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569223"
+id_materia: "24722603"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "93"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/1º Distrito Naval/Escola de Aprendizes-Marinheiros do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

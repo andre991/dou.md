@@ -1,15 +1,20 @@
 ---
-id: "52568193"
-id_materia: "24729165"
-titulo: "EDITAL Nº 52, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52568193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 52, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568193"
+id_materia: "24729165"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "138"
-orgao: "Ministério da Educação/Universidade Federal do Sul e Sudeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 09/12/2026
 

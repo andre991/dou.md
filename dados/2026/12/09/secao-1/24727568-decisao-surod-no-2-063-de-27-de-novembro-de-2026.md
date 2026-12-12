@@ -1,15 +1,20 @@
 ---
-id: "52564568"
-id_materia: "24727568"
-titulo: "DECISÃO SUROD Nº 2.063, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52564568"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.063, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564568"
+id_materia: "24727568"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "206"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

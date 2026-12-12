@@ -1,15 +1,20 @@
 ---
-id: "52469320"
-id_materia: "24691539"
-titulo: "Aviso de Alteração"
+id: "dou:52469320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "Aviso de Alteração"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469320"
+id_materia: "24691539"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "131"
-orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

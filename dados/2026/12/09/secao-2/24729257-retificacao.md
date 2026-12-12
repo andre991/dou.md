@@ -1,15 +1,20 @@
 ---
-id: "52568391"
-id_materia: "24729257"
-titulo: "RETIFICAÇÃO"
+id: "dou:52568391"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568391"
+id_materia: "24729257"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "46"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

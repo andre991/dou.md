@@ -1,15 +1,20 @@
 ---
-id: "52477719"
-id_materia: "24696569"
-titulo: "Aviso de Alteração"
+id: "dou:52477719"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Alteração"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Ouro Branco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477719"
+id_materia: "24696569"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "224"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Ouro Branco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

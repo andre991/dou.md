@@ -1,15 +1,20 @@
 ---
-id: "52417103"
-id_materia: "24679976"
-titulo: "EXTRATO DE TERMO DE AJUSTAMENTO DE CONDUTA TAC IPHAN-MG"
+id: "dou:52417103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE AJUSTAMENTO DE CONDUTA TAC IPHAN-MG"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417103"
+id_materia: "24679976"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "21"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

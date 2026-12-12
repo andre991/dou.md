@@ -1,15 +1,20 @@
 ---
-id: "52413613"
-id_materia: "24679470"
-titulo: "PORTARIA Nº 410/SVPM, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52413613"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 410/SVPM, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Serviço de Veteranos e Pensionista da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413613"
+id_materia: "24679470"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria do Pessoal da Marinha/Serviço de Veteranos e Pensionista da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

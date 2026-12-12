@@ -1,15 +1,20 @@
 ---
-id: "52439006"
-id_materia: "24686025"
-titulo: "PORTARIA DEPRO/SGP/MGI Nº 14.153, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52439006"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DEPRO/SGP/MGI Nº 14.153, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Planejamento da Força de Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439006"
+id_materia: "24686025"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "40"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Planejamento da Força de Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

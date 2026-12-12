@@ -1,15 +1,20 @@
 ---
-id: "52524334"
-id_materia: "24718184"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52524334"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Serranópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524334"
+id_materia: "24718184"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "203"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Serranópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

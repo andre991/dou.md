@@ -1,15 +1,20 @@
 ---
-id: "52542866"
-id_materia: "24722251"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52542866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542866"
+id_materia: "24722251"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "170"
-orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52521664"
-id_materia: "24717103"
-titulo: "RETIFICAÇÃO"
+id: "dou:52521664"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521664"
+id_materia: "24717103"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "114"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 07/12/2026
 

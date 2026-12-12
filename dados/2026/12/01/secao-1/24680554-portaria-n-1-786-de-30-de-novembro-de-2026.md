@@ -1,16 +1,22 @@
 ---
-id: "52418746"
-id_materia: "24680554"
-titulo: "PORTARIA N° 1.786, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52418746"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.786, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
+resumo: "Dispõe sobre as divisões temáticas especializadas dos Ofícios das Unidades da Procuradoria Regional do Trabalho da 10ª Região."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418746"
+id_materia: "24680554"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "212"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Gabinete do Procurador Geral"
 ementa: "Dispõe sobre as divisões temáticas especializadas dos Ofícios das Unidades da Procuradoria Regional do Trabalho da 10ª Região."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

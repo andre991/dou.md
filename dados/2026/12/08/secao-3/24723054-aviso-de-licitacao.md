@@ -1,15 +1,20 @@
 ---
-id: "52547127"
-id_materia: "24723054"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52547127"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO DA REGIÃO DA AMFRI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547127"
+id_materia: "24723054"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "189"
-orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO DA REGIÃO DA AMFRI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52474200"
-id_materia: "24696667"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/GRU Nº 30, DE 1º DEZEMBRO DE 2026"
+id: "dou:52474200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/GRU Nº 30, DE 1º DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
+resumo: "Habilita ao Despacho Aduaneiro de Remessa Expressa a empresa que menciona."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474200"
+id_materia: "24696667"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "148"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
 ementa: "Habilita ao Despacho Aduaneiro de Remessa Expressa a empresa que menciona."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52584221"
-id_materia: "24732533"
-titulo: "PORTARIA Nº 9.341/PROGEP/UFC, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 9.341/PROGEP/UFC, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584221"
+id_materia: "24732533"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

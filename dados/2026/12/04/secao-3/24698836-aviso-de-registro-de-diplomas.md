@@ -1,15 +1,20 @@
 ---
-id: "52491206"
-id_materia: "24698836"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52491206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/SÃO JOSÉ DOS CAMPOS EDUCACIONAL LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491206"
+id_materia: "24698836"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "181"
-orgao: "Ineditoriais/SÃO JOSÉ DOS CAMPOS EDUCACIONAL LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498890"
-id_materia: "24702529"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52498890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri/Pró-Reitoria de Administração/Diretoria de Licitações e Contratos/Divisão de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498890"
+id_materia: "24702529"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri/Pró-Reitoria de Administração/Diretoria de Licitações e Contratos/Divisão de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

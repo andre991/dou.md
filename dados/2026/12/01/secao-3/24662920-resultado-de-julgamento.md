@@ -1,15 +1,20 @@
 ---
-id: "52415520"
-id_materia: "24662920"
-titulo: "Resultado de JULGAMENTO"
+id: "dou:52415520"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Resultado de JULGAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Companhia Águas de Joinville"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415520"
+id_materia: "24662920"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "224"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Companhia Águas de Joinville"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

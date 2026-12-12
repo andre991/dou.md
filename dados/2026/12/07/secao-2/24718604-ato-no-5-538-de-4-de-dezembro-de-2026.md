@@ -1,15 +1,20 @@
 ---
-id: "52525156"
-id_materia: "24718604"
-titulo: "ATO Nº 5.538, DE 4 DE DEZEMBRO DE 2026."
+id: "dou:52525156"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 5.538, DE 4 DE DEZEMBRO DE 2026."
+data: "2026-12-07"
+orgao: "Poder Judiciário/Superior Tribunal Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525156"
+id_materia: "24718604"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "74"
-orgao: "Poder Judiciário/Superior Tribunal Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 07/12/2026
 

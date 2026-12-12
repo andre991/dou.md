@@ -1,15 +1,20 @@
 ---
-id: "52612759"
-id_materia: "24743477"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE SERVIÇO UASG 135058"
+id: "dou:52612759"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Serviço"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE SERVIÇO UASG 135058"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612759"
+id_materia: "24743477"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Serviço — DOU 11/12/2026
 

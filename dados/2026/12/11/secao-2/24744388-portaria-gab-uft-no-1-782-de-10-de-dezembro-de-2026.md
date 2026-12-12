@@ -1,15 +1,20 @@
 ---
-id: "52618384"
-id_materia: "24744388"
-titulo: "Portaria GAB/UFT nº 1.782, de 10 de Dezembro de 2026"
+id: "dou:52618384"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GAB/UFT nº 1.782, de 10 de Dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618384"
+id_materia: "24744388"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "38"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Tocantins/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

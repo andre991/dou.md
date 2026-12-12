@@ -1,16 +1,22 @@
 ---
-id: "52498482"
-id_materia: "24702321"
-titulo: "PORTARIA IBAMA Nº 220, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52498482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IBAMA Nº 220, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+resumo: "Institui a Política de Governança, Integridade, Gestão de Riscos e Controles Internos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498482"
+id_materia: "24702321"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "23"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 ementa: "Institui a Política de Governança, Integridade, Gestão de Riscos e Controles Internos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

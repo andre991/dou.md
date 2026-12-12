@@ -1,15 +1,20 @@
 ---
-id: "52614553"
-id_materia: "24743608"
-titulo: "ACORDÃO  Nº 30/2026 - PLENARIO/CFMV/SISTEMA"
+id: "dou:52614553"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACORDÃO  Nº 30/2026 - PLENARIO/CFMV/SISTEMA"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina Veterinária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614553"
+id_materia: "24743608"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "215"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina Veterinária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 11/12/2026
 

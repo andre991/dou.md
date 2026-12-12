@@ -1,15 +1,20 @@
 ---
-id: "52457412"
-id_materia: "24685771"
-titulo: "EXTRATO DO TERMO DE CREDENCIAMENTO  Nº: 91191/2026-029/00 - UASG 791181"
+id: "dou:52457412"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO TERMO DE CREDENCIAMENTO  Nº: 91191/2026-029/00 - UASG 791181"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Comando da Força Aeronaval/Centro de Intendência da Marinha em São Pedro da Aldeia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457412"
+id_materia: "24685771"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "46"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Comando da Força Aeronaval/Centro de Intendência da Marinha em São Pedro da Aldeia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

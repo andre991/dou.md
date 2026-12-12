@@ -1,15 +1,20 @@
 ---
-id: "52588942"
-id_materia: "24734606"
-titulo: "PORTARIA Nº 204, DE 20 DE OUTUBRO DE 2026"
+id: "dou:52588942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 204, DE 20 DE OUTUBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588942"
+id_materia: "24734606"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "57"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

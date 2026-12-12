@@ -1,15 +1,20 @@
 ---
-id: "52418293"
-id_materia: "24680386"
-titulo: "MEMORANDO DE ENTENDIMENTO SOBRE O FORTALECIMENTO DA COOPERAÇÃO"
+id: "dou:52418293"
+fonte: "dou"
+categoria: "ato"
 tipo: "Memorando de Entendimento"
+titulo: "MEMORANDO DE ENTENDIMENTO SOBRE O FORTALECIMENTO DA COOPERAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Comunidades Brasileiras e Assuntos Consulares e Jurídico/Departamento de Imigração e Cooperação Jurídica/Divisão de Atos Internacionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418293"
+id_materia: "24680386"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "197"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Comunidades Brasileiras e Assuntos Consulares e Jurídico/Departamento de Imigração e Cooperação Jurídica/Divisão de Atos Internacionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Memorando de Entendimento — DOU 01/12/2026
 

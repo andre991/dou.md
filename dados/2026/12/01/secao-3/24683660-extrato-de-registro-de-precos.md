@@ -1,15 +1,20 @@
 ---
-id: "52426653"
-id_materia: "24683660"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52426653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Olímpia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426653"
+id_materia: "24683660"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "183"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nova Olímpia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 01/12/2026
 

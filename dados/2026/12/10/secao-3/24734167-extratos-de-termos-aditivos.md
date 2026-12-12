@@ -1,15 +1,20 @@
 ---
-id: "52588205"
-id_materia: "24734167"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52588205"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588205"
+id_materia: "24734167"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "40"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

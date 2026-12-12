@@ -1,16 +1,22 @@
 ---
-id: "52583294"
-id_materia: "24732097"
-titulo: "PORTARIA Nº 4.364, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52583294"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.364, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza a transferência de recursos ao município de Santa Tereza/RS, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583294"
+id_materia: "24732097"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "104"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Autoriza a transferência de recursos ao município de Santa Tereza/RS, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

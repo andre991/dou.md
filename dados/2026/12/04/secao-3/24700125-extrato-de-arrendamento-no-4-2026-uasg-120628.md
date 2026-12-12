@@ -1,15 +1,20 @@
 ---
-id: "52504268"
-id_materia: "24700125"
-titulo: "EXTRATO DE ARRENDAMENTO Nº 4/2026 - UASG 120628"
+id: "dou:52504268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE ARRENDAMENTO Nº 4/2026 - UASG 120628"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio de Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504268"
+id_materia: "24700125"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "18"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Grupamento de Apoio de Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

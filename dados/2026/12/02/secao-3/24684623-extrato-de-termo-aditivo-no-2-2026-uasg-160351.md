@@ -1,15 +1,20 @@
 ---
-id: "52457022"
-id_materia: "24684623"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160351"
+id: "dou:52457022"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160351"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/12ª Região Militar/Hospital de Guarnição de Porto Velho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457022"
+id_materia: "24684623"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "35"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/12ª Região Militar/Hospital de Guarnição de Porto Velho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52462814"
-id_materia: "24669883"
-titulo: "ATO Nº 13, de 23 de novembro de 2026"
+id: "dou:52462814"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 13, de 23 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462814"
+id_materia: "24669883"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "175"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobras Transporte S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52465090"
-id_materia: "24692022"
-titulo: "Edital de NOTIFICAÇÃO"
+id: "dou:52465090"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "Edital de NOTIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465090"
+id_materia: "24692022"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "146"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

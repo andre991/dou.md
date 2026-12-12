@@ -1,15 +1,20 @@
 ---
-id: "52507443"
-id_materia: "24699684"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2024 - UASG 153063"
+id: "dou:52507443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2024 - UASG 153063"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507443"
+id_materia: "24699684"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "74"
-orgao: "Ministério da Educação/Universidade Federal do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

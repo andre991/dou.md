@@ -1,15 +1,20 @@
 ---
-id: "52622550"
-id_materia: "24737845"
-titulo: "EXTRATO DE ACORDO GERAL DE COOPERAçãO Nº 164/2026 - UASG 154049"
+id: "dou:52622550"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO GERAL DE COOPERAçãO Nº 164/2026 - UASG 154049"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622550"
+id_materia: "24737845"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "104"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 11/12/2026
 

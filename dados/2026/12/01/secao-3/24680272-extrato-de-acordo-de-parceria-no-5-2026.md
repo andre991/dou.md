@@ -1,15 +1,20 @@
 ---
-id: "52417909"
-id_materia: "24680272"
-titulo: "EXTRATO DE ACORDO DE PARCERIA Nº 5-2026"
+id: "dou:52417909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA Nº 5-2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Reitoria/Assessoria Técnica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417909"
+id_materia: "24680272"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "34"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo/Reitoria/Assessoria Técnica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Parceria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52440016"
-id_materia: "24683198"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52440016"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/Fundo Municipal de Educação de Rondon do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=283"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440016"
+id_materia: "24683198"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "283"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará/Fundo Municipal de Educação de Rondon do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=283"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52487405"
-id_materia: "24698056"
-titulo: "DECRETO Nº 13.196, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52487405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.196, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Atos do Poder Executivo"
+resumo: "Regulamenta o Programa Especial de Sustentabilidade da Indústria Química - PRESIQ, instituído pela Lei nº 15.294, de 19 de dezembro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487405"
+id_materia: "24698056"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Regulamenta o Programa Especial de Sustentabilidade da Indústria Química - PRESIQ, instituído pela Lei nº 15.294, de 19 de dezembro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 03/12/2026
 

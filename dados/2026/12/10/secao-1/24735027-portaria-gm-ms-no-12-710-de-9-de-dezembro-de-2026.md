@@ -1,16 +1,22 @@
 ---
-id: "52590678"
-id_materia: "24735027"
-titulo: "Portaria GM/MS Nº 12.710, DE 9 DE dezembro DE 2026"
+id: "dou:52590678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.710, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Torna público o resultado retificado do processo seletivo referente ao Edital nº 11/2026-SE/MS, destinado à adesão de Estados, Municípios e Distrito Federal às ações de fortalecimento e incentivo dos Conselhos Locais de Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590678"
+id_materia: "24735027"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "138"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Torna público o resultado retificado do processo seletivo referente ao Edital nº 11/2026-SE/MS, destinado à adesão de Estados, Municípios e Distrito Federal às ações de fortalecimento e incentivo dos Conselhos Locais de Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

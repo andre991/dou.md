@@ -1,15 +1,20 @@
 ---
-id: "52581048"
-id_materia: "24731439"
-titulo: "EXTRATO DO TERMO DE CONVÊNIO"
+id: "dou:52581048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO TERMO DE CONVÊNIO"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581048"
+id_materia: "24731439"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "157"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

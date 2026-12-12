@@ -1,15 +1,20 @@
 ---
-id: "52515360"
-id_materia: "24684731"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52515360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515360"
+id_materia: "24684731"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "173"
-orgao: "Ineditoriais/Fundação Norte Rio-Grandense de Pesquisa e Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 07/12/2026
 

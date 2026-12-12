@@ -1,16 +1,22 @@
 ---
-id: "52472493"
-id_materia: "24695976"
-titulo: "COMUNICADO Nº 46.421, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52472493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.421, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Banco Central do Brasil/Área de Regulação/Departamento de Regulação do Sistema Financeiro"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472493"
+id_materia: "24695976"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "199"
-orgao: "Banco Central do Brasil/Área de Regulação/Departamento de Regulação do Sistema Financeiro"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52467808"
-id_materia: "24692574"
-titulo: "AVISO DE CREDENCIAMENTO Nº 13/2026"
+id: "dou:52467808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 13/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Pequizeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=302"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467808"
+id_materia: "24692574"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "302"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Pequizeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=302"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 03/12/2026
 

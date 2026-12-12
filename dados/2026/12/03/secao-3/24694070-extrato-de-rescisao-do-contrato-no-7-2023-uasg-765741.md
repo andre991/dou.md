@@ -1,15 +1,20 @@
 ---
-id: "52480352"
-id_materia: "24694070"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 7/2023 - UASG 765741"
+id: "dou:52480352"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 7/2023 - UASG 765741"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480352"
+id_materia: "24694070"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Logístico de Saúde/Laboratório Farmacêutico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52578337"
-id_materia: "24726617"
-titulo: "EDITAL DE INTIMAÇÃO Nº 1/2026 - CPAD/CRMV-MS"
+id: "dou:52578337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO Nº 1/2026 - CPAD/CRMV-MS"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DE MATO GROSSO DO SUL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578337"
+id_materia: "24726617"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "172"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DE MATO GROSSO DO SUL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 10/12/2026
 

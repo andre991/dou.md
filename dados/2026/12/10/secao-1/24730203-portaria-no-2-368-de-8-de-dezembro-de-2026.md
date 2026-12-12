@@ -1,16 +1,22 @@
 ---
-id: "52579030"
-id_materia: "24730203"
-titulo: "Portaria Nº 2.368, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52579030"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 2.368, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Retifica capacidade da Comunidade Quilombola Sítio Arruda, código PGT CE0419000, localizada nos municípios de Araripe e Salitre, pertencente ao Território Quilombola Sítio Arruda, no estado do Ceará."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579030"
+id_materia: "24730203"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "74"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Retifica capacidade da Comunidade Quilombola Sítio Arruda, código PGT CE0419000, localizada nos municípios de Araripe e Salitre, pertencente ao Território Quilombola Sítio Arruda, no estado do Ceará."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

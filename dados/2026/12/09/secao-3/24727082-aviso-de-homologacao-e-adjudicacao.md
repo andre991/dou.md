@@ -1,15 +1,20 @@
 ---
-id: "52564039"
-id_materia: "24727082"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52564039"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ACOPIARA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564039"
+id_materia: "24727082"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "248"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ACOPIARA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 09/12/2026
 

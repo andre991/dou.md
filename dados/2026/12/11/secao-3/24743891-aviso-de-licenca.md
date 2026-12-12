@@ -1,15 +1,20 @@
 ---
-id: "52614631"
-id_materia: "24743891"
-titulo: "AVISO DE LICENÇA"
+id: "dou:52614631"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICENÇA"
+data: "2026-12-11"
+orgao: "Ineditoriais/Serviço Nacional de Aprendizagem Industrial/DEPARTAMENTO REGIONAL DO MARANHÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614631"
+id_materia: "24743891"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "202"
-orgao: "Ineditoriais/Serviço Nacional de Aprendizagem Industrial/DEPARTAMENTO REGIONAL DO MARANHÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

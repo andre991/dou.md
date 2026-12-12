@@ -1,15 +1,20 @@
 ---
-id: "52570548"
-id_materia: "24725385"
-titulo: "EXTRATO DE CONTRATO Nº 63/2026 - UASG 153032"
+id: "dou:52570548"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 63/2026 - UASG 153032"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Lavras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570548"
+id_materia: "24725385"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "134"
-orgao: "Ministério da Educação/Universidade Federal de Lavras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

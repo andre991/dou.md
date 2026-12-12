@@ -1,15 +1,20 @@
 ---
-id: "52446311"
-id_materia: "24689273"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52446311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo II"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446311"
+id_materia: "24689273"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "63"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo II"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

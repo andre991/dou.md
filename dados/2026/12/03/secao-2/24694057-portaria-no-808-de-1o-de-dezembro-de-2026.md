@@ -1,15 +1,20 @@
 ---
-id: "52468696"
-id_materia: "24694057"
-titulo: "PORTARIA Nº 808, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52468696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 808, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468696"
+id_materia: "24694057"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "50"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

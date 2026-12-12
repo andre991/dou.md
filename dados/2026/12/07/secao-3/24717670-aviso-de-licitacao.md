@@ -1,15 +1,20 @@
 ---
-id: "52523845"
-id_materia: "24717670"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52523845"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523845"
+id_materia: "24717670"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "182"
-orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

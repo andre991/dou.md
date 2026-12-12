@@ -1,15 +1,20 @@
 ---
-id: "52614325"
-id_materia: "24737096"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52614325"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo São José do Rio Preto - SP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614325"
+id_materia: "24737096"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "116"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo São José do Rio Preto - SP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

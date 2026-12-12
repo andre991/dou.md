@@ -1,15 +1,20 @@
 ---
-id: "52586948"
-id_materia: "24733741"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 103/2026"
+id: "dou:52586948"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 103/2026"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586948"
+id_materia: "24733741"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas/Coordenadoria Estadual em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

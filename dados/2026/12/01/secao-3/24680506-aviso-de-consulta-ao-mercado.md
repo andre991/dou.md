@@ -1,15 +1,20 @@
 ---
-id: "52418629"
-id_materia: "24680506"
-titulo: "AVISO DE CONSULTA AO MERCADO"
+id: "dou:52418629"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CONSULTA AO MERCADO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/III Comando Aéreo Regional/Base Aérea de Santa Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418629"
+id_materia: "24680506"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/III Comando Aéreo Regional/Base Aérea de Santa Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

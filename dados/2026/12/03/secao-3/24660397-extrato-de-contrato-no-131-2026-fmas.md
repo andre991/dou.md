@@ -1,15 +1,20 @@
 ---
-id: "52467415"
-id_materia: "24660397"
-titulo: "EXTRATO DE CONTRATO Nº 131/2026-FMAS"
+id: "dou:52467415"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 131/2026-FMAS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Sergipe/PREFEITURA MUNICIPAL DE ROSÁRIO DO CATETE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=300"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467415"
+id_materia: "24660397"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "300"
-orgao: "Prefeituras/Estado de Sergipe/PREFEITURA MUNICIPAL DE ROSÁRIO DO CATETE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=300"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

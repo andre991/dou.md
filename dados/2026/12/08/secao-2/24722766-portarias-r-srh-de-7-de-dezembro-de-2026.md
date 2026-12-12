@@ -1,15 +1,20 @@
 ---
-id: "52544093"
-id_materia: "24722766"
-titulo: "PORTARIAS R/SRH DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52544093"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS R/SRH DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Campina Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544093"
+id_materia: "24722766"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "19"
-orgao: "Ministério da Educação/Universidade Federal de Campina Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

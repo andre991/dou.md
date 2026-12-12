@@ -1,15 +1,20 @@
 ---
-id: "52542533"
-id_materia: "24722047"
-titulo: "RETIFICAÇÃO"
+id: "dou:52542533"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542533"
+id_materia: "24722047"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "45"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 08/12/2026
 

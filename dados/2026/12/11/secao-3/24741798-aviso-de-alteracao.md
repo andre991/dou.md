@@ -1,15 +1,20 @@
 ---
-id: "52611004"
-id_materia: "24741798"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52611004"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ituiutaba/SUPERINTENDÊNCIA DE ÁGUA E ESGOTOS DE ITUIUTABA-MG- SAE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611004"
+id_materia: "24741798"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "244"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Ituiutaba/SUPERINTENDÊNCIA DE ÁGUA E ESGOTOS DE ITUIUTABA-MG- SAE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

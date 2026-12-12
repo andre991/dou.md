@@ -1,15 +1,20 @@
 ---
-id: "52589182"
-id_materia: "24734491"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52589182"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Rio Largo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589182"
+id_materia: "24734491"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "186"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Rio Largo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

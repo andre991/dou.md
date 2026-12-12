@@ -1,15 +1,20 @@
 ---
-id: "52417127"
-id_materia: "24679993"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 926, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52417127"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 926, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417127"
+id_materia: "24679993"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "124"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

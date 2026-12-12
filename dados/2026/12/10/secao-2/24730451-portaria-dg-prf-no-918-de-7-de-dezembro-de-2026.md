@@ -1,15 +1,20 @@
 ---
-id: "52580144"
-id_materia: "24730451"
-titulo: "PORTARIA DG/PRF Nº 918, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52580144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/PRF Nº 918, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580144"
+id_materia: "24730451"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "43"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

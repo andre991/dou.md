@@ -1,15 +1,20 @@
 ---
-id: "52538539"
-id_materia: "24720055"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52538539"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais/Pró-Reitoria de Pesquisa e Pós-Graduação/Diretoria de Inovação Tecnológica e Empreendedorismo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538539"
+id_materia: "24720055"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "44"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais/Pró-Reitoria de Pesquisa e Pós-Graduação/Diretoria de Inovação Tecnológica e Empreendedorismo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

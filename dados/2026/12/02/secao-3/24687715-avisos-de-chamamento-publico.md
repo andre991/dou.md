@@ -1,15 +1,20 @@
 ---
-id: "52444542"
-id_materia: "24687715"
-titulo: "AVISOS DE CHAMAMENTO PÚBLICO"
+id: "dou:52444542"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISOS DE CHAMAMENTO PÚBLICO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CACULÉ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444542"
+id_materia: "24687715"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "240"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CACULÉ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

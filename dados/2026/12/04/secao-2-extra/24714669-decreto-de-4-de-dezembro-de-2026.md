@@ -1,15 +1,20 @@
 ---
-id: "52516383"
-id_materia: "24714669"
-titulo: "DECRETO DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52516383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto de Pessoal"
+titulo: "DECRETO DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Atos do Poder Executivo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=604&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516383"
+id_materia: "24714669"
 secao: "DO2E"
 data_publicacao: "2026-12-04"
 edicao: "228-A"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=604&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto de Pessoal — DOU 04/12/2026
 

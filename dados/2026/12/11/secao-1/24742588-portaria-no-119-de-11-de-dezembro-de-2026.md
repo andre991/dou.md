@@ -1,15 +1,20 @@
 ---
-id: "52610842"
-id_materia: "24742588"
-titulo: "Portaria nº 119, de 11 de dezembro de 2026"
+id: "dou:52610842"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 119, de 11 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Ações Estratégicas e Intersetoriais/Centro Nacional de Arqueologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610842"
+id_materia: "24742588"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "20"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Departamento de Ações Estratégicas e Intersetoriais/Centro Nacional de Arqueologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

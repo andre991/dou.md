@@ -1,15 +1,20 @@
 ---
-id: "52556451"
-id_materia: "24724968"
-titulo: "DESPACHOS DO PRESIDENTE DA REPÚBLICA"
+id: "dou:52556451"
+fonte: "dou"
+categoria: "ato"
 tipo: "Mensagem"
+titulo: "DESPACHOS DO PRESIDENTE DA REPÚBLICA"
+data: "2026-12-08"
+orgao: "Presidência da República/Despachos do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556451"
+id_materia: "24724968"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "4"
-orgao: "Presidência da República/Despachos do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Mensagem — DOU 08/12/2026
 

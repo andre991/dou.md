@@ -1,15 +1,20 @@
 ---
-id: "52559598"
-id_materia: "24725334"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52559598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559598"
+id_materia: "24725334"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "109"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

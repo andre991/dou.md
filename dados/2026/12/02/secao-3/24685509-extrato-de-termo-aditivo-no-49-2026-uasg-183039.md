@@ -1,15 +1,20 @@
 ---
-id: "52455522"
-id_materia: "24685509"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 49/2026 - UASG 183039"
+id: "dou:52455522"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 49/2026 - UASG 183039"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia/Superintendência do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455522"
+id_materia: "24685509"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "60"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia/Superintendência do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

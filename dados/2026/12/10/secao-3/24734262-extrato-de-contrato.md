@@ -1,15 +1,20 @@
 ---
-id: "52590362"
-id_materia: "24734262"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52590362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590362"
+id_materia: "24734262"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "225"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

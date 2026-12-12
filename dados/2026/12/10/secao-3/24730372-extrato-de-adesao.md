@@ -1,15 +1,20 @@
 ---
-id: "52577281"
-id_materia: "24730372"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52577281"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Secretaria Executiva/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577281"
+id_materia: "24730372"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "119"
-orgao: "Ministério da Justiça/Secretaria Executiva/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 10/12/2026
 

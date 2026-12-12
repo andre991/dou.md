@@ -1,16 +1,22 @@
 ---
-id: "52507883"
-id_materia: "24712447"
-titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF10 Nº 21, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52507883"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF10 Nº 21, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal"
+resumo: "Concede regime especial de substituição tributária do Imposto sobre Produtos Industrializados (IPI)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507883"
+id_materia: "24712447"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "67"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal"
 ementa: "Concede regime especial de substituição tributária do Imposto sobre Produtos Industrializados (IPI)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52600932"
-id_materia: "24736834"
-titulo: "ATA DE REUNIÃO DE SÓCIOS"
+id: "dou:52600932"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "ATA DE REUNIÃO DE SÓCIOS"
+data: "2026-12-11"
+orgao: "Ineditoriais/MINASA TVP ALIMENTOS E PROTEÍNAS LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600932"
+id_materia: "24736834"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "206"
-orgao: "Ineditoriais/MINASA TVP ALIMENTOS E PROTEÍNAS LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

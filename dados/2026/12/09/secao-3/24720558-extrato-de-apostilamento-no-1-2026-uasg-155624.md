@@ -1,15 +1,20 @@
 ---
-id: "52570389"
-id_materia: "24720558"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155624"
+id: "dou:52570389"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155624"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Humaitá I"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570389"
+id_materia: "24720558"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "101"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Humaitá I"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

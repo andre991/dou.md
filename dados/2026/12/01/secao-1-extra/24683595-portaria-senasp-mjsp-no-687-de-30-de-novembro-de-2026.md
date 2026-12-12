@@ -1,16 +1,22 @@
 ---
-id: "52426350"
-id_materia: "24683595"
-titulo: "Portaria SENASP/MJSP Nº 687, DE 30 DE novembro DE 2026"
+id: "dou:52426350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SENASP/MJSP Nº 687, DE 30 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
+resumo: "Institui Grupo de Trabalho destinado à elaboração de estudo técnico sobre a estruturação e o funcionamento dos setores de computação forense dos órgãos oficiais de perícia de natureza criminal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426350"
+id_materia: "24683595"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "12"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
 ementa: "Institui Grupo de Trabalho destinado à elaboração de estudo técnico sobre a estruturação e o funcionamento dos setores de computação forense dos órgãos oficiais de perícia de natureza criminal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

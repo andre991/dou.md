@@ -1,15 +1,20 @@
 ---
-id: "52594488"
-id_materia: "24732203"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52594488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594488"
+id_materia: "24732203"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "160"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

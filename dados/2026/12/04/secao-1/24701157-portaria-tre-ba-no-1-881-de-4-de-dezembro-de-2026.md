@@ -1,15 +1,20 @@
 ---
-id: "52495685"
-id_materia: "24701157"
-titulo: "PORTARIA TRE-BA Nº 1.881, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52495685"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA TRE-BA Nº 1.881, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495685"
+id_materia: "24701157"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

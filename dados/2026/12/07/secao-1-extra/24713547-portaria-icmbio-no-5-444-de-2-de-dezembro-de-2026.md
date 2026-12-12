@@ -1,16 +1,22 @@
 ---
-id: "52513913"
-id_materia: "24713547"
-titulo: "Portaria ICMBio Nº 5.444, de 2 de dezembro de 2026"
+id: "dou:52513913"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria ICMBio Nº 5.444, de 2 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+resumo: "Institui o Comitê Técnico de Governança Digital - CTGD no âmbito do Instituto Chico Mendes de Conservação da Biodiversidade (processo ICMBio nº 02070.023710/2025-76)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513913"
+id_materia: "24713547"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "42"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 ementa: "Institui o Comitê Técnico de Governança Digital - CTGD no âmbito do Instituto Chico Mendes de Conservação da Biodiversidade (processo ICMBio nº 02070.023710/2025-76)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

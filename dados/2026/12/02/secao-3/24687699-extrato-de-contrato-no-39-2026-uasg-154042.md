@@ -1,15 +1,20 @@
 ---
-id: "52443087"
-id_materia: "24687699"
-titulo: "EXTRATO DE CONTRATO Nº 39/2026 - UASG 154042"
+id: "dou:52443087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 39/2026 - UASG 154042"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=123"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443087"
+id_materia: "24687699"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "123"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=123"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

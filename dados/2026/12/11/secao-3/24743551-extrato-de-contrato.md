@@ -1,15 +1,20 @@
 ---
-id: "52612843"
-id_materia: "24743551"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52612843"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612843"
+id_materia: "24743551"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "11"
-orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

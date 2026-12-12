@@ -1,15 +1,20 @@
 ---
-id: "52518890"
-id_materia: "24715717"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 802/2026"
+id: "dou:52518890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 802/2026"
+data: "2026-12-07"
+orgao: "Ineditoriais/Fundação de Ciência, Aplicações e Tecnologia Espaciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518890"
+id_materia: "24715717"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "173"
-orgao: "Ineditoriais/Fundação de Ciência, Aplicações e Tecnologia Espaciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 07/12/2026
 

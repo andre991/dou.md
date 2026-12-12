@@ -1,16 +1,22 @@
 ---
-id: "52512284"
-id_materia: "24712902"
-titulo: "ATO DO PRESIDENTE Nº 1.395, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52512284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DO PRESIDENTE Nº 1.395, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512284"
+id_materia: "24712902"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "365"
-orgao: "Banco Central do Brasil"
 ementa: "Decreta a liquidação extrajudicial da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 07/12/2026
 

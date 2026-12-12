@@ -1,15 +1,20 @@
 ---
-id: "52451449"
-id_materia: "24691134"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52451449"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Limoeiro do Ajurú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451449"
+id_materia: "24691134"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "280"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Limoeiro do Ajurú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

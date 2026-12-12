@@ -1,16 +1,22 @@
 ---
-id: "52428329"
-id_materia: "24684155"
-titulo: "Portaria GM/ms Nº 12.579, DE 25 de NOVEMBRO DE 202"
+id: "dou:52428329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.579, DE 25 de NOVEMBRO DE 202"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção VIII - UPA24H Leste) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Belo Horizonte, no Estado de Minas Gerais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428329"
+id_materia: "24684155"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "198"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção VIII - UPA24H Leste) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Belo Horizonte, no Estado de Minas Gerais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550659"
-id_materia: "24720516"
-titulo: "EXTRATO DE COMODATO Nº 203/2026 - UASG 250052"
+id: "dou:52550659"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Comodato"
+titulo: "EXTRATO DE COMODATO Nº 203/2026 - UASG 250052"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550659"
+id_materia: "24720516"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "143"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Comodato — DOU 08/12/2026
 

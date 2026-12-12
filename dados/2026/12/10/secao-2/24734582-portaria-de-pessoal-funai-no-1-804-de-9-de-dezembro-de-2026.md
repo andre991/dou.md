@@ -1,15 +1,20 @@
 ---
-id: "52588912"
-id_materia: "24734582"
-titulo: "Portaria de Pessoal Funai Nº 1.804, de 9 de dezembro de 2026"
+id: "dou:52588912"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal Funai Nº 1.804, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588912"
+id_materia: "24734582"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "48"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

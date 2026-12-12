@@ -1,15 +1,20 @@
 ---
-id: "52559529"
-id_materia: "24725370"
-titulo: "PORTARIA SEORI-MD Nº 5.846, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52559529"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEORI-MD Nº 5.846, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559529"
+id_materia: "24725370"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

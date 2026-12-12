@@ -1,15 +1,20 @@
 ---
-id: "52550677"
-id_materia: "24719249"
-titulo: "EXTRATO DE CONTRATO Nº 124/2026 - UASG 155007"
+id: "dou:52550677"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 124/2026 - UASG 155007"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550677"
+id_materia: "24719249"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "82"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Gaffrée e Guinle"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

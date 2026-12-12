@@ -1,15 +1,20 @@
 ---
-id: "52590065"
-id_materia: "24734806"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52590065"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Formoso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590065"
+id_materia: "24734806"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "218"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Monte Formoso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52605316"
-id_materia: "24735810"
-titulo: "AVISO DE ADESÃO À  REGISTRO DE PREÇOS"
+id: "dou:52605316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE ADESÃO À  REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Guaçuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605316"
+id_materia: "24735810"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "230"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Guaçuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 11/12/2026
 

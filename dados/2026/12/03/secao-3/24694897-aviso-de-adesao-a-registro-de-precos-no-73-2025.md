@@ -1,15 +1,20 @@
 ---
-id: "52470932"
-id_materia: "24694897"
-titulo: "AVISO DE  ADESÃO A REGISTRO DE PREÇOS nº 73/2025"
+id: "dou:52470932"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE  ADESÃO A REGISTRO DE PREÇOS nº 73/2025"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Brasilândia de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470932"
+id_materia: "24694897"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "250"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Brasilândia de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

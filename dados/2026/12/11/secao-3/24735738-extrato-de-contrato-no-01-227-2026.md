@@ -1,15 +1,20 @@
 ---
-id: "52621404"
-id_materia: "24735738"
-titulo: "extrato de  CONTRATO nº 01. 227/2026"
+id: "dou:52621404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "extrato de  CONTRATO nº 01. 227/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621404"
+id_materia: "24735738"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "266"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

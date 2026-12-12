@@ -1,16 +1,22 @@
 ---
-id: "52610372"
-id_materia: "24741105"
-titulo: "Portaria n° 1.058, de  4 de dezembro de 2026"
+id: "dou:52610372"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria n° 1.058, de  4 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
+resumo: "ICP nº 08192.269923/2026-23"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610372"
+id_materia: "24741105"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "199"
-orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça"
 ementa: "ICP nº 08192.269923/2026-23"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

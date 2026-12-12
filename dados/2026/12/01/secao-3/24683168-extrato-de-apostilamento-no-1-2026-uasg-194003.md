@@ -1,15 +1,20 @@
 ---
-id: "52430282"
-id_materia: "24683168"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 194003"
+id: "dou:52430282"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 194003"
+data: "2026-12-01"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Cacoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430282"
+id_materia: "24683168"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "119"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Cacoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

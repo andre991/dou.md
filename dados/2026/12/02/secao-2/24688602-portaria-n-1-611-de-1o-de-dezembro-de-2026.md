@@ -1,15 +1,20 @@
 ---
-id: "52445250"
-id_materia: "24688602"
-titulo: "PORTARIA N° 1.611, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52445250"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.611, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445250"
+id_materia: "24688602"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "5"
-orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

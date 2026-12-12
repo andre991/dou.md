@@ -1,15 +1,20 @@
 ---
-id: "52495794"
-id_materia: "24700709"
-titulo: "RESUMO_Laranjeira_Nhanderu_DOU ("
+id: "dou:52495794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "RESUMO_Laranjeira_Nhanderu_DOU ("
+data: "2026-12-04"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495794"
+id_materia: "24700709"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "86"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

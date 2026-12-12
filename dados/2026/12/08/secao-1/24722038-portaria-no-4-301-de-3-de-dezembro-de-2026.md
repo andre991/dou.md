@@ -1,16 +1,22 @@
 ---
-id: "52542464"
-id_materia: "24722038"
-titulo: "PORTARIA Nº 4.301, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52542464"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.301, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza o empenho e a transferência de recursos ao município de Malhada/BA, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542464"
+id_materia: "24722038"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "113"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Autoriza o empenho e a transferência de recursos ao município de Malhada/BA, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52414808"
-id_materia: "24657984"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52414808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DO ESTADO DO CEARÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414808"
+id_materia: "24657984"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "149"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DO ESTADO DO CEARÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 01/12/2026
 

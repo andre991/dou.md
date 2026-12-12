@@ -1,15 +1,20 @@
 ---
-id: "52488233"
-id_materia: "24693161"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52488233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Normandia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488233"
+id_materia: "24693161"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "249"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Normandia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

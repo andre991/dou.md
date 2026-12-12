@@ -1,15 +1,20 @@
 ---
-id: "52576705"
-id_materia: "24730873"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52576705"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Tanque Novo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576705"
+id_materia: "24730873"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Tanque Novo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52609940"
-id_materia: "24738719"
-titulo: "DECRETO Nº 13.202, DE 10 de DEZEMBRO DE 2026"
+id: "dou:52609940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.202, DE 10 de DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera o Decreto nº 11.907, de 30 de janeiro de 2024, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério da Fazenda e remaneja e transforma cargos em comissão e funções de confiança."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609940"
+id_materia: "24738719"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-B"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera o Decreto nº 11.907, de 30 de janeiro de 2024, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério da Fazenda e remaneja e transforma cargos em comissão e funções de confiança."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 10/12/2026
 

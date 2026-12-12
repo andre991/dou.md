@@ -1,15 +1,20 @@
 ---
-id: "52479213"
-id_materia: "24692910"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 69/2026 - UASG 153037"
+id: "dou:52479213"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 69/2026 - UASG 153037"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho/Departamento de Administração de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479213"
+id_materia: "24692910"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "90"
-orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho/Departamento de Administração de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

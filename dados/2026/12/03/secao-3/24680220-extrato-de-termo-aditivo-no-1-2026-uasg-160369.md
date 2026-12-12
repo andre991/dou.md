@@ -1,15 +1,20 @@
 ---
-id: "52483727"
-id_materia: "24680220"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160369"
+id: "dou:52483727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160369"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/Comando de Defesa Antiaérea do Exército/3º Grupo de Artilharia Antiaérea"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483727"
+id_materia: "24680220"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/Comando de Defesa Antiaérea do Exército/3º Grupo de Artilharia Antiaérea"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

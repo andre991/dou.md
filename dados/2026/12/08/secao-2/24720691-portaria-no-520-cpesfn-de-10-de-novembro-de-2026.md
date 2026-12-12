@@ -1,15 +1,20 @@
 ---
-id: "52539910"
-id_materia: "24720691"
-titulo: "PORTARIA Nº 520/CPesFN, DE 10 DE NOVEMBRO DE 2026"
+id: "dou:52539910"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 520/CPesFN, DE 10 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539910"
+id_materia: "24720691"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Pessoal de Fuzileiros Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

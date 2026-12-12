@@ -1,15 +1,20 @@
 ---
-id: "52606831"
-id_materia: "24737604"
-titulo: "ATO Nº 432, de 10 de dezembro de 2026"
+id: "dou:52606831"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 432, de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606831"
+id_materia: "24737604"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

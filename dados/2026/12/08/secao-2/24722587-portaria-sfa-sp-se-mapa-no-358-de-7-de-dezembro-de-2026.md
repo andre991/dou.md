@@ -1,15 +1,20 @@
 ---
-id: "52543664"
-id_materia: "24722587"
-titulo: "PORTARIA SFA-SP/SE/MAPA Nº 358, de 7 DE DEZEMBRO DE 2026"
+id: "dou:52543664"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SFA-SP/SE/MAPA Nº 358, de 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543664"
+id_materia: "24722587"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

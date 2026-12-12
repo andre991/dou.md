@@ -1,15 +1,20 @@
 ---
-id: "52568913"
-id_materia: "24727267"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 410072"
+id: "dou:52568913"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 5/2026 - UASG 410072"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568913"
+id_materia: "24727267"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

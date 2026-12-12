@@ -1,15 +1,20 @@
 ---
-id: "52577738"
-id_materia: "24731085"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52577738"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/9º Batalhão de Engenharia de Construção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577738"
+id_materia: "24731085"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/9º Batalhão de Engenharia de Construção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

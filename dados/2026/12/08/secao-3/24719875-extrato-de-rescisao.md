@@ -1,15 +1,20 @@
 ---
-id: "52538188"
-id_materia: "24719875"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52538188"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Itapetininga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538188"
+id_materia: "24719875"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "44"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Campus Itapetininga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 08/12/2026
 

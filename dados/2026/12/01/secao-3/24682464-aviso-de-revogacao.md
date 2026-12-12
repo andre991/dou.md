@@ -1,15 +1,20 @@
 ---
-id: "52426149"
-id_materia: "24682464"
-titulo: "Aviso de Revogação"
+id: "dou:52426149"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Revogação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE URUPÊS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426149"
+id_materia: "24682464"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "230"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE URUPÊS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

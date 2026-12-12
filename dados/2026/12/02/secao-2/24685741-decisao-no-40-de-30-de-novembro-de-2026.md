@@ -1,15 +1,20 @@
 ---
-id: "52438451"
-id_materia: "24685741"
-titulo: "DECISÃO Nº 40, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52438451"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 40, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana/Conselho Universitário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438451"
+id_materia: "24685741"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "27"
-orgao: "Ministério da Educação/Universidade Federal da Integração Latino-Americana/Conselho Universitário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

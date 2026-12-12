@@ -1,15 +1,20 @@
 ---
-id: "52467448"
-id_materia: "24693266"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52467448"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Coronel João Pessoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467448"
+id_materia: "24693266"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "282"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Coronel João Pessoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 03/12/2026
 

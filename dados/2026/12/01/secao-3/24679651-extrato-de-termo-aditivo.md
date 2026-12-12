@@ -1,15 +1,20 @@
 ---
-id: "52416031"
-id_materia: "24679651"
-titulo: "EXTRATO DE  TERMO ADITIVO"
+id: "dou:52416031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE  TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Pró-Reitoria de Extensão, Esporte e Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416031"
+id_materia: "24679651"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais/Pró-Reitoria de Extensão, Esporte e Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52621866"
-id_materia: "24735612"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52621866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Secretaria do Audiovisual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621866"
+id_materia: "24735612"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "11"
-orgao: "Ministério da Cultura/Secretaria do Audiovisual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

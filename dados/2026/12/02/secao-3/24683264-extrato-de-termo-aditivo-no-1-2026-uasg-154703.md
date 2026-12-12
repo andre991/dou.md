@@ -1,15 +1,20 @@
 ---
-id: "52454169"
-id_materia: "24683264"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154703"
+id: "dou:52454169"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154703"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido/Campus Angicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454169"
+id_materia: "24683264"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "101"
-orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido/Campus Angicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

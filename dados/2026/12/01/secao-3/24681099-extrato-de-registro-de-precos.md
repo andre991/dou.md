@@ -1,15 +1,20 @@
 ---
-id: "52424486"
-id_materia: "24681099"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52424486"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE IGUATU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424486"
+id_materia: "24681099"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "156"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE IGUATU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 01/12/2026
 

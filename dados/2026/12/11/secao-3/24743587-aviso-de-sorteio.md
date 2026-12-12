@@ -1,15 +1,20 @@
 ---
-id: "52612984"
-id_materia: "24743587"
-titulo: "AVISO DE SORTEIO"
+id: "dou:52612984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Sorteio"
+titulo: "AVISO DE SORTEIO"
+data: "2026-12-11"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612984"
+id_materia: "24743587"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Sorteio — DOU 11/12/2026
 

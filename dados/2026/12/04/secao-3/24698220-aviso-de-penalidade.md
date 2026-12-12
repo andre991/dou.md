@@ -1,15 +1,20 @@
 ---
-id: "52489436"
-id_materia: "24698220"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52489436"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489436"
+id_materia: "24698220"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 04/12/2026
 

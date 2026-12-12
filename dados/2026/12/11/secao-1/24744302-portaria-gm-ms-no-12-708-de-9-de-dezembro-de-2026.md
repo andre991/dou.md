@@ -1,16 +1,22 @@
 ---
-id: "52618327"
-id_materia: "24744302"
-titulo: "Portaria GM/MS Nº 12.708, DE 9 DE dezembro DE 2026"
+id: "dou:52618327"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.708, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção V - UPA 24h Altamira) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Altamira, no estado do Pará."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618327"
+id_materia: "24744302"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "175"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção V - UPA 24h Altamira) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Altamira, no estado do Pará."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52467562"
-id_materia: "24693471"
-titulo: "ATO DECLARATÓRIO EXECUTIVO REGESP/DEFIS/SRRF08/RFB Nº 1.755, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52467562"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO REGESP/DEFIS/SRRF08/RFB Nº 1.755, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Aprova o fornecimento de selos de controle do tipo uísque / amarelo, para selagem no exterior."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467562"
+id_materia: "24693471"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "148"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Aprova o fornecimento de selos de controle do tipo uísque / amarelo, para selagem no exterior."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

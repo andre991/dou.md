@@ -1,15 +1,20 @@
 ---
-id: "52423781"
-id_materia: "24682095"
-titulo: "Aviso de  Adjudicação e Homologação"
+id: "dou:52423781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de  Adjudicação e Homologação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pacajús"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423781"
+id_materia: "24682095"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "172"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pacajús"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

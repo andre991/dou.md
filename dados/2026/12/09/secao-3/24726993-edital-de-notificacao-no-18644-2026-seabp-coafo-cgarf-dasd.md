@@ -1,15 +1,20 @@
 ---
-id: "52563488"
-id_materia: "24726993"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 18644/2026/SEABP/COAFO/CGARF/DASD"
+id: "dou:52563488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 18644/2026/SEABP/COAFO/CGARF/DASD"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento/Serviço de Apoio para Bolsas no País"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563488"
+id_materia: "24726993"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento/Serviço de Apoio para Bolsas no País"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

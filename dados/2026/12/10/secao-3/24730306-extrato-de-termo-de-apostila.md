@@ -1,15 +1,20 @@
 ---
-id: "52576285"
-id_materia: "24730306"
-titulo: "EXTRATO DE TERMO DE APOSTILA"
+id: "dou:52576285"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE TERMO DE APOSTILA"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576285"
+id_materia: "24730306"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541764"
-id_materia: "24684745"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52541764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-08"
+orgao: "Ineditoriais/Fundação Universidade do Oeste de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541764"
+id_materia: "24684745"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "181"
-orgao: "Ineditoriais/Fundação Universidade do Oeste de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

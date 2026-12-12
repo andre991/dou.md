@@ -1,15 +1,20 @@
 ---
-id: "52621380"
-id_materia: "24744404"
-titulo: "EXTRATO DE TERMO ADITIVO AO ACORDO CORPORATIVO Nº 16/2025"
+id: "dou:52621380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO AO ACORDO CORPORATIVO Nº 16/2025"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Governo Digital"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621380"
+id_materia: "24744404"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Governo Digital"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

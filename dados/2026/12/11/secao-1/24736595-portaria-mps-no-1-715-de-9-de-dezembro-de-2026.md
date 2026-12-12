@@ -1,16 +1,22 @@
 ---
-id: "52603405"
-id_materia: "24736595"
-titulo: "PORTARIA MPS Nº 1.715, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MPS Nº 1.715, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Previdência Social/Gabinete do Ministro"
+resumo: "Estabelece diretrizes de avaliação de desempenho individual e institucional e de pagamento de Gratificação de Desempenho de Atividade de Perícia Médica Previdenciária - GDAPMP, dos ocupantes de cargos públicos efetivos integrantes da Carreiras de Perito Médico Previdenciário e de Supervisor Médico-Pericial, no âmbito do Ministério da Previdência Social."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603405"
+id_materia: "24736595"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "170"
-orgao: "Ministério da Previdência Social/Gabinete do Ministro"
 ementa: "Estabelece diretrizes de avaliação de desempenho individual e institucional e de pagamento de Gratificação de Desempenho de Atividade de Perícia Médica Previdenciária - GDAPMP, dos ocupantes de cargos públicos efetivos integrantes da Carreiras de Perito Médico Previdenciário e de Supervisor Médico-Pericial, no âmbito do Ministério da Previdência Social."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

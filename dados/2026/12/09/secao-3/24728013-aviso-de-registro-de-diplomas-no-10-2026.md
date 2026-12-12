@@ -1,15 +1,20 @@
 ---
-id: "52565492"
-id_materia: "24728013"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS Nº 10/2026"
+id: "dou:52565492"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS Nº 10/2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Norte do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565492"
+id_materia: "24728013"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "135"
-orgao: "Ministério da Educação/Universidade Federal do Norte do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 09/12/2026
 

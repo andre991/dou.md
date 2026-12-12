@@ -1,15 +1,20 @@
 ---
-id: "52467292"
-id_materia: "24693338"
-titulo: "aviso de licitação"
+id: "dou:52467292"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "aviso de licitação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE MONTE ALEGRE DOS CAMPOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=285"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467292"
+id_materia: "24693338"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "285"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE MONTE ALEGRE DOS CAMPOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=285"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

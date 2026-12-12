@@ -1,15 +1,20 @@
 ---
-id: "52497776"
-id_materia: "24700578"
-titulo: "EDITAIS DE CONVOCAÇÃO"
+id: "dou:52497776"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAIS DE CONVOCAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DAS EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇO DE CONTROLE DE VETORES E PRAGAS DO ESTADO DE SÃO PAULO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497776"
+id_materia: "24700578"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "180"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DAS EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇO DE CONTROLE DE VETORES E PRAGAS DO ESTADO DE SÃO PAULO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 04/12/2026
 

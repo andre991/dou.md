@@ -1,15 +1,20 @@
 ---
-id: "52543952"
-id_materia: "24722746"
-titulo: "ReTIFICAÇÃO"
+id: "dou:52543952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "ReTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543952"
+id_materia: "24722746"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "148"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52608986"
-id_materia: "24738647"
-titulo: "PORTARIA Nº 4.632 - REI/IFG, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52608986"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.632 - REI/IFG, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Chefia de Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608986"
+id_materia: "24738647"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "21"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Chefia de Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

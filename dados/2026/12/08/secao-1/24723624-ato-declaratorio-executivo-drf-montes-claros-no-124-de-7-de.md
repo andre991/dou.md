@@ -1,16 +1,22 @@
 ---
-id: "52545357"
-id_materia: "24723624"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/MONTES CLAROS Nº 124, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52545357"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/MONTES CLAROS Nº 124, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Montes Claros"
+resumo: "Inscreve empresa no Registro Especial para engarrafador de bebidas alcoólicas na forma prevista na IN RFB/1.432/2013."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545357"
+id_materia: "24723624"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "92"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Montes Claros"
 ementa: "Inscreve empresa no Registro Especial para engarrafador de bebidas alcoólicas na forma prevista na IN RFB/1.432/2013."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

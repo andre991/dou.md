@@ -1,15 +1,20 @@
 ---
-id: "52448005"
-id_materia: "24689917"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº 25/2025"
+id: "dou:52448005"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº 25/2025"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448005"
+id_materia: "24689917"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "262"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 02/12/2026
 

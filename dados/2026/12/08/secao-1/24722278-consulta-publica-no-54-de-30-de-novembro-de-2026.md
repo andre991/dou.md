@@ -1,15 +1,20 @@
 ---
-id: "52542914"
-id_materia: "24722278"
-titulo: "CONSULTA PÚBLICA Nº 54, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52542914"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "CONSULTA PÚBLICA Nº 54, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542914"
+id_materia: "24722278"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "66"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 08/12/2026
 

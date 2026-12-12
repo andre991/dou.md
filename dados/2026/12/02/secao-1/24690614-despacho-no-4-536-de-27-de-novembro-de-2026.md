@@ -1,15 +1,20 @@
 ---
-id: "52449476"
-id_materia: "24690614"
-titulo: "DESPACHO Nº 4.536, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52449476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.536, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449476"
+id_materia: "24690614"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "151"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

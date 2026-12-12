@@ -1,15 +1,20 @@
 ---
-id: "52621833"
-id_materia: "24737711"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52621833"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Mato Grosso/Presidência/Diretoria-Geral/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621833"
+id_materia: "24737711"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "179"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Mato Grosso/Presidência/Diretoria-Geral/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

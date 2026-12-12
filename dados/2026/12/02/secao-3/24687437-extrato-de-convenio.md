@@ -1,15 +1,20 @@
 ---
-id: "52442709"
-id_materia: "24687437"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52442709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Departamento de Administração/Divisão de Editais e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442709"
+id_materia: "24687437"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "207"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Departamento de Administração/Divisão de Editais e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

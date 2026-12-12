@@ -1,15 +1,20 @@
 ---
-id: "52589990"
-id_materia: "24734882"
-titulo: "Portaria nº 848/DG/SEC/MPM, de 9 de dezembro de 2026"
+id: "dou:52589990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 848/DG/SEC/MPM, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar/Secretaria da Procuradoria-Geral de Justiça Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589990"
+id_materia: "24734882"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "56"
-orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar/Secretaria da Procuradoria-Geral de Justiça Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

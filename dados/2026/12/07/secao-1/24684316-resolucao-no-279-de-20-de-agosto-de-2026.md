@@ -1,16 +1,22 @@
 ---
-id: "52520583"
-id_materia: "24684316"
-titulo: "RESOLUÇÃO Nº 279, DE 20 DE AGOSTO DE 2026"
+id: "dou:52520583"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 279, DE 20 DE AGOSTO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
+resumo: "Altera a Resolução nº 275, de 23 de abril de 2026, que autoriza a utilização, pelo CAU/MG, de formas alternativas de recolhimento de taxas de RRT e negociação de anuidades, aplicáveis especificamente aos profissionais atingidos pelas enchentes ocorridas naquele Estado no ano de 2026, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520583"
+id_materia: "24684316"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "369"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
 ementa: "Altera a Resolução nº 275, de 23 de abril de 2026, que autoriza a utilização, pelo CAU/MG, de formas alternativas de recolhimento de taxas de RRT e negociação de anuidades, aplicáveis especificamente aos profissionais atingidos pelas enchentes ocorridas naquele Estado no ano de 2026, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607176"
-id_materia: "24736513"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52607176"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Três Rios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607176"
+id_materia: "24736513"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "280"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Três Rios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

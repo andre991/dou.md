@@ -1,15 +1,20 @@
 ---
-id: "52441434"
-id_materia: "24685287"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52441434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441434"
+id_materia: "24685287"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "145"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Gestao Formal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

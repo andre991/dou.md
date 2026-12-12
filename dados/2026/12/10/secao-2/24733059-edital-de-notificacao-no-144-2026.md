@@ -1,15 +1,20 @@
 ---
-id: "52585369"
-id_materia: "24733059"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 144/2026"
+id: "dou:52585369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 144/2026"
+data: "2026-12-10"
+orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585369"
+id_materia: "24733059"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "67"
-orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

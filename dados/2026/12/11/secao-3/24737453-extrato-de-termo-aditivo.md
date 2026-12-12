@@ -1,15 +1,20 @@
 ---
-id: "52621491"
-id_materia: "24737453"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52621491"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621491"
+id_materia: "24737453"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "167"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

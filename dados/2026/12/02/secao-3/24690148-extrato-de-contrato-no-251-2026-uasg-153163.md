@@ -1,15 +1,20 @@
 ---
-id: "52452111"
-id_materia: "24690148"
-titulo: "EXTRATO DE CONTRATO Nº 251/2026 - UASG 153163"
+id: "dou:52452111"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 251/2026 - UASG 153163"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452111"
+id_materia: "24690148"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "101"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=101"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

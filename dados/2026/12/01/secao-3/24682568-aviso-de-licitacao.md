@@ -1,15 +1,20 @@
 ---
-id: "52424447"
-id_materia: "24682568"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52424447"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424447"
+id_materia: "24682568"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "191"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

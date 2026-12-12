@@ -1,15 +1,20 @@
 ---
-id: "52593399"
-id_materia: "24730542"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52593399"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Secretaria de Economia Criativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593399"
+id_materia: "24730542"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "18"
-orgao: "Ministério da Cultura/Secretaria de Economia Criativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52471073"
-id_materia: "24695340"
-titulo: "Edital complementar nº 24, de 2 de dezembro de 2026"
+id: "dou:52471073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital complementar nº 24, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471073"
+id_materia: "24695340"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "187"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

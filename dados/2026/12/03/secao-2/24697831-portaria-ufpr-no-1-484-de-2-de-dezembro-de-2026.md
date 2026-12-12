@@ -1,15 +1,20 @@
 ---
-id: "52478916"
-id_materia: "24697831"
-titulo: "Portaria UFPR nº 1.484, de 2 de Dezembro de 2026"
+id: "dou:52478916"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria UFPR nº 1.484, de 2 de Dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478916"
+id_materia: "24697831"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "23"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

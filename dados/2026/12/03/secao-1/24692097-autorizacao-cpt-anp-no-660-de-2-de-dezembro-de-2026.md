@@ -1,15 +1,20 @@
 ---
-id: "52465279"
-id_materia: "24692097"
-titulo: "AUTORIZAÇÃO CPT-ANP Nº 660, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52465279"
+fonte: "dou"
+categoria: "ato"
 tipo: "Autorização"
+titulo: "AUTORIZAÇÃO CPT-ANP Nº 660, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Biocombustíveis e Qualidade de Produtos/Centro de Pesquisas e Análises Tecnológicas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465279"
+id_materia: "24692097"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "174"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Biocombustíveis e Qualidade de Produtos/Centro de Pesquisas e Análises Tecnológicas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Autorização — DOU 03/12/2026
 

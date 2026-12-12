@@ -1,15 +1,20 @@
 ---
-id: "52415084"
-id_materia: "24667762"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52415084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado do Mato Grosso do Sul/AGENCIA ESTADUAL DE GESTÃO E EMPREENDIMENTOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415084"
+id_materia: "24667762"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "160"
-orgao: "Governo do Estado/Governo do Estado do Mato Grosso do Sul/AGENCIA ESTADUAL DE GESTÃO E EMPREENDIMENTOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

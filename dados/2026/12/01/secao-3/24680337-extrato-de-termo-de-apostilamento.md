@@ -1,15 +1,20 @@
 ---
-id: "52418722"
-id_materia: "24680337"
-titulo: "EXTRATO DE TERMO DE APOSTILAMENTO"
+id: "dou:52418722"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE TERMO DE APOSTILAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418722"
+id_materia: "24680337"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "221"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

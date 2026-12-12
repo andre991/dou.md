@@ -1,15 +1,20 @@
 ---
-id: "52415983"
-id_materia: "24679637"
-titulo: "EXTRATO DE DECLARAÇÃO DE ADESÃO Nº 155/2026"
+id: "dou:52415983"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE DECLARAÇÃO DE ADESÃO Nº 155/2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415983"
+id_materia: "24679637"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "76"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 01/12/2026
 

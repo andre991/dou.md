@@ -1,15 +1,20 @@
 ---
-id: "52602027"
-id_materia: "24732804"
-titulo: "AVISO DE HOMOLOGAÇÃO e ADJUDICAÇÃO"
+id: "dou:52602027"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE HOMOLOGAÇÃO e ADJUDICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Abadia dos Dourados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602027"
+id_materia: "24732804"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "240"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Abadia dos Dourados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 11/12/2026
 

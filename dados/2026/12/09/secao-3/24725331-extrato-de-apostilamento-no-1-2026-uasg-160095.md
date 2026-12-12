@@ -1,15 +1,20 @@
 ---
-id: "52571121"
-id_materia: "24725331"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160095"
+id: "dou:52571121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160095"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada/58º Batalhão de Infantaria Motorizado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571121"
+id_materia: "24725331"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "90"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada/58º Batalhão de Infantaria Motorizado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

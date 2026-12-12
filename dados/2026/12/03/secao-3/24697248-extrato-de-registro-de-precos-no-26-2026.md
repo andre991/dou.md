@@ -1,15 +1,20 @@
 ---
-id: "52477605"
-id_materia: "24697248"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 26/2026"
+id: "dou:52477605"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 26/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Serranópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477605"
+id_materia: "24697248"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "243"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Serranópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

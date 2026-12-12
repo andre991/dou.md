@@ -1,15 +1,20 @@
 ---
-id: "52618810"
-id_materia: "24735776"
-titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 114627"
+id: "dou:52618810"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 4/2026 - UASG 114627"
+data: "2026-12-11"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual em Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618810"
+id_materia: "24735776"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "142"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual em Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

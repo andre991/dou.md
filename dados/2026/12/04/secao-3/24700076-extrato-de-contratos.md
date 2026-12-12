@@ -1,15 +1,20 @@
 ---
-id: "52494331"
-id_materia: "24700076"
-titulo: "EXTRATO DE CONTRATOS"
+id: "dou:52494331"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Tavares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494331"
+id_materia: "24700076"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "235"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Tavares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

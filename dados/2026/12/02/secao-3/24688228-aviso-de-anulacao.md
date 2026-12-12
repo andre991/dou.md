@@ -1,15 +1,20 @@
 ---
-id: "52444602"
-id_materia: "24688228"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52444602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444602"
+id_materia: "24688228"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "224"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 02/12/2026
 

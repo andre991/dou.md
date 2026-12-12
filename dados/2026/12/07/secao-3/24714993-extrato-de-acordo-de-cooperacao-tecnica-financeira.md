@@ -1,15 +1,20 @@
 ---
-id: "52517029"
-id_materia: "24714993"
-titulo: "Extrato de Acordo de Cooperação Técnica Financeira"
+id: "dou:52517029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "Extrato de Acordo de Cooperação Técnica Financeira"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Territorial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517029"
+id_materia: "24714993"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Territorial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 07/12/2026
 

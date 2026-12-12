@@ -1,15 +1,20 @@
 ---
-id: "52619829"
-id_materia: "24713708"
-titulo: "EXTRATO DE CONTRATO Nº 35/2026 - UASG 155012"
+id: "dou:52619829"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 35/2026 - UASG 155012"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619829"
+id_materia: "24713708"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "93"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

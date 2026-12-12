@@ -1,15 +1,20 @@
 ---
-id: "52614061"
-id_materia: "24737188"
-titulo: "Aviso de Credenciamento"
+id: "dou:52614061"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "Aviso de Credenciamento"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Gravatá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614061"
+id_materia: "24737188"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "270"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Gravatá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

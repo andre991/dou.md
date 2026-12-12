@@ -1,15 +1,20 @@
 ---
-id: "52488392"
-id_materia: "24694954"
-titulo: "avisos de licitação"
+id: "dou:52488392"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "avisos de licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Petrolina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488392"
+id_materia: "24694954"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "239"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Petrolina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

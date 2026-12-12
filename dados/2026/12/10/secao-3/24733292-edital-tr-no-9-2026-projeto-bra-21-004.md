@@ -1,15 +1,20 @@
 ---
-id: "52585865"
-id_materia: "24733292"
-titulo: "EDITAL/TR Nº 9/2026 (PROJETO BRA/21/004)"
+id: "dou:52585865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL/TR Nº 9/2026 (PROJETO BRA/21/004)"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Agência Nacional de Proteção de Dados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585865"
+id_materia: "24733292"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "127"
-orgao: "Ministério da Justiça/Agência Nacional de Proteção de Dados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

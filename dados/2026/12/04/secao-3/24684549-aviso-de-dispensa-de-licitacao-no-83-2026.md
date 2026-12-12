@@ -1,15 +1,20 @@
 ---
-id: "52488476"
-id_materia: "24684549"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 83/2026"
+id: "dou:52488476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 83/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Nova Olímpia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488476"
+id_materia: "24684549"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "235"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Nova Olímpia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

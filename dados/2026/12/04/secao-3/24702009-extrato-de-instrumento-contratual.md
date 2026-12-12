@@ -1,15 +1,20 @@
 ---
-id: "52498302"
-id_materia: "24702009"
-titulo: "Extrato dE Instrumento Contratual"
+id: "dou:52498302"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "Extrato dE Instrumento Contratual"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498302"
+id_materia: "24702009"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 04/12/2026
 

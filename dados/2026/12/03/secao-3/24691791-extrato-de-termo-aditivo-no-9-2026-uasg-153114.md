@@ -1,15 +1,20 @@
 ---
-id: "52479672"
-id_materia: "24691791"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 153114"
+id: "dou:52479672"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 153114"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479672"
+id_materia: "24691791"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "100"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

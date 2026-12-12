@@ -1,15 +1,20 @@
 ---
-id: "52417337"
-id_materia: "24676446"
-titulo: "AVISO DE INEXIBILIDADE DE LICITAÇÃO"
+id: "dou:52417337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE INEXIBILIDADE DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Condor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417337"
+id_materia: "24676446"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "216"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Condor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

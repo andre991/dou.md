@@ -1,15 +1,20 @@
 ---
-id: "52423309"
-id_materia: "24682437"
-titulo: "ATO Nº 729, DE 27 DE NOVEMBO DE 2026"
+id: "dou:52423309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 729, DE 27 DE NOVEMBO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423309"
+id_materia: "24682437"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "82"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

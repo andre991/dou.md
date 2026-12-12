@@ -1,15 +1,20 @@
 ---
-id: "52564862"
-id_materia: "24727659"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52564862"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva/Diretoria de Prestação de Contas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564862"
+id_materia: "24727659"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "215"
-orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva/Diretoria de Prestação de Contas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

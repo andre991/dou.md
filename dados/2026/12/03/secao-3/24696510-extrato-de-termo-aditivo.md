@@ -1,15 +1,20 @@
 ---
-id: "52473735"
-id_materia: "24696510"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52473735"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473735"
+id_materia: "24696510"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "199"
-orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

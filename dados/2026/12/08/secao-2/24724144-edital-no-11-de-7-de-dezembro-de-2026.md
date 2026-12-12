@@ -1,15 +1,20 @@
 ---
-id: "52546317"
-id_materia: "24724144"
-titulo: "EDITAL Nº 11, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 11, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Editais e Avisos/Ministério da Justiça e Segurança Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546317"
+id_materia: "24724144"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "53"
-orgao: "Editais e Avisos/Ministério da Justiça e Segurança Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

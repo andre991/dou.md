@@ -1,15 +1,20 @@
 ---
-id: "52594326"
-id_materia: "24731492"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 440075"
+id: "dou:52594326"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 440075"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594326"
+id_materia: "24731492"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "128"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Serviço Florestal Brasileiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

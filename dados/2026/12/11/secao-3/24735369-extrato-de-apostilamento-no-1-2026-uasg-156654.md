@@ -1,15 +1,20 @@
 ---
-id: "52620515"
-id_materia: "24735369"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 156654"
+id: "dou:52620515"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 156654"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620515"
+id_materia: "24735369"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "92"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52547223"
-id_materia: "24724441"
-titulo: "RESOLUÇÃO CICS/MGI Nº 11, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52547223"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CICS/MGI Nº 11, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Comissão Interministerial de Contratações Públicas para o Desenvolvimento Sustentável"
+resumo: "Altera a Resolução SEGES/CICS-MGI nº 4, de 18 de outubro de 2024, publicada no DOU de 22 de outubro de 2024, estabelecendo a aplicação de margens de preferência nas aquisições de produtos plásticos manufaturados em território nacional a partir de insumos químicos básicos de fonte renovável em substituição a insumos fósseis."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547223"
+id_materia: "24724441"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "97"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Comissão Interministerial de Contratações Públicas para o Desenvolvimento Sustentável"
 ementa: "Altera a Resolução SEGES/CICS-MGI nº 4, de 18 de outubro de 2024, publicada no DOU de 22 de outubro de 2024, estabelecendo a aplicação de margens de preferência nas aquisições de produtos plásticos manufaturados em território nacional a partir de insumos químicos básicos de fonte renovável em substituição a insumos fósseis."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 08/12/2026
 

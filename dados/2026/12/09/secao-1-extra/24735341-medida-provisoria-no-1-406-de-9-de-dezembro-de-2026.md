@@ -1,16 +1,22 @@
 ---
-id: "52598035"
-id_materia: "24735341"
-titulo: "MEDIDA PROVISÓRIA Nº 1.406, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52598035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Medida Provisória"
+titulo: "MEDIDA PROVISÓRIA Nº 1.406, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Atos do Poder Executivo"
+resumo: "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 15.400.000.000,00, para o fim que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598035"
+id_materia: "24735341"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-C"
 pagina: "1"
-orgao: "Atos do Poder Executivo"
 ementa: "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 15.400.000.000,00, para o fim que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Medida Provisória — DOU 09/12/2026
 

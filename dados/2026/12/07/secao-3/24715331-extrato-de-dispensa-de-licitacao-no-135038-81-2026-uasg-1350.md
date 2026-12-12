@@ -1,15 +1,20 @@
 ---
-id: "52517680"
-id_materia: "24715331"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 135038-81/2026 - UASG: 135038"
+id: "dou:52517680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 135038-81/2026 - UASG: 135038"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Recursos Genéticos e Biotecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517680"
+id_materia: "24715331"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "10"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Recursos Genéticos e Biotecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52546611"
-id_materia: "24724404"
-titulo: "AVISO de LICITAÇÃO"
+id: "dou:52546611"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO de LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/11ª Superintendência Regional  no estado do Macapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546611"
+id_materia: "24724404"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "106"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/11ª Superintendência Regional  no estado do Macapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

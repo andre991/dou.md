@@ -1,15 +1,20 @@
 ---
-id: "52471509"
-id_materia: "24695564"
-titulo: "EXTRATO DE AJUSTE"
+id: "dou:52471509"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE AJUSTE"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Cooperação Técnica, Inovação e Desenvolvimento em Saúde/Coordenação-Geral de Programas de Desenvolvimento em Saúde/Coordenação de Gestão do PROADI-SUS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471509"
+id_materia: "24695564"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "175"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Cooperação Técnica, Inovação e Desenvolvimento em Saúde/Coordenação-Geral de Programas de Desenvolvimento em Saúde/Coordenação de Gestão do PROADI-SUS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 03/12/2026
 

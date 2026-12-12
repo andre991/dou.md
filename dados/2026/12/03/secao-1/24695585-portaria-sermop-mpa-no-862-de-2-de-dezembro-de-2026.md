@@ -1,16 +1,22 @@
 ---
-id: "52471587"
-id_materia: "24695585"
-titulo: "PORTARIA SERMOP/MPA Nº 862, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471587"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 862, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca FRUTO DA FÉ, inscrita no Registro Geral da Atividade Pesqueira sob o nº ES-0010737-1, na modalidade de permissionamento com método de espinhel horizontal (superfície) - com isca-viva, espinhel de Itaipava, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca FRUTO DA FÉ, na modalidade de permissionamento de espinhel horizontal (superfície), espinhel boiado e long-line."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471587"
+id_materia: "24695585"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "176"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca FRUTO DA FÉ, inscrita no Registro Geral da Atividade Pesqueira sob o nº ES-0010737-1, na modalidade de permissionamento com método de espinhel horizontal (superfície) - com isca-viva, espinhel de Itaipava, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca FRUTO DA FÉ, na modalidade de permissionamento de espinhel horizontal (superfície), espinhel boiado e long-line."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52497281"
-id_materia: "24701871"
-titulo: "DESPACHOS"
+id: "dou:52497281"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497281"
+id_materia: "24701871"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "70"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

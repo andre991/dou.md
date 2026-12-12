@@ -1,16 +1,22 @@
 ---
-id: "52476438"
-id_materia: "24696860"
-titulo: "DELIBERAÇÃO Nº 1.878, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52476438"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 1.878, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
+resumo: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 29/04/2026, 30/07/2026, 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026 e 29/10/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476438"
+id_materia: "24696860"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "132"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
 ementa: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 29/04/2026, 30/07/2026, 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026 e 29/10/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 03/12/2026
 

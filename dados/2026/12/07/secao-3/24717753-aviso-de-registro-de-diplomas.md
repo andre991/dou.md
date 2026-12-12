@@ -1,15 +1,20 @@
 ---
-id: "52523228"
-id_materia: "24717753"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52523228"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal do ABC/Pró-Reitoria de Graduação/Divisão de Diplomas, Dados e Estatísticas da Graduação/Seção de Diplomas da Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523228"
+id_materia: "24717753"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "68"
-orgao: "Ministério da Educação/Fundação Universidade Federal do ABC/Pró-Reitoria de Graduação/Divisão de Diplomas, Dados e Estatísticas da Graduação/Seção de Diplomas da Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

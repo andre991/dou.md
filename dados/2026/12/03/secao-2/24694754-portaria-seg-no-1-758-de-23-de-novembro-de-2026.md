@@ -1,15 +1,20 @@
 ---
-id: "52470019"
-id_materia: "24694754"
-titulo: "PORTARIA SEG Nº 1.758, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52470019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEG Nº 1.758, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470019"
+id_materia: "24694754"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "56"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

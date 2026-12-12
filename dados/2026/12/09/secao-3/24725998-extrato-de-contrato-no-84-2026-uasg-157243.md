@@ -1,15 +1,20 @@
 ---
-id: "52561446"
-id_materia: "24725998"
-titulo: "EXTRATO DE CONTRATO Nº 84/2026 - UASG 157243"
+id: "dou:52561446"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 84/2026 - UASG 157243"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Complexo Hospitalar da UFRJ (HUCFF, IPPMG, ME)"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561446"
+id_materia: "24725998"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "143"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Complexo Hospitalar da UFRJ (HUCFF, IPPMG, ME)"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

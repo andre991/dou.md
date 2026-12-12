@@ -1,15 +1,20 @@
 ---
-id: "52498230"
-id_materia: "24702047"
-titulo: "Aviso de Licitação"
+id: "dou:52498230"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE JAGUARUANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498230"
+id_materia: "24702047"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "199"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE JAGUARUANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52491221"
-id_materia: "24698946"
-titulo: "EDITAL DE DECISÃO Nº 25/2026"
+id: "dou:52491221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE DECISÃO Nº 25/2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário em São Luís"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491221"
+id_materia: "24698946"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "83"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário em São Luís"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

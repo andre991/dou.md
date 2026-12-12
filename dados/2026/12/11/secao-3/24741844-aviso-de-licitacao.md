@@ -1,15 +1,20 @@
 ---
-id: "52611157"
-id_materia: "24741844"
-titulo: "aviso de licitação"
+id: "dou:52611157"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "aviso de licitação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Ibimirim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611157"
+id_materia: "24741844"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "270"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Ibimirim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 11/12/2026
 

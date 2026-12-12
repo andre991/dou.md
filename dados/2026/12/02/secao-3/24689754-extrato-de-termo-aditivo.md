@@ -1,15 +1,20 @@
 ---
-id: "52447426"
-id_materia: "24689754"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52447426"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447426"
+id_materia: "24689754"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "179"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 02/12/2026
 

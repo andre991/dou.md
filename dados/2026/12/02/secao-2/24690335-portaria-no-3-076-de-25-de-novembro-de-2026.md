@@ -1,15 +1,20 @@
 ---
-id: "52448909"
-id_materia: "24690335"
-titulo: "Portaria Nº  3.076, DE 25 DE novembro DE 2026"
+id: "dou:52448909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº  3.076, DE 25 DE novembro DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448909"
+id_materia: "24690335"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "26"
-orgao: "Ministério da Educação/Universidade Federal Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

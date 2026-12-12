@@ -1,15 +1,20 @@
 ---
-id: "52502752"
-id_materia: "24698588"
-titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 170032"
+id: "dou:52502752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 170032"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502752"
+id_materia: "24698588"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "107"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Contratações e Unidades Descentralizadas/Superintendência Regional de Administração no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

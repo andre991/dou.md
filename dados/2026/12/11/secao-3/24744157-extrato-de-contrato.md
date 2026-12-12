@@ -1,15 +1,20 @@
 ---
-id: "52614764"
-id_materia: "24744157"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52614764"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE CUBATI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614764"
+id_materia: "24744157"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "264"
-orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE CUBATI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52589750"
-id_materia: "24734863"
-titulo: "PORTARIA GM/MMA Nº 1.851, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589750"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MMA Nº 1.851, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
+resumo: "Reconhece o Mosaico Veadeiros-Paranã, no Estado de Goiás, e institui o seu Conselho Consultivo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589750"
+id_materia: "24734863"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "114"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
 ementa: "Reconhece o Mosaico Veadeiros-Paranã, no Estado de Goiás, e institui o seu Conselho Consultivo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52474401"
-id_materia: "24696024"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52474401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Pimenteiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=281"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474401"
+id_materia: "24696024"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "281"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Pimenteiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=281"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

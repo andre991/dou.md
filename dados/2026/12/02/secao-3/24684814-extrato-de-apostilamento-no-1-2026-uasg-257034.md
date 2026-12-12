@@ -1,15 +1,20 @@
 ---
-id: "52454961"
-id_materia: "24684814"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 257034"
+id: "dou:52454961"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 257034"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454961"
+id_materia: "24684814"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "184"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

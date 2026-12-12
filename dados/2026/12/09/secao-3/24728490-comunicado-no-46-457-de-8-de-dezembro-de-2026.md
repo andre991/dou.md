@@ -1,16 +1,22 @@
 ---
-id: "52566929"
-id_materia: "24728490"
-titulo: "COMUNICADO Nº 46.457, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.457, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de dezembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566929"
+id_materia: "24728490"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "219"
-orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de dezembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 09/12/2026
 

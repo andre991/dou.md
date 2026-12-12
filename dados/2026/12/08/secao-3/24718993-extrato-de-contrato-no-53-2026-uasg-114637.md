@@ -1,15 +1,20 @@
 ---
-id: "52535623"
-id_materia: "24718993"
-titulo: "EXTRATO DE CONTRATO Nº 53/2026 - UASG 114637"
+id: "dou:52535623"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 53/2026 - UASG 114637"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535623"
+id_materia: "24718993"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "133"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

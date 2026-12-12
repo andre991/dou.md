@@ -1,15 +1,20 @@
 ---
-id: "52436699"
-id_materia: "24684554"
-titulo: "DESPACHO SSO-ANP Nº 1.842, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52436699"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO SSO-ANP Nº 1.842, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Segurança Operacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436699"
+id_materia: "24684554"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "151"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Segurança Operacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

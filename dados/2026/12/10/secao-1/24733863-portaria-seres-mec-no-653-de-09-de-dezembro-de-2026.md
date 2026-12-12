@@ -1,15 +1,20 @@
 ---
-id: "52587215"
-id_materia: "24733863"
-titulo: "PORTARIA SERES/MEC Nº 653, DE 09 de dezembro de 2026"
+id: "dou:52587215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERES/MEC Nº 653, DE 09 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587215"
+id_materia: "24733863"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "76"
-orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

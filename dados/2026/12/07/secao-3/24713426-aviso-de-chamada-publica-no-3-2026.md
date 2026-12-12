@@ -1,15 +1,20 @@
 ---
-id: "52518382"
-id_materia: "24713426"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 3/2026"
+id: "dou:52518382"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 3/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Vista Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518382"
+id_materia: "24713426"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "250"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Vista Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 07/12/2026
 

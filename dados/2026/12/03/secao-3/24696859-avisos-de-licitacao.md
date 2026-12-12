@@ -1,15 +1,20 @@
 ---
-id: "52478259"
-id_materia: "24696859"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52478259"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Porciuncula"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478259"
+id_materia: "24696859"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "287"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Porciuncula"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

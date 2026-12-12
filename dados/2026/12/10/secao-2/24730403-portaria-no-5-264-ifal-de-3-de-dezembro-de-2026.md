@@ -1,15 +1,20 @@
 ---
-id: "52580165"
-id_materia: "24730403"
-titulo: "PORTARIA Nº 5.264/IFAL, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52580165"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.264/IFAL, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Alagoas/Campus Santana de Ipanema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580165"
+id_materia: "24730403"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "17"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Alagoas/Campus Santana de Ipanema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

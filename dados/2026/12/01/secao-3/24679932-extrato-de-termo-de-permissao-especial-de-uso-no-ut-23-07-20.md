@@ -1,15 +1,20 @@
 ---
-id: "52416920"
-id_materia: "24679932"
-titulo: "EXTRATO DE TERMO DE PERMISSÃO ESPECIAL DE USO Nº UT/23-07/2026"
+id: "dou:52416920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE TERMO DE PERMISSÃO ESPECIAL DE USO Nº UT/23-07/2026"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416920"
+id_materia: "24679932"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "135"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 01/12/2026
 

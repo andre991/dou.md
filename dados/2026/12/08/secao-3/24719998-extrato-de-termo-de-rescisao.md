@@ -1,15 +1,20 @@
 ---
-id: "52538410"
-id_materia: "24719998"
-titulo: "EXTRATO DE TERMO DE RESCISÃO"
+id: "dou:52538410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538410"
+id_materia: "24719998"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "106"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

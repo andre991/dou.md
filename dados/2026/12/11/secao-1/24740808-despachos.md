@@ -1,15 +1,20 @@
 ---
-id: "52610360"
-id_materia: "24740808"
-titulo: "DESPACHOS"
+id: "dou:52610360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação/Diretoria de Auditoria, Fiscalização e Normalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610360"
+id_materia: "24740808"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "129"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação/Diretoria de Auditoria, Fiscalização e Normalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

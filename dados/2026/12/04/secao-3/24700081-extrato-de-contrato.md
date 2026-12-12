@@ -1,15 +1,20 @@
 ---
-id: "52493751"
-id_materia: "24700081"
-titulo: "EXTRATO   DE CONTRATO"
+id: "dou:52493751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO   DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Monteirópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493751"
+id_materia: "24700081"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "188"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Monteirópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52491854"
-id_materia: "24699187"
-titulo: "ATO DECLARATÓRIO EXECUTIVO COANA N° 154, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52491854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO COANA N° 154, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
+resumo: "Exclui do Programa Brasileiro de Operador Econômico Autorizado as pessoas jurídicas que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491854"
+id_materia: "24699187"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "63"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
 ementa: "Exclui do Programa Brasileiro de Operador Econômico Autorizado as pessoas jurídicas que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52493727"
-id_materia: "24699058"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52493727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Osvaldo Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493727"
+id_materia: "24699058"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "254"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Osvaldo Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

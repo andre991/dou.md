@@ -1,15 +1,20 @@
 ---
-id: "52565081"
-id_materia: "24727293"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52565081"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lages"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=290"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565081"
+id_materia: "24727293"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "290"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Lages"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=290"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

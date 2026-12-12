@@ -1,15 +1,20 @@
 ---
-id: "52516990"
-id_materia: "24699251"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52516990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Sergipe/PREFEITURA MUNICIPAL DE NOSSA SENHORA APARECIDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516990"
+id_materia: "24699251"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "262"
-orgao: "Prefeituras/Estado de Sergipe/PREFEITURA MUNICIPAL DE NOSSA SENHORA APARECIDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 07/12/2026
 

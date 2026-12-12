@@ -1,15 +1,20 @@
 ---
-id: "52546170"
-id_materia: "24723781"
-titulo: "EDITAL DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546170"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546170"
+id_materia: "24723781"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "177"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 08/12/2026
 

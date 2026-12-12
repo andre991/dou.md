@@ -1,15 +1,20 @@
 ---
-id: "52450533"
-id_materia: "24691146"
-titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52450533"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450533"
+id_materia: "24691146"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "96"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

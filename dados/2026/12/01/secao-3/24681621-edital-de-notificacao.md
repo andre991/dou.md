@@ -1,15 +1,20 @@
 ---
-id: "52421458"
-id_materia: "24681621"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52421458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/3ª Brigada de Infantaria Mecanizada/3º Esquadrão de Cavalaria Mecanizado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421458"
+id_materia: "24681621"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/3ª Brigada de Infantaria Mecanizada/3º Esquadrão de Cavalaria Mecanizado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

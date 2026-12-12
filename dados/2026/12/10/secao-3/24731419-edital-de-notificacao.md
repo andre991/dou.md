@@ -1,15 +1,20 @@
 ---
-id: "52581132"
-id_materia: "24731419"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52581132"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581132"
+id_materia: "24731419"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "135"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

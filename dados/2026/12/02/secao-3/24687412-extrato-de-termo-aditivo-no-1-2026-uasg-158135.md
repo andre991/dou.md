@@ -1,15 +1,20 @@
 ---
-id: "52453833"
-id_materia: "24687412"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158135"
+id: "dou:52453833"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158135"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453833"
+id_materia: "24687412"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "74"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

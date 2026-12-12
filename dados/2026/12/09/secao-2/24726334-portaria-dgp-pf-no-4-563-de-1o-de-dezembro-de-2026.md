@@ -1,15 +1,20 @@
 ---
-id: "52562257"
-id_materia: "24726334"
-titulo: "PORTARIA DGP/PF Nº 4.563, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52562257"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF Nº 4.563, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562257"
+id_materia: "24726334"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "45"
-orgao: "Ministério da Justiça/Polícia Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52422692"
-id_materia: "24681382"
-titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+id: "dou:52422692"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422692"
+id_materia: "24681382"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "197"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 01/12/2026
 

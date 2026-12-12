@@ -1,15 +1,20 @@
 ---
-id: "52540120"
-id_materia: "24720846"
-titulo: "PORTARIA DG/PF Nº 840, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52540120"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/PF Nº 840, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540120"
+id_materia: "24720846"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "33"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

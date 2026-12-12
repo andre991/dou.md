@@ -1,15 +1,20 @@
 ---
-id: "52427465"
-id_materia: "24683910"
-titulo: "EDITAL Nº 41, DE 30 de novembro de 2026"
+id: "dou:52427465"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 41, DE 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul/Pró-Reitoria de Gestão de Pessoas/Departamento de Desenvolvimento e Gestão de Pessoas/Divisão de Concursos Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427465"
+id_materia: "24683910"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Sul/Pró-Reitoria de Gestão de Pessoas/Departamento de Desenvolvimento e Gestão de Pessoas/Divisão de Concursos Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 01/12/2026
 

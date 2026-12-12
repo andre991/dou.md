@@ -1,15 +1,20 @@
 ---
-id: "52600041"
-id_materia: "24734113"
-titulo: "AVISO DE INEXIGIBILIDADE de licitação Nº 16/2024"
+id: "dou:52600041"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE INEXIGIBILIDADE de licitação Nº 16/2024"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600041"
+id_materia: "24734113"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

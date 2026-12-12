@@ -1,15 +1,20 @@
 ---
-id: "52488773"
-id_materia: "24657704"
-titulo: "DECISÃO Nº 83, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52488773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 83, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação do Serviço Nacional de Proteção de Cultivares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488773"
+id_materia: "24657704"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "41"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação do Serviço Nacional de Proteção de Cultivares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 04/12/2026
 

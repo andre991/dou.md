@@ -1,15 +1,20 @@
 ---
-id: "52577941"
-id_materia: "24730483"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52577941"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Chefia-Geral dos Serviços/Divisão de Serviços Gerais/Seção de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577941"
+id_materia: "24730483"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Chefia-Geral dos Serviços/Divisão de Serviços Gerais/Seção de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52576855"
-id_materia: "24730669"
-titulo: "EXTRATO DE AQUISIÇÃO DE MATERIAL DE LIMPEZA Nº 112/2026 - UASG 160161"
+id: "dou:52576855"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE AQUISIÇÃO DE MATERIAL DE LIMPEZA Nº 112/2026 - UASG 160161"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/22ª Brigada de Infantaria de Selva/2º Batalhão de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576855"
+id_materia: "24730669"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/22ª Brigada de Infantaria de Selva/2º Batalhão de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

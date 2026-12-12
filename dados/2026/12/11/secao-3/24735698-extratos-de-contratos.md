@@ -1,15 +1,20 @@
 ---
-id: "52602297"
-id_materia: "24735698"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52602297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602297"
+id_materia: "24735698"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "263"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

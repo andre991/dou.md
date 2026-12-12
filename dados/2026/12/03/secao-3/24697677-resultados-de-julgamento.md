@@ -1,15 +1,20 @@
 ---
-id: "52478396"
-id_materia: "24697677"
-titulo: "RESULTADOs DE JULGAMENTO"
+id: "dou:52478396"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADOs DE JULGAMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478396"
+id_materia: "24697677"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "14"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 03/12/2026
 

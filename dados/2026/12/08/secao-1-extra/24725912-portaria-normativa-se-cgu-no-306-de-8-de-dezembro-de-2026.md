@@ -1,16 +1,22 @@
 ---
-id: "52561053"
-id_materia: "24725912"
-titulo: "PORTARIA NORMATIVA SE/CGU Nº 306, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52561053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA NORMATIVA SE/CGU Nº 306, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Controladoria-Geral da União/Secretaria Executiva"
+resumo: "Institui o CGU de Portas Abertas, como atividade de extensão institucional integrante do Programa Educação Cidadã, e estabelece diretrizes para sua implementação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561053"
+id_materia: "24725912"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "10"
-orgao: "Controladoria-Geral da União/Secretaria Executiva"
 ementa: "Institui o CGU de Portas Abertas, como atividade de extensão institucional integrante do Programa Educação Cidadã, e estabelece diretrizes para sua implementação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

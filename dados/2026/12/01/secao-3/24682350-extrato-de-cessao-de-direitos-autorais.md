@@ -1,15 +1,20 @@
 ---
-id: "52423043"
-id_materia: "24682350"
-titulo: "EXTRATO DE CESSÃO DE DIREITOS AUTORAIS"
+id: "dou:52423043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão"
+titulo: "EXTRATO DE CESSÃO DE DIREITOS AUTORAIS"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423043"
+id_materia: "24682350"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão — DOU 01/12/2026
 

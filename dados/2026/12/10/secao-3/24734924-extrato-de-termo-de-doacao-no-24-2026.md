@@ -1,15 +1,20 @@
 ---
-id: "52590179"
-id_materia: "24734924"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 24/2026"
+id: "dou:52590179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 24/2026"
+data: "2026-12-10"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/Diretoria de Engenharia e Patrimônio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590179"
+id_materia: "24734924"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/Diretoria de Engenharia e Patrimônio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

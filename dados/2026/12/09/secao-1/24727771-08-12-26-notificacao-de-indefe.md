@@ -1,15 +1,20 @@
 ---
-id: "52565991"
-id_materia: "24727771"
-titulo: "08.12.26 - Notificacao de Indefe"
+id: "dou:52565991"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "08.12.26 - Notificacao de Indefe"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565991"
+id_materia: "24727771"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "141"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

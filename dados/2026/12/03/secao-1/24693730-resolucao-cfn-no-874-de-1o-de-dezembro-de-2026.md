@@ -1,16 +1,22 @@
 ---
-id: "52471656"
-id_materia: "24693730"
-titulo: "RESOLUÇÃO CFN Nº 874, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52471656"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFN Nº 874, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
+resumo: "Fixa os valores de anuidades devidas pelos profissionais ao Conselho Regional de Nutrição da 9ª Região (CRN-9), para o exercício de 2027, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=325"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471656"
+id_materia: "24693730"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "325"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
 ementa: "Fixa os valores de anuidades devidas pelos profissionais ao Conselho Regional de Nutrição da 9ª Região (CRN-9), para o exercício de 2027, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=325"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

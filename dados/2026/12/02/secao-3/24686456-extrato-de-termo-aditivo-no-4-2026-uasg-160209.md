@@ -1,15 +1,20 @@
 ---
-id: "52451700"
-id_materia: "24686456"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160209"
+id: "dou:52451700"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160209"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451700"
+id_materia: "24686456"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

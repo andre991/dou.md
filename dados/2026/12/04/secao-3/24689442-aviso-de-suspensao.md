@@ -1,15 +1,20 @@
 ---
-id: "52488206"
-id_materia: "24689442"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52488206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VARGEM GRANDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488206"
+id_materia: "24689442"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "209"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VARGEM GRANDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 04/12/2026
 

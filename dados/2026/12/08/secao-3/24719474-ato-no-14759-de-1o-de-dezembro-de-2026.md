@@ -1,15 +1,20 @@
 ---
-id: "52537317"
-id_materia: "24719474"
-titulo: "ATO Nº 14759, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52537317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 14759, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537317"
+id_materia: "24719474"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "10"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52517410"
-id_materia: "24715183"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52517410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Entrega"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Arroz e Feijão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517410"
+id_materia: "24715183"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Arroz e Feijão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Entrega — DOU 07/12/2026
 

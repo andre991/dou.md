@@ -1,15 +1,20 @@
 ---
-id: "52545447"
-id_materia: "24723658"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52545447"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Diretoria do Foro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545447"
+id_materia: "24723658"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "170"
-orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Diretoria do Foro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 08/12/2026
 

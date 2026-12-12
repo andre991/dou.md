@@ -1,15 +1,20 @@
 ---
-id: "52416208"
-id_materia: "24679688"
-titulo: "Despacho de 27 de novembro de 2026"
+id: "dou:52416208"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho de 27 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416208"
+id_materia: "24679688"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "35"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

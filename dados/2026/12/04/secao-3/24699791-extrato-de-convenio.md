@@ -1,15 +1,20 @@
 ---
-id: "52493316"
-id_materia: "24699791"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52493316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-04"
+orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=102"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493316"
+id_materia: "24699791"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "102"
-orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=102"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

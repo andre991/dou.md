@@ -1,15 +1,20 @@
 ---
-id: "52507518"
-id_materia: "24701433"
-titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 114625"
+id: "dou:52507518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 23/2026 - UASG 114625"
+data: "2026-12-04"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507518"
+id_materia: "24701433"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "130"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

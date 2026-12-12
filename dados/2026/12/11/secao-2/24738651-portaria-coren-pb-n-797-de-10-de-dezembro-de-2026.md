@@ -1,15 +1,20 @@
 ---
-id: "52609703"
-id_materia: "24738651"
-titulo: "PORTARIA COREN-PB N° 797, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52609703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COREN-PB N° 797, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem da Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609703"
+id_materia: "24738651"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "79"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem da Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

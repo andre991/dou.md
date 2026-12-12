@@ -1,16 +1,22 @@
 ---
-id: "52525734"
-id_materia: "24718628"
-titulo: "PORTARIA GM/MS Nº 12.517, DE 17 DE novembro DE 2026"
+id: "dou:52525734"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.517, DE 17 DE novembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Torna público o código homologado referente ao Identificador Nacional de Equipe - INE da equipe de Saúde da Família Ribeirinha - eSFR, credenciada e cadastrada no Sistema de Cadastro Nacional de Estabelecimentos de Saúde - SCNES."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525734"
+id_materia: "24718628"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "149"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Torna público o código homologado referente ao Identificador Nacional de Equipe - INE da equipe de Saúde da Família Ribeirinha - eSFR, credenciada e cadastrada no Sistema de Cadastro Nacional de Estabelecimentos de Saúde - SCNES."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

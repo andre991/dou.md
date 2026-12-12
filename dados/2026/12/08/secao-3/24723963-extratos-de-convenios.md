@@ -1,15 +1,20 @@
 ---
-id: "52545687"
-id_materia: "24723963"
-titulo: "EXTRATOS DE CONVÊNIOS"
+id: "dou:52545687"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATOS DE CONVÊNIOS"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545687"
+id_materia: "24723963"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "142"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 08/12/2026
 

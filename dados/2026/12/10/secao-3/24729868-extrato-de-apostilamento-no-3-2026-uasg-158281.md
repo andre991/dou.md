@@ -1,15 +1,20 @@
 ---
-id: "52593639"
-id_materia: "24729868"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 158281"
+id: "dou:52593639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 158281"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Campina Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593639"
+id_materia: "24729868"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "45"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Campina Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

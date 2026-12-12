@@ -1,15 +1,20 @@
 ---
-id: "52494310"
-id_materia: "24700384"
-titulo: "EXTRATO DE ACORDO"
+id: "dou:52494310"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494310"
+id_materia: "24700384"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

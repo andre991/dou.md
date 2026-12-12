@@ -1,16 +1,22 @@
 ---
-id: "52618279"
-id_materia: "24744292"
-titulo: "Portaria GM/ms Nº 12.721, DE 10 DE dezembro DE 2026"
+id: "dou:52618279"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.721, DE 10 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Dispõe sobre a delegação de competência ao Secretário de Atenção Especializada à Saúde para a celebração de Termos de Doação e Transferência relativos aos bens móveis integrantes do acervo patrimonial dos hospitais federais cuja gestão tenha sido descentralizada."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618279"
+id_materia: "24744292"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Dispõe sobre a delegação de competência ao Secretário de Atenção Especializada à Saúde para a celebração de Termos de Doação e Transferência relativos aos bens móveis integrantes do acervo patrimonial dos hospitais federais cuja gestão tenha sido descentralizada."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

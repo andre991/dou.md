@@ -1,16 +1,22 @@
 ---
-id: "52567703"
-id_materia: "24728874"
-titulo: "PORTARIA MCID Nº 1.670, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52567703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.670, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga o resultado do processo de seleção de propostas de operação de crédito do Programa de Atendimento Habitacional através do Poder Público - Pró-Moradia, operado com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567703"
+id_materia: "24728874"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "8"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga o resultado do processo de seleção de propostas de operação de crédito do Programa de Atendimento Habitacional através do Poder Público - Pró-Moradia, operado com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

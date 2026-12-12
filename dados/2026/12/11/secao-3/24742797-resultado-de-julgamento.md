@@ -1,15 +1,20 @@
 ---
-id: "52611091"
-id_materia: "24742797"
-titulo: "RESULTADO de JULGAMENTO"
+id: "dou:52611091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Leilão"
+titulo: "RESULTADO de JULGAMENTO"
+data: "2026-12-11"
+orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611091"
+id_materia: "24742797"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "7"
-orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Leilão — DOU 11/12/2026
 

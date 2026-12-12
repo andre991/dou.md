@@ -1,15 +1,20 @@
 ---
-id: "52446083"
-id_materia: "24682967"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52446083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Tijucas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446083"
+id_materia: "24682967"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "310"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Tijucas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

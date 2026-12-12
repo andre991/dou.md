@@ -1,15 +1,20 @@
 ---
-id: "52515216"
-id_materia: "24714142"
-titulo: "PORTARIA DE PESSOAL SEST/MGI Nº 14.657, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52515216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SEST/MGI Nº 14.657, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515216"
+id_materia: "24714142"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "44"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

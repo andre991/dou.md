@@ -1,15 +1,20 @@
 ---
-id: "52564397"
-id_materia: "24727445"
-titulo: "PORTARIA MIDR Nº 4.331, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52564397"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MIDR Nº 4.331, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564397"
+id_materia: "24727445"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "44"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

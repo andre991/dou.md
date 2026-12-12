@@ -1,16 +1,22 @@
 ---
-id: "52443060"
-id_materia: "24685303"
-titulo: "PORTARIA CRFa 3 nº 600, de 28 de novembro de 2026"
+id: "dou:52443060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CRFa 3 nº 600, de 28 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fonoaudiologia da 3ª Região"
+resumo: "Anula, de ofício, a inscrição profissional nº CRFa 3-12939 obtida mediante apresentação de diploma falso, no âmbito do Conselho Regional de Fonoaudiologia da 3ª Região."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443060"
+id_materia: "24685303"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "249"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fonoaudiologia da 3ª Região"
 ementa: "Anula, de ofício, a inscrição profissional nº CRFa 3-12939 obtida mediante apresentação de diploma falso, no âmbito do Conselho Regional de Fonoaudiologia da 3ª Região."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

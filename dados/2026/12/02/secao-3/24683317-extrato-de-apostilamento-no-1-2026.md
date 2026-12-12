@@ -1,15 +1,20 @@
 ---
-id: "52435865"
-id_materia: "24683317"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026"
+id: "dou:52435865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435865"
+id_materia: "24683317"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "107"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/EBSERH - Filial Hospital Universitário da Universidade Federal do Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

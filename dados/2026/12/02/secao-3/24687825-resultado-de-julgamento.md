@@ -1,15 +1,20 @@
 ---
-id: "52443684"
-id_materia: "24687825"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52443684"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Peixoto de Azevedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443684"
+id_materia: "24687825"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "263"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Peixoto de Azevedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

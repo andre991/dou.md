@@ -1,15 +1,20 @@
 ---
-id: "52562470"
-id_materia: "24726465"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52562470"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Instituto de Aplicações Operacionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562470"
+id_materia: "24726465"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "16"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Instituto de Aplicações Operacionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

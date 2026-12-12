@@ -1,15 +1,20 @@
 ---
-id: "52471418"
-id_materia: "24693162"
-titulo: "Extrato DE CONTRATO"
+id: "dou:52471418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de José de Freitas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471418"
+id_materia: "24693162"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "280"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de José de Freitas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

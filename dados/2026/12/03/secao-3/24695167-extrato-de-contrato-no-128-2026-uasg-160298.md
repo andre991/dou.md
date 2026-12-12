@@ -1,15 +1,20 @@
 ---
-id: "52483904"
-id_materia: "24695167"
-titulo: "EXTRATO DE CONTRATO Nº 128/2026 - UASG 160298"
+id: "dou:52483904"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 128/2026 - UASG 160298"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483904"
+id_materia: "24695167"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

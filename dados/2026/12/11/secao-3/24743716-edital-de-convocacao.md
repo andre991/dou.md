@@ -1,15 +1,20 @@
 ---
-id: "52613185"
-id_materia: "24743716"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52613185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/FEDERAÇÃO NACIONAL DOS TRABALHADORES NAS INDÚSTRIAS DA CONSTRUÇÃO PESADA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613185"
+id_materia: "24743716"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "200"
-orgao: "Ineditoriais/FEDERAÇÃO NACIONAL DOS TRABALHADORES NAS INDÚSTRIAS DA CONSTRUÇÃO PESADA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 11/12/2026
 

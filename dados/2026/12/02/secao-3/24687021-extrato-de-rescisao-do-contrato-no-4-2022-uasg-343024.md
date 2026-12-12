@@ -1,15 +1,20 @@
 ---
-id: "52451715"
-id_materia: "24687021"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 4/2022 - UASG 343024"
+id: "dou:52451715"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 4/2022 - UASG 343024"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Centro Cultural Sítio Burle Marx"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451715"
+id_materia: "24687021"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "27"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Centro Cultural Sítio Burle Marx"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 02/12/2026
 

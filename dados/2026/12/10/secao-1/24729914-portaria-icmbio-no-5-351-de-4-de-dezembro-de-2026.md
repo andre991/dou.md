@@ -1,16 +1,22 @@
 ---
-id: "52579553"
-id_materia: "24729914"
-titulo: "PORTARIA ICMBIO Nº 5.351, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52579553"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ICMBIO Nº 5.351, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+resumo: "Cria a Reserva Particular do Patrimônio Natural - RPPN Castanheira (processo ICMBio nº 02070.009185/2024-03)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579553"
+id_materia: "24729914"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "114"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 ementa: "Cria a Reserva Particular do Patrimônio Natural - RPPN Castanheira (processo ICMBio nº 02070.009185/2024-03)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

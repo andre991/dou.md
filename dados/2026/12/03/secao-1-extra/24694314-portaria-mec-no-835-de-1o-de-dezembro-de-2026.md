@@ -1,16 +1,22 @@
 ---
-id: "52469185"
-id_materia: "24694314"
-titulo: "PORTARIA MEC Nº 835, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52469185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 835, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Institui o Processo Administrativo de Apuração de Responsabilidade - PAAR, de natureza sancionadora, para avaliar a conduta de licitantes e contratados, no âmbito do Ministério da Educação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469185"
+id_materia: "24694314"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "14"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Institui o Processo Administrativo de Apuração de Responsabilidade - PAAR, de natureza sancionadora, para avaliar a conduta de licitantes e contratados, no âmbito do Ministério da Educação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

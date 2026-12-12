@@ -1,15 +1,20 @@
 ---
-id: "52435784"
-id_materia: "24683994"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52435784"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/9ª Superintendência Regional  de Goiánia/Secretaria Regional de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=155"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435784"
+id_materia: "24683994"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "155"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/9ª Superintendência Regional  de Goiánia/Secretaria Regional de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=155"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 02/12/2026
 

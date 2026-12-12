@@ -1,15 +1,20 @@
 ---
-id: "52452573"
-id_materia: "24685068"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52452573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 12-SRE-AM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452573"
+id_materia: "24685068"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "196"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 12-SRE-AM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

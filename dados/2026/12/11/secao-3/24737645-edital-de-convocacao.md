@@ -1,15 +1,20 @@
 ---
-id: "52612072"
-id_materia: "24737645"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52612072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/UNIÃO NACIONAL DOS SERVIDORES PÚBLICOS CIVIS DO BRASIL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612072"
+id_materia: "24737645"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "204"
-orgao: "Ineditoriais/UNIÃO NACIONAL DOS SERVIDORES PÚBLICOS CIVIS DO BRASIL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 11/12/2026
 

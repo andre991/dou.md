@@ -1,15 +1,20 @@
 ---
-id: "52448622"
-id_materia: "24689663"
-titulo: "EXTRATO DE CONTRATO Nº 3/2026"
+id: "dou:52448622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 3/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448622"
+id_materia: "24689663"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "241"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

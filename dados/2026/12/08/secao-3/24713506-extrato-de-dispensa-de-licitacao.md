@@ -1,15 +1,20 @@
 ---
-id: "52536434"
-id_materia: "24713506"
-titulo: "Extrato de dispensa de licitação"
+id: "dou:52536434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "Extrato de dispensa de licitação"
+data: "2026-12-08"
+orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536434"
+id_materia: "24713506"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "180"
-orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 08/12/2026
 

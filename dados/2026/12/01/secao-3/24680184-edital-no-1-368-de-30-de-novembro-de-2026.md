@@ -1,15 +1,20 @@
 ---
-id: "52417641"
-id_materia: "24680184"
-titulo: "EDITAL Nº 1.368, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52417641"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1.368, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Tecnologia/Escola de Química"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417641"
+id_materia: "24680184"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "69"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Tecnologia/Escola de Química"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

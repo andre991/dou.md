@@ -1,15 +1,20 @@
 ---
-id: "52523039"
-id_materia: "24717705"
-titulo: "SOLUÇÃO DE CONSULTA Nº 228, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52523039"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 228, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523039"
+id_materia: "24717705"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "106"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 07/12/2026
 

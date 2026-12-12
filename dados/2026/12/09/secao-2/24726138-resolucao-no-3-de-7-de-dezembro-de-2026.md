@@ -1,15 +1,20 @@
 ---
-id: "52561725"
-id_materia: "24726138"
-titulo: "RESOLUÇÃO Nº 3, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52561725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 3, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Conselho Deliberativo do Programa de Proteção aos Defensores dos Direitos Humanos, Comunicad. e Ambientalistas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561725"
+id_materia: "24726138"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "12"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Conselho Deliberativo do Programa de Proteção aos Defensores dos Direitos Humanos, Comunicad. e Ambientalistas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

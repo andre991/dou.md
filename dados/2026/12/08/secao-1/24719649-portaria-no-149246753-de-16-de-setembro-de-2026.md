@@ -1,15 +1,20 @@
 ---
-id: "52537644"
-id_materia: "24719649"
-titulo: "PORTARIA Nº 149246753, de 16 DE SETEMBRO DE 2026"
+id: "dou:52537644"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 149246753, de 16 DE SETEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537644"
+id_materia: "24719649"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "119"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Polícia Administrativa/Coordenação-Geral de Controle de Serviços e Produtos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

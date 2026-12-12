@@ -1,16 +1,22 @@
 ---
-id: "52434691"
-id_materia: "24684343"
-titulo: "DECRETO Nº 13.185, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52434691"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.185, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Atos do Poder Executivo"
+resumo: "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Estiva dos Cotós, localizados no Município de Cachoeira Grande, Estado do Maranhão."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52434691"
+id_materia: "24684343"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "3"
-orgao: "Atos do Poder Executivo"
 ementa: "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Estiva dos Cotós, localizados no Município de Cachoeira Grande, Estado do Maranhão."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 01/12/2026
 

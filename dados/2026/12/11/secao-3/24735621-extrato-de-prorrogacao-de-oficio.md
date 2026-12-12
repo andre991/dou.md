@@ -1,15 +1,20 @@
 ---
-id: "52622265"
-id_materia: "24735621"
-titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+id: "dou:52622265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+data: "2026-12-11"
+orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Pessoa Idosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622265"
+id_materia: "24735621"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "37"
-orgao: "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Pessoa Idosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

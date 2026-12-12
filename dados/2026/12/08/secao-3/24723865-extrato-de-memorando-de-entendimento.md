@@ -1,15 +1,20 @@
 ---
-id: "52545636"
-id_materia: "24723865"
-titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+id: "dou:52545636"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Memorando de Entendimento"
+titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545636"
+id_materia: "24723865"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "34"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Memorando de Entendimento — DOU 08/12/2026
 

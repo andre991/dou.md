@@ -1,15 +1,20 @@
 ---
-id: "52601394"
-id_materia: "24699374"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52601394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Bernardo do Campo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601394"
+id_materia: "24699374"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "289"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Bernardo do Campo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 11/12/2026
 

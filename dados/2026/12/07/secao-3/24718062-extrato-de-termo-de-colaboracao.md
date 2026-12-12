@@ -1,15 +1,20 @@
 ---
-id: "52527661"
-id_materia: "24718062"
-titulo: "EXTRATO DE TERMO DE COLABORAÇÃO"
+id: "dou:52527661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE COLABORAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527661"
+id_materia: "24718062"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "105"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 07/12/2026
 

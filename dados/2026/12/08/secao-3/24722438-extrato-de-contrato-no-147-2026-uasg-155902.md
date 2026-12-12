@@ -1,15 +1,20 @@
 ---
-id: "52548673"
-id_materia: "24722438"
-titulo: "EXTRATO DE CONTRATO Nº 147/2026 - UASG 155902"
+id: "dou:52548673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 147/2026 - UASG 155902"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/FILIAL HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO PARANÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548673"
+id_materia: "24722438"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "81"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/FILIAL HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO PARANÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52540999"
-id_materia: "24721212"
-titulo: "EDITAL Nº 10, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52540999"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 10, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540999"
+id_materia: "24721212"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "92"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

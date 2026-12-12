@@ -1,15 +1,20 @@
 ---
-id: "52421029"
-id_materia: "24681417"
-titulo: "EDITAL Nº 3/2026 - SUPES-SC/U-AJG-TCFA-SC"
+id: "dou:52421029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 3/2026 - SUPES-SC/U-AJG-TCFA-SC"
+data: "2026-12-01"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421029"
+id_materia: "24681417"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "100"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

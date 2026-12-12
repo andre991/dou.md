@@ -1,15 +1,20 @@
 ---
-id: "52521736"
-id_materia: "24717168"
-titulo: "Portarias  Nº 479, DE 2 DEZEMBRO DE 2026"
+id: "dou:52521736"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Portarias  Nº 479, DE 2 DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521736"
+id_materia: "24717168"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "50"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 07/12/2026
 

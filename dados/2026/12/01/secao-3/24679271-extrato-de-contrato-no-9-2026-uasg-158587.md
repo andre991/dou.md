@@ -1,15 +1,20 @@
 ---
-id: "52428371"
-id_materia: "24679271"
-titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 158587"
+id: "dou:52428371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 158587"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Ilhéus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428371"
+id_materia: "24679271"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Ilhéus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

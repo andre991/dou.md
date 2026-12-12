@@ -1,15 +1,20 @@
 ---
-id: "52520145"
-id_materia: "24716370"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52520145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal de Campina Grande/Centro de Educação e Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520145"
+id_materia: "24716370"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "50"
-orgao: "Ministério da Educação/Universidade Federal de Campina Grande/Centro de Educação e Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 07/12/2026
 

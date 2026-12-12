@@ -1,15 +1,20 @@
 ---
-id: "52607314"
-id_materia: "24737841"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52607314"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Sebastião do Anta"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607314"
+id_materia: "24737841"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "250"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Sebastião do Anta"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

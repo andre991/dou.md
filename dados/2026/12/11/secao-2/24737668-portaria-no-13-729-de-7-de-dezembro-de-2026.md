@@ -1,15 +1,20 @@
 ---
-id: "52606945"
-id_materia: "24737668"
-titulo: "PORTARIA Nº 13.729, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52606945"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 13.729, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606945"
+id_materia: "24737668"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

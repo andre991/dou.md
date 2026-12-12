@@ -1,15 +1,20 @@
 ---
-id: "52580763"
-id_materia: "24712738"
-titulo: "PORTARIA TRE-BA N° 1.874, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52580763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA TRE-BA N° 1.874, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580763"
+id_materia: "24712738"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "62"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

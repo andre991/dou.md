@@ -1,16 +1,22 @@
 ---
-id: "52495498"
-id_materia: "24701112"
-titulo: "Portaria Nº 71, DE 2 DE dezembro DE 2026"
+id: "dou:52495498"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 71, DE 2 DE dezembro DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em São Paulo"
+resumo: "Aquisição, por compra e venda, do imóvel rural denominado Fazenda Água Limpa, com área registrada total de 1.265,2917 hectares, localizado nos municípios de Quatá, João Ramalho e Rancharia, no Estado de São Paulo, para fins de incorporação ao Programa Nacional de Reforma Agrária."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495498"
+id_materia: "24701112"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em São Paulo"
 ementa: "Aquisição, por compra e venda, do imóvel rural denominado Fazenda Água Limpa, com área registrada total de 1.265,2917 hectares, localizado nos municípios de Quatá, João Ramalho e Rancharia, no Estado de São Paulo, para fins de incorporação ao Programa Nacional de Reforma Agrária."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

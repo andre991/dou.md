@@ -1,15 +1,20 @@
 ---
-id: "52465576"
-id_materia: "24680468"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52465576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Angatuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465576"
+id_materia: "24680468"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "293"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Angatuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

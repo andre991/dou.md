@@ -1,15 +1,20 @@
 ---
-id: "52578541"
-id_materia: "24684896"
-titulo: "EXTRATO DO CONVÊNIO Nº 64/2026"
+id: "dou:52578541"
+fonte: "dou"
+categoria: "ato"
 tipo: "Convênio"
+titulo: "EXTRATO DO CONVÊNIO Nº 64/2026"
+data: "2026-12-10"
+orgao: "Governo do Estado/Governo do Estado de Goiás/Secretaria de Estado da Retomada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578541"
+id_materia: "24684896"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "184"
-orgao: "Governo do Estado/Governo do Estado de Goiás/Secretaria de Estado da Retomada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Convênio — DOU 10/12/2026
 

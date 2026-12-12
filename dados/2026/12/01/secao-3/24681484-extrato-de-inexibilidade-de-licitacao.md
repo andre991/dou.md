@@ -1,15 +1,20 @@
 ---
-id: "52421164"
-id_materia: "24681484"
-titulo: "EXTRATO DE INEXIBILIDADE DE LICITAÇÃO"
+id: "dou:52421164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIBILIDADE DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421164"
+id_materia: "24681484"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "75"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 01/12/2026
 

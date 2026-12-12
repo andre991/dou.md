@@ -1,15 +1,20 @@
 ---
-id: "52422232"
-id_materia: "24681936"
-titulo: "EDITAL Nº 30 - INPA/MCTI, DE 30 DE novembro DE 2026"
+id: "dou:52422232"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 30 - INPA/MCTI, DE 30 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422232"
+id_materia: "24681936"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52413892"
-id_materia: "24675309"
-titulo: "PORTARIA STJ/GP N° 976, DE 16 DE NOVEMBRO DE 2026"
+id: "dou:52413892"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STJ/GP N° 976, DE 16 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413892"
+id_materia: "24675309"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "81"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52418512"
-id_materia: "24680109"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52418512"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE FEIRA NOVA/FUNDO MUNICIPAL DE SAÚDE DE FEIRA NOVA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418512"
+id_materia: "24680109"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE FEIRA NOVA/FUNDO MUNICIPAL DE SAÚDE DE FEIRA NOVA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

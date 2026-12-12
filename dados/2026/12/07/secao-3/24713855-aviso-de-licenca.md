@@ -1,15 +1,20 @@
 ---
-id: "52514570"
-id_materia: "24713855"
-titulo: "AVISO DE LICENÇA"
+id: "dou:52514570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "AVISO DE LICENÇA"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514570"
+id_materia: "24713855"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "140"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Fármacos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 07/12/2026
 

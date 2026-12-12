@@ -1,16 +1,22 @@
 ---
-id: "52425374"
-id_materia: "24683277"
-titulo: "Portaria SAES/MS Nº 5.457, DE 30 DE novembro DE 2026"
+id: "dou:52425374"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.457, DE 30 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Associação Veranense de Assistência em Saúde, com sede em Veranópolis (RS)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425374"
+id_materia: "24683277"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "199"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Associação Veranense de Assistência em Saúde, com sede em Veranópolis (RS)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

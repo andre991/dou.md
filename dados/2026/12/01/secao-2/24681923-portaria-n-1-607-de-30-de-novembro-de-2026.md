@@ -1,15 +1,20 @@
 ---
-id: "52422064"
-id_materia: "24681923"
-titulo: "PORTARIA N° 1.607, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52422064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.607, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério das Cidades/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422064"
+id_materia: "24681923"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "8"
-orgao: "Ministério das Cidades/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52545012"
-id_materia: "24723132"
-titulo: "EDITAL Nº 85/2026 - Dipro/Cenpsa/CGS/SNRC-NOTIFICAÇÃO"
+id: "dou:52545012"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 85/2026 - Dipro/Cenpsa/CGS/SNRC-NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545012"
+id_materia: "24723132"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "114"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

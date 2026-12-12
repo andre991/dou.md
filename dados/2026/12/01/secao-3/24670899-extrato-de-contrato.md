@@ -1,15 +1,20 @@
 ---
-id: "52417788"
-id_materia: "24670899"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52417788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE ATALAIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417788"
+id_materia: "24670899"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "162"
-orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE ATALAIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

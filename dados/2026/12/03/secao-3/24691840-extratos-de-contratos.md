@@ -1,15 +1,20 @@
 ---
-id: "52469299"
-id_materia: "24691840"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52469299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469299"
+id_materia: "24691840"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "209"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

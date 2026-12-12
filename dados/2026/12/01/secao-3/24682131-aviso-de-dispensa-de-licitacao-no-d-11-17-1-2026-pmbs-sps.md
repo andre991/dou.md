@@ -1,15 +1,20 @@
 ---
-id: "52423814"
-id_materia: "24682131"
-titulo: "Aviso de Dispensa de Licitação Nº D-11.17.1/2026-PMBS/SPS"
+id: "dou:52423814"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "Aviso de Dispensa de Licitação Nº D-11.17.1/2026-PMBS/SPS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423814"
+id_materia: "24682131"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "170"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 01/12/2026
 

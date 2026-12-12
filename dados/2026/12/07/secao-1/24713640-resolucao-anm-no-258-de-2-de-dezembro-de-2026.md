@@ -1,16 +1,22 @@
 ---
-id: "52514069"
-id_materia: "24713640"
-titulo: "Resolução ANM Nº 258, DE 2 DE dezembro DE 2026"
+id: "dou:52514069"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução ANM Nº 258, DE 2 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+resumo: "Dispõe sobre os critérios para disponibilização, utilização, gestão e controle dos serviços de telefonia móvel institucional e dos respectivos aparelhos celulares no âmbito da Agência Nacional de Mineração - ANM."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514069"
+id_materia: "24713640"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "124"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 ementa: "Dispõe sobre os critérios para disponibilização, utilização, gestão e controle dos serviços de telefonia móvel institucional e dos respectivos aparelhos celulares no âmbito da Agência Nacional de Mineração - ANM."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

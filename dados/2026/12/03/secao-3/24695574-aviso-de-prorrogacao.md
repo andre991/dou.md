@@ -1,15 +1,20 @@
 ---
-id: "52471548"
-id_materia: "24695574"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52471548"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Padre Paraíso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471548"
+id_materia: "24695574"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "255"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Padre Paraíso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

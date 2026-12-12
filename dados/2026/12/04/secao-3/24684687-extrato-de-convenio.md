@@ -1,15 +1,20 @@
 ---
-id: "52490894"
-id_materia: "24684687"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52490894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490894"
+id_materia: "24684687"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "106"
-orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

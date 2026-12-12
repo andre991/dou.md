@@ -1,15 +1,20 @@
 ---
-id: "52614716"
-id_materia: "24744163"
-titulo: "PORTARIA DE PESSOAL SE/MS Nº 5.710, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52614716"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/MS Nº 5.710, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614716"
+id_materia: "24744163"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "56"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

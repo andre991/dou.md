@@ -1,15 +1,20 @@
 ---
-id: "52608728"
-id_materia: "24738465"
-titulo: "Edital PROGESP nº 122/2026 de 10 de dezembro de 2026"
+id: "dou:52608728"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "Edital PROGESP nº 122/2026 de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608728"
+id_materia: "24738465"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "97"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 11/12/2026
 

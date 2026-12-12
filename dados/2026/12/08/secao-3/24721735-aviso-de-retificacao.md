@@ -1,15 +1,20 @@
 ---
-id: "52541962"
-id_materia: "24721735"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52541962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541962"
+id_materia: "24721735"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "60"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 08/12/2026
 

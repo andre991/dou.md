@@ -1,16 +1,22 @@
 ---
-id: "52423388"
-id_materia: "24668549"
-titulo: "RESOLUÇÃO CFT Nº 299, DE 18 DE novembro DE 2026"
+id: "dou:52423388"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFT Nº 299, DE 18 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS"
+resumo: "Altera a Resolução-CFT nº 88, de 6 de dezembro de 2019, para revogar o art. 6º, reorganizar a numeração dos dispositivos subsequentes e acrescentar os arts. 7º-A a 7º-I, que dispõe sobre o parcelamento dos débitos de anuidades existentes, inscrição em dívida ativa e disposições gerais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423388"
+id_materia: "24668549"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "219"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS"
 ementa: "Altera a Resolução-CFT nº 88, de 6 de dezembro de 2019, para revogar o art. 6º, reorganizar a numeração dos dispositivos subsequentes e acrescentar os arts. 7º-A a 7º-I, que dispõe sobre o parcelamento dos débitos de anuidades existentes, inscrição em dívida ativa e disposições gerais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

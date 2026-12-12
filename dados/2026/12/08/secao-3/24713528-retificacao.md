@@ -1,15 +1,20 @@
 ---
-id: "52540981"
-id_materia: "24713528"
-titulo: "RETIFICAÇÃO"
+id: "dou:52540981"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Curuá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540981"
+id_materia: "24713528"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "221"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Curuá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 08/12/2026
 

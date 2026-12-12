@@ -1,15 +1,20 @@
 ---
-id: "52488293"
-id_materia: "24686938"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52488293"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488293"
+id_materia: "24686938"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "248"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

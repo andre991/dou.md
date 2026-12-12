@@ -1,15 +1,20 @@
 ---
-id: "52492103"
-id_materia: "24669837"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52492103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Pacajá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492103"
+id_materia: "24669837"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "226"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Pacajá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

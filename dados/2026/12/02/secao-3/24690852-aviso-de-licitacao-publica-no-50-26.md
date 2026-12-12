@@ -1,15 +1,20 @@
 ---
-id: "52450372"
-id_materia: "24690852"
-titulo: "AVISO DE LICITAÇÃO PÚBLICA Nº 50/26"
+id: "dou:52450372"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE LICITAÇÃO PÚBLICA Nº 50/26"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CONCEIÇÃO DE IPANEMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450372"
+id_materia: "24690852"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "268"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE CONCEIÇÃO DE IPANEMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 02/12/2026
 

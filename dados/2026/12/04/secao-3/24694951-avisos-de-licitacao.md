@@ -1,15 +1,20 @@
 ---
-id: "52488572"
-id_materia: "24694951"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52488572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itapicuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=194"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488572"
+id_materia: "24694951"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "194"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itapicuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=194"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

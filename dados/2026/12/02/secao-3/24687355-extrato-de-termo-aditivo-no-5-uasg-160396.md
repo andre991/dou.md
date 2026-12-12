@@ -1,15 +1,20 @@
 ---
-id: "52442556"
-id_materia: "24687355"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5 - UASG 160396"
+id: "dou:52442556"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5 - UASG 160396"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/Comissão Regional de Obras da 3ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442556"
+id_materia: "24687355"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "43"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/Comissão Regional de Obras da 3ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

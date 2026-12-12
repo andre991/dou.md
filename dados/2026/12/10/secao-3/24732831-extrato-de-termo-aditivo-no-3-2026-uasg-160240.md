@@ -1,15 +1,20 @@
 ---
-id: "52591131"
-id_materia: "24732831"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160240"
+id: "dou:52591131"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160240"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada/9ª Bateria de Artilharia Antiaérea - Escola"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591131"
+id_materia: "24732831"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada/9ª Bateria de Artilharia Antiaérea - Escola"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

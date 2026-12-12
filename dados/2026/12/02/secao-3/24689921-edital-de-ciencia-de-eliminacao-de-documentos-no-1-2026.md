@@ -1,15 +1,20 @@
 ---
-id: "52447966"
-id_materia: "24689921"
-titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS  Nº 1/2026"
+id: "dou:52447966"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS  Nº 1/2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Alfenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447966"
+id_materia: "24689921"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "87"
-orgao: "Ministério da Educação/Universidade Federal de Alfenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

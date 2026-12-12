@@ -1,15 +1,20 @@
 ---
-id: "52609487"
-id_materia: "24739215"
-titulo: "EDITAL Nº 48, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52609487"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 48, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609487"
+id_materia: "24739215"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

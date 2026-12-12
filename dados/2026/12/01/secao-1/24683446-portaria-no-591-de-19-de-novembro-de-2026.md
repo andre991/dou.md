@@ -1,16 +1,22 @@
 ---
-id: "52425842"
-id_materia: "24683446"
-titulo: "PORTARIA Nº 591, DE 19 DE NOVEMBRO DE 2026 (*)"
+id: "dou:52425842"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 591, DE 19 DE NOVEMBRO DE 2026 (*)"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
+resumo: "Dispõe sobre a utilização do nome, da identidade visual, das logomarcas e demais sinais distintivos do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) por pessoas físicas e jurídicas não integrantes da Administração Pública."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425842"
+id_materia: "24683446"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "134"
-orgao: "Ministério da Educação/Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira"
 ementa: "Dispõe sobre a utilização do nome, da identidade visual, das logomarcas e demais sinais distintivos do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) por pessoas físicas e jurídicas não integrantes da Administração Pública."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

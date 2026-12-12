@@ -1,16 +1,22 @@
 ---
-id: "52564886"
-id_materia: "24727687"
-titulo: "PORTARIA GM/MS Nº 12.670, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52564886"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.670, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o  Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Primária à Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564886"
+id_materia: "24727687"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "185"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o  Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Primária à Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

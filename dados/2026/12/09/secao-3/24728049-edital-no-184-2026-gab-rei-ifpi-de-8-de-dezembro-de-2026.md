@@ -1,15 +1,20 @@
 ---
-id: "52565549"
-id_materia: "24728049"
-titulo: "EDITAL Nº 184/2026 - GAB/REI/IFPI, de 8 de dezembro de 2026"
+id: "dou:52565549"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 184/2026 - GAB/REI/IFPI, de 8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565549"
+id_materia: "24728049"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "107"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52441220"
-id_materia: "24686731"
-titulo: "PORTARIA Nº 13.490, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52441220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 13.490, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441220"
+id_materia: "24686731"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

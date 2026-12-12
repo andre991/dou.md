@@ -1,15 +1,20 @@
 ---
-id: "52565279"
-id_materia: "24727902"
-titulo: "EXTRATO DE INEXIGIBILIDADE E JUSTIFICATIVA DE LICITAÇÃO Nº 1/2026- UASG 765700"
+id: "dou:52565279"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE E JUSTIFICATIVA DE LICITAÇÃO Nº 1/2026- UASG 765700"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565279"
+id_materia: "24727902"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "94"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Centro Médico Assistencial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 09/12/2026
 

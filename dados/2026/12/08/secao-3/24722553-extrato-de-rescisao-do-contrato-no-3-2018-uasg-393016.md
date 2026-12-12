@@ -1,15 +1,20 @@
 ---
-id: "52548373"
-id_materia: "24722553"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 3/2018 - UASG 393016"
+id: "dou:52548373"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 3/2018 - UASG 393016"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Pará/Serviço 1-SRE-PA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548373"
+id_materia: "24722553"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "158"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Pará/Serviço 1-SRE-PA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 08/12/2026
 

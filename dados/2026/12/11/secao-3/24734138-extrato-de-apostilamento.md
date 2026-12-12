@@ -1,15 +1,20 @@
 ---
-id: "52600911"
-id_materia: "24734138"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52600911"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600911"
+id_materia: "24734138"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "210"
-orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

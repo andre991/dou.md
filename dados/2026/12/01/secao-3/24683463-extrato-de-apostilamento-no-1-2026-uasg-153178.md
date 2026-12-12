@@ -1,15 +1,20 @@
 ---
-id: "52428509"
-id_materia: "24683463"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153178"
+id: "dou:52428509"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153178"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Ponta Grossa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428509"
+id_materia: "24683463"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Ponta Grossa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

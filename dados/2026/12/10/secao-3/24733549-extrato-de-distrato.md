@@ -1,15 +1,20 @@
 ---
-id: "52586357"
-id_materia: "24733549"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52586357"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Pecuária Sudeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586357"
+id_materia: "24733549"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Pecuária Sudeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52425569"
-id_materia: "24682999"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52425569"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aparecida do Rio Negro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425569"
+id_materia: "24682999"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "230"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aparecida do Rio Negro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 01/12/2026
 

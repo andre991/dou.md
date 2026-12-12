@@ -1,15 +1,20 @@
 ---
-id: "52447312"
-id_materia: "24689681"
-titulo: "DESPACHOS DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52447312"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447312"
+id_materia: "24689681"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "32"
-orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

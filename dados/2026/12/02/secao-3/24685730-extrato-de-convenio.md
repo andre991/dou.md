@@ -1,15 +1,20 @@
 ---
-id: "52452426"
-id_materia: "24685730"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52452426"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452426"
+id_materia: "24685730"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

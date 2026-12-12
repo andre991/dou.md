@@ -1,15 +1,20 @@
 ---
-id: "52540324"
-id_materia: "24720724"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52540324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Baixo Sapucaí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540324"
+id_materia: "24720724"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "189"
-orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Baixo Sapucaí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

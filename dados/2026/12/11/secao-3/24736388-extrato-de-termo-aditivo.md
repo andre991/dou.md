@@ -1,15 +1,20 @@
 ---
-id: "52607116"
-id_materia: "24736388"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52607116"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Cantá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607116"
+id_materia: "24736388"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "282"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Cantá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

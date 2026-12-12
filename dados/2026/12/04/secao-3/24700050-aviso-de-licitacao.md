@@ -1,15 +1,20 @@
 ---
-id: "52495513"
-id_materia: "24700050"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52495513"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Laranjeiras do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495513"
+id_materia: "24700050"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "235"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Laranjeiras do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

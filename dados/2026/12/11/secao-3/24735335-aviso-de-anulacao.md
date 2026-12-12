@@ -1,15 +1,20 @@
 ---
-id: "52621080"
-id_materia: "24735335"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52621080"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Irituia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621080"
+id_materia: "24735335"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "255"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Irituia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 11/12/2026
 

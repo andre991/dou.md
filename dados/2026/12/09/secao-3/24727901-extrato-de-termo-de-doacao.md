@@ -1,15 +1,20 @@
 ---
-id: "52565273"
-id_materia: "24727901"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52565273"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/10ª Superintendência Regional - Palmas/TO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565273"
+id_materia: "24727901"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "160"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/10ª Superintendência Regional - Palmas/TO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 09/12/2026
 

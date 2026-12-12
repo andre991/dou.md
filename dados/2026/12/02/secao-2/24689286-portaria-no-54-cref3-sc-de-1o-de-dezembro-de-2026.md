@@ -1,15 +1,20 @@
 ---
-id: "52448565"
-id_materia: "24689286"
-titulo: "PORTARIA Nº 54/CREF3/SC, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448565"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 54/CREF3/SC, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 3ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448565"
+id_materia: "24689286"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "76"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 3ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52441146"
-id_materia: "24629824"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52441146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Colatina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441146"
+id_materia: "24629824"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "253"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Colatina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

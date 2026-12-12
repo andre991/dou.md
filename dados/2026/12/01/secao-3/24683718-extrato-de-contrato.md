@@ -1,15 +1,20 @@
 ---
-id: "52426909"
-id_materia: "24683718"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52426909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Coivaras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426909"
+id_materia: "24683718"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "211"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Coivaras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

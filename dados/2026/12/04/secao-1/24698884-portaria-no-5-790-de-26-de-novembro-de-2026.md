@@ -1,15 +1,20 @@
 ---
-id: "52491131"
-id_materia: "24698884"
-titulo: "PORTARIA Nº 5.790, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52491131"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.790, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491131"
+id_materia: "24698884"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "100"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

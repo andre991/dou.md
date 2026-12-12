@@ -1,15 +1,20 @@
 ---
-id: "52562608"
-id_materia: "24726505"
-titulo: "EXTRATO DE PARECER TÉCNICO Nº 10.279/2026"
+id: "dou:52562608"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parecer Técnico"
+titulo: "EXTRATO DE PARECER TÉCNICO Nº 10.279/2026"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562608"
+id_materia: "24726505"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Técnica Nacional de Biossegurança"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parecer Técnico — DOU 09/12/2026
 

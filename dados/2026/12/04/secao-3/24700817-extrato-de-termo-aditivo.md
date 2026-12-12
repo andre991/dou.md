@@ -1,15 +1,20 @@
 ---
-id: "52494991"
-id_materia: "24700817"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52494991"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494991"
+id_materia: "24700817"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 04/12/2026
 

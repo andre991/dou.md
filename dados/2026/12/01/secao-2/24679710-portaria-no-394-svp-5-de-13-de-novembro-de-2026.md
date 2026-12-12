@@ -1,15 +1,20 @@
 ---
-id: "52416217"
-id_materia: "24679710"
-titulo: "PORTARIA Nº 394/SVP 5, DE 13 DE NOVEMBRO DE 2026"
+id: "dou:52416217"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 394/SVP 5, DE 13 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416217"
+id_materia: "24679710"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "14"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

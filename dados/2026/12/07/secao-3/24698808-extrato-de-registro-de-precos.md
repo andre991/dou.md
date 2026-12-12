@@ -1,15 +1,20 @@
 ---
-id: "52520076"
-id_materia: "24698808"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52520076"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Edéia/FUNDO MUNICIPAL DE SAÚDE DE EDÉIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520076"
+id_materia: "24698808"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "200"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Edéia/FUNDO MUNICIPAL DE SAÚDE DE EDÉIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52507874"
-id_materia: "24712445"
-titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB N° 1.765, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52507874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB N° 1.765, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Concede coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) à pessoa jurídica que menciona."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507874"
+id_materia: "24712445"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "66"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Concede coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) à pessoa jurídica que menciona."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

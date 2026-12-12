@@ -1,15 +1,20 @@
 ---
-id: "52454970"
-id_materia: "24684605"
-titulo: "EXTRATO DE CONTRATO Nº 1008/2026 - UASG 155021"
+id: "dou:52454970"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 1008/2026 - UASG 155021"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital das Clínicas da UFMG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454970"
+id_materia: "24684605"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "107"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital das Clínicas da UFMG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

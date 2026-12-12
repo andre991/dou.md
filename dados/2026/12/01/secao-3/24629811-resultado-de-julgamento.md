@@ -1,15 +1,20 @@
 ---
-id: "52415063"
-id_materia: "24629811"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52415063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado de Roraima/SECRETARIA DE ESTADO DE LICITAÇÃO E CONTRATAÇÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415063"
+id_materia: "24629811"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "161"
-orgao: "Governo do Estado/Governo do Estado de Roraima/SECRETARIA DE ESTADO DE LICITAÇÃO E CONTRATAÇÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 01/12/2026
 

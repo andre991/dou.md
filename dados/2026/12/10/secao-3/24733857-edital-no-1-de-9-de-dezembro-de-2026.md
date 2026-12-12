@@ -1,15 +1,20 @@
 ---
-id: "52587191"
-id_materia: "24733857"
-titulo: "EDITAL Nº 1, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52587191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 1, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587191"
+id_materia: "24733857"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "10"
-orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 10/12/2026
 

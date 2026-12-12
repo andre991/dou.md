@@ -1,15 +1,20 @@
 ---
-id: "52468417"
-id_materia: "24680291"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52468417"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468417"
+id_materia: "24680291"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "288"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52620249"
-id_materia: "24737253"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 19/2026 - UASG 200119"
+id: "dou:52620249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 19/2026 - UASG 200119"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620249"
+id_materia: "24737253"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "128"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

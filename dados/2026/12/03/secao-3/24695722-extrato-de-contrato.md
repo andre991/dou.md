@@ -1,15 +1,20 @@
 ---
-id: "52471863"
-id_materia: "24695722"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52471863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Centro-Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471863"
+id_materia: "24695722"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "144"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Centro-Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52427669"
-id_materia: "24683029"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52427669"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427669"
+id_materia: "24683029"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "164"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

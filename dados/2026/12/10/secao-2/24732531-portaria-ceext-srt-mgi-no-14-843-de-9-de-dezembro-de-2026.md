@@ -1,15 +1,20 @@
 ---
-id: "52584230"
-id_materia: "24732531"
-titulo: "PORTARIA CEEXT/SRT/MGI Nº 14.843, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584230"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CEEXT/SRT/MGI Nº 14.843, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Relações de Trabalho/Comissão Especial dos ex-Territórios Federais de Rondônia, do Amapá e de Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584230"
+id_materia: "24732531"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "40"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Relações de Trabalho/Comissão Especial dos ex-Territórios Federais de Rondônia, do Amapá e de Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

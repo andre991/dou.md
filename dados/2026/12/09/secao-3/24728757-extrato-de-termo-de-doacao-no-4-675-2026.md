@@ -1,15 +1,20 @@
 ---
-id: "52567403"
-id_materia: "24728757"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 4.675/2026"
+id: "dou:52567403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 4.675/2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567403"
+id_materia: "24728757"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "209"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 09/12/2026
 

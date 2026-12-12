@@ -1,16 +1,22 @@
 ---
-id: "52450032"
-id_materia: "24690616"
-titulo: "DECISÃO PLENÁRIA Nº 1.136, DE 3 DE AGOSTO DE 2026"
+id: "dou:52450032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO PLENÁRIA Nº 1.136, DE 3 DE AGOSTO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+resumo: "Homologa o resultado da eleição para o cargo de Presidente do Confea, declarando eleito o candidato Vinicius Marchese Marinelli, para o mandato de 1º de janeiro de 2027 a 31 de dezembro 2029, na forma da Resolução nº 1.150, de 2025, e dá outra providência."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450032"
+id_materia: "24690616"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "248"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 ementa: "Homologa o resultado da eleição para o cargo de Presidente do Confea, declarando eleito o candidato Vinicius Marchese Marinelli, para o mandato de 1º de janeiro de 2027 a 31 de dezembro 2029, na forma da Resolução nº 1.150, de 2025, e dá outra providência."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

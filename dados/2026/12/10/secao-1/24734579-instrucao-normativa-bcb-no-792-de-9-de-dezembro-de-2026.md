@@ -1,16 +1,22 @@
 ---
-id: "52588891"
-id_materia: "24734579"
-titulo: "INSTRUÇÃO NORMATIVA BCB Nº 792, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52588891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA BCB Nº 792, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Banco Central do Brasil/Área de Fiscalização/Departamento de Monitoramento do Sistema Financeiro"
+resumo: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais - DLO, de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588891"
+id_materia: "24734579"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "165"
-orgao: "Banco Central do Brasil/Área de Fiscalização/Departamento de Monitoramento do Sistema Financeiro"
 ementa: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais - DLO, de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 10/12/2026
 

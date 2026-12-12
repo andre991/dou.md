@@ -1,15 +1,20 @@
 ---
-id: "52493211"
-id_materia: "24699755"
-titulo: "Ato Declaratório CVM Nº 26.186, de 1º de dezembro de 2026"
+id: "dou:52493211"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "Ato Declaratório CVM Nº 26.186, de 1º de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Normas Contábeis e de Auditoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493211"
+id_materia: "24699755"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "67"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Normas Contábeis e de Auditoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52421620"
-id_materia: "24681734"
-titulo: "EDITAL DE CITAÇÃO"
+id: "dou:52421620"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL DE CITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421620"
+id_materia: "24681734"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 01/12/2026
 

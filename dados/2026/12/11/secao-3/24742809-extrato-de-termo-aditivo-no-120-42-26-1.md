@@ -1,15 +1,20 @@
 ---
-id: "52611130"
-id_materia: "24742809"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 120.42/26-1"
+id: "dou:52611130"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 120.42/26-1"
+data: "2026-12-11"
+orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611130"
+id_materia: "24742809"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "7"
-orgao: "Ministério das Cidades/Empresa de Trens Urbanos de Porto Alegre S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

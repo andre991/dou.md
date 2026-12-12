@@ -1,15 +1,20 @@
 ---
-id: "52620288"
-id_materia: "24735780"
-titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 160215"
+id: "dou:52620288"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 10/2026 - UASG 160215"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620288"
+id_materia: "24735780"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "22"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Comissão Regional de Obras / 8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

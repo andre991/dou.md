@@ -1,15 +1,20 @@
 ---
-id: "52468405"
-id_materia: "24668890"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52468405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468405"
+id_materia: "24668890"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "289"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Ariquemes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 03/12/2026
 

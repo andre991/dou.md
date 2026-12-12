@@ -1,16 +1,22 @@
 ---
-id: "52493331"
-id_materia: "24699721"
-titulo: "PORTARIA Nº 335 - EMA, de 30 DE NOVEMBRO DE 2026"
+id: "dou:52493331"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "PORTARIA Nº 335 - EMA, de 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada"
+resumo: "Designação do Encarregado pelo Tratamento de Dados Pessoais (ETDP) no âmbito da Marinha do Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493331"
+id_materia: "24699721"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada"
 ementa: "Designação do Encarregado pelo Tratamento de Dados Pessoais (ETDP) no âmbito da Marinha do Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

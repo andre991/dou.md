@@ -1,15 +1,20 @@
 ---
-id: "52585892"
-id_materia: "24733294"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 11/2026"
+id: "dou:52585892"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 11/2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585892"
+id_materia: "24733294"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "112"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

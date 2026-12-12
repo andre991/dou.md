@@ -1,15 +1,20 @@
 ---
-id: "52518836"
-id_materia: "24715753"
-titulo: "EDITAL Nº 151/2026-PROGESP, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52518836"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 151/2026-PROGESP, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518836"
+id_materia: "24715753"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "56"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 07/12/2026
 

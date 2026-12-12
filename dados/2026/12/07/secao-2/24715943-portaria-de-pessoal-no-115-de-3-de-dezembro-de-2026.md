@@ -1,15 +1,20 @@
 ---
-id: "52519317"
-id_materia: "24715943"
-titulo: "PORTARIA DE PESSOAL Nº 115, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52519317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 115, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519317"
+id_materia: "24715943"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "49"
-orgao: "Ministério da Justiça e Segurança Pública/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

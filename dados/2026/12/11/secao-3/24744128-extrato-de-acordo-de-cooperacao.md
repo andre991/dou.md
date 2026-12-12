@@ -1,15 +1,20 @@
 ---
-id: "52614809"
-id_materia: "24744128"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52614809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-11"
+orgao: "Presidência da República/Gabinete de Segurança Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614809"
+id_materia: "24744128"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "1"
-orgao: "Presidência da República/Gabinete de Segurança Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 11/12/2026
 

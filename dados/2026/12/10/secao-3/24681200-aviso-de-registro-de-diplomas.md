@@ -1,15 +1,20 @@
 ---
-id: "52581286"
-id_materia: "24681200"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52581286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ineditoriais/ASSOCIAÇÃO AMAPAENSE DE ENSINO E CULTURA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581286"
+id_materia: "24681200"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "173"
-orgao: "Ineditoriais/ASSOCIAÇÃO AMAPAENSE DE ENSINO E CULTURA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

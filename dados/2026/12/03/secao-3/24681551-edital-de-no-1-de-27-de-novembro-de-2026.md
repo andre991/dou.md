@@ -1,15 +1,20 @@
 ---
-id: "52470323"
-id_materia: "24681551"
-titulo: "EDITAL DE  Nº 1, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52470323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE  Nº 1, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470323"
+id_materia: "24681551"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "213"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

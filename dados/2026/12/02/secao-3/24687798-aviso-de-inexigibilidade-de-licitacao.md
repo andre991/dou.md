@@ -1,15 +1,20 @@
 ---
-id: "52443444"
-id_materia: "24687798"
-titulo: "AVISO DE INEXIGIBILIDADE de licitação"
+id: "dou:52443444"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE INEXIGIBILIDADE de licitação"
+data: "2026-12-02"
+orgao: "Ministério de Minas e Energia/Nuclebrás Equipamentos Pesados S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443444"
+id_materia: "24687798"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "171"
-orgao: "Ministério de Minas e Energia/Nuclebrás Equipamentos Pesados S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 02/12/2026
 

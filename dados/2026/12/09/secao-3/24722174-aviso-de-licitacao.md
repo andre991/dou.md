@@ -1,15 +1,20 @@
 ---
-id: "52563556"
-id_materia: "24722174"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52563556"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563556"
+id_materia: "24722174"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "268"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 09/12/2026
 

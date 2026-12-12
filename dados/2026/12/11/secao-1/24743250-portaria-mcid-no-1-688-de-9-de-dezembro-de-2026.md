@@ -1,16 +1,22 @@
 ---
-id: "52612273"
-id_materia: "24743250"
-titulo: "PORTARIA MCID Nº 1.688, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52612273"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.688, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga a seleção de proposta do Programa Novo PAC - Mobilidade Urbana, Subeixo Renovação de Frota, setor privado, a ser implementada com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612273"
+id_materia: "24743250"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "16"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga a seleção de proposta do Programa Novo PAC - Mobilidade Urbana, Subeixo Renovação de Frota, setor privado, a ser implementada com recursos do Fundo de Garantia do Tempo de Serviço - FGTS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

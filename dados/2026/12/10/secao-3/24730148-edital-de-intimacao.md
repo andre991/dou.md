@@ -1,15 +1,20 @@
 ---
-id: "52576408"
-id_materia: "24730148"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52576408"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576408"
+id_materia: "24730148"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "148"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 10/12/2026
 

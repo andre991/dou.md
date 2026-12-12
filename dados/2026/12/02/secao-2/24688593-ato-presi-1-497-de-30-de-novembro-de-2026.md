@@ -1,15 +1,20 @@
 ---
-id: "52445190"
-id_materia: "24688593"
-titulo: "Ato Presi 1.497, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52445190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato Presi 1.497, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445190"
+id_materia: "24688593"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "71"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52544726"
-id_materia: "24720165"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52544726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544726"
+id_materia: "24720165"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "170"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52558755"
-id_materia: "24719448"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52558755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rubiataba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558755"
+id_materia: "24719448"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "256"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rubiataba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52562416"
-id_materia: "24726456"
-titulo: "EXTRATO  DE DISTRATO"
+id: "dou:52562416"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO  DE DISTRATO"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562416"
+id_materia: "24726456"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "211"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

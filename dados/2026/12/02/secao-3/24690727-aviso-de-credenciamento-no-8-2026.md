@@ -1,15 +1,20 @@
 ---
-id: "52449990"
-id_materia: "24690727"
-titulo: "AVISO DE CREDENCIAMENTO Nº 8/2026"
+id: "dou:52449990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO Nº 8/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Santo Antônio do Descoberto/Fundo Municipal de Saúde  de Santo Antonio do Descoberto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449990"
+id_materia: "24690727"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "257"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Santo Antônio do Descoberto/Fundo Municipal de Saúde  de Santo Antonio do Descoberto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

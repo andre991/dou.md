@@ -1,15 +1,20 @@
 ---
-id: "52504395"
-id_materia: "24699077"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 240224"
+id: "dou:52504395"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 240224"
+data: "2026-12-04"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504395"
+id_materia: "24699077"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Monitoramento e Alertas de Desastres Naturais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

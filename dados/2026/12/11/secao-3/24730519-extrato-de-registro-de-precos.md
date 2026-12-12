@@ -1,15 +1,20 @@
 ---
-id: "52605439"
-id_materia: "24730519"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52605439"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Maracanã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605439"
+id_materia: "24730519"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "257"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Maracanã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 11/12/2026
 

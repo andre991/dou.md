@@ -1,15 +1,20 @@
 ---
-id: "52502188"
-id_materia: "24701615"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 194033"
+id: "dou:52502188"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 194033"
+data: "2026-12-04"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Araguaia Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502188"
+id_materia: "24701615"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "132"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional Araguaia Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

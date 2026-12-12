@@ -1,15 +1,20 @@
 ---
-id: "52607804"
-id_materia: "24738138"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 34/2026"
+id: "dou:52607804"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 34/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607804"
+id_materia: "24738138"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "228"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

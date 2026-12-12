@@ -1,15 +1,20 @@
 ---
-id: "52476606"
-id_materia: "24697120"
-titulo: "PORTARIA SEPROD-MD N° 5.769, de 2 de dezembro de 2026"
+id: "dou:52476606"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEPROD-MD N° 5.769, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Produtos de Defesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476606"
+id_materia: "24697120"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Produtos de Defesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

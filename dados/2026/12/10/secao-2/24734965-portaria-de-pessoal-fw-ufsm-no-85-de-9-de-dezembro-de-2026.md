@@ -1,15 +1,20 @@
 ---
-id: "52590146"
-id_materia: "24734965"
-titulo: "PORTARIA DE PESSOAL FW/UFSM Nº 85, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52590146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL FW/UFSM Nº 85, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Santa Maria/Campus da Universidade Federal de Santa Maria em Frederico Westphalen"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590146"
+id_materia: "24734965"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal de Santa Maria/Campus da Universidade Federal de Santa Maria em Frederico Westphalen"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

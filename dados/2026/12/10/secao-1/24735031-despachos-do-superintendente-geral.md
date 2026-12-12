@@ -1,15 +1,20 @@
 ---
-id: "52590530"
-id_materia: "24735031"
-titulo: "DESPACHOs DO SUPERINTENDENTE-geral"
+id: "dou:52590530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOs DO SUPERINTENDENTE-geral"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590530"
+id_materia: "24735031"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "113"
-orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica/Superintendência-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

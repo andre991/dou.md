@@ -1,16 +1,22 @@
 ---
-id: "52545456"
-id_materia: "24723679"
-titulo: "RESOLUÇÃO CONDEL/SUDECO Nº 186, DE 12 DE NOVEMBRO DE 2026"
+id: "dou:52545456"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CONDEL/SUDECO Nº 186, DE 12 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Centro-Oeste/Conselho Deliberativo"
+resumo: "Ratifica o Manual Operacional - MOP e seus anexos do Projeto de Transição para o Desenvolvimento Regional Sustentável - AFD/MIDR e estabelece sua aplicação às operações do Fundo de Desenvolvimento do Centro-Oeste - FDCO financiadas com recursos da Linha de Crédito AFD/MIDR."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545456"
+id_materia: "24723679"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "5"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento do Centro-Oeste/Conselho Deliberativo"
 ementa: "Ratifica o Manual Operacional - MOP e seus anexos do Projeto de Transição para o Desenvolvimento Regional Sustentável - AFD/MIDR e estabelece sua aplicação às operações do Fundo de Desenvolvimento do Centro-Oeste - FDCO financiadas com recursos da Linha de Crédito AFD/MIDR."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 08/12/2026
 

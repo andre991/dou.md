@@ -1,15 +1,20 @@
 ---
-id: "52440145"
-id_materia: "24686176"
-titulo: "AVISO DE  CHAMADA PUBLICA Nº 4/2026"
+id: "dou:52440145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE  CHAMADA PUBLICA Nº 4/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Cantanhede"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440145"
+id_materia: "24686176"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "258"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Cantanhede"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

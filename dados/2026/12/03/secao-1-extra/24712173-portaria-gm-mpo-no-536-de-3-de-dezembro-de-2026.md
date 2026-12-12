@@ -1,16 +1,22 @@
 ---
-id: "52505010"
-id_materia: "24712173"
-titulo: "PORTARIA GM/MPO Nº 536, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52505010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 536, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal; de Encargos Financeiros da União; e de Transferências a Estados, Distrito Federal e Municípios, crédito suplementar no valor de R$ 10.756.311.331,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505010"
+id_materia: "24712173"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "29"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor de diversos órgãos do Poder Executivo Federal; de Encargos Financeiros da União; e de Transferências a Estados, Distrito Federal e Municípios, crédito suplementar no valor de R$ 10.756.311.331,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

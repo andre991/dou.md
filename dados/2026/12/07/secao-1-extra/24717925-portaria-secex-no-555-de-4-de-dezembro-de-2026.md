@@ -1,16 +1,22 @@
 ---
-id: "52523638"
-id_materia: "24717925"
-titulo: "PORTARIA SECEX Nº  555,  DE  4  DE  DEZEMBRO  DE  2026"
+id: "dou:52523638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECEX Nº  555,  DE  4  DE  DEZEMBRO  DE  2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+resumo: "Altera as Portarias Secex nº 249, de 4 de julho de 2023, nº 44, de 24 de julho de 2020, e nº 65, de 26 de novembro de 2020, para adequar procedimentos ao Novo Processo de Importação, atualizar a disciplina dos tratamentos administrativos, do drawback e das provas de origem."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523638"
+id_materia: "24717925"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "15"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 ementa: "Altera as Portarias Secex nº 249, de 4 de julho de 2023, nº 44, de 24 de julho de 2020, e nº 65, de 26 de novembro de 2020, para adequar procedimentos ao Novo Processo de Importação, atualizar a disciplina dos tratamentos administrativos, do drawback e das provas de origem."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

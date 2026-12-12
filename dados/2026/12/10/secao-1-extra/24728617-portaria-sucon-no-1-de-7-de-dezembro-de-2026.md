@@ -1,16 +1,22 @@
 ---
-id: "52568142"
-id_materia: "24728617"
-titulo: "PORTARIA SUCON Nº 1, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52568142"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUCON Nº 1, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
+resumo: "Estabelece os parâmetros, as fontes de dados e os procedimentos técnicos para estimação e aplicação do custo médio ponderado de capital - WACC regulatório às concessões de infraestrutura rodoviária federal; e dispõe sobre a avaliação do nível de risco dos projetos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568142"
+id_materia: "24728617"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "13"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Concessão da Infraestrutura"
 ementa: "Estabelece os parâmetros, as fontes de dados e os procedimentos técnicos para estimação e aplicação do custo médio ponderado de capital - WACC regulatório às concessões de infraestrutura rodoviária federal; e dispõe sobre a avaliação do nível de risco dos projetos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52492896"
-id_materia: "24697529"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52492896"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tufilândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492896"
+id_materia: "24697529"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "209"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tufilândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

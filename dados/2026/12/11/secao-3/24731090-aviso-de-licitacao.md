@@ -1,15 +1,20 @@
 ---
-id: "52606144"
-id_materia: "24731090"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52606144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Raposa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606144"
+id_materia: "24731090"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "236"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Raposa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

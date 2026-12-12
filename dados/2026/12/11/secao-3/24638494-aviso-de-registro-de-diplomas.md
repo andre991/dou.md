@@ -1,15 +1,20 @@
 ---
-id: "52602756"
-id_materia: "24638494"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52602756"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-11"
+orgao: "Ineditoriais/FUNDAÇÃO MUNICIPAL DE EDUCAÇÃO E CULTURA - FUNEC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602756"
+id_materia: "24638494"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "201"
-orgao: "Ineditoriais/FUNDAÇÃO MUNICIPAL DE EDUCAÇÃO E CULTURA - FUNEC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

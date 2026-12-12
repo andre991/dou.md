@@ -1,15 +1,20 @@
 ---
-id: "52541773"
-id_materia: "24721601"
-titulo: "EDITAL DE NOTIFICAÇÃO DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52541773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541773"
+id_materia: "24721601"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "131"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

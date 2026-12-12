@@ -1,15 +1,20 @@
 ---
-id: "52571658"
-id_materia: "24727300"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155012"
+id: "dou:52571658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155012"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571658"
+id_materia: "24727300"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "144"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Cassiano Antonio Moraes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 09/12/2026
 

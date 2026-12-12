@@ -1,15 +1,20 @@
 ---
-id: "52479870"
-id_materia: "24694431"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52479870"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479870"
+id_materia: "24694431"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "202"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

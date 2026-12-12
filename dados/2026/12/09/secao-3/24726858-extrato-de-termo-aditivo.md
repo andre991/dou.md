@@ -1,15 +1,20 @@
 ---
-id: "52565874"
-id_materia: "24726858"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52565874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Fisioterapia e Terapia Ocupacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565874"
+id_materia: "24726858"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "227"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Fisioterapia e Terapia Ocupacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

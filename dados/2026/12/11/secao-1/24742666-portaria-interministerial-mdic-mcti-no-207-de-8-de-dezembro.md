@@ -1,16 +1,22 @@
 ---
-id: "52610782"
-id_materia: "24742666"
-titulo: "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 207, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52610782"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Interministerial"
+titulo: "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 207, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
+resumo: "Altera o Processo Produtivo Básico para o produto CÂMARA DE AR PARA PNEUMÁTICOS PARA BICICLETAS, industrializado na Zona Franca de Manaus."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610782"
+id_materia: "24742666"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "70"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
 ementa: "Altera o Processo Produtivo Básico para o produto CÂMARA DE AR PARA PNEUMÁTICOS PARA BICICLETAS, industrializado na Zona Franca de Manaus."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Interministerial — DOU 11/12/2026
 

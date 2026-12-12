@@ -1,15 +1,20 @@
 ---
-id: "52577708"
-id_materia: "24693480"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52577708"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577708"
+id_materia: "24693480"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "246"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

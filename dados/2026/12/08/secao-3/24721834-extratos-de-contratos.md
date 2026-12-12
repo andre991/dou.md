@@ -1,15 +1,20 @@
 ---
-id: "52542494"
-id_materia: "24721834"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52542494"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Barras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542494"
+id_materia: "24721834"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "230"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Barras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 08/12/2026
 

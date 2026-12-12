@@ -1,16 +1,22 @@
 ---
-id: "52583330"
-id_materia: "24732132"
-titulo: "PORTARIA DRF/VAR/RFB Nº 83, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52583330"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DRF/VAR/RFB Nº 83, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Varginha"
+resumo: "Suspender o expediente das Agências da Receita Federal em Alfenas, Campo Belo e Lavras, no dia 10/12/2026 e nas Agências de Itajubá, Pouso Alegre, Poços de Caldas e DMA-Poços de Caldas, no dia 11/12/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583330"
+id_materia: "24732132"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "96"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal/Delegacia da Receita Federal do Brasil em Varginha"
 ementa: "Suspender o expediente das Agências da Receita Federal em Alfenas, Campo Belo e Lavras, no dia 10/12/2026 e nas Agências de Itajubá, Pouso Alegre, Poços de Caldas e DMA-Poços de Caldas, no dia 11/12/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

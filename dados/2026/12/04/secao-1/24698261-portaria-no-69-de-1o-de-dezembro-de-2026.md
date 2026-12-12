@@ -1,16 +1,22 @@
 ---
-id: "52489514"
-id_materia: "24698261"
-titulo: "Portaria Nº 69, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52489514"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 69, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
+resumo: "Dispõe sobre o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros para os parceiros ofertantes de cursos de qualificação profissional, no âmbito da Bolsa-Formação - Pronatec, para a oferta de vagas em curso de qualificação profissional no Programa Mulheres Mil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489514"
+id_materia: "24698261"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
 ementa: "Dispõe sobre o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros para os parceiros ofertantes de cursos de qualificação profissional, no âmbito da Bolsa-Formação - Pronatec, para a oferta de vagas em curso de qualificação profissional no Programa Mulheres Mil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52614298"
-id_materia: "24744041"
-titulo: "PORTARIA SUFER Nº 10, DE 6 DE DEZEMBRO DE 2026"
+id: "dou:52614298"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUFER Nº 10, DE 6 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614298"
+id_materia: "24744041"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "192"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

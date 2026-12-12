@@ -1,15 +1,20 @@
 ---
-id: "52483637"
-id_materia: "24695461"
-titulo: "EXTRATO DO 3º TERMO ADITIVO AO CONTRATO Nº 36/BAFZ/2021 - UASG 120014"
+id: "dou:52483637"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DO 3º TERMO ADITIVO AO CONTRATO Nº 36/BAFZ/2021 - UASG 120014"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483637"
+id_materia: "24695461"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

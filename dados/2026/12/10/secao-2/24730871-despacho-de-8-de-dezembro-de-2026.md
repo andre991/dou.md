@@ -1,15 +1,20 @@
 ---
-id: "52586582"
-id_materia: "24730871"
-titulo: "DESPACHO DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52586582"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Secretaria Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586582"
+id_materia: "24730871"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "37"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Secretaria Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

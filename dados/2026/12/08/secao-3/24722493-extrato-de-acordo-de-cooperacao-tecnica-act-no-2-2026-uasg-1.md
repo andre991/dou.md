@@ -1,15 +1,20 @@
 ---
-id: "52548874"
-id_materia: "24722493"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 2/2026 - UASG 158407"
+id: "dou:52548874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 2/2026 - UASG 158407"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Simões Filho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548874"
+id_materia: "24722493"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "36"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Campus Simões Filho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52542821"
-id_materia: "24722181"
-titulo: "ATO Nº 14.738, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52542821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 14.738, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542821"
+id_materia: "24722181"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "66"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

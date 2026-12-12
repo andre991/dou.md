@@ -1,15 +1,20 @@
 ---
-id: "52613455"
-id_materia: "24743832"
-titulo: "EXTRATO DE COMPROMISSO"
+id: "dou:52613455"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE COMPROMISSO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613455"
+id_materia: "24743832"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "146"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 11/12/2026
 

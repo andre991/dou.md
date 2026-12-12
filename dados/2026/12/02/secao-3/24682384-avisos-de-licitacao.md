@@ -1,15 +1,20 @@
 ---
-id: "52451019"
-id_materia: "24682384"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52451019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Fagundes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451019"
+id_materia: "24682384"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "287"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Fagundes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

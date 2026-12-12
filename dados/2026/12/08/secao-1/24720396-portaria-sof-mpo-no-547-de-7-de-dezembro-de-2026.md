@@ -1,16 +1,22 @@
 ---
-id: "52542164"
-id_materia: "24720396"
-titulo: "PORTARIA SOF/MPO Nº 547, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52542164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 547, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Altera parcialmente grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, nos Ministérios da Educação; da Saúde; e do Desenvolvimento Agrário e Agricultura Familiar, no valor de R$ 4.001.848,00."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542164"
+id_materia: "24720396"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "160"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Altera parcialmente grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, nos Ministérios da Educação; da Saúde; e do Desenvolvimento Agrário e Agricultura Familiar, no valor de R$ 4.001.848,00."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52515483"
-id_materia: "24713122"
-titulo: "DELIBERAÇÃO Nº 1.879, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52515483"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 1.879, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
+resumo: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 29/04/202, 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2026 e 25/11/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515483"
+id_materia: "24713122"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "100"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
 ementa: "Dá publicidade aos projetos desportivos, relacionados no anexo I, aprovados nas reuniões ordinárias e extraordinária realizadas em 29/04/202, 27/08/2026, 10/09/2026, 24/09/2026, 08/10/2026, 29/10/2026 e 25/11/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 07/12/2026
 

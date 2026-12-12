@@ -1,15 +1,20 @@
 ---
-id: "52498536"
-id_materia: "24702319"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 1/2026"
+id: "dou:52498536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 1/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Alvorada/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498536"
+id_materia: "24702319"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "256"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Alvorada/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

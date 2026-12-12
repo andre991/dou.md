@@ -1,15 +1,20 @@
 ---
-id: "52480696"
-id_materia: "24693452"
-titulo: "RETIFICAÇÃO"
+id: "dou:52480696"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Gestão/Coordenação-Geral de Recursos Logísticos/Coordenação de Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480696"
+id_materia: "24693452"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "116"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Gestão/Coordenação-Geral de Recursos Logísticos/Coordenação de Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

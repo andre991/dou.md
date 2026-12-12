@@ -1,16 +1,22 @@
 ---
-id: "52492253"
-id_materia: "24699439"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/REC N° 38, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52492253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/REC N° 38, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Alfândega da Receita Federal do Brasil em Recife/Equipe de Gestão de Operadores Econômicos Autorizados"
+resumo: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492253"
+id_materia: "24699439"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "65"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Alfândega da Receita Federal do Brasil em Recife/Equipe de Gestão de Operadores Econômicos Autorizados"
 ementa: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 04/12/2026
 

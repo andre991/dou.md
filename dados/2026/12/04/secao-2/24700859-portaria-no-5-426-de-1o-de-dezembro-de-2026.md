@@ -1,15 +1,20 @@
 ---
-id: "52495033"
-id_materia: "24700859"
-titulo: "PORTARIA Nº 5.426, de 1º de dezembro de 2026"
+id: "dou:52495033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.426, de 1º de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495033"
+id_materia: "24700859"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

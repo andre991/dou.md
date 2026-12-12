@@ -1,15 +1,20 @@
 ---
-id: "52594284"
-id_materia: "24729909"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154054"
+id: "dou:52594284"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154054"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594284"
+id_materia: "24729909"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "83"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

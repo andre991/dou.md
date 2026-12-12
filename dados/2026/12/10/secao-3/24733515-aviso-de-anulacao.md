@@ -1,15 +1,20 @@
 ---
-id: "52586258"
-id_materia: "24733515"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52586258"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586258"
+id_materia: "24733515"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "116"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 10/12/2026
 

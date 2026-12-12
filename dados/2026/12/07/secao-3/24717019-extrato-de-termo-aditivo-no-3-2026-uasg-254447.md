@@ -1,15 +1,20 @@
 ---
-id: "52527808"
-id_materia: "24717019"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 254447"
+id: "dou:52527808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 254447"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527808"
+id_materia: "24717019"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "140"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52464451"
-id_materia: "24691740"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52464451"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464451"
+id_materia: "24691740"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "205"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

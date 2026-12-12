@@ -1,15 +1,20 @@
 ---
-id: "52571043"
-id_materia: "24726784"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52571043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571043"
+id_materia: "24726784"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "127"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 09/12/2026
 

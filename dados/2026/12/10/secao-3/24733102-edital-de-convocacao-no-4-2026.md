@@ -1,15 +1,20 @@
 ---
-id: "52585448"
-id_materia: "24733102"
-titulo: "EDITAL  DE CONVOCAÇÃO Nº 4/2026"
+id: "dou:52585448"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL  DE CONVOCAÇÃO Nº 4/2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585448"
+id_materia: "24733102"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "162"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

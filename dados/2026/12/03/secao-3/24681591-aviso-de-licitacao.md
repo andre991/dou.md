@@ -1,15 +1,20 @@
 ---
-id: "52472661"
-id_materia: "24681591"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52472661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Araguari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472661"
+id_materia: "24681591"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Araguari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

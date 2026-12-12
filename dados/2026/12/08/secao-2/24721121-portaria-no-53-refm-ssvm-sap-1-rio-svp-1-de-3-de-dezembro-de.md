@@ -1,15 +1,20 @@
 ---
-id: "52540987"
-id_materia: "24721121"
-titulo: "PORTARIA Nº 53 REFM- SSVM/SAP/1-RIO/SVP/1, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52540987"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 53 REFM- SSVM/SAP/1-RIO/SVP/1, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540987"
+id_materia: "24721121"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "8"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

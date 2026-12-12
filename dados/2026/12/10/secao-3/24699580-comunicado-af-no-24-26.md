@@ -1,15 +1,20 @@
 ---
-id: "52577275"
-id_materia: "24699580"
-titulo: "COMUNICADO AF Nº 24/26"
+id: "dou:52577275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "COMUNICADO AF Nº 24/26"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Banco Nacional de Desenvolvimento Econômico e Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577275"
+id_materia: "24699580"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "37"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Banco Nacional de Desenvolvimento Econômico e Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52422427"
-id_materia: "24682070"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52422427"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Marabá Industrial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422427"
+id_materia: "24682070"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Campus Marabá Industrial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 01/12/2026
 

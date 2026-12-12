@@ -1,15 +1,20 @@
 ---
-id: "52620180"
-id_materia: "24735516"
-titulo: "EXTRATO DE CONVêNIO Nº 218/2026 - UASG 154051"
+id: "dou:52620180"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVêNIO Nº 218/2026 - UASG 154051"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620180"
+id_materia: "24735516"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "105"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

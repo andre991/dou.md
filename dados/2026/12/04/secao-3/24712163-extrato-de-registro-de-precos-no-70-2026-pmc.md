@@ -1,15 +1,20 @@
 ---
-id: "52505929"
-id_materia: "24712163"
-titulo: "EXTRATO  DE REGISTRO DE PREÇOS Nº 70/2026-PMC"
+id: "dou:52505929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EXTRATO  DE REGISTRO DE PREÇOS Nº 70/2026-PMC"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505929"
+id_materia: "24712163"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "190"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

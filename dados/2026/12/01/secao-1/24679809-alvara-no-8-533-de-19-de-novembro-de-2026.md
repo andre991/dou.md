@@ -1,15 +1,20 @@
 ---
-id: "52416481"
-id_materia: "24679809"
-titulo: "Alvará nº 8.533, de 19 de NOVEMBRO de 2026"
+id: "dou:52416481"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Alvará nº 8.533, de 19 de NOVEMBRO de 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Outorga de Títulos Minerários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416481"
+id_materia: "24679809"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "149"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Outorga de Títulos Minerários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

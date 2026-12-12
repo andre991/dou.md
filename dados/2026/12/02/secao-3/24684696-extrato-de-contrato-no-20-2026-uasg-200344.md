@@ -1,15 +1,20 @@
 ---
-id: "52456599"
-id_materia: "24684696"
-titulo: "EXTRATO DE CONTRATO Nº 20/2026 - UASG 200344"
+id: "dou:52456599"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 20/2026 - UASG 200344"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456599"
+id_materia: "24684696"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "159"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Superintendência Regional em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

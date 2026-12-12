@@ -1,15 +1,20 @@
 ---
-id: "52435715"
-id_materia: "24679621"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52435715"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/ASSOCIAÇÃO DE APOIO ESCOLAR DO COLÉGIO ESTADUAL JOSÉ SEABRA LEMOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435715"
+id_materia: "24679621"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "226"
-orgao: "Ineditoriais/ASSOCIAÇÃO DE APOIO ESCOLAR DO COLÉGIO ESTADUAL JOSÉ SEABRA LEMOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

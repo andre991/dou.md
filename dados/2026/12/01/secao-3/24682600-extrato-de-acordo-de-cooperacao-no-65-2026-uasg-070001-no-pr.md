@@ -1,15 +1,20 @@
 ---
-id: "52430846"
-id_materia: "24682600"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 65/2026 - UASG 070001. Nº Processo: 2026.00.000012369-0"
+id: "dou:52430846"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO Nº 65/2026 - UASG 070001. Nº Processo: 2026.00.000012369-0"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430846"
+id_materia: "24682600"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Administração/Coordenadoria de Aquisições/Seção de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

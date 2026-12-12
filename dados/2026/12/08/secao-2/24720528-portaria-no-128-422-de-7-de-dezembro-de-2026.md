@@ -1,15 +1,20 @@
 ---
-id: "52539517"
-id_materia: "24720528"
-titulo: "PORTARIA Nº 128.422, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52539517"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 128.422, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539517"
+id_materia: "24720528"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "48"
-orgao: "Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas, Educação, Saúde e Organização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

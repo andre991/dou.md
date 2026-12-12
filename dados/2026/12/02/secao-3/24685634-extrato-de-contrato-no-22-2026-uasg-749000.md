@@ -1,15 +1,20 @@
 ---
-id: "52438247"
-id_materia: "24685634"
-titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 749000"
+id: "dou:52438247"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 749000"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438247"
+id_materia: "24685634"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "48"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

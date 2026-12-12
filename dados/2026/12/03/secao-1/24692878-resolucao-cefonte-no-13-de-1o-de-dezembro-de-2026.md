@@ -1,16 +1,22 @@
 ---
-id: "52466323"
-id_materia: "24692878"
-titulo: "RESOLUÇÃO CEFONTE Nº 13, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52466323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CEFONTE Nº 13, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+resumo: "Prorroga até 31 de dezembro de 2027 o mandato dos membros titulares e suplentes designados para compor o Plenário do Fórum Nacional de Transição Energética (Fonte), correspondente ao biênio 2025-2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466323"
+id_materia: "24692878"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "171"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 ementa: "Prorroga até 31 de dezembro de 2027 o mandato dos membros titulares e suplentes designados para compor o Plenário do Fórum Nacional de Transição Energética (Fonte), correspondente ao biênio 2025-2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

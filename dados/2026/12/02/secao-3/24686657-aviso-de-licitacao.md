@@ -1,15 +1,20 @@
 ---
-id: "52457109"
-id_materia: "24686657"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52457109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457109"
+id_materia: "24686657"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "213"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

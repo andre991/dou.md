@@ -1,15 +1,20 @@
 ---
-id: "52520322"
-id_materia: "24698732"
-titulo: "aviso DE ADESÃO A REGISTRO DE PREÇOS Nº 103/2026"
+id: "dou:52520322"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Autorização"
+titulo: "aviso DE ADESÃO A REGISTRO DE PREÇOS Nº 103/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim do Seridó"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520322"
+id_materia: "24698732"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "245"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim do Seridó"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Autorização — DOU 07/12/2026
 

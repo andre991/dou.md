@@ -1,15 +1,20 @@
 ---
-id: "52482536"
-id_materia: "24695579"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52482536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482536"
+id_materia: "24695579"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "15"
-orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52471752"
-id_materia: "24695283"
-titulo: "Extrato de Inexigibilidade de Licitação n° 190143/26-IL"
+id: "dou:52471752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "Extrato de Inexigibilidade de Licitação n° 190143/26-IL"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Maracanaú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471752"
+id_materia: "24695283"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "237"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Maracanaú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52439336"
-id_materia: "24681690"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 41/2026"
+id: "dou:52439336"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 41/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Santa Cruz de Monte Castelo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439336"
+id_materia: "24681690"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "292"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Santa Cruz de Monte Castelo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

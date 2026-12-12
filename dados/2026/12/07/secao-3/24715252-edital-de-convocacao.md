@@ -1,15 +1,20 @@
 ---
-id: "52518376"
-id_materia: "24715252"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52518376"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/Sindicatos/Sindicato Nacional dos Marinheiros e Moços de Máquinas em Transportes Marítimos e Fluviais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518376"
+id_materia: "24715252"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "174"
-orgao: "Ineditoriais/Sindicatos/Sindicato Nacional dos Marinheiros e Moços de Máquinas em Transportes Marítimos e Fluviais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 07/12/2026
 

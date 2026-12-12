@@ -1,15 +1,20 @@
 ---
-id: "52525716"
-id_materia: "24718754"
-titulo: "PORTARIA MPS Nº 1.717, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525716"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MPS Nº 1.717, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Previdência Social/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525716"
+id_materia: "24718754"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "57"
-orgao: "Ministério da Previdência Social/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

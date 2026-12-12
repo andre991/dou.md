@@ -1,16 +1,22 @@
 ---
-id: "52423385"
-id_materia: "24668549"
-titulo: "RESOLUÇÃO CFT Nº 297, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52423385"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFT Nº 297, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS"
+resumo: "Institui o Termo de Responsabilidade Técnica Solidário, enquanto durar a anormalidade caracterizada como Situação de Emergência/Calamidade, nas áreas dos municípios de Abdon Batista, Águas de Chapecó, Anita Garibaldi, Aurora, Blumenau, Bom Jesus do Oeste, Botuverá, Caibi, Calmon, Campo Belo do Sul, Capão Alto, Catanduvas, Caxambu do Sul, Cerro Negro, Chapecó, Cordilheira Alta, Correia Pinto, Cunha Porã, Cunhataí, Fraiburgo, Frei Rogério, Galvão, Guatambú, Iporã do Oeste, Ipumirim, Itapiranga, Jaborá, Lages, Leoberto Leal, Macieira, Major Vieira, Modelo, Mondaí, Monte Castelo, Paial, Painel, Palmitos, Paraíso, Ponte Alta, Pouso Redondo, Rio das Antas, Rio do Campo, Rio Rufino, São Bento do Sul, São Carlos, São João do Oeste, Saudades, Serra Alta, Taió, Tangará, Timbó Grande, Urubici, Vargem e Zortéa, no Estado de Santa Catarina, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423385"
+id_materia: "24668549"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "217"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS"
 ementa: "Institui o Termo de Responsabilidade Técnica Solidário, enquanto durar a anormalidade caracterizada como Situação de Emergência/Calamidade, nas áreas dos municípios de Abdon Batista, Águas de Chapecó, Anita Garibaldi, Aurora, Blumenau, Bom Jesus do Oeste, Botuverá, Caibi, Calmon, Campo Belo do Sul, Capão Alto, Catanduvas, Caxambu do Sul, Cerro Negro, Chapecó, Cordilheira Alta, Correia Pinto, Cunha Porã, Cunhataí, Fraiburgo, Frei Rogério, Galvão, Guatambú, Iporã do Oeste, Ipumirim, Itapiranga, Jaborá, Lages, Leoberto Leal, Macieira, Major Vieira, Modelo, Mondaí, Monte Castelo, Paial, Painel, Palmitos, Paraíso, Ponte Alta, Pouso Redondo, Rio das Antas, Rio do Campo, Rio Rufino, São Bento do Sul, São Carlos, São João do Oeste, Saudades, Serra Alta, Taió, Tangará, Timbó Grande, Urubici, Vargem e Zortéa, no Estado de Santa Catarina, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

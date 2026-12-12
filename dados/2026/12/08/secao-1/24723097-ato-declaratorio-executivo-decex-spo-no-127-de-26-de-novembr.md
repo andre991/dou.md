@@ -1,16 +1,22 @@
 ---
-id: "52544594"
-id_materia: "24723097"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 127, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52544594"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DECEX/SPO Nº 127, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo"
+resumo: "Concede habilitação ao Regime Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped) à pessoa jurídica que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544594"
+id_materia: "24723097"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio Exterior da Receita Federal do Brasil em São Paulo"
 ementa: "Concede habilitação ao Regime Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped) à pessoa jurídica que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

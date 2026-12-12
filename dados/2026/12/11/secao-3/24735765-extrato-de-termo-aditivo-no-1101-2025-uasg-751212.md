@@ -1,15 +1,20 @@
 ---
-id: "52619655"
-id_materia: "24735765"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1101/2025 - UASG 751212"
+id: "dou:52619655"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1101/2025 - UASG 751212"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação/Base de Hidrografia da Marinha em Niterói"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619655"
+id_materia: "24735765"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "28"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação/Base de Hidrografia da Marinha em Niterói"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

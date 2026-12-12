@@ -1,15 +1,20 @@
 ---
-id: "52518007"
-id_materia: "24714029"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52518007"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/ASSOCIAÇÃO BRASILEIRA DAS AGÊNCIAS E VEÍCULOS ESPECIALIZADOS EM PUBLICIDADE LEGAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518007"
+id_materia: "24714029"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "170"
-orgao: "Ineditoriais/ASSOCIAÇÃO BRASILEIRA DAS AGÊNCIAS E VEÍCULOS ESPECIALIZADOS EM PUBLICIDADE LEGAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

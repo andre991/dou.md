@@ -1,15 +1,20 @@
 ---
-id: "52451784"
-id_materia: "24685679"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154421"
+id: "dou:52451784"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 154421"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451784"
+id_materia: "24685679"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "126"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

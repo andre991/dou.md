@@ -1,16 +1,22 @@
 ---
-id: "52504653"
-id_materia: "24712215"
-titulo: "PORTARIA MGI Nº 9.869, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52504653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MGI Nº 9.869, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
+resumo: "Altera a Portaria MGI nº 7.562, de 14 de setembro de 2026, que estabelece normas e diretrizes necessárias à prestação de contas dos recursos da modalidade transferência especial de que trata o art. 166-A, caput, inciso I, da Constituição, destinados aos Estados, ao Distrito Federal e aos Municípios, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504653"
+id_materia: "24712215"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "23"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
 ementa: "Altera a Portaria MGI nº 7.562, de 14 de setembro de 2026, que estabelece normas e diretrizes necessárias à prestação de contas dos recursos da modalidade transferência especial de que trata o art. 166-A, caput, inciso I, da Constituição, destinados aos Estados, ao Distrito Federal e aos Municípios, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

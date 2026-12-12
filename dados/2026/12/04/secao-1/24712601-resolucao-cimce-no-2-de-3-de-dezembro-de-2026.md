@@ -1,16 +1,22 @@
 ---
-id: "52509725"
-id_materia: "24712601"
-titulo: "RESOLUÇÃO CIMCE Nº 2, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CIMCE Nº 2, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Presidência da República/Casa Civil/Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos"
+resumo: "Dispõe sobre a elaboração da proposta do Plano Nacional de Minerais Críticos e Estratégicos, com foco na industrialização dos minerais críticos e estratégicos em território nacional, e estabelece suas entregas e seus prazos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509725"
+id_materia: "24712601"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "6"
-orgao: "Presidência da República/Casa Civil/Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos"
 ementa: "Dispõe sobre a elaboração da proposta do Plano Nacional de Minerais Críticos e Estratégicos, com foco na industrialização dos minerais críticos e estratégicos em território nacional, e estabelece suas entregas e seus prazos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

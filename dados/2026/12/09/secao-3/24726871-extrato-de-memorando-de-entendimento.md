@@ -1,15 +1,20 @@
 ---
-id: "52563248"
-id_materia: "24726871"
-titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+id: "dou:52563248"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Memorando de Entendimento"
+titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563248"
+id_materia: "24726871"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "135"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Memorando de Entendimento — DOU 09/12/2026
 

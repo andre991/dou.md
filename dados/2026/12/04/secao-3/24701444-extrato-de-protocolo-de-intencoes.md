@@ -1,15 +1,20 @@
 ---
-id: "52496405"
-id_materia: "24701444"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52496405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Protocolo de Intenção"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496405"
+id_materia: "24701444"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Protocolo de Intenção — DOU 04/12/2026
 

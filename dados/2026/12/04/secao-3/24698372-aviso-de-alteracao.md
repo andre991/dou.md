@@ -1,15 +1,20 @@
 ---
-id: "52497380"
-id_materia: "24698372"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52497380"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DE INFRAESTRUTURA DOS MUNICÍPIOS DO NOROESTE DE MINAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497380"
+id_materia: "24698372"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "182"
-orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL DE INFRAESTRUTURA DOS MUNICÍPIOS DO NOROESTE DE MINAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 04/12/2026
 

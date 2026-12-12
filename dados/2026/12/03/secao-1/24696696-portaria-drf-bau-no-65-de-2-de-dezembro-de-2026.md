@@ -1,16 +1,22 @@
 ---
-id: "52474260"
-id_materia: "24696696"
-titulo: "PORTARIA DRF/BAU Nº 65, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52474260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DRF/BAU Nº 65, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Bauru"
+resumo: "Suspende atendimento presencial na Agência da Receita Federal do Brasil em Marília/SP."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474260"
+id_materia: "24696696"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "148"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Bauru"
 ementa: "Suspende atendimento presencial na Agência da Receita Federal do Brasil em Marília/SP."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52444398"
-id_materia: "24688096"
-titulo: "AVISO DE PREGÃO ELETRÔNICO"
+id: "dou:52444398"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE PREGÃO ELETRÔNICO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Lagoa de São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=298"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444398"
+id_materia: "24688096"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "298"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Lagoa de São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=298"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

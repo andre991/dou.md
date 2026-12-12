@@ -1,16 +1,22 @@
 ---
-id: "52428107"
-id_materia: "24684039"
-titulo: "PORTARIA MPS Nº 1.703, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52428107"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MPS Nº 1.703, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Previdência Social/Gabinete do Ministro"
+resumo: "Divulgação do resultado da homologação do 2º Prêmio Política Pública de Previdência Social - 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428107"
+id_materia: "24684039"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "196"
-orgao: "Ministério da Previdência Social/Gabinete do Ministro"
 ementa: "Divulgação do resultado da homologação do 2º Prêmio Política Pública de Previdência Social - 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

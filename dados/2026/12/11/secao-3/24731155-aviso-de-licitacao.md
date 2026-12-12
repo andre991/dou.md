@@ -1,15 +1,20 @@
 ---
-id: "52600188"
-id_materia: "24731155"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52600188"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FARMÁCIA DO ESTADO DA BAHIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=194"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600188"
+id_materia: "24731155"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "194"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FARMÁCIA DO ESTADO DA BAHIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=194"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 11/12/2026
 

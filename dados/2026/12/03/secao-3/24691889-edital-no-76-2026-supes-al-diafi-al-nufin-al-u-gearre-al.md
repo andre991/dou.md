@@ -1,15 +1,20 @@
 ---
-id: "52464718"
-id_materia: "24691889"
-titulo: "Edital nº 76/2026 - Supes-AL/Diafi-AL/Nufin-AL/U-GEARRE-AL"
+id: "dou:52464718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital nº 76/2026 - Supes-AL/Diafi-AL/Nufin-AL/U-GEARRE-AL"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Alagoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464718"
+id_materia: "24691889"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "157"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Alagoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

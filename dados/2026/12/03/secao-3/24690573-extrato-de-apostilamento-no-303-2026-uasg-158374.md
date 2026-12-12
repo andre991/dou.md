@@ -1,15 +1,20 @@
 ---
-id: "52481297"
-id_materia: "24690573"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 303/2026 - UASG 158374"
+id: "dou:52481297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 303/2026 - UASG 158374"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Pau dos Ferros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481297"
+id_materia: "24690573"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "85"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte/Campus Pau dos Ferros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52478652"
-id_materia: "24697336"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 10/2026"
+id: "dou:52478652"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 10/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Boca da Mata"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478652"
+id_materia: "24697336"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "223"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Boca da Mata"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

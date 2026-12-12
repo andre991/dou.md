@@ -1,15 +1,20 @@
 ---
-id: "52429034"
-id_materia: "24683232"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1068/2026 - UASG 153045"
+id: "dou:52429034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1068/2026 - UASG 153045"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429034"
+id_materia: "24683232"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "44"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

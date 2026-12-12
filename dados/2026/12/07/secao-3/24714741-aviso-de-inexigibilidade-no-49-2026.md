@@ -1,15 +1,20 @@
 ---
-id: "52516755"
-id_materia: "24714741"
-titulo: "AVISO DE INEXIGIBILIDADE nº 49/2026"
+id: "dou:52516755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE INEXIGIBILIDADE nº 49/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campos Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516755"
+id_materia: "24714741"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "209"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campos Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

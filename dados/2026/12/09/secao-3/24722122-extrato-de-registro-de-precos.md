@@ -1,15 +1,20 @@
 ---
-id: "52557845"
-id_materia: "24722122"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52557845"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pires Ferreira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=251"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557845"
+id_materia: "24722122"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "251"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pires Ferreira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=251"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 09/12/2026
 

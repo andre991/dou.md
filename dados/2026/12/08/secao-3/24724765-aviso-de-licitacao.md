@@ -1,15 +1,20 @@
 ---
-id: "52547703"
-id_materia: "24724765"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52547703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Vidal Ramos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547703"
+id_materia: "24724765"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "240"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Vidal Ramos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

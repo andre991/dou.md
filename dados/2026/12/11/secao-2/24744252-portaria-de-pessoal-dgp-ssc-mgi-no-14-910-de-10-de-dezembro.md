@@ -1,15 +1,20 @@
 ---
-id: "52615023"
-id_materia: "24744252"
-titulo: "PORTARIA DE PESSOAL DGP/SSC/MGI Nº 14.910, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52615023"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL DGP/SSC/MGI Nº 14.910, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52615023"
+id_materia: "24744252"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "43"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Serviços Compartilhados/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

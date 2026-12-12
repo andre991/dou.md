@@ -1,15 +1,20 @@
 ---
-id: "52606000"
-id_materia: "24736069"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52606000"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606000"
+id_materia: "24736069"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "76"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

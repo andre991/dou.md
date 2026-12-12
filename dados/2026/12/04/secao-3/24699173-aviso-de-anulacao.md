@@ -1,15 +1,20 @@
 ---
-id: "52501929"
-id_materia: "24699173"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52501929"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal  de Rio das Ostras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501929"
+id_materia: "24699173"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "247"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal  de Rio das Ostras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

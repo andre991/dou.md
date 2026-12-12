@@ -1,15 +1,20 @@
 ---
-id: "52481714"
-id_materia: "24692526"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 75/2025 - UASG 154049"
+id: "dou:52481714"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 75/2025 - UASG 154049"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481714"
+id_materia: "24692526"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "121"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 03/12/2026
 

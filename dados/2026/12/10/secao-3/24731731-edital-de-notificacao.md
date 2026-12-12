@@ -1,15 +1,20 @@
 ---
-id: "52582540"
-id_materia: "24731731"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52582540"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Ensino Dr. Washington Antônio de Barros/Superintendência/Gerência Administrativa/Divisão de Administração e Finanças/Setor de Administração/Unidade de Fiscalização Administrativa de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582540"
+id_materia: "24731731"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "70"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Ensino Dr. Washington Antônio de Barros/Superintendência/Gerência Administrativa/Divisão de Administração e Finanças/Setor de Administração/Unidade de Fiscalização Administrativa de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

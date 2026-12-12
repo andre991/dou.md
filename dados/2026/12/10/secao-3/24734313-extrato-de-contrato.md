@@ -1,15 +1,20 @@
 ---
-id: "52590236"
-id_materia: "24734313"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52590236"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Breves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590236"
+id_materia: "24734313"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "224"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Breves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

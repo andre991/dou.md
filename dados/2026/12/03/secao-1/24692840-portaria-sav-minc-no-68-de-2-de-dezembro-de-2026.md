@@ -1,15 +1,20 @@
 ---
-id: "52466191"
-id_materia: "24692840"
-titulo: "PORTARIA SAv/MINC Nº 68, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52466191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SAv/MINC Nº 68, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Secretaria do Audiovisual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466191"
+id_materia: "24692840"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria do Audiovisual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

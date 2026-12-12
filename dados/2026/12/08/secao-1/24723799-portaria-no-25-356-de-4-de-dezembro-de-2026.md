@@ -1,15 +1,20 @@
 ---
-id: "52545519"
-id_materia: "24723799"
-titulo: "PORTARIA Nº 25.356, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52545519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 25.356, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545519"
+id_materia: "24723799"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "64"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

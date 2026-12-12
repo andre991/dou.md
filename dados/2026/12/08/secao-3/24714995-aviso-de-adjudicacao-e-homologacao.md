@@ -1,15 +1,20 @@
 ---
-id: "52539049"
-id_materia: "24714995"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52539049"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Angélica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539049"
+id_materia: "24714995"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "212"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Angélica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

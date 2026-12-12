@@ -1,15 +1,20 @@
 ---
-id: "52503915"
-id_materia: "24699600"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52503915"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional na Bahia/Procuradoria Regional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503915"
+id_materia: "24699600"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "44"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia Nacional de Abastecimento/Superintendência Regional na Bahia/Procuradoria Regional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

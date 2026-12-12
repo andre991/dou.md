@@ -1,15 +1,20 @@
 ---
-id: "52453293"
-id_materia: "24685437"
-titulo: "RETIFICAÇÃO"
+id: "dou:52453293"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453293"
+id_materia: "24685437"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "163"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva/Departamento de Gestão de Fundos e de Recursos Externos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52618441"
-id_materia: "24744451"
-titulo: "Portaria UFPR nº 1.534, de 10 de Dezembro de 2026"
+id: "dou:52618441"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria UFPR nº 1.534, de 10 de Dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618441"
+id_materia: "24744451"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

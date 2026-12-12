@@ -1,15 +1,20 @@
 ---
-id: "52498437"
-id_materia: "24702311"
-titulo: "Resultado de Julgamento"
+id: "dou:52498437"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "Resultado de Julgamento"
+data: "2026-12-04"
+orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498437"
+id_materia: "24702311"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Secretaria de Comunicação Social/Empresa Brasil de Comunicação S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 04/12/2026
 

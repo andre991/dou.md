@@ -1,15 +1,20 @@
 ---
-id: "52535413"
-id_materia: "24718900"
-titulo: "PORTARIA MESP/SE Nº 331, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52535413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MESP/SE Nº 331, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535413"
+id_materia: "24718900"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "26"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

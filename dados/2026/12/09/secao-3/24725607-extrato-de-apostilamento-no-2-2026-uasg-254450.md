@@ -1,15 +1,20 @@
 ---
-id: "52571889"
-id_materia: "24725607"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 254450"
+id: "dou:52571889"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 254450"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Escola Nacional de Saúde Pública Sergio Arouca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571889"
+id_materia: "24725607"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "213"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Escola Nacional de Saúde Pública Sergio Arouca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

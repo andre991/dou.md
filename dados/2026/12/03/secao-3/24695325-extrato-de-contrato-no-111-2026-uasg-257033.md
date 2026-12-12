@@ -1,15 +1,20 @@
 ---
-id: "52479843"
-id_materia: "24695325"
-titulo: "EXTRATO DE CONTRATO Nº 111/2026 - UASG 257033"
+id: "dou:52479843"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 111/2026 - UASG 257033"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479843"
+id_materia: "24695325"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "181"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

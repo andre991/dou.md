@@ -1,15 +1,20 @@
 ---
-id: "52465057"
-id_materia: "24692019"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS Nº 11275/2026"
+id: "dou:52465057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS Nº 11275/2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465057"
+id_materia: "24692019"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "190"
-orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

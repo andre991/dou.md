@@ -1,15 +1,20 @@
 ---
-id: "52467484"
-id_materia: "24693438"
-titulo: "PORTARIA Nº 20.425, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52467484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.425, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Organizações 145/Gerência Técnica de Certificação 145"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467484"
+id_materia: "24693438"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "177"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Padrões Operacionais/Gerência de Organizações 145/Gerência Técnica de Certificação 145"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52528261"
-id_materia: "24717733"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 33/2026 - UASG 154032"
+id: "dou:52528261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 33/2026 - UASG 154032"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528261"
+id_materia: "24717733"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "78"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52447132"
-id_materia: "24689549"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 13/2026"
+id: "dou:52447132"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 13/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Pratinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447132"
+id_materia: "24689549"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "274"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Pratinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

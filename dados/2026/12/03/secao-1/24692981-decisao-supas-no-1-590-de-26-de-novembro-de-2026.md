@@ -1,15 +1,20 @@
 ---
-id: "52466446"
-id_materia: "24692981"
-titulo: "DECISÃO SUPAS Nº 1.590, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52466446"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUPAS Nº 1.590, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466446"
+id_materia: "24692981"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "246"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

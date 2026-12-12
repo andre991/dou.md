@@ -1,15 +1,20 @@
 ---
-id: "52537683"
-id_materia: "24712889"
-titulo: "AVISO DE CANCELAMENTO DE CERTIDÃO DE ACERVO OPERACIONAL- CAO"
+id: "dou:52537683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Cancelamento"
+titulo: "AVISO DE CANCELAMENTO DE CERTIDÃO DE ACERVO OPERACIONAL- CAO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537683"
+id_materia: "24712889"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "175"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Cancelamento — DOU 08/12/2026
 

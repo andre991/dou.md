@@ -1,15 +1,20 @@
 ---
-id: "52476033"
-id_materia: "24696966"
-titulo: "PORTARIA MTE N° 2.129, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52476033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTE N° 2.129, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476033"
+id_materia: "24696966"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "46"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

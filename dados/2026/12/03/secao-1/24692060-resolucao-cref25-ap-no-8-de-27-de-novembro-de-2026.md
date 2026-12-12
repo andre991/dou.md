@@ -1,16 +1,22 @@
 ---
-id: "52469857"
-id_materia: "24692060"
-titulo: "RESOLUÇÃO CREF25/AP Nº 8, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52469857"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF25/AP Nº 8, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+resumo: "Dispõe sobre os procedimentos para criação e composição de Grupos de Trabalho, no âmbito do Conselho Regional de Educação Física da 25ª Região - CREF25/AP, destinados à discussão e elaboração de documentos técnicos sobre temas específicos e especializados da Educação Física"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=314"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469857"
+id_materia: "24692060"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "314"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 ementa: "Dispõe sobre os procedimentos para criação e composição de Grupos de Trabalho, no âmbito do Conselho Regional de Educação Física da 25ª Região - CREF25/AP, destinados à discussão e elaboração de documentos técnicos sobre temas específicos e especializados da Educação Física"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=314"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

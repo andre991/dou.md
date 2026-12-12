@@ -1,15 +1,20 @@
 ---
-id: "52449233"
-id_materia: "24690464"
-titulo: "EXTRATO DE  DISPENSA DE LICITAÇÃO"
+id: "dou:52449233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "EXTRATO DE  DISPENSA DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação/Diretoria do Centro de Apoio ao Desenvolvimento Tecnológico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449233"
+id_materia: "24690464"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "118"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação/Diretoria do Centro de Apoio ao Desenvolvimento Tecnológico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 02/12/2026
 

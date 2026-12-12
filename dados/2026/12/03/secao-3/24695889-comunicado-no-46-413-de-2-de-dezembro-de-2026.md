@@ -1,16 +1,22 @@
 ---
-id: "52472187"
-id_materia: "24695889"
-titulo: "COMUNICADO Nº 46.413, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52472187"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.413, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de dezembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472187"
+id_materia: "24695889"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "198"
-orgao: "Banco Central do Brasil/Área de Política Monetária/Departamento de Operações do Mercado Aberto"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de dezembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 03/12/2026
 

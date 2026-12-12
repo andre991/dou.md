@@ -1,16 +1,22 @@
 ---
-id: "52547428"
-id_materia: "24724695"
-titulo: "Portaria nº 4.267, de 2 de dezembro de 2026"
+id: "dou:52547428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.267, de 2 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza o empenho e a transferência de recursos ao município de Bagre/PA, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547428"
+id_materia: "24724695"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "111"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Autoriza o empenho e a transferência de recursos ao município de Bagre/PA, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

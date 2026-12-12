@@ -1,15 +1,20 @@
 ---
-id: "52457046"
-id_materia: "24685188"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120630"
+id: "dou:52457046"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120630"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Subdiretoria de Apoio Administrativo/Grupamento de Apoio de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457046"
+id_materia: "24685188"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "34"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Secretaria de Economia e Finanças e Administração da Aeronáutica/Diretoria de Administração da Aeronáutica/Subdiretoria de Apoio Administrativo/Grupamento de Apoio de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

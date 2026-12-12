@@ -1,15 +1,20 @@
 ---
-id: "52602042"
-id_materia: "24730197"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52602042"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602042"
+id_materia: "24730197"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "166"
-orgao: "Ministério da Saúde/Agência Nacional de Saúde Suplementar/Diretoria de Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 11/12/2026
 

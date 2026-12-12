@@ -1,15 +1,20 @@
 ---
-id: "52538050"
-id_materia: "24719813"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52538050"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/11ª Superintendência Regional - Macapá/AP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538050"
+id_materia: "24719813"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "107"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/11ª Superintendência Regional - Macapá/AP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 08/12/2026
 

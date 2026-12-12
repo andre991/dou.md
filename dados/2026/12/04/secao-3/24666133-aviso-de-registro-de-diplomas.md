@@ -1,15 +1,20 @@
 ---
-id: "52488023"
-id_materia: "24666133"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52488023"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/CENTRO DE ENSINO SÃO LUCAS LTDA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488023"
+id_materia: "24666133"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "177"
-orgao: "Ineditoriais/CENTRO DE ENSINO SÃO LUCAS LTDA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 04/12/2026
 

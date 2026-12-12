@@ -1,15 +1,20 @@
 ---
-id: "52547244"
-id_materia: "24724631"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52547244"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-reitoria de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547244"
+id_materia: "24724631"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "92"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-reitoria de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

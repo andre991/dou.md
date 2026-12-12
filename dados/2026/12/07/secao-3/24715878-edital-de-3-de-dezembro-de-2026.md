@@ -1,15 +1,20 @@
 ---
-id: "52519016"
-id_materia: "24715878"
-titulo: "EDITAL DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52519016"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "EDITAL DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Desenvolvimento Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519016"
+id_materia: "24715878"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "125"
-orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Desenvolvimento Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 07/12/2026
 

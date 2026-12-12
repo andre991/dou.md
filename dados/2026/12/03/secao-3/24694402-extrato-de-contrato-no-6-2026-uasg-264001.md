@@ -1,15 +1,20 @@
 ---
-id: "52482305"
-id_materia: "24694402"
-titulo: "EXTRATO DE CONTRATO Nº 6/2026 - UASG 264001"
+id: "dou:52482305"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 6/2026 - UASG 264001"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482305"
+id_materia: "24694402"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "190"
-orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

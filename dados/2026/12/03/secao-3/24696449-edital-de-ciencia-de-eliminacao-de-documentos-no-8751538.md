@@ -1,15 +1,20 @@
 ---
-id: "52473570"
-id_materia: "24696449"
-titulo: "Edital de Ciência de Eliminação de Documentos Nº 8751538"
+id: "dou:52473570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital de Ciência de Eliminação de Documentos Nº 8751538"
+data: "2026-12-03"
+orgao: "Defensoria Pública da União/Secretaria-Geral Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473570"
+id_materia: "24696449"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "202"
-orgao: "Defensoria Pública da União/Secretaria-Geral Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541047"
-id_materia: "24713993"
-titulo: "AVISO DE Licitação"
+id: "dou:52541047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE Licitação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Nova Prata"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541047"
+id_materia: "24713993"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "235"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Nova Prata"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

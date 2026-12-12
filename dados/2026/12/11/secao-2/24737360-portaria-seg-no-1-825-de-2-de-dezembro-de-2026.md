@@ -1,15 +1,20 @@
 ---
-id: "52606369"
-id_materia: "24737360"
-titulo: "PORTARIA SEG Nº 1.825, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52606369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEG Nº 1.825, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606369"
+id_materia: "24737360"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "75"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

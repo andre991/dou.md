@@ -1,15 +1,20 @@
 ---
-id: "52446476"
-id_materia: "24689318"
-titulo: "PORTARIAS DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446476"
+id_materia: "24689318"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "58"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

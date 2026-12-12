@@ -1,15 +1,20 @@
 ---
-id: "52415135"
-id_materia: "24676336"
-titulo: "aviso de CREDENCIAMENTO nº 7/2026"
+id: "dou:52415135"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de CREDENCIAMENTO nº 7/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Petrolina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415135"
+id_materia: "24676336"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "209"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Petrolina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

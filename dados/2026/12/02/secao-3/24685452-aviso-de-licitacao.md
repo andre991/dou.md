@@ -1,15 +1,20 @@
 ---
-id: "52453185"
-id_materia: "24685452"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52453185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453185"
+id_materia: "24685452"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "214"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

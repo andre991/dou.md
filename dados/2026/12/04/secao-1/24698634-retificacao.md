@@ -1,15 +1,20 @@
 ---
-id: "52490441"
-id_materia: "24698634"
-titulo: "RETIFICAÇÃO"
+id: "dou:52490441"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490441"
+id_materia: "24698634"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "69"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

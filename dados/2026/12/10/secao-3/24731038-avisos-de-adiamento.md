@@ -1,15 +1,20 @@
 ---
-id: "52581096"
-id_materia: "24731038"
-titulo: "AVISOS DE ADIAMENTO"
+id: "dou:52581096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISOS DE ADIAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Eunápolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581096"
+id_materia: "24731038"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "192"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Eunápolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 10/12/2026
 

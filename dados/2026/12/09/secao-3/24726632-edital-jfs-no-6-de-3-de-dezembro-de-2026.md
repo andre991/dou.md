@@ -1,15 +1,20 @@
 ---
-id: "52562800"
-id_materia: "24726632"
-titulo: "EDITAL  JFS Nº 6, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52562800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL  JFS Nº 6, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562800"
+id_materia: "24726632"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "223"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52488650"
-id_materia: "24679944"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52488650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/FVA - Faculdade do Vale do Araranguá Ltda"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488650"
+id_materia: "24679944"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "179"
-orgao: "Ineditoriais/FVA - Faculdade do Vale do Araranguá Ltda"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52436243"
-id_materia: "24680958"
-titulo: "Aviso de Licitação"
+id: "dou:52436243"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Tanabi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436243"
+id_materia: "24680958"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "314"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Tanabi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

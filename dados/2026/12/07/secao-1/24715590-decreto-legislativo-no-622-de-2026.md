@@ -1,16 +1,22 @@
 ---
-id: "52518289"
-id_materia: "24715590"
-titulo: "DECRETO LEGISLATIVO Nº 622, DE 2026"
+id: "dou:52518289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto Legislativo"
+titulo: "DECRETO LEGISLATIVO Nº 622, DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Congresso Nacional"
+resumo: "Aprova o ato que renova a concessão outorgada à Rádio e Televisão Aracaju Ltda., posteriormente transferida à Fundação João Paulo II, para explorar serviço de radiodifusão de sons e imagens no Município de Aracaju, Estado de Sergipe."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518289"
+id_materia: "24715590"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "9"
-orgao: "Atos do Congresso Nacional"
 ementa: "Aprova o ato que renova a concessão outorgada à Rádio e Televisão Aracaju Ltda., posteriormente transferida à Fundação João Paulo II, para explorar serviço de radiodifusão de sons e imagens no Município de Aracaju, Estado de Sergipe."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto Legislativo — DOU 07/12/2026
 

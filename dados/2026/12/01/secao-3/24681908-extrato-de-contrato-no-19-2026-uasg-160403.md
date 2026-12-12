@@ -1,15 +1,20 @@
 ---
-id: "52430216"
-id_materia: "24681908"
-titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 160403"
+id: "dou:52430216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 160403"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/6ª Divisão de Exército/8ª Brigada de Infantaria Motorizada/6º Grupo de Artilharia de Campanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430216"
+id_materia: "24681908"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/6ª Divisão de Exército/8ª Brigada de Infantaria Motorizada/6º Grupo de Artilharia de Campanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

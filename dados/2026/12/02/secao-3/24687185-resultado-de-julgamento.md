@@ -1,15 +1,20 @@
 ---
-id: "52442298"
-id_materia: "24687185"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52442298"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica de Itajubá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442298"
+id_materia: "24687185"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "45"
-orgao: "Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Fábrica de Itajubá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 02/12/2026
 

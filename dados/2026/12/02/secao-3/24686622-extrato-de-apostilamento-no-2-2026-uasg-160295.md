@@ -1,15 +1,20 @@
 ---
-id: "52454385"
-id_materia: "24686622"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160295"
+id: "dou:52454385"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 160295"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454385"
+id_materia: "24686622"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Grupamento de Unidades Escolas e 9ª Brigada de Infantaria Motorizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

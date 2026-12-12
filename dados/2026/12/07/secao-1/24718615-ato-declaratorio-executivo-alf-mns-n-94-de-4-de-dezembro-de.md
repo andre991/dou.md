@@ -1,16 +1,22 @@
 ---
-id: "52525276"
-id_materia: "24718615"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/MNS N° 94, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525276"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/MNS N° 94, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 2ª Região Fiscal/Alfândega da Receita Federal do Brasil no Porto de Manaus/Equipe de Gestão de Operadores Econômicos Autorizados"
+resumo: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525276"
+id_materia: "24718615"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "114"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 2ª Região Fiscal/Alfândega da Receita Federal do Brasil no Porto de Manaus/Equipe de Gestão de Operadores Econômicos Autorizados"
 ementa: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 07/12/2026
 

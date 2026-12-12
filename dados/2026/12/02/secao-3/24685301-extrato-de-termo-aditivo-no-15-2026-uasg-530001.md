@@ -1,15 +1,20 @@
 ---
-id: "52457055"
-id_materia: "24685301"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 15/2026 - UASG 530001"
+id: "dou:52457055"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 15/2026 - UASG 530001"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro/Diretoria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457055"
+id_materia: "24685301"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "149"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro/Diretoria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

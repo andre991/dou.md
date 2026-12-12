@@ -1,15 +1,20 @@
 ---
-id: "52477187"
-id_materia: "24697187"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52477187"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Novorizonte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477187"
+id_materia: "24697187"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "255"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Novorizonte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 03/12/2026
 

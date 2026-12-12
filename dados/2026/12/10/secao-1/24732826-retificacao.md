@@ -1,15 +1,20 @@
 ---
-id: "52584919"
-id_materia: "24732826"
-titulo: "Retificação"
+id: "dou:52584919"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Retificação"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584919"
+id_materia: "24732826"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "153"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

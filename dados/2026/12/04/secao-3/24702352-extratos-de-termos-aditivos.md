@@ -1,15 +1,20 @@
 ---
-id: "52498596"
-id_materia: "24702352"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52498596"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Alfenas/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498596"
+id_materia: "24702352"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Educação/Universidade Federal de Alfenas/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

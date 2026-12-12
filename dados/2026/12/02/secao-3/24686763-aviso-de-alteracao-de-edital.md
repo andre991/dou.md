@@ -1,15 +1,20 @@
 ---
-id: "52456674"
-id_materia: "24686763"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52456674"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Subsecretaria de Assuntos Administrativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456674"
+id_materia: "24686763"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "58"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Subsecretaria de Assuntos Administrativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52437518"
-id_materia: "24685139"
-titulo: "PORTARIA SGCS/AGU Nº 546, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52437518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGCS/AGU Nº 546, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437518"
+id_materia: "24685139"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

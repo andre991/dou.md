@@ -1,15 +1,20 @@
 ---
-id: "52520796"
-id_materia: "24715379"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52520796"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itapiúna"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520796"
+id_materia: "24715379"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "195"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itapiúna"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

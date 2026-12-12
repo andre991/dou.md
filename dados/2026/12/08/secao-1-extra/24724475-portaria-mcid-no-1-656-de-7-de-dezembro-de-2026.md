@@ -1,16 +1,22 @@
 ---
-id: "52546848"
-id_materia: "24724475"
-titulo: "PORTARIA MCID Nº 1.656, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.656, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Altera a Portaria MCID nº 682, de 12 de julho de 2024, que institui os procedimentos a serem adotados na definição das famílias passíveis de atendimento habitacional pelo Programa Minha Casa, Minha Vida, em decorrência de situação de emergência ou de estado de calamidade pública dos meses de abril e maio de 2024 no Estado do Rio Grande do Sul."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546848"
+id_materia: "24724475"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "1"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Altera a Portaria MCID nº 682, de 12 de julho de 2024, que institui os procedimentos a serem adotados na definição das famílias passíveis de atendimento habitacional pelo Programa Minha Casa, Minha Vida, em decorrência de situação de emergência ou de estado de calamidade pública dos meses de abril e maio de 2024 no Estado do Rio Grande do Sul."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

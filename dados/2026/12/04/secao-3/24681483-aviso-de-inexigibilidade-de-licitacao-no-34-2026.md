@@ -1,15 +1,20 @@
 ---
-id: "52497179"
-id_materia: "24681483"
-titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 34/2026"
+id: "dou:52497179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE  INEXIGIBILIDADE DE LICITAÇÃO Nº 34/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497179"
+id_materia: "24681483"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52486756"
-id_materia: "24698078"
-titulo: "PORTARIA Nº 19, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52486756"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 19, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52486756"
+id_materia: "24698078"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52591203"
-id_materia: "24729957"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52591203"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/Comando de Defesa Antiaérea do Exército/2º Grupo de Artilharia Antiaérea"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591203"
+id_materia: "24729957"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/Comando de Defesa Antiaérea do Exército/2º Grupo de Artilharia Antiaérea"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52457448"
-id_materia: "24689837"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160521"
+id: "dou:52457448"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160521"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/2ª Brigada de Cavalaria Mecanizada/3ª Bateria de Artilharia Antiaérea"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457448"
+id_materia: "24689837"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "43"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/2ª Brigada de Cavalaria Mecanizada/3ª Bateria de Artilharia Antiaérea"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

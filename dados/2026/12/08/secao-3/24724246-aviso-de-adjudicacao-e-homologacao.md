@@ -1,15 +1,20 @@
 ---
-id: "52546884"
-id_materia: "24724246"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52546884"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Alto Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546884"
+id_materia: "24724246"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "189"
-orgao: "Ineditoriais/Consórcio Intermunicipal Multifinalitário do Alto Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

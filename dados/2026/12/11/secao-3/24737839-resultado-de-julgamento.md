@@ -1,15 +1,20 @@
 ---
-id: "52607224"
-id_materia: "24737839"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52607224"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607224"
+id_materia: "24737839"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52443129"
-id_materia: "24687484"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52443129"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Piracanjuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443129"
+id_materia: "24687484"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "256"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Piracanjuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 02/12/2026
 

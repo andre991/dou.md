@@ -1,15 +1,20 @@
 ---
-id: "52474413"
-id_materia: "24695211"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52474413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474413"
+id_materia: "24695211"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "215"
-orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

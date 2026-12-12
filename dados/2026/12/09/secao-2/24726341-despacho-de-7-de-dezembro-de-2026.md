@@ -1,15 +1,20 @@
 ---
-id: "52567712"
-id_materia: "24726341"
-titulo: "DESPACHO DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52567712"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Nacional Apoio a Colegiados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567712"
+id_materia: "24726341"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "26"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Nacional Apoio a Colegiados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

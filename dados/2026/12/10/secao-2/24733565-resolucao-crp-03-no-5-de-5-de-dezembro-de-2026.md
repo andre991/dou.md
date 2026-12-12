@@ -1,15 +1,20 @@
 ---
-id: "52593531"
-id_materia: "24733565"
-titulo: "RESOLUÇÃO CRP-03 Nº 5, DE 5 DE DEZEMBRO DE 2026"
+id: "dou:52593531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CRP-03 Nº 5, DE 5 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593531"
+id_materia: "24733565"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "66"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Psicologia da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

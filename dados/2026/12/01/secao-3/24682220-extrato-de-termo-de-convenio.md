@@ -1,15 +1,20 @@
 ---
-id: "52422902"
-id_materia: "24682220"
-titulo: "EXTRATO DE TERMO DE CONVÊNIO"
+id: "dou:52422902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE CONVÊNIO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422902"
+id_materia: "24682220"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "81"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52444785"
-id_materia: "24688266"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52444785"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICROREGIÃO DE SOBRAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444785"
+id_materia: "24688266"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "227"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICROREGIÃO DE SOBRAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

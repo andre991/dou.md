@@ -1,15 +1,20 @@
 ---
-id: "52424078"
-id_materia: "24682459"
-titulo: "ATO RESOLUCAO GECEX NA 993_010"
+id: "dou:52424078"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "ATO RESOLUCAO GECEX NA 993_010"
+data: "2026-12-01"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424078"
+id_materia: "24682459"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52580450"
-id_materia: "24730429"
-titulo: "PORTARIAS DE  8 DE DEZEMBRO DE 2026"
+id: "dou:52580450"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE  8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580450"
+id_materia: "24730429"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "57"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

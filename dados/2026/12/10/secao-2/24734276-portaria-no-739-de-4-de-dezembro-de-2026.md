@@ -1,15 +1,20 @@
 ---
-id: "52588286"
-id_materia: "24734276"
-titulo: "PORTARIA Nº 739, de 4 de dezembro de 2026"
+id: "dou:52588286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 739, de 4 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Centro de Ciências Exatas e de Tecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588286"
+id_materia: "24734276"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Centro de Ciências Exatas e de Tecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

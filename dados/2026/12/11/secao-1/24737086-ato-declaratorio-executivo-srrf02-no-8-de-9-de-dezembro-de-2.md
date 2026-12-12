@@ -1,16 +1,22 @@
 ---
-id: "52603612"
-id_materia: "24737086"
-titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF02 Nº 8, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603612"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF02 Nº 8, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 2ª Região Fiscal"
+resumo: "Revoga o Ato Declaratório Executivo SRRF02 nº 4, de 24 de setembro de 2021."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603612"
+id_materia: "24737086"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "125"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 2ª Região Fiscal"
 ementa: "Revoga o Ato Declaratório Executivo SRRF02 nº 4, de 24 de setembro de 2021."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

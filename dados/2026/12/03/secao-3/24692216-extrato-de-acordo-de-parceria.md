@@ -1,15 +1,20 @@
 ---
-id: "52465420"
-id_materia: "24692216"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52465420"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465420"
+id_materia: "24692216"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 03/12/2026
 

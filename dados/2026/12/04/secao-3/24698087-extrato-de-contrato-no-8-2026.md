@@ -1,15 +1,20 @@
 ---
-id: "52487567"
-id_materia: "24698087"
-titulo: "Extrato de contrato nº 8/2026"
+id: "dou:52487567"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "Extrato de contrato nº 8/2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487567"
+id_materia: "24698087"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "76"
-orgao: "Ministério da Educação/Universidade Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 04/12/2026
 

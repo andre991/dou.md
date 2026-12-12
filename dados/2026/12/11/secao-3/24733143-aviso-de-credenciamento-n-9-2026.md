@@ -1,15 +1,20 @@
 ---
-id: "52611428"
-id_materia: "24733143"
-titulo: "aviso de Credenciamento n° 9/2026"
+id: "dou:52611428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de Credenciamento n° 9/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Severinia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611428"
+id_materia: "24733143"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "289"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Severinia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

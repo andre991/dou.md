@@ -1,15 +1,20 @@
 ---
-id: "52493794"
-id_materia: "24700129"
-titulo: "Edital  Nº 1 - DPU-ABC/GDPC ABC, DE 2 DE dezembro DE 2026"
+id: "dou:52493794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital  Nº 1 - DPU-ABC/GDPC ABC, DE 2 DE dezembro DE 2026"
+data: "2026-12-04"
+orgao: "Defensoria Pública da União/Defensoria Pública da União em ABC Paulista-SP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493794"
+id_materia: "24700129"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Defensoria Pública da União/Defensoria Pública da União em ABC Paulista-SP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

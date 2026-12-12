@@ -1,15 +1,20 @@
 ---
-id: "52550560"
-id_materia: "24720443"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52550560"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Diretoria Executiva/COORDENAÇÃO DE RECURSOS MATERIAIS/Gerência de Compras de Materiais e Serviços/Gerência de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550560"
+id_materia: "24720443"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "133"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Diretoria Executiva/COORDENAÇÃO DE RECURSOS MATERIAIS/Gerência de Compras de Materiais e Serviços/Gerência de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 08/12/2026
 

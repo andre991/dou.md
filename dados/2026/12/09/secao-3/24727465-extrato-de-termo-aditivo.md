@@ -1,15 +1,20 @@
 ---
-id: "52565459"
-id_materia: "24727465"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52565459"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565459"
+id_materia: "24727465"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "259"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Tuntum"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

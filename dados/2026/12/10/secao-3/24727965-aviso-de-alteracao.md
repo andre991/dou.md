@@ -1,15 +1,20 @@
 ---
-id: "52578166"
-id_materia: "24727965"
-titulo: "AVISO DE  ALTERAÇÃO"
+id: "dou:52578166"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE  ALTERAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578166"
+id_materia: "24727965"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "250"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 10/12/2026
 

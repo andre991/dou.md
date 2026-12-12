@@ -1,15 +1,20 @@
 ---
-id: "52588295"
-id_materia: "24734246"
-titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-ES Nº 13/2026"
+id: "dou:52588295"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-ES Nº 13/2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588295"
+id_materia: "24734246"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "111"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52609511"
-id_materia: "24736055"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52609511"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE ITACOATIARA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609511"
+id_materia: "24736055"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "215"
-orgao: "Prefeituras/Estado do Amazonas/PREFEITURA MUNICIPAL DE ITACOATIARA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

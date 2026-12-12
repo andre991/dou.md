@@ -1,15 +1,20 @@
 ---
-id: "52429268"
-id_materia: "24679435"
-titulo: "RETIFICAÇÃO CONTRATO Nº 15/2026 - UASG 153177"
+id: "dou:52429268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO CONTRATO Nº 15/2026 - UASG 153177"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Pato Branco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429268"
+id_materia: "24679435"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Pato Branco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

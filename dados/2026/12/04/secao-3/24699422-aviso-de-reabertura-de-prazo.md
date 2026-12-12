@@ -1,15 +1,20 @@
 ---
-id: "52492331"
-id_materia: "24699422"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52492331"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Altaneira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492331"
+id_materia: "24699422"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "198"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Altaneira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

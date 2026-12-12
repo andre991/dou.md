@@ -1,15 +1,20 @@
 ---
-id: "52525174"
-id_materia: "24718506"
-titulo: "Extrato do Termo de COLABORAÇÃO Nº 1/2026"
+id: "dou:52525174"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato do Termo de COLABORAÇÃO Nº 1/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Rio Largo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525174"
+id_materia: "24718506"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "183"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Rio Largo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

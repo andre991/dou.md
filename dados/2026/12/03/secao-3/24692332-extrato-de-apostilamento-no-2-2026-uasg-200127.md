@@ -1,15 +1,20 @@
 ---
-id: "52480466"
-id_materia: "24692332"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 200127"
+id: "dou:52480466"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 200127"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480466"
+id_materia: "24692332"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

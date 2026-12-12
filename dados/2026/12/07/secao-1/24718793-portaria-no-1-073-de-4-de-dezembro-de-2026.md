@@ -1,16 +1,22 @@
 ---
-id: "52525800"
-id_materia: "24718793"
-titulo: "Portaria nº 1.073, de 4 de dezembro de 2026"
+id: "dou:52525800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 1.073, de 4 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Secretaria Executiva"
+resumo: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte rodoviário proposto pela empresa TSG Concessionária S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=361"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525800"
+id_materia: "24718793"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "361"
-orgao: "Ministério dos Transportes/Secretaria Executiva"
 ementa: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte rodoviário proposto pela empresa TSG Concessionária S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=361"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

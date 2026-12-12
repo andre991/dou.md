@@ -1,15 +1,20 @@
 ---
-id: "52584853"
-id_materia: "24730537"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52584853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Milagres do Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584853"
+id_materia: "24730537"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "206"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Milagres do Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

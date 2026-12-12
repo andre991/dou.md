@@ -1,16 +1,22 @@
 ---
-id: "52426870"
-id_materia: "24683545"
-titulo: "RESOLUÇÃO NORMATIVA Nº 1.179, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52426870"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA Nº 1.179, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Aprova a revisão 6 do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426870"
+id_materia: "24683545"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "151"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Aprova a revisão 6 do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

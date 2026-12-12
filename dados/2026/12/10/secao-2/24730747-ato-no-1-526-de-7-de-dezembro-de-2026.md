@@ -1,15 +1,20 @@
 ---
-id: "52580048"
-id_materia: "24730747"
-titulo: "ATO Nº 1.526, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52580048"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 1.526, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580048"
+id_materia: "24730747"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "61"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

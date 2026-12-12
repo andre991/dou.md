@@ -1,15 +1,20 @@
 ---
-id: "52522576"
-id_materia: "24715700"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52522576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Brasilândia do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522576"
+id_materia: "24715700"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "233"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Brasilândia do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

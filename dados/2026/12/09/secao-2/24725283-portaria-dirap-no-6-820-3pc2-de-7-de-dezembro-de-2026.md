@@ -1,15 +1,20 @@
 ---
-id: "52559394"
-id_materia: "24725283"
-titulo: "PORTARIA DIRAP Nº 6.820/3PC2, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52559394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DIRAP Nº 6.820/3PC2, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559394"
+id_materia: "24725283"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "8"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52568172"
-id_materia: "24729197"
-titulo: "Portaria SPU/MGI Nº 9.989, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52568172"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.989, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Entrega à Justiça Federal de Primeiro Grau em Santa Catarina de imóvel da União, situado na Rua São Luiz, S/N - Bairro Vila Moema, Município de Tubarão/SC, com área de terreno de 4.907,74 m² sem Benfeitorias, com o objetivo de construção do edifício sede da Subseção Judiciária Federal da 4ª Região no município de Tubarão/SC."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568172"
+id_materia: "24729197"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Entrega à Justiça Federal de Primeiro Grau em Santa Catarina de imóvel da União, situado na Rua São Luiz, S/N - Bairro Vila Moema, Município de Tubarão/SC, com área de terreno de 4.907,74 m² sem Benfeitorias, com o objetivo de construção do edifício sede da Subseção Judiciária Federal da 4ª Região no município de Tubarão/SC."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

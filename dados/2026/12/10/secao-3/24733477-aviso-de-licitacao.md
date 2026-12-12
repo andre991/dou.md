@@ -1,15 +1,20 @@
 ---
-id: "52593669"
-id_materia: "24733477"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52593669"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Ceará/Coordenadoria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593669"
+id_materia: "24733477"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "156"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Ceará/Coordenadoria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

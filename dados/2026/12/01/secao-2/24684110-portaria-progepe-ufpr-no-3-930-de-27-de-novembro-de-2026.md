@@ -1,15 +1,20 @@
 ---
-id: "52428164"
-id_materia: "24684110"
-titulo: "Portaria PROGEPE/UFPR nº 3.930, de 27 de Novembro de 2026"
+id: "dou:52428164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PROGEPE/UFPR nº 3.930, de 27 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428164"
+id_materia: "24684110"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

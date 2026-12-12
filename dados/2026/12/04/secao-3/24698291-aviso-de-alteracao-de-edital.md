@@ -1,15 +1,20 @@
 ---
-id: "52507754"
-id_materia: "24698291"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52507754"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São João Del Rei"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507754"
+id_materia: "24698291"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "97"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São João Del Rei"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

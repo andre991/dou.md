@@ -1,15 +1,20 @@
 ---
-id: "52463673"
-id_materia: "24690098"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52463673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval/Centro de Intendência da Marinha em Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463673"
+id_materia: "24690098"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "35"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/9º Distrito Naval/Centro de Intendência da Marinha em Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

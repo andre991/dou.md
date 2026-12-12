@@ -1,16 +1,22 @@
 ---
-id: "52417728"
-id_materia: "24679742"
-titulo: "RESOLUÇÃO CRM-PR Nº 264, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52417728"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CRM-PR Nº 264, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Paraná"
+resumo: "Dispõe sobre a atuação de empresas e pessoas jurídicas intermediadoras de serviços médicos perante entes públicos e privados, estabelece vedações a práticas contratuais antiéticas, define conteúdo contratual mínimo e disciplina a responsabilidade ético-administrativa correspondente, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417728"
+id_materia: "24679742"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "226"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado do Paraná"
 ementa: "Dispõe sobre a atuação de empresas e pessoas jurídicas intermediadoras de serviços médicos perante entes públicos e privados, estabelece vedações a práticas contratuais antiéticas, define conteúdo contratual mínimo e disciplina a responsabilidade ético-administrativa correspondente, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

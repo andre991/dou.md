@@ -1,15 +1,20 @@
 ---
-id: "52525261"
-id_materia: "24718636"
-titulo: "Portaria MPO nA 537 de 4 de deze"
+id: "dou:52525261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO nA 537 de 4 de deze"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525261"
+id_materia: "24718636"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "142"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52446530"
-id_materia: "24685401"
-titulo: "EDITAL DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS DO ESTADO DO ESPÍRITO SANTO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446530"
+id_materia: "24685401"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "226"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS DO ESTADO DO ESPÍRITO SANTO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 02/12/2026
 

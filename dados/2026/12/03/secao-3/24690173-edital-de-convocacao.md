@@ -1,15 +1,20 @@
 ---
-id: "52463505"
-id_materia: "24690173"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52463505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/Sindicatos/Sindicato dos Trabalhadores Celetistas em Cooperativas - SINTRACOOP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463505"
+id_materia: "24690173"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "217"
-orgao: "Ineditoriais/Sindicatos/Sindicato dos Trabalhadores Celetistas em Cooperativas - SINTRACOOP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

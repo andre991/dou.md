@@ -1,15 +1,20 @@
 ---
-id: "52451182"
-id_materia: "24691396"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52451182"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451182"
+id_materia: "24691396"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

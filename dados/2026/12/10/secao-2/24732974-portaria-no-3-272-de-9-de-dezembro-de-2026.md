@@ -1,15 +1,20 @@
 ---
-id: "52585063"
-id_materia: "24732974"
-titulo: "PORTARIA nº 3.272, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52585063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 3.272, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585063"
+id_materia: "24732974"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

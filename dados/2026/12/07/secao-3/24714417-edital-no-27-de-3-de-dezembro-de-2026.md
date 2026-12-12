@@ -1,15 +1,20 @@
 ---
-id: "52516068"
-id_materia: "24714417"
-titulo: "EDITAL Nº 27,  DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52516068"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 27,  DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Superior Tribunal Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516068"
+id_materia: "24714417"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "151"
-orgao: "Poder Judiciário/Superior Tribunal Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

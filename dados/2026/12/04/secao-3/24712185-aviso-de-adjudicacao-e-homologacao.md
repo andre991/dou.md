@@ -1,15 +1,20 @@
 ---
-id: "52505983"
-id_materia: "24712185"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52505983"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Urânia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505983"
+id_materia: "24712185"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "256"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Urânia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52445773"
-id_materia: "24687768"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52445773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Reabertura de Prazo"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Uiraúna"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=290"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445773"
+id_materia: "24687768"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "290"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Uiraúna"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=290"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Reabertura de Prazo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541755"
-id_materia: "24721614"
-titulo: "PORTARIA Nº 114-SAP.1/SVP 3, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52541755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Concessório"
+titulo: "PORTARIA Nº 114-SAP.1/SVP 3, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541755"
+id_materia: "24721614"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "8"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Concessório — DOU 08/12/2026
 

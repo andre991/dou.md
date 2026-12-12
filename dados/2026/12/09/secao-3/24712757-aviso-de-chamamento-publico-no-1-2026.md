@@ -1,15 +1,20 @@
 ---
-id: "52558995"
-id_materia: "24712757"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+id: "dou:52558995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rubiataba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558995"
+id_materia: "24712757"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "256"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rubiataba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 09/12/2026
 

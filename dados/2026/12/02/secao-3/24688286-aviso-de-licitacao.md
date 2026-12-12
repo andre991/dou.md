@@ -1,15 +1,20 @@
 ---
-id: "52450823"
-id_materia: "24688286"
-titulo: "aviso de licitação"
+id: "dou:52450823"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SALTINHO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450823"
+id_materia: "24688286"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "314"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE SALTINHO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

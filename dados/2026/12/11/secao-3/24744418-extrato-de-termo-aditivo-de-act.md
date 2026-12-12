@@ -1,15 +1,20 @@
 ---
-id: "52618729"
-id_materia: "24744418"
-titulo: "EXTRATO DE TERMO ADITIVO DE ACT"
+id: "dou:52618729"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO DE ACT"
+data: "2026-12-11"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618729"
+id_materia: "24744418"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "144"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

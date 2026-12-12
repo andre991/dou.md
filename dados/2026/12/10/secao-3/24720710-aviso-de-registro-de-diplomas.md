@@ -1,15 +1,20 @@
 ---
-id: "52581457"
-id_materia: "24720710"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52581457"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ineditoriais/Centro de Ensino Unificado de Brasília/Centro Universitário de Brasília/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581457"
+id_materia: "24720710"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "174"
-orgao: "Ineditoriais/Centro de Ensino Unificado de Brasília/Centro Universitário de Brasília/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

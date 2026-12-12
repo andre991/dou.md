@@ -1,15 +1,20 @@
 ---
-id: "52583399"
-id_materia: "24732091"
-titulo: "PORTARIA DEPRO/SGP/MGI Nº 14.749, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52583399"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DEPRO/SGP/MGI Nº 14.749, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Planejamento da Força de Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583399"
+id_materia: "24732091"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "38"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Planejamento da Força de Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

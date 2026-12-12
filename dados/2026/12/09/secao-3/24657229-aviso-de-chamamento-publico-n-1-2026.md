@@ -1,15 +1,20 @@
 ---
-id: "52557617"
-id_materia: "24657229"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO N° 1/2026"
+id: "dou:52557617"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO N° 1/2026"
+data: "2026-12-09"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557617"
+id_materia: "24657229"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "232"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

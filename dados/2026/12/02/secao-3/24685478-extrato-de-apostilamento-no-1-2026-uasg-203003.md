@@ -1,15 +1,20 @@
 ---
-id: "52456953"
-id_materia: "24685478"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 203003"
+id: "dou:52456953"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 203003"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Agência Nacional do Cinema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456953"
+id_materia: "24685478"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "18"
-orgao: "Ministério da Cultura/Agência Nacional do Cinema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

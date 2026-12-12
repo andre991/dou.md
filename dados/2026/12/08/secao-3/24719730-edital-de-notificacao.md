@@ -1,15 +1,20 @@
 ---
-id: "52537882"
-id_materia: "24719730"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52537882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537882"
+id_materia: "24719730"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "141"
-orgao: "Ministério da Saúde/Secretaria Executiva/Departamento de Logística em Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

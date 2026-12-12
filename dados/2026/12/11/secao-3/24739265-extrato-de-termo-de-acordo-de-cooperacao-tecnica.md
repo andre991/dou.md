@@ -1,15 +1,20 @@
 ---
-id: "52609622"
-id_materia: "24739265"
-titulo: "EXTRATO DE TERMO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52609622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE TERMO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609622"
+id_materia: "24739265"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "65"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 11/12/2026
 

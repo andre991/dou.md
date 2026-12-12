@@ -1,15 +1,20 @@
 ---
-id: "52590897"
-id_materia: "24729514"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52590897"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Secretaria de Formação Artística e Cultural, Livro e Leitura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590897"
+id_materia: "24729514"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria de Formação Artística e Cultural, Livro e Leitura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52496069"
-id_materia: "24701270"
-titulo: "AVISOS DE LICITAÇÕES"
+id: "dou:52496069"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÕES"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Miranda do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496069"
+id_materia: "24701270"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "207"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Miranda do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

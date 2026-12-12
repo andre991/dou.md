@@ -1,15 +1,20 @@
 ---
-id: "52454934"
-id_materia: "24683724"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 9/2026 - UASG 158124"
+id: "dou:52454934"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 9/2026 - UASG 158124"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454934"
+id_materia: "24683724"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "70"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

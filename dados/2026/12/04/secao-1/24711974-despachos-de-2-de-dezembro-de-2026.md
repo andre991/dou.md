@@ -1,15 +1,20 @@
 ---
-id: "52504575"
-id_materia: "24711974"
-titulo: "Despachos de 2 de dezembro de 2026"
+id: "dou:52504575"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despachos de 2 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504575"
+id_materia: "24711974"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "95"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

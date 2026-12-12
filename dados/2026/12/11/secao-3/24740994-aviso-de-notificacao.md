@@ -1,15 +1,20 @@
 ---
-id: "52610342"
-id_materia: "24740994"
-titulo: "AVISO DE NOTIFICAÇÃO"
+id: "dou:52610342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE NOTIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Executiva/Coordenação-Geral de Cadastro e Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610342"
+id_materia: "24740994"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "172"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Executiva/Coordenação-Geral de Cadastro e Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

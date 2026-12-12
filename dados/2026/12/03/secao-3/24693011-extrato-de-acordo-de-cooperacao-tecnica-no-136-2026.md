@@ -1,15 +1,20 @@
 ---
-id: "52466518"
-id_materia: "24693011"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 136/2026"
+id: "dou:52466518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 136/2026"
+data: "2026-12-03"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466518"
+id_materia: "24693011"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "140"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

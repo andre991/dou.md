@@ -1,15 +1,20 @@
 ---
-id: "52482452"
-id_materia: "24691786"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 113203"
+id: "dou:52482452"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 113203"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Engenharia Nuclear"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482452"
+id_materia: "24691786"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Engenharia Nuclear"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

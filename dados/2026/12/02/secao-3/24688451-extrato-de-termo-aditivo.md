@@ -1,15 +1,20 @@
 ---
-id: "52445499"
-id_materia: "24688451"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52445499"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PAULISTAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445499"
+id_materia: "24688451"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "273"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PAULISTAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=273"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

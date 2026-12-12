@@ -1,15 +1,20 @@
 ---
-id: "52519431"
-id_materia: "24716065"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52519431"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-07"
+orgao: "Banco Central do Brasil/Área de Administração/Gerência Administrativa em Curitiba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519431"
+id_materia: "24716065"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "147"
-orgao: "Banco Central do Brasil/Área de Administração/Gerência Administrativa em Curitiba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

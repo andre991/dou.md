@@ -1,15 +1,20 @@
 ---
-id: "52528510"
-id_materia: "24713950"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA (ACT) Nº 13/2026 - UASG 443001"
+id: "dou:52528510"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA (ACT) Nº 13/2026 - UASG 443001"
+data: "2026-12-07"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528510"
+id_materia: "24713950"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "94"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

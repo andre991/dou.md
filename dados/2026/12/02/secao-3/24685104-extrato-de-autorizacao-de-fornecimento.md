@@ -1,15 +1,20 @@
 ---
-id: "52437482"
-id_materia: "24685104"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO"
+id: "dou:52437482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437482"
+id_materia: "24685104"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Clima Temperado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

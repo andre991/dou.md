@@ -1,16 +1,22 @@
 ---
-id: "52563775"
-id_materia: "24718734"
-titulo: "PORTARIA SGTES/MS Nº 418, DE 4 DE DEZEMBRO DE 2026(*)"
+id: "dou:52563775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGTES/MS Nº 418, DE 4 DE DEZEMBRO DE 2026(*)"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+resumo: "Divulga a HOMOLOGAÇÃO DO RESULTADO DA 2ª CHAMADA dos Programas de Residência Médica que concorreram às bolsas do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas, nos termos do Edital SGTES/MS nº 4, de 3 de fevereiro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563775"
+id_materia: "24718734"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "192"
-orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
 ementa: "Divulga a HOMOLOGAÇÃO DO RESULTADO DA 2ª CHAMADA dos Programas de Residência Médica que concorreram às bolsas do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas, nos termos do Edital SGTES/MS nº 4, de 3 de fevereiro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52497671"
-id_materia: "24700468"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52497671"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SANTA MARGARIDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497671"
+id_materia: "24700468"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "218"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SANTA MARGARIDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

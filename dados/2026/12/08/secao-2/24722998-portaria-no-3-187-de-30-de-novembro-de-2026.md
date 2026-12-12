@@ -1,15 +1,20 @@
 ---
-id: "52544471"
-id_materia: "24722998"
-titulo: "PORTARIA Nº 3.187, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52544471"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 3.187, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544471"
+id_materia: "24722998"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "20"
-orgao: "Ministério da Educação/Universidade Federal Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

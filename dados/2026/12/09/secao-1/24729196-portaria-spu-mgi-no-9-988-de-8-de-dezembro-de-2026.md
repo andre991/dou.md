@@ -1,16 +1,22 @@
 ---
-id: "52568178"
-id_materia: "24729196"
-titulo: "Portaria SPU/MGI Nº 9.988, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52568178"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.988, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Entrega ao Ministério da Justiça e Segurança Pública de parte de imóvel de propriedade da União, situado na Avenida Lauro Sodré, nº 2661, Bairro São Sebastião, Porto Velho/RO, com área de terreno de 9.047,00 m², destinado à construção da nova sede da Superintendência Regional da Polícia Federal em Rondônia."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568178"
+id_materia: "24729196"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Entrega ao Ministério da Justiça e Segurança Pública de parte de imóvel de propriedade da União, situado na Avenida Lauro Sodré, nº 2661, Bairro São Sebastião, Porto Velho/RO, com área de terreno de 9.047,00 m², destinado à construção da nova sede da Superintendência Regional da Polícia Federal em Rondônia."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

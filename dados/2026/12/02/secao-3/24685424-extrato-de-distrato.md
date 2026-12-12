@@ -1,15 +1,20 @@
 ---
-id: "52441413"
-id_materia: "24685424"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52441413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo Porto Velho - RO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441413"
+id_materia: "24685424"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "144"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo Porto Velho - RO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 02/12/2026
 

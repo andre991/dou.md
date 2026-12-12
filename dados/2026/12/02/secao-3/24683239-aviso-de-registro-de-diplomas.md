@@ -1,15 +1,20 @@
 ---
-id: "52444197"
-id_materia: "24683239"
-titulo: "AVISO DE  REGISTRO DE DIPLOMAS"
+id: "dou:52444197"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE  REGISTRO DE DIPLOMAS"
+data: "2026-12-02"
+orgao: "Ineditoriais/Fundação Educacional de Patos de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444197"
+id_materia: "24683239"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "228"
-orgao: "Ineditoriais/Fundação Educacional de Patos de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 02/12/2026
 

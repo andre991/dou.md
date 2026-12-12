@@ -1,16 +1,22 @@
 ---
-id: "52584871"
-id_materia: "24732767"
-titulo: "Portaria SAES/MS Nº 5.475, DE 2 DE dezembro DE 2026"
+id: "dou:52584871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.475, DE 2 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Associação Hospitalar Comunitária Regional de Saúde, com sede em Constantina (RS)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584871"
+id_materia: "24732767"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "152"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Associação Hospitalar Comunitária Regional de Saúde, com sede em Constantina (RS)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

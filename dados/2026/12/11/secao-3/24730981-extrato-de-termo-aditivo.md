@@ -1,15 +1,20 @@
 ---
-id: "52607597"
-id_materia: "24730981"
-titulo: "extrato de termo aditivo"
+id: "dou:52607597"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "extrato de termo aditivo"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Porto Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607597"
+id_materia: "24730981"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "213"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Porto Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

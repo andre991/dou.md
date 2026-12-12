@@ -1,15 +1,20 @@
 ---
-id: "52449365"
-id_materia: "24690521"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52449365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Luziânia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449365"
+id_materia: "24690521"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "255"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Luziânia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

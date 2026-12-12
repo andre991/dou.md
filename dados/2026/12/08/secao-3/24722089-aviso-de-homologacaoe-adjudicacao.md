@@ -1,15 +1,20 @@
 ---
-id: "52544534"
-id_materia: "24722089"
-titulo: "aviso DE HOMOLOGAÇÃOE ADJUDICAÇÃO"
+id: "dou:52544534"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso DE HOMOLOGAÇÃOE ADJUDICAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campina Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544534"
+id_materia: "24722089"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campina Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

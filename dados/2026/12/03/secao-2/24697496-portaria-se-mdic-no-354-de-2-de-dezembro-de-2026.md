@@ -1,15 +1,20 @@
 ---
-id: "52477896"
-id_materia: "24697496"
-titulo: "PORTARIA SE/MDIC Nº 354, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52477896"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MDIC Nº 354, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477896"
+id_materia: "24697496"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "9"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

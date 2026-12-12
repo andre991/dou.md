@@ -1,16 +1,22 @@
 ---
-id: "52544138"
-id_materia: "24722834"
-titulo: "Resolução do Comitê de Decisão Regional  Nº 57, DE 7 DE dezembro DE 2026"
+id: "dou:52544138"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução do Comitê de Decisão Regional  Nº 57, DE 7 DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Paraná/Comitê de Decisão Regional  do Paraná"
+resumo: "Aprovação dos Laudos de Vistoria e Avaliação dos imóveis rurais incidentes no território da comunidade quilombola Invernada Paiol de Telha - Fundão, localizados no município de Reserva do Iguaçu/PR."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544138"
+id_materia: "24722834"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "81"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional no Paraná/Comitê de Decisão Regional  do Paraná"
 ementa: "Aprovação dos Laudos de Vistoria e Avaliação dos imóveis rurais incidentes no território da comunidade quilombola Invernada Paiol de Telha - Fundão, localizados no município de Reserva do Iguaçu/PR."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 08/12/2026
 

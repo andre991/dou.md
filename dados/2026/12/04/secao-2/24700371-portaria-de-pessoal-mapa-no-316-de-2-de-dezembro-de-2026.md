@@ -1,15 +1,20 @@
 ---
-id: "52494205"
-id_materia: "24700371"
-titulo: "PORTARIA DE PESSOAL MAPA  nº 316,  de 2 de DEZEMBRO de 2026"
+id: "dou:52494205"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL MAPA  nº 316,  de 2 de DEZEMBRO de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494205"
+id_materia: "24700371"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

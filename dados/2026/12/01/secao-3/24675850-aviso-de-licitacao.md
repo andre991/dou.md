@@ -1,15 +1,20 @@
 ---
-id: "52417163"
-id_materia: "24675850"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52417163"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Pedro do Turvo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417163"
+id_materia: "24675850"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "229"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Pedro do Turvo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

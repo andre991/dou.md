@@ -1,15 +1,20 @@
 ---
-id: "52567607"
-id_materia: "24728636"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52567607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUAREÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567607"
+id_materia: "24728636"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "292"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUAREÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

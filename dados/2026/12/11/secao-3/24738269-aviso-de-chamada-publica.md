@@ -1,15 +1,20 @@
 ---
-id: "52611751"
-id_materia: "24738269"
-titulo: "AVISO DE CHAMADA PÚBLICA"
+id: "dou:52611751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Balneário de Piçarras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=283"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611751"
+id_materia: "24738269"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "283"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Balneário de Piçarras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=283"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

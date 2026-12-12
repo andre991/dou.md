@@ -1,15 +1,20 @@
 ---
-id: "52423358"
-id_materia: "24681701"
-titulo: "Aviso de Homologação e Adjudicação"
+id: "dou:52423358"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Homologação e Adjudicação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Cruzeiro do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423358"
+id_materia: "24681701"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "161"
-orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Cruzeiro do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

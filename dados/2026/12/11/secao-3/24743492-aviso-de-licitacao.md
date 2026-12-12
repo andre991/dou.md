@@ -1,15 +1,20 @@
 ---
-id: "52613809"
-id_materia: "24743492"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52613809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Augusto Corrêa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613809"
+id_materia: "24743492"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "253"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Augusto Corrêa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

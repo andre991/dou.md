@@ -1,15 +1,20 @@
 ---
-id: "52593867"
-id_materia: "24734828"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52593867"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593867"
+id_materia: "24734828"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "86"
-orgao: "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

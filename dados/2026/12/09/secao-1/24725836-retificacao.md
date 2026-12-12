@@ -1,15 +1,20 @@
 ---
-id: "52560921"
-id_materia: "24725836"
-titulo: "RETIFICAÇÃO"
+id: "dou:52560921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560921"
+id_materia: "24725836"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "121"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

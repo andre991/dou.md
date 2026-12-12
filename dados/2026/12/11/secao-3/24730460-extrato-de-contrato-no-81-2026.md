@@ -1,15 +1,20 @@
 ---
-id: "52602156"
-id_materia: "24730460"
-titulo: "EXTRATO DE CONTRATO Nº 81/2026"
+id: "dou:52602156"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 81/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Novo Horizonte do Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602156"
+id_materia: "24730460"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "282"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Novo Horizonte do Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

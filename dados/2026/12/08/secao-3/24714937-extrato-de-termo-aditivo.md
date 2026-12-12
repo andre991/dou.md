@@ -1,15 +1,20 @@
 ---
-id: "52536660"
-id_materia: "24714937"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52536660"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536660"
+id_materia: "24714937"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "168"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

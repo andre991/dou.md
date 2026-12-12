@@ -1,15 +1,20 @@
 ---
-id: "52602282"
-id_materia: "24732262"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52602282"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Poço Fundo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602282"
+id_materia: "24732262"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "248"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Poço Fundo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

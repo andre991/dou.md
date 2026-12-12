@@ -1,15 +1,20 @@
 ---
-id: "52588139"
-id_materia: "24733434"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+id: "dou:52588139"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SANTA ROSA DA SERRA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588139"
+id_materia: "24733434"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "219"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SANTA ROSA DA SERRA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 10/12/2026
 

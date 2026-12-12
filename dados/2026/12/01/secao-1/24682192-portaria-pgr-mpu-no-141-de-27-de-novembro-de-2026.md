@@ -1,15 +1,20 @@
 ---
-id: "52422809"
-id_materia: "24682192"
-titulo: "PORTARIA PGR/MPU Nº 141, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52422809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGR/MPU Nº 141, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422809"
+id_materia: "24682192"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "210"
-orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

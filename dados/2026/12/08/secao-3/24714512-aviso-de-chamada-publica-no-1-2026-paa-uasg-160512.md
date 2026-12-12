@@ -1,15 +1,20 @@
 ---
-id: "52536190"
-id_materia: "24714512"
-titulo: "AVISO DE  CHAMADA PÚBLICA Nº 1/2026 PAA  - UASG 160512"
+id: "dou:52536190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE  CHAMADA PÚBLICA Nº 1/2026 PAA  - UASG 160512"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/20º Regimento de Cavalaria Blindado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536190"
+id_materia: "24714512"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "18"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/20º Regimento de Cavalaria Blindado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52505848"
-id_materia: "24712096"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52505848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE MURITIBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505848"
+id_materia: "24712096"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "195"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE MURITIBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

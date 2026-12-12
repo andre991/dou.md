@@ -1,16 +1,22 @@
 ---
-id: "52467103"
-id_materia: "24693179"
-titulo: "RESOLUÇÃO Nº 46, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52467103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 46, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
+resumo: "Seleciona as localidades e aprova os correspondentes empreendimentos para interligação de localidades isoladas ao Sistema Interligado Nacional e estabelece a governança para sua execução e acompanhamento, no âmbito do Programa Pró-Amazônia Legal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467103"
+id_materia: "24693179"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "18"
-orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
 ementa: "Seleciona as localidades e aprova os correspondentes empreendimentos para interligação de localidades isoladas ao Sistema Interligado Nacional e estabelece a governança para sua execução e acompanhamento, no âmbito do Programa Pró-Amazônia Legal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

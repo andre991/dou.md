@@ -1,15 +1,20 @@
 ---
-id: "52542083"
-id_materia: "24721788"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52542083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542083"
+id_materia: "24721788"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "60"
-orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

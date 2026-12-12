@@ -1,15 +1,20 @@
 ---
-id: "52499109"
-id_materia: "24701517"
-titulo: "EXTRATO De termo aditivo"
+id: "dou:52499109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO De termo aditivo"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Touros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499109"
+id_materia: "24701517"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "244"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Touros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52417196"
-id_materia: "24679964"
-titulo: "DESPACHO de 26 de novembro de 2026"
+id: "dou:52417196"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO de 26 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417196"
+id_materia: "24679964"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "34"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

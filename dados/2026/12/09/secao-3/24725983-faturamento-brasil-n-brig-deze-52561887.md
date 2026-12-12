@@ -1,15 +1,20 @@
 ---
-id: "52561887"
-id_materia: "24725983"
-titulo: "Faturamento BRASIL N.BRIG - Deze"
+id: "dou:52561887"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "Faturamento BRASIL N.BRIG - Deze"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561887"
+id_materia: "24725983"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "50"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

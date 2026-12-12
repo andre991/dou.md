@@ -1,15 +1,20 @@
 ---
-id: "52612726"
-id_materia: "24743387"
-titulo: "AVISO DE DISPENSA ELETRÔNICA nº 1/2026"
+id: "dou:52612726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA ELETRÔNICA nº 1/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Pedra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=271"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612726"
+id_materia: "24743387"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "271"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Pedra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=271"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52439306"
-id_materia: "24684273"
-titulo: "PORTARIA GM/MPO Nº 502, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52439306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 502, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Saúde; dos Transportes; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, crédito suplementar no valor de R$ 3.093.743.284,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439306"
+id_materia: "24684273"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-A"
 pagina: "1"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Saúde; dos Transportes; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, crédito suplementar no valor de R$ 3.093.743.284,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

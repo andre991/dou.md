@@ -1,15 +1,20 @@
 ---
-id: "52539976"
-id_materia: "24720707"
-titulo: "PORTARIA SENATRAN Nº 1.052, DE 1º DE dezembro DE 2026"
+id: "dou:52539976"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SENATRAN Nº 1.052, DE 1º DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539976"
+id_materia: "24720707"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "175"
-orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

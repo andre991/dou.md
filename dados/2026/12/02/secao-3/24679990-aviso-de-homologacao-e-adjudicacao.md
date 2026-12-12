@@ -1,15 +1,20 @@
 ---
-id: "52447411"
-id_materia: "24679990"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52447411"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Companhia das Docas do Estado da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447411"
+id_materia: "24679990"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "176"
-orgao: "Ministério de Portos e Aeroportos/Companhia das Docas do Estado da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

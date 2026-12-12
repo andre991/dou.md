@@ -1,16 +1,22 @@
 ---
-id: "52517323"
-id_materia: "24715133"
-titulo: "LEI Nº 15.569, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52517323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.569, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Poder Legislativo"
+resumo: "Abre crédito extraordinário em favor de Encargos Financeiros da União, no valor de R$ 6.494.296.446,00 (seis bilhões quatrocentos e noventa e quatro milhões duzentos e noventa e seis mil quatrocentos e quarenta e seis reais), para o fim que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517323"
+id_materia: "24715133"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "4"
-orgao: "Atos do Poder Legislativo"
 ementa: "Abre crédito extraordinário em favor de Encargos Financeiros da União, no valor de R$ 6.494.296.446,00 (seis bilhões quatrocentos e noventa e quatro milhões duzentos e noventa e seis mil quatrocentos e quarenta e seis reais), para o fim que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 07/12/2026
 

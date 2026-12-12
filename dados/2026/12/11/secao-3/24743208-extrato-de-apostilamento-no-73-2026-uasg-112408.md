@@ -1,15 +1,20 @@
 ---
-id: "52621089"
-id_materia: "24743208"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 73/2026 - UASG 112408"
+id: "dou:52621089"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 73/2026 - UASG 112408"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621089"
+id_materia: "24743208"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "29"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

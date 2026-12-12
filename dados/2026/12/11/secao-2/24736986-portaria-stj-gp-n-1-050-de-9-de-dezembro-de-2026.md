@@ -1,15 +1,20 @@
 ---
-id: "52604410"
-id_materia: "24736986"
-titulo: "PORTARIA STJ/GP N° 1.050, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STJ/GP N° 1.050, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604410"
+id_materia: "24736986"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "71"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

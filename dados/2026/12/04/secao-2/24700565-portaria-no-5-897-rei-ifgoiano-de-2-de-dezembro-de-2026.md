@@ -1,15 +1,20 @@
 ---
-id: "52494559"
-id_materia: "24700565"
-titulo: "PORTARIA Nº 5.897/REI/IFGOIANO, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52494559"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.897/REI/IFGOIANO, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Campus Ceres"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494559"
+id_materia: "24700565"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "20"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Campus Ceres"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

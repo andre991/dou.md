@@ -1,15 +1,20 @@
 ---
-id: "52622808"
-id_materia: "24735479"
-titulo: "EXTRATO DE CONTRATO Nº 62/2026 - UASG 156654"
+id: "dou:52622808"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 62/2026 - UASG 156654"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622808"
+id_materia: "24735479"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "92"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Clínicas de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

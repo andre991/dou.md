@@ -1,15 +1,20 @@
 ---
-id: "52578877"
-id_materia: "24723102"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52578877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Rondonópolis/Serviço de Saneamento Ambiental de Rondonópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578877"
+id_materia: "24723102"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "210"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Rondonópolis/Serviço de Saneamento Ambiental de Rondonópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 10/12/2026
 

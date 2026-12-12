@@ -1,16 +1,22 @@
 ---
-id: "52584934"
-id_materia: "24732825"
-titulo: "Portaria SAES/MS Nº 5.484, DE 4 DE dezembro DE 2026"
+id: "dou:52584934"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.484, DE 4 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Associação Hospitalar Nossa Senhora dos Anjos, com sede em Itambacuri (MG)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584934"
+id_materia: "24732825"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "152"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Associação Hospitalar Nossa Senhora dos Anjos, com sede em Itambacuri (MG)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

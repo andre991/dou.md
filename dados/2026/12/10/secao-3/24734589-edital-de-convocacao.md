@@ -1,15 +1,20 @@
 ---
-id: "52589335"
-id_materia: "24734589"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52589335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-10"
+orgao: "Ineditoriais/Sindicatos/Sindicato Nacional dos Trabalhadores em Sistemas de Televisão  por Assinatura e Serviços Especiais de Telecomunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589335"
+id_materia: "24734589"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "179"
-orgao: "Ineditoriais/Sindicatos/Sindicato Nacional dos Trabalhadores em Sistemas de Televisão  por Assinatura e Serviços Especiais de Telecomunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

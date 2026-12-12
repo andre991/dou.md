@@ -1,15 +1,20 @@
 ---
-id: "52620479"
-id_materia: "24744294"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 200235"
+id: "dou:52620479"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 200235"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620479"
+id_materia: "24744294"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52516032"
-id_materia: "24713611"
-titulo: "EDITAL Nº 11, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52516032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL Nº 11, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516032"
+id_materia: "24713611"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "69"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52463868"
-id_materia: "24679676"
-titulo: "AVISO DE CANCELAMENTO DE REGISTRO DE PREÇOS"
+id: "dou:52463868"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "AVISO DE CANCELAMENTO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Indianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=276"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463868"
+id_materia: "24679676"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "276"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Indianópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=276"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 03/12/2026
 

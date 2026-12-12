@@ -1,15 +1,20 @@
 ---
-id: "52541206"
-id_materia: "24721308"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52541206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541206"
+id_materia: "24721308"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "59"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

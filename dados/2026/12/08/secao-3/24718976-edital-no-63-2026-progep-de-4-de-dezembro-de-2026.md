@@ -1,15 +1,20 @@
 ---
-id: "52539691"
-id_materia: "24718976"
-titulo: "EDITAL Nº 63/2026/PROGEP, de 4 de dezembro de 2026"
+id: "dou:52539691"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 63/2026/PROGEP, de 4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal do Cariri/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539691"
+id_materia: "24718976"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal do Cariri/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

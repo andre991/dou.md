@@ -1,15 +1,20 @@
 ---
-id: "52418650"
-id_materia: "24680476"
-titulo: "EXTRATO DO CONTRATO"
+id: "dou:52418650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de São João da Fronteira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418650"
+id_materia: "24680476"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "213"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de São João da Fronteira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

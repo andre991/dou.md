@@ -1,16 +1,22 @@
 ---
-id: "52493884"
-id_materia: "24700193"
-titulo: "PORTARIA MTE Nº 2.139, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52493884"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTE Nº 2.139, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+resumo: "Altera a Portaria MTE nº 1.991, de 24 de novembro de 2025, para estabelecer o prazo final de aplicação da Coleta Complementar de Informações."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493884"
+id_materia: "24700193"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "29"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 ementa: "Altera a Portaria MTE nº 1.991, de 24 de novembro de 2025, para estabelecer o prazo final de aplicação da Coleta Complementar de Informações."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

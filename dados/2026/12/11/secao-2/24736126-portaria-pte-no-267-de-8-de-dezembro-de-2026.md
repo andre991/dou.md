@@ -1,15 +1,20 @@
 ---
-id: "52604341"
-id_materia: "24736126"
-titulo: "PORTARIA PTE Nº 267, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52604341"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PTE Nº 267, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604341"
+id_materia: "24736126"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "39"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

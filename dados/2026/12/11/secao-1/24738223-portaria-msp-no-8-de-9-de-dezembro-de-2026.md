@@ -1,16 +1,22 @@
 ---
-id: "52607894"
-id_materia: "24738223"
-titulo: "PORTARIA MSP Nº 8, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52607894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MSP Nº 8, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Gabinete do Ministro"
+resumo: "Dispõe sobre o emprego da Força Nacional de Segurança Pública em apoio à Fundação Nacional dos Povos Indígenas, na região da Terra Indígena Ventarra, no Estado do Rio Grande do Sul."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607894"
+id_materia: "24738223"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "133"
-orgao: "Ministério da Justiça/Gabinete do Ministro"
 ementa: "Dispõe sobre o emprego da Força Nacional de Segurança Pública em apoio à Fundação Nacional dos Povos Indígenas, na região da Terra Indígena Ventarra, no Estado do Rio Grande do Sul."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

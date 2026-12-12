@@ -1,16 +1,22 @@
 ---
-id: "52467082"
-id_materia: "24692722"
-titulo: "PORTARIA SUFRAMA Nº 2.834, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52467082"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SUFRAMA Nº 2.834, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete"
+resumo: "Torna pública a relação dos produtos cujos incentivos fiscais foram cancelados automaticamente nos termos dos arts. 31 e 32 da Resolução CAS-SUFRAMA nº 205, de 25 de fevereiro de 2021."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467082"
+id_materia: "24692722"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "113"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete"
 ementa: "Torna pública a relação dos produtos cujos incentivos fiscais foram cancelados automaticamente nos termos dos arts. 31 e 32 da Resolução CAS-SUFRAMA nº 205, de 25 de fevereiro de 2021."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

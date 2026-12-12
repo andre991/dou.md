@@ -1,15 +1,20 @@
 ---
-id: "52542755"
-id_materia: "24722159"
-titulo: "PORTARIA N° 3.257, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52542755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 3.257, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Controladoria-Geral da União/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542755"
+id_materia: "24722159"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "48"
-orgao: "Controladoria-Geral da União/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=48"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

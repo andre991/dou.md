@@ -1,15 +1,20 @@
 ---
-id: "52564715"
-id_materia: "24727497"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52564715"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Catolé do Rocha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=277"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564715"
+id_materia: "24727497"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "277"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Catolé do Rocha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=277"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

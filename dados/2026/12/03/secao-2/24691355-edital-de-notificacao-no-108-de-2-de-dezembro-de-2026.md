@@ -1,15 +1,20 @@
 ---
-id: "52463087"
-id_materia: "24691355"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 108, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52463087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 108, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Editais e Avisos/Ministério da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463087"
+id_materia: "24691355"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "60"
-orgao: "Editais e Avisos/Ministério da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52528996"
-id_materia: "24714219"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52528996"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528996"
+id_materia: "24714219"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "11"
-orgao: "Ministério das Cidades/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

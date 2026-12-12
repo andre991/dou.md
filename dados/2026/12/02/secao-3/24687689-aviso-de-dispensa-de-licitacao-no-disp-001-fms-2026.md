@@ -1,15 +1,20 @@
 ---
-id: "52445265"
-id_materia: "24687689"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº DISP-001-FMS/2026"
+id: "dou:52445265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº DISP-001-FMS/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL DE SAÚDE DE ORIXIMINÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=281"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445265"
+id_materia: "24687689"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "281"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL DE SAÚDE DE ORIXIMINÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=281"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 02/12/2026
 

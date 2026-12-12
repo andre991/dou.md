@@ -1,15 +1,20 @@
 ---
-id: "52601064"
-id_materia: "24736283"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52601064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Borborema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=263"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601064"
+id_materia: "24736283"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "263"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Borborema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=263"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 11/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52492884"
-id_materia: "24698803"
-titulo: "PORTARIA SOF/MPO Nº 540, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52492884"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 540, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Modifica fontes de recursos e Identificador de Resultado Primário - RP constantes dos Orçamentos Fiscal e da Seguridade Social da União, no âmbito dos Ministérios da Ciência, Tecnologia e Inovação; dos Transportes; do Meio Ambiente e Mudança do Clima; e do Desenvolvimento e Assistência Social, Família e Combate à Fome, e de Transferências a Estados, Distrito Federal e Municípios."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492884"
+id_materia: "24698803"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "80"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Modifica fontes de recursos e Identificador de Resultado Primário - RP constantes dos Orçamentos Fiscal e da Seguridade Social da União, no âmbito dos Ministérios da Ciência, Tecnologia e Inovação; dos Transportes; do Meio Ambiente e Mudança do Clima; e do Desenvolvimento e Assistência Social, Família e Combate à Fome, e de Transferências a Estados, Distrito Federal e Municípios."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52550365"
-id_materia: "24721612"
-titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 244001"
+id: "dou:52550365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 244001"
+data: "2026-12-08"
+orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550365"
+id_materia: "24721612"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "141"
-orgao: "Ministério das Relações Exteriores/Fundação Alexandre de Gusmão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

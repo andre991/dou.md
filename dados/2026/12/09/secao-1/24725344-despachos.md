@@ -1,15 +1,20 @@
 ---
-id: "52559724"
-id_materia: "24725344"
-titulo: "Despachos"
+id: "dou:52559724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despachos"
+data: "2026-12-09"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Gerência Regional da ANM no Estado do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559724"
+id_materia: "24725344"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "148"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Gerência Regional da ANM no Estado do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

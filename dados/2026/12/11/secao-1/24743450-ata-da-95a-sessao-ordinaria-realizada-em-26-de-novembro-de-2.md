@@ -1,15 +1,20 @@
 ---
-id: "52613134"
-id_materia: "24743450"
-titulo: "ATA DA 95ª SESSÃO ORDINÁRIA realizada em 26 de novembro de 2026"
+id: "dou:52613134"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "ATA DA 95ª SESSÃO ORDINÁRIA realizada em 26 de novembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613134"
+id_materia: "24743450"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "200"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 11/12/2026
 

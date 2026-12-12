@@ -1,15 +1,20 @@
 ---
-id: "52601010"
-id_materia: "24736058"
-titulo: "EXTRATO DE EXTINÇÃO"
+id: "dou:52601010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE EXTINÇÃO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária em Tocantins/Diretoria do Foro/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601010"
+id_materia: "24736058"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "183"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária em Tocantins/Diretoria do Foro/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

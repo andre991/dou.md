@@ -1,15 +1,20 @@
 ---
-id: "52468768"
-id_materia: "24692428"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52468768"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Pau DArco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=265"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468768"
+id_materia: "24692428"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "265"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Pau DArco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=265"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 03/12/2026
 

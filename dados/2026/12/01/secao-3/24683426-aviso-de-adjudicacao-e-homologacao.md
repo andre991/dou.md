@@ -1,15 +1,20 @@
 ---
-id: "52426098"
-id_materia: "24683426"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52426098"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Anaurilândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426098"
+id_materia: "24683426"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "184"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Anaurilândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adjudicação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52561296"
-id_materia: "24725923"
-titulo: "PORTARIA SEGEP/RJ Nº 1.861, DE 3 DE dezembro DE 2026"
+id: "dou:52561296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEGEP/RJ Nº 1.861, DE 3 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Rio de Janeiro/Serviço de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561296"
+id_materia: "24725923"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "51"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde no Rio de Janeiro/Serviço de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

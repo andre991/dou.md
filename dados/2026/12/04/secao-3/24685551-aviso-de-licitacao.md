@@ -1,15 +1,20 @@
 ---
-id: "52488521"
-id_materia: "24685551"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52488521"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari/Fundo Municipal de Saúde de Vitória do Jari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488521"
+id_materia: "24685551"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "189"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari/Fundo Municipal de Saúde de Vitória do Jari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

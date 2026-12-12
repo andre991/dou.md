@@ -1,15 +1,20 @@
 ---
-id: "52589245"
-id_materia: "24734583"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52589245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Palmerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589245"
+id_materia: "24734583"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "244"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Palmerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52466578"
-id_materia: "24693040"
-titulo: "PORTARIA  C Ex Nº 1.600, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52466578"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  C Ex Nº 1.600, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466578"
+id_materia: "24693040"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "5"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

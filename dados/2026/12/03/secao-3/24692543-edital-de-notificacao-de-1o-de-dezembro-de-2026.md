@@ -1,15 +1,20 @@
 ---
-id: "52465711"
-id_materia: "24692543"
-titulo: "EDITAL DE NOTIFICAÇÃO DE  1º DE DEZEMBRO DE 2026"
+id: "dou:52465711"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO DE  1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual na Paraíba/Divisão de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465711"
+id_materia: "24692543"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "186"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual na Paraíba/Divisão de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

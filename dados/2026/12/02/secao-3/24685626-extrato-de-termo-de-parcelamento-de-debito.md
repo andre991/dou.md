@@ -1,15 +1,20 @@
 ---
-id: "52438265"
-id_materia: "24685626"
-titulo: "EXTRATO DE TERMO DE PARCELAMENTO DE DÉBITO"
+id: "dou:52438265"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE PARCELAMENTO DE DÉBITO"
+data: "2026-12-02"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438265"
+id_materia: "24685626"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "130"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

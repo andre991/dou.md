@@ -1,15 +1,20 @@
 ---
-id: "52438595"
-id_materia: "24685901"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52438595"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Onofre Lopes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438595"
+id_materia: "24685901"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "112"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Onofre Lopes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

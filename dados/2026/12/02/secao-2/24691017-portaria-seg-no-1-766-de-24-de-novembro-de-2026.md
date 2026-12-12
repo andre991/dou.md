@@ -1,15 +1,20 @@
 ---
-id: "52450267"
-id_materia: "24691017"
-titulo: "PORTARIA SEG Nº 1.766, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52450267"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEG Nº 1.766, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450267"
+id_materia: "24691017"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal de Justiça do Distrito Federal e dos Territórios/Presidência/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

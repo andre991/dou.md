@@ -1,15 +1,20 @@
 ---
-id: "52564853"
-id_materia: "24727690"
-titulo: "EDITAL Nº 1170/2026-TCU/SEPROC, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52564853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1170/2026-TCU/SEPROC, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564853"
+id_materia: "24727690"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "221"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Controle Externo/Secretaria de Controle Externo da Função Jurisdicional/Secretaria de Apoio à  Gestão de Processos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

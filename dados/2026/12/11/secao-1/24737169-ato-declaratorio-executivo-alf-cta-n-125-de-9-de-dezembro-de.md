@@ -1,16 +1,22 @@
 ---
-id: "52603132"
-id_materia: "24737169"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/CTA N° 125, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603132"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/CTA N° 125, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 9ª Região Fiscal/Alfândega da Receita Federal do Brasil em Curitiba/Equipe de Gestão de Operadores Econômicos Autorizados"
+resumo: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603132"
+id_materia: "24737169"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 9ª Região Fiscal/Alfândega da Receita Federal do Brasil em Curitiba/Equipe de Gestão de Operadores Econômicos Autorizados"
 ementa: "Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

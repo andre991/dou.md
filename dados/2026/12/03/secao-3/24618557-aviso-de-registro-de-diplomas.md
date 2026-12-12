@@ -1,15 +1,20 @@
 ---
-id: "52463883"
-id_materia: "24618557"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52463883"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-03"
+orgao: "Ineditoriais/FUNDAÇÃO INSTITUTO DE PESQUISAS CONTÁBEIS, ATUARIAIS E FINANCEIRAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463883"
+id_materia: "24618557"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "216"
-orgao: "Ineditoriais/FUNDAÇÃO INSTITUTO DE PESQUISAS CONTÁBEIS, ATUARIAIS E FINANCEIRAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

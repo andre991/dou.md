@@ -1,15 +1,20 @@
 ---
-id: "52479954"
-id_materia: "24696612"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52479954"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/17º Batalhão Logístico de Montanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479954"
+id_materia: "24696612"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/17º Batalhão Logístico de Montanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

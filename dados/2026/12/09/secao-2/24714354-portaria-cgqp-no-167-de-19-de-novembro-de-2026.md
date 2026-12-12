@@ -1,15 +1,20 @@
 ---
-id: "52557317"
-id_materia: "24714354"
-titulo: "PORTARIA CGQP Nº 167, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52557317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGQP Nº 167, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral/Secretaria de Gestão de Pessoas/Coordenadoria de Gestão do Quadro de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557317"
+id_materia: "24714354"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "66"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Diretoria-Geral/Secretaria de Gestão de Pessoas/Coordenadoria de Gestão do Quadro de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

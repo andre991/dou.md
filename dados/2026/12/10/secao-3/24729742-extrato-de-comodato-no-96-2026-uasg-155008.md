@@ -1,15 +1,20 @@
 ---
-id: "52592439"
-id_materia: "24729742"
-titulo: "EXTRATO DE COMODATO Nº 96/2026 - UASG 155008"
+id: "dou:52592439"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Comodato"
+titulo: "EXTRATO DE COMODATO Nº 96/2026 - UASG 155008"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592439"
+id_materia: "24729742"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "71"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Comodato — DOU 10/12/2026
 

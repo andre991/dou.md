@@ -1,15 +1,20 @@
 ---
-id: "52493298"
-id_materia: "24699759"
-titulo: "RESULTADO de julgamento"
+id: "dou:52493298"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Deserta"
+titulo: "RESULTADO de julgamento"
+data: "2026-12-04"
+orgao: "Ineditoriais/SERVIÇO NACIONAL DE APRENDIZAGEM RURAL - ADMINISTRAÇÃO REGIONAL DO ESTADO DE SÃO PAULO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493298"
+id_materia: "24699759"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "179"
-orgao: "Ineditoriais/SERVIÇO NACIONAL DE APRENDIZAGEM RURAL - ADMINISTRAÇÃO REGIONAL DO ESTADO DE SÃO PAULO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Deserta — DOU 04/12/2026
 

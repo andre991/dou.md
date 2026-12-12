@@ -1,15 +1,20 @@
 ---
-id: "52449620"
-id_materia: "24690623"
-titulo: "RETIFICAÇÕES"
+id: "dou:52449620"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÕES"
+data: "2026-12-02"
+orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449620"
+id_materia: "24690623"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "104"
-orgao: "Ministério do Esporte/Secretaria Executiva/Diretoria de Programas e Políticas de Incentivo ao Esporte/Coordenação-Geral de Gestão da Lei Federal de Incentivo ao Esporte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52587020"
-id_materia: "24733812"
-titulo: "EXTRATO DE RESCISÃO CONTRATUAL"
+id: "dou:52587020"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO CONTRATUAL"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587020"
+id_materia: "24733812"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "45"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 10/12/2026
 

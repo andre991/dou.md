@@ -1,15 +1,20 @@
 ---
-id: "52414652"
-id_materia: "24671818"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 42/2026 - UASG 389298"
+id: "dou:52414652"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 42/2026 - UASG 389298"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414652"
+id_materia: "24671818"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "148"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52439977"
-id_materia: "24684847"
-titulo: "EDITAL_DE_NOTIFICACAO__FILHAS SO"
+id: "dou:52439977"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL_DE_NOTIFICACAO__FILHAS SO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal/Base de Recepção de Veteranos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439977"
+id_materia: "24684847"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "31"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Administração do Pessoal/Base de Recepção de Veteranos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

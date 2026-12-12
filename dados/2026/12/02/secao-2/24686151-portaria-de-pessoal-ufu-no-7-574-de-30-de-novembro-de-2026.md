@@ -1,15 +1,20 @@
 ---
-id: "52439261"
-id_materia: "24686151"
-titulo: "PORTARIA de pessoal ufu Nº 7.574, de 30 de NOVEMBRO de 2026"
+id: "dou:52439261"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA de pessoal ufu Nº 7.574, de 30 de NOVEMBRO de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439261"
+id_materia: "24686151"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "37"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

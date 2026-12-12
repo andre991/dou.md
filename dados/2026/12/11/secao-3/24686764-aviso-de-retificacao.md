@@ -1,15 +1,20 @@
 ---
-id: "52601865"
-id_materia: "24686764"
-titulo: "aviso de retificação"
+id: "dou:52601865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "aviso de retificação"
+data: "2026-12-11"
+orgao: "Ineditoriais/SOCIEDADE UNIVERSITÁRIA REDENTOR"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601865"
+id_materia: "24686764"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "203"
-orgao: "Ineditoriais/SOCIEDADE UNIVERSITÁRIA REDENTOR"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

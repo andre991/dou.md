@@ -1,15 +1,20 @@
 ---
-id: "52490513"
-id_materia: "24698669"
-titulo: "EXTRATO DE CONVÊNIO Nº 2/2026"
+id: "dou:52490513"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONVÊNIO Nº 2/2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Ipojuca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490513"
+id_materia: "24698669"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "56"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Ipojuca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52446686"
-id_materia: "24689384"
-titulo: "RESOLUÇÃO CODEFAT/MTE Nº 1.047, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CODEFAT/MTE Nº 1.047, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Trabalho e Emprego/Conselho Deliberativo do Fundo de Amparo ao Trabalhador"
+resumo: "Dispõe sobre a autorização de alterações orçamentárias no exercício de 2026, no âmbito do Orçamento do Fundo de Amparo ao Trabalhador - FAT, para reforço da dotação orçamentária da Ação 2B12 - Fomento à Inclusão Produtiva."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=602&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446686"
+id_materia: "24689384"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-C"
 pagina: "1"
-orgao: "Ministério do Trabalho e Emprego/Conselho Deliberativo do Fundo de Amparo ao Trabalhador"
 ementa: "Dispõe sobre a autorização de alterações orçamentárias no exercício de 2026, no âmbito do Orçamento do Fundo de Amparo ao Trabalhador - FAT, para reforço da dotação orçamentária da Ação 2B12 - Fomento à Inclusão Produtiva."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=602&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52557218"
-id_materia: "24683262"
-titulo: "ATO DE PESSOAL Nº 170, DE 30 DE SETEMBRO DE 2026"
+id: "dou:52557218"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DE PESSOAL Nº 170, DE 30 DE SETEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557218"
+id_materia: "24683262"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "65"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 9ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

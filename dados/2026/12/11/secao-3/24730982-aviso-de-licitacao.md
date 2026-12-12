@@ -1,15 +1,20 @@
 ---
-id: "52605538"
-id_materia: "24730982"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52605538"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=269"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605538"
+id_materia: "24730982"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "269"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=269"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 11/12/2026
 

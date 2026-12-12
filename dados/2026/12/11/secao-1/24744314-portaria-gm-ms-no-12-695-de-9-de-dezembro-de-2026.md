@@ -1,16 +1,22 @@
 ---
-id: "52618297"
-id_materia: "24744314"
-titulo: "Portaria GM/MS Nº 12.695, DE 9 DE dezembro DE 2026"
+id: "dou:52618297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.695, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Estabelece a dedução de recursos financeiros do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), destinados ao custeio da Etapa II da Organização de Procura de Órgãos e Tecidos (OPO) do Município de Barra Mansa, no Estado do Rio de Janeiro."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618297"
+id_materia: "24744314"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "174"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Estabelece a dedução de recursos financeiros do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), destinados ao custeio da Etapa II da Organização de Procura de Órgãos e Tecidos (OPO) do Município de Barra Mansa, no Estado do Rio de Janeiro."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

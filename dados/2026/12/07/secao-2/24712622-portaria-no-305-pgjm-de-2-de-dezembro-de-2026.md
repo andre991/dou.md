@@ -1,15 +1,20 @@
 ---
-id: "52510222"
-id_materia: "24712622"
-titulo: "Portaria nº 305/PGJM, de 2 de dezembro de 2026"
+id: "dou:52510222"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 305/PGJM, de 2 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510222"
+id_materia: "24712622"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "71"
-orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52556475"
-id_materia: "24725015"
-titulo: "DESPACHO DO PRESIDENTE DA REPÚBLICA"
+id: "dou:52556475"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DO PRESIDENTE DA REPÚBLICA"
+data: "2026-12-08"
+orgao: "Presidência da República/Despachos do Presidente da República"
+resumo: "Institui o Grupo de Trabalho de Valorização Energética de Resíduos - GT-VER."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556475"
+id_materia: "24725015"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "8"
-orgao: "Presidência da República/Despachos do Presidente da República"
 ementa: "Institui o Grupo de Trabalho de Valorização Energética de Resíduos - GT-VER."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

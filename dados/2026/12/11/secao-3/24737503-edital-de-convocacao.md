@@ -1,15 +1,20 @@
 ---
-id: "52611958"
-id_materia: "24737503"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52611958"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS SERVIDORES PÚBLICOS MUNICIPAIS DE SANTANA DO DESERTO,CHIADOR E SENADOR CORTES"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611958"
+id_materia: "24737503"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "203"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS SERVIDORES PÚBLICOS MUNICIPAIS DE SANTANA DO DESERTO,CHIADOR E SENADOR CORTES"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 11/12/2026
 

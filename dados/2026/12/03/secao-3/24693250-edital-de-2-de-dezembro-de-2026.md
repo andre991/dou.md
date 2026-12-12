@@ -1,15 +1,20 @@
 ---
-id: "52467091"
-id_materia: "24693250"
-titulo: "EDITAL DE  2 de dezembro de 2026"
+id: "dou:52467091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE  2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467091"
+id_materia: "24693250"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "47"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52522498"
-id_materia: "24715290"
-titulo: "AVISO DE LICITAÇÂO"
+id: "dou:52522498"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÂO"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS TÉCNICOS INDUSTRIAIS DA 3ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52522498"
+id_materia: "24715290"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "168"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DOS TÉCNICOS INDUSTRIAIS DA 3ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 07/12/2026
 

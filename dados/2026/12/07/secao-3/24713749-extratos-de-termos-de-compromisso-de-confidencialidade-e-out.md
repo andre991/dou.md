@@ -1,15 +1,20 @@
 ---
-id: "52514258"
-id_materia: "24713749"
-titulo: "EXTRATOS DE TERMOS DE COMPROMISSO DE CONFIDENCIALIDADE E OUTRAS AVENÇAS"
+id: "dou:52514258"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Confidencialidade"
+titulo: "EXTRATOS DE TERMOS DE COMPROMISSO DE CONFIDENCIALIDADE E OUTRAS AVENÇAS"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agrossilvipastoril"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514258"
+id_materia: "24713749"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agrossilvipastoril"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Confidencialidade — DOU 07/12/2026
 

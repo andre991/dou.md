@@ -1,15 +1,20 @@
 ---
-id: "52601220"
-id_materia: "24723864"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52601220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601220"
+id_materia: "24723864"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "292"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

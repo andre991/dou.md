@@ -1,15 +1,20 @@
 ---
-id: "52516858"
-id_materia: "24698858"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52516858"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Reabertura de Prazo"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Dourados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516858"
+id_materia: "24698858"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "207"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Dourados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Reabertura de Prazo — DOU 07/12/2026
 

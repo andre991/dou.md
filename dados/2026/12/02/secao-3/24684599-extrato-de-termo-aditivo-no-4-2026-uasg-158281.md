@@ -1,15 +1,20 @@
 ---
-id: "52453950"
-id_materia: "24684599"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158281"
+id: "dou:52453950"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158281"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Campina Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453950"
+id_materia: "24684599"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "75"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Campus Campina Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

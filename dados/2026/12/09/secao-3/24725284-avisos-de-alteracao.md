@@ -1,15 +1,20 @@
 ---
-id: "52564748"
-id_materia: "24725284"
-titulo: "AVISOS DE ALTERAÇÃO"
+id: "dou:52564748"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISOS DE ALTERAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564748"
+id_materia: "24725284"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "270"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 09/12/2026
 

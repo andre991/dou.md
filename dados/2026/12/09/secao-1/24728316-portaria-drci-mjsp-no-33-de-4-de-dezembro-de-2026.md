@@ -1,16 +1,22 @@
 ---
-id: "52566253"
-id_materia: "24728316"
-titulo: "Portaria DRCI/MJSP Nº 33, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52566253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DRCI/MJSP Nº 33, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional"
+resumo: "Dispõe sobre a renovação do credenciamento do organismo estrangeiro \"Il Mantello - Associazione di Volontariato per la Famiglia e L'Adozione O.N.L.U.S\" para atuar em matéria de adoção internacional no Brasil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566253"
+id_materia: "24728316"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "145"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional"
 ementa: "Dispõe sobre a renovação do credenciamento do organismo estrangeiro \"Il Mantello - Associazione di Volontariato per la Famiglia e L'Adozione O.N.L.U.S\" para atuar em matéria de adoção internacional no Brasil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52561140"
-id_materia: "24722872"
-titulo: "ATO Nº 184, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52561140"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 184, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561140"
+id_materia: "24722872"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "7"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

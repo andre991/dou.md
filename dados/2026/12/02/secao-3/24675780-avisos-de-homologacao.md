@@ -1,15 +1,20 @@
 ---
-id: "52445602"
-id_materia: "24675780"
-titulo: "AVISOS DE HOMOLOGAÇÃO"
+id: "dou:52445602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "AVISOS DE HOMOLOGAÇÃO"
+data: "2026-12-02"
+orgao: "Governo do Estado/Governo do Estado de Pernambuco/SECRETARIA DE RECURSOS HIDRICOS E DE SANEAMENTO/Companhia Pernambucana de Saneamento-COMPESA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445602"
+id_materia: "24675780"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "234"
-orgao: "Governo do Estado/Governo do Estado de Pernambuco/SECRETARIA DE RECURSOS HIDRICOS E DE SANEAMENTO/Companhia Pernambucana de Saneamento-COMPESA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

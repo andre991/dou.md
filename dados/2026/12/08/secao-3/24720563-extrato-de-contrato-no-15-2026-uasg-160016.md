@@ -1,15 +1,20 @@
 ---
-id: "52549492"
-id_materia: "24720563"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 160016"
+id: "dou:52549492"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 160016"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549492"
+id_materia: "24720563"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "15"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

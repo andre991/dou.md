@@ -1,15 +1,20 @@
 ---
-id: "52559940"
-id_materia: "24713012"
-titulo: "EXTRATO DE C0NTRATO"
+id: "dou:52559940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE C0NTRATO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Matão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559940"
+id_materia: "24713012"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "293"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Matão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

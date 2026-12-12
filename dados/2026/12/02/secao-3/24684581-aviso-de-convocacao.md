@@ -1,15 +1,20 @@
 ---
-id: "52437758"
-id_materia: "24684581"
-titulo: "AVISO DE CONVOCAÇÃO"
+id: "dou:52437758"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CONVOCAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=285"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437758"
+id_materia: "24684581"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "285"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Aguiar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=285"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

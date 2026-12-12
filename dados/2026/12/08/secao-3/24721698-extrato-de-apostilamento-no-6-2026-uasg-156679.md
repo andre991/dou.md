@@ -1,15 +1,20 @@
 ---
-id: "52548955"
-id_materia: "24721698"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 156679"
+id: "dou:52548955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 156679"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Catalão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548955"
+id_materia: "24721698"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "55"
-orgao: "Ministério da Educação/Universidade Federal de Catalão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

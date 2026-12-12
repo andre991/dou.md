@@ -1,15 +1,20 @@
 ---
-id: "52557146"
-id_materia: "24693581"
-titulo: "PORTARIA PRESIDÊNCIA N° 537, DE 5 DE NOVEMBRO DE 2026"
+id: "dou:52557146"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRESIDÊNCIA N° 537, DE 5 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557146"
+id_materia: "24693581"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "59"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

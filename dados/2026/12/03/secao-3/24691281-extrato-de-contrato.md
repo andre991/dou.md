@@ -1,15 +1,20 @@
 ---
-id: "52467316"
-id_materia: "24691281"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52467316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Pedro II"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=281"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467316"
+id_materia: "24691281"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "281"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Pedro II"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=281"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

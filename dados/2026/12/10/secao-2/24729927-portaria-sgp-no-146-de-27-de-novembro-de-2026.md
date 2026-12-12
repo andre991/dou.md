@@ -1,15 +1,20 @@
 ---
-id: "52579835"
-id_materia: "24729927"
-titulo: "PORTARIA SGP Nº 146, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52579835"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGP Nº 146, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência Seccional de Desenvolvimento e Modernização Institucional/Superintendência de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579835"
+id_materia: "24729927"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "37"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência Seccional de Desenvolvimento e Modernização Institucional/Superintendência de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

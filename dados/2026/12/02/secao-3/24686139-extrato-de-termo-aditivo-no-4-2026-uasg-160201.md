@@ -1,15 +1,20 @@
 ---
-id: "52458548"
-id_materia: "24686139"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160201"
+id: "dou:52458548"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160201"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458548"
+id_materia: "24686139"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "37"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

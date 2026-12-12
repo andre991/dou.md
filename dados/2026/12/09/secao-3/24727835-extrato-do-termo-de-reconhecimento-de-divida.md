@@ -1,15 +1,20 @@
 ---
-id: "52565156"
-id_materia: "24727835"
-titulo: "EXTRATO DO TERMO DE RECONHECIMENTO DE DÍVIDA"
+id: "dou:52565156"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Reconhecimento de Dívida"
+titulo: "EXTRATO DO TERMO DE RECONHECIMENTO DE DÍVIDA"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565156"
+id_materia: "24727835"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "215"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Reconhecimento de Dívida — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52419358"
-id_materia: "24644553"
-titulo: "ATO DE REVOGAÇÃO"
+id: "dou:52419358"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "ATO DE REVOGAÇÃO"
+data: "2026-12-01"
+orgao: "Governo do Estado/Governo do Estado de Goiás/CORPO DE BOMBEIROS DO ESTADO DE GOIÁS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419358"
+id_materia: "24644553"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "159"
-orgao: "Governo do Estado/Governo do Estado de Goiás/CORPO DE BOMBEIROS DO ESTADO DE GOIÁS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 01/12/2026
 

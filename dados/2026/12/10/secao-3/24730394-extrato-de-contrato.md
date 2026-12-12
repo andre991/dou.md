@@ -1,15 +1,20 @@
 ---
-id: "52576381"
-id_materia: "24730394"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52576381"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PIRANGUINHO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576381"
+id_materia: "24730394"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "218"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PIRANGUINHO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

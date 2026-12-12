@@ -1,15 +1,20 @@
 ---
-id: "52505725"
-id_materia: "24712183"
-titulo: "aviso de ADJUDICAÇÃO e HOMOLOGAÇÃO"
+id: "dou:52505725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de ADJUDICAÇÃO e HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE TACIBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505725"
+id_materia: "24712183"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "255"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE TACIBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

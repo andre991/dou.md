@@ -1,15 +1,20 @@
 ---
-id: "52583862"
-id_materia: "24732348"
-titulo: "Portaria de Pessoal ANM Nº 696, de 7 de dezembro DE 2026"
+id: "dou:52583862"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal ANM Nº 696, de 7 de dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583862"
+id_materia: "24732348"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "46"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração/Superintendência de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

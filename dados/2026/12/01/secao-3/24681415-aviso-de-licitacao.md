@@ -1,15 +1,20 @@
 ---
-id: "52429658"
-id_materia: "24681415"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52429658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico/Base de Apoio Logístico/1º Depósito de Suprimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429658"
+id_materia: "24681415"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico/Base de Apoio Logístico/1º Depósito de Suprimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 01/12/2026
 

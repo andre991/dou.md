@@ -1,15 +1,20 @@
 ---
-id: "52520790"
-id_materia: "24716140"
-titulo: "Aviso de Alteração"
+id: "dou:52520790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "Aviso de Alteração"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Irauçuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520790"
+id_materia: "24716140"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "195"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Irauçuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 07/12/2026
 

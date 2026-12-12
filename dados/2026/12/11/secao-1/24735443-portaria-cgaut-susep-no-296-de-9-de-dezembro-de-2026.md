@@ -1,15 +1,20 @@
 ---
-id: "52603354"
-id_materia: "24735443"
-titulo: "PORTARIA CGAUT/SUSEP nº 296, de 9 De DEZEMBRO de 2026"
+id: "dou:52603354"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGAUT/SUSEP nº 296, de 9 De DEZEMBRO de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603354"
+id_materia: "24735443"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "128"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

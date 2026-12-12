@@ -1,15 +1,20 @@
 ---
-id: "52594383"
-id_materia: "24731600"
-titulo: "EXTRATO DE CONTRATO Nº 32/2026 - UASG 160301"
+id: "dou:52594383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 32/2026 - UASG 160301"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/5º Grupamento de Engenharia/Comissão Regional de Obras da 1ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594383"
+id_materia: "24731600"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/5º Grupamento de Engenharia/Comissão Regional de Obras da 1ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

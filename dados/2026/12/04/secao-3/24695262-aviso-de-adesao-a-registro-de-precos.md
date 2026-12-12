@@ -1,15 +1,20 @@
 ---
-id: "52488509"
-id_materia: "24695262"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+id: "dou:52488509"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nossa Senhora do Livramento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488509"
+id_materia: "24695262"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "210"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Nossa Senhora do Livramento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 04/12/2026
 

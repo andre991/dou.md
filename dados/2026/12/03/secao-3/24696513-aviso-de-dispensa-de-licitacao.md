@@ -1,15 +1,20 @@
 ---
-id: "52474131"
-id_materia: "24696513"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52474131"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Muqui"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474131"
+id_materia: "24696513"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "238"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Muqui"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 03/12/2026
 

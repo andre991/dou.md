@@ -1,15 +1,20 @@
 ---
-id: "52601958"
-id_materia: "24732681"
-titulo: "aviso de licitação"
+id: "dou:52601958"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "aviso de licitação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE PRESIDENTE PRUDENTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601958"
+id_materia: "24732681"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "288"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE PRESIDENTE PRUDENTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 11/12/2026
 

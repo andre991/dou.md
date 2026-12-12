@@ -1,15 +1,20 @@
 ---
-id: "52558214"
-id_materia: "24723243"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 12/2026-SECULT"
+id: "dou:52558214"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 12/2026-SECULT"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE CHOROZINHO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558214"
+id_materia: "24723243"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "250"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE CHOROZINHO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 09/12/2026
 

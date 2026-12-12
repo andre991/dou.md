@@ -1,15 +1,20 @@
 ---
-id: "52495757"
-id_materia: "24701077"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52495757"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES NAS INDÚSTRIAS DA CONSTRUÇÃO E DO MOBILIÁRIO DE JANAÚBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495757"
+id_materia: "24701077"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "180"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES NAS INDÚSTRIAS DA CONSTRUÇÃO E DO MOBILIÁRIO DE JANAÚBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

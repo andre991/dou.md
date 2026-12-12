@@ -1,15 +1,20 @@
 ---
-id: "52491365"
-id_materia: "24698963"
-titulo: "EXTRATO  DE EXTINÇÃO"
+id: "dou:52491365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO  DE EXTINÇÃO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Superior Tribunal Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491365"
+id_materia: "24698963"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "154"
-orgao: "Poder Judiciário/Superior Tribunal Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

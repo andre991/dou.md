@@ -1,15 +1,20 @@
 ---
-id: "52600290"
-id_materia: "24697108"
-titulo: "EDITAL DE 9 DE NOVEMBRO DE 2026"
+id: "dou:52600290"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "EDITAL DE 9 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Química da 16ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600290"
+id_materia: "24697108"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "196"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Química da 16ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 11/12/2026
 

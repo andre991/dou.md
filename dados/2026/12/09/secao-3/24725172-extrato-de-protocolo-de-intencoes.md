@@ -1,15 +1,20 @@
 ---
-id: "52559058"
-id_materia: "24725172"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52559058"
+fonte: "dou"
+categoria: "ato"
 tipo: "Protocolo de Intenções"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico/Coordenação de Cooperação Técnica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559058"
+id_materia: "24725172"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "214"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Planejamento Estratégico/Coordenação de Cooperação Técnica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Protocolo de Intenções — DOU 09/12/2026
 

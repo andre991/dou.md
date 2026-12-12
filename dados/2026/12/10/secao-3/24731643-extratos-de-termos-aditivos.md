@@ -1,15 +1,20 @@
 ---
-id: "52584407"
-id_materia: "24731643"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52584407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rio Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584407"
+id_materia: "24731643"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "204"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rio Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

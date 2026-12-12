@@ -1,15 +1,20 @@
 ---
-id: "52577639"
-id_materia: "24730652"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52577639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa/Secretaria Administrativa/Serviço de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577639"
+id_materia: "24730652"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "162"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa/Secretaria Administrativa/Serviço de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 10/12/2026
 

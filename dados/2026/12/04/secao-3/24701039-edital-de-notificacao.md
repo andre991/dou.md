@@ -1,15 +1,20 @@
 ---
-id: "52495405"
-id_materia: "24701039"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52495405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado do Rio de Janeiro/Seção de Multas e Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495405"
+id_materia: "24701039"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado do Rio de Janeiro/Seção de Multas e Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

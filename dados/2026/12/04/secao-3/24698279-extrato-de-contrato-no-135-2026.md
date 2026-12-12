@@ -1,15 +1,20 @@
 ---
-id: "52494709"
-id_materia: "24698279"
-titulo: "Extrato dE Contrato Nº 135/2026"
+id: "dou:52494709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato dE Contrato Nº 135/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Tibau do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494709"
+id_materia: "24698279"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "243"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Tibau do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

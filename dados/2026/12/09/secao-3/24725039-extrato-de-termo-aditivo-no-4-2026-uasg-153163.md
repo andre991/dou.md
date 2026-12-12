@@ -1,15 +1,20 @@
 ---
-id: "52568640"
-id_materia: "24725039"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 153163"
+id: "dou:52568640"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 153163"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568640"
+id_materia: "24725039"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "138"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

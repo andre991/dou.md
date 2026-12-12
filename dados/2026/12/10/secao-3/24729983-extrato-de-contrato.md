@@ -1,15 +1,20 @@
 ---
-id: "52577903"
-id_materia: "24729983"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52577903"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577903"
+id_materia: "24729983"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "84"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

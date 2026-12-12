@@ -1,15 +1,20 @@
 ---
-id: "52456161"
-id_materia: "24685918"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1015/2024 - UASG 153045"
+id: "dou:52456161"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1015/2024 - UASG 153045"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456161"
+id_materia: "24685918"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "90"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

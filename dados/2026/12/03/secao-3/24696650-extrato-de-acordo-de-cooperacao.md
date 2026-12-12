@@ -1,15 +1,20 @@
 ---
-id: "52474092"
-id_materia: "24696650"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52474092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-03"
+orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Secretaria de Administração de Contratações/Comissão Permanente de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474092"
+id_materia: "24696650"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "202"
-orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Secretaria de Administração de Contratações/Comissão Permanente de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

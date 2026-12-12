@@ -1,15 +1,20 @@
 ---
-id: "52501993"
-id_materia: "24702217"
-titulo: "EDITAL Nº 356, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52501993"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 356, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Pampa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501993"
+id_materia: "24702217"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "90"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Pampa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

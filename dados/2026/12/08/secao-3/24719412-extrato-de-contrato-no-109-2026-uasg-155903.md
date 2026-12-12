@@ -1,15 +1,20 @@
 ---
-id: "52548880"
-id_materia: "24719412"
-titulo: "EXTRATO DE CONTRATO Nº 109/2026 - UASG 155903"
+id: "dou:52548880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 109/2026 - UASG 155903"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Juiz de Fora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548880"
+id_materia: "24719412"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "81"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Juiz de Fora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

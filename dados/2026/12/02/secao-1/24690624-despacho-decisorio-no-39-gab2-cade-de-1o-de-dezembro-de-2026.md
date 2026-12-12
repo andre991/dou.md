@@ -1,15 +1,20 @@
 ---
-id: "52449608"
-id_materia: "24690624"
-titulo: "DESPACHO DECISÓRIO Nº 39/GAB2/CADE, DE  1º de dezembro de 2026"
+id: "dou:52449608"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO Nº 39/GAB2/CADE, DE  1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449608"
+id_materia: "24690624"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "133"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

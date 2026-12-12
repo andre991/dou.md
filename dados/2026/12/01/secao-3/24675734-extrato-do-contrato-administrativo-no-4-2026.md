@@ -1,15 +1,20 @@
 ---
-id: "52419799"
-id_materia: "24675734"
-titulo: "Extrato do Contrato Administrativo Nº 4/2026"
+id: "dou:52419799"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato do Contrato Administrativo Nº 4/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE CORUMBÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419799"
+id_materia: "24675734"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "184"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE CORUMBÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

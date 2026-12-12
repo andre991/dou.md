@@ -1,15 +1,20 @@
 ---
-id: "52413733"
-id_materia: "24669912"
-titulo: "PORTARIA Nº 1.228, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52413733"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.228, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Pernambuco/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413733"
+id_materia: "24669912"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "86"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Pernambuco/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

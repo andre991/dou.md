@@ -1,15 +1,20 @@
 ---
-id: "52468033"
-id_materia: "24693390"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52468033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468033"
+id_materia: "24693390"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "288"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 03/12/2026
 

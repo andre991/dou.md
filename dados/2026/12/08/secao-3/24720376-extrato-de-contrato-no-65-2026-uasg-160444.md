@@ -1,15 +1,20 @@
 ---
-id: "52550806"
-id_materia: "24720376"
-titulo: "EXTRATO DE CONTRATO Nº 65/2026 - UASG 160444"
+id: "dou:52550806"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 65/2026 - UASG 160444"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550806"
+id_materia: "24720376"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "19"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

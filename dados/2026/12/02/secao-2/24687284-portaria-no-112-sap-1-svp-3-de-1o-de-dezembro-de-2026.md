@@ -1,15 +1,20 @@
 ---
-id: "52442478"
-id_materia: "24687284"
-titulo: "PORTARIA Nº 112/SAP.1/SVP 3, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52442478"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Concessório"
+titulo: "PORTARIA Nº 112/SAP.1/SVP 3, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442478"
+id_materia: "24687284"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Concessório — DOU 02/12/2026
 

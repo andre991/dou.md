@@ -1,15 +1,20 @@
 ---
-id: "52451143"
-id_materia: "24691384"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52451143"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Governança Fundiária, Desenvolvimento Territorial e Socioambiental"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451143"
+id_materia: "24691384"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "52"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Governança Fundiária, Desenvolvimento Territorial e Socioambiental"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Cooperação Técnica — DOU 02/12/2026
 

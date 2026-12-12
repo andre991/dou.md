@@ -1,15 +1,20 @@
 ---
-id: "52492966"
-id_materia: "24699658"
-titulo: "PORTARIA DCOMB-RPPU/INSS Nº 926, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52492966"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DCOMB-RPPU/INSS Nº 926, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Gestão de Pessoas/Coordenação-Geral de Centralização do Regime Próprio de Previdência Social da União/Coordenação de Atendimento do RPPU/Divisão de Concessão e Manutenção de Benefícios do RPPU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492966"
+id_materia: "24699658"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "60"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Diretoria de Gestão de Pessoas/Coordenação-Geral de Centralização do Regime Próprio de Previdência Social da União/Coordenação de Atendimento do RPPU/Divisão de Concessão e Manutenção de Benefícios do RPPU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

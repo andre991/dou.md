@@ -1,15 +1,20 @@
 ---
-id: "52498452"
-id_materia: "24702302"
-titulo: "CONSULTA PÚBLICA SCTIE/MS Nº 113, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52498452"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "CONSULTA PÚBLICA SCTIE/MS Nº 113, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498452"
+id_materia: "24702302"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "89"
-orgao: "Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 04/12/2026
 

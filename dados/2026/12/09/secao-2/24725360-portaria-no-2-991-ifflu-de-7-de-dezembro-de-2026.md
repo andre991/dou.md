@@ -1,15 +1,20 @@
 ---
-id: "52559550"
-id_materia: "24725360"
-titulo: "PORTARIA Nº 2.991/IFFLU, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52559550"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.991/IFFLU, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559550"
+id_materia: "24725360"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "14"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

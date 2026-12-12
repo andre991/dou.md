@@ -1,15 +1,20 @@
 ---
-id: "52444743"
-id_materia: "24688291"
-titulo: "Aviso de Credenciamento Nº CD26001-AMA"
+id: "dou:52444743"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "Aviso de Credenciamento Nº CD26001-AMA"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Sobral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444743"
+id_materia: "24688291"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "252"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Sobral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 02/12/2026
 

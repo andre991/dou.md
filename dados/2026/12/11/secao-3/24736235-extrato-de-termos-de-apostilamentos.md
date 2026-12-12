@@ -1,15 +1,20 @@
 ---
-id: "52606666"
-id_materia: "24736235"
-titulo: "EXTRATO DE TERMOS DE APOSTILAMENTOS"
+id: "dou:52606666"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE TERMOS DE APOSTILAMENTOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ponta de Pedras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606666"
+id_materia: "24736235"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "258"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ponta de Pedras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52588103"
-id_materia: "24734149"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO EMERGENCIAL N° 6/2026-CCC"
+id: "dou:52588103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO EMERGENCIAL N° 6/2026-CCC"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588103"
+id_materia: "24734149"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "188"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

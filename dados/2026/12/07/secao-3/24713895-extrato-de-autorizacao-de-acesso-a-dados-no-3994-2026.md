@@ -1,15 +1,20 @@
 ---
-id: "52514621"
-id_materia: "24713895"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS Nº 3994/2026"
+id: "dou:52514621"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE ACESSO A DADOS Nº 3994/2026"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514621"
+id_materia: "24713895"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "142"
-orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

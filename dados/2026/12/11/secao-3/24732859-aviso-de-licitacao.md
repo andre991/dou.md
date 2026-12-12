@@ -1,15 +1,20 @@
 ---
-id: "52600035"
-id_materia: "24732859"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52600035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Almeida"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600035"
+id_materia: "24732859"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "221"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Almeida"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

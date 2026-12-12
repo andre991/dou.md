@@ -1,15 +1,20 @@
 ---
-id: "52602900"
-id_materia: "24713544"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52602900"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Zé Doca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602900"
+id_materia: "24713544"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "237"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Zé Doca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

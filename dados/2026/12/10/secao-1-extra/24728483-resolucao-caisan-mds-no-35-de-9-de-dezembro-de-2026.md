@@ -1,16 +1,22 @@
 ---
-id: "52566908"
-id_materia: "24728483"
-titulo: "RESOLUÇÃO CAISAN/MDS Nº 35, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52566908"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CAISAN/MDS Nº 35, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Câmara Interministerial de Segurança Alimentar e Nutricional"
+resumo: "Institui o Grupo de Trabalho de Segurança Alimentar e Nutricional para Povos Indígenas - GT SAN para Povos Indígenas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566908"
+id_materia: "24728483"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "6"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Câmara Interministerial de Segurança Alimentar e Nutricional"
 ementa: "Institui o Grupo de Trabalho de Segurança Alimentar e Nutricional para Povos Indígenas - GT SAN para Povos Indígenas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

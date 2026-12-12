@@ -1,15 +1,20 @@
 ---
-id: "52507275"
-id_materia: "24698587"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 7103/2023 - UASG 782700"
+id: "dou:52507275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 7103/2023 - UASG 782700"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/2º Distrito Naval/Hospital Naval de Salvador"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507275"
+id_materia: "24698587"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "40"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/2º Distrito Naval/Hospital Naval de Salvador"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

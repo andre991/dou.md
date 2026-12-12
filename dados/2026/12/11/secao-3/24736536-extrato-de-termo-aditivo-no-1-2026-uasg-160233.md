@@ -1,15 +1,20 @@
 ---
-id: "52622010"
-id_materia: "24736536"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160233"
+id: "dou:52622010"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160233"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/5ª Brigada de Cavalaria Blindada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622010"
+id_materia: "24736536"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/5ª Brigada de Cavalaria Blindada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

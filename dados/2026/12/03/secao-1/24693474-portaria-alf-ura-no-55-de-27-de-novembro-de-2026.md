@@ -1,16 +1,22 @@
 ---
-id: "52467523"
-id_materia: "24693474"
-titulo: "PORTARIA ALF/URA Nº 55, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52467523"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ALF/URA Nº 55, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Uruguaiana"
+resumo: "Aprova a versão 3.0 do Manual do Sistema VAI - Vigilância Aduaneira Inteligente - Módulo Transportador."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467523"
+id_materia: "24693474"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Uruguaiana"
 ementa: "Aprova a versão 3.0 do Manual do Sistema VAI - Vigilância Aduaneira Inteligente - Módulo Transportador."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

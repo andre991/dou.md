@@ -1,15 +1,20 @@
 ---
-id: "52445752"
-id_materia: "24680161"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52445752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Januária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445752"
+id_materia: "24680161"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "270"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Januária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=270"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

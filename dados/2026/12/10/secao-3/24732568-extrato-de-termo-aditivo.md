@@ -1,15 +1,20 @@
 ---
-id: "52584299"
-id_materia: "24732568"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52584299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar/Secretaria da Procuradoria-Geral de Justiça Militar/Departamento de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584299"
+id_materia: "24732568"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "157"
-orgao: "Ministério Público da União/Ministério Público Militar/Procuradoria-Geral de Justiça Militar/Secretaria da Procuradoria-Geral de Justiça Militar/Departamento de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

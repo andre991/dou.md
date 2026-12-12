@@ -1,15 +1,20 @@
 ---
-id: "52482359"
-id_materia: "24685880"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158720"
+id: "dou:52482359"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 158720"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Sul da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=107"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482359"
+id_materia: "24685880"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "107"
-orgao: "Ministério da Educação/Universidade Federal do Sul da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=107"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

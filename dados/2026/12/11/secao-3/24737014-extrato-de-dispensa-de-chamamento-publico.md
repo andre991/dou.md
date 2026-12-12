@@ -1,15 +1,20 @@
 ---
-id: "52605193"
-id_materia: "24737014"
-titulo: "EXTRATO DE DISPENSA DE CHAMAMENTO PÚBLICO"
+id: "dou:52605193"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE DISPENSA DE CHAMAMENTO PÚBLICO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=281"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605193"
+id_materia: "24737014"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "281"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=281"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

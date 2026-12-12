@@ -1,15 +1,20 @@
 ---
-id: "52540786"
-id_materia: "24720439"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52540786"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SÃO SEBASTIÃO DO PARAISO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540786"
+id_materia: "24720439"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "218"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE SÃO SEBASTIÃO DO PARAISO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

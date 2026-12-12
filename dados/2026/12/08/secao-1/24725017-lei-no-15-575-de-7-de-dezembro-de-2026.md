@@ -1,16 +1,22 @@
 ---
-id: "52556487"
-id_materia: "24725017"
-titulo: "LEI Nº 15.575, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556487"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.575, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Legislativo"
+resumo: "Dispõe sobre as condições de trabalho de mulheres com diagnóstico, em tratamento ou em período de espera de remissão de câncer de mama e institui o Programa Empresa Rosa e o Selo Rosa."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556487"
+id_materia: "24725017"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Dispõe sobre as condições de trabalho de mulheres com diagnóstico, em tratamento ou em período de espera de remissão de câncer de mama e institui o Programa Empresa Rosa e o Selo Rosa."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52464220"
-id_materia: "24682345"
-titulo: "EXTRATO DE CONTRATO Nº 147/2026"
+id: "dou:52464220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 147/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de ORATÓRIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464220"
+id_materia: "24682345"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "255"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de ORATÓRIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

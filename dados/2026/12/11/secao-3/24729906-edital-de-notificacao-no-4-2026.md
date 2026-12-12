@@ -1,15 +1,20 @@
 ---
-id: "52606609"
-id_materia: "24729906"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 4/2026"
+id: "dou:52606609"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 4/2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/NAV Brasil Serviços de Navegação Aérea S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606609"
+id_materia: "24729906"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "19"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/NAV Brasil Serviços de Navegação Aérea S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607942"
-id_materia: "24738286"
-titulo: "EXTRATO ACORDO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52607942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO ACORDO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607942"
+id_materia: "24738286"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

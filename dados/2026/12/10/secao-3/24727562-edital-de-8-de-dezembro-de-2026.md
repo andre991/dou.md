@@ -1,15 +1,20 @@
 ---
-id: "52582940"
-id_materia: "24727562"
-titulo: "EDITAL DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52582940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CORRETORES DE IMÓVEIS 6ª REGIÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582940"
+id_materia: "24727562"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "167"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CORRETORES DE IMÓVEIS 6ª REGIÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 10/12/2026
 

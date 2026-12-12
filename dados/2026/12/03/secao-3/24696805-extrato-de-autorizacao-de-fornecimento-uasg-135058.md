@@ -1,15 +1,20 @@
 ---
-id: "52474638"
-id_materia: "24696805"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO UASG 135058"
+id: "dou:52474638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO UASG 135058"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474638"
+id_materia: "24696805"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

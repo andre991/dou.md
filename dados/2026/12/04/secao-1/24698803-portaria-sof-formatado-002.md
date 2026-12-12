@@ -1,15 +1,20 @@
 ---
-id: "52492887"
-id_materia: "24698803"
-titulo: "Portaria SOF_formatado_002"
+id: "dou:52492887"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SOF_formatado_002"
+data: "2026-12-04"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492887"
+id_materia: "24698803"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "81"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

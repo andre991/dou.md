@@ -1,15 +1,20 @@
 ---
-id: "52442832"
-id_materia: "24687492"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52442832"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442832"
+id_materia: "24687492"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "58"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52420033"
-id_materia: "24681067"
-titulo: "EXTRATO DE EXTINÇÃO"
+id: "dou:52420033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Extinção (Lei nº 8.745 - contratação temporária)"
+titulo: "EXTRATO DE EXTINÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420033"
+id_materia: "24681067"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "81"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Extinção (Lei nº 8.745 - contratação temporária) — DOU 01/12/2026
 

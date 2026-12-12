@@ -1,15 +1,20 @@
 ---
-id: "52471686"
-id_materia: "24695645"
-titulo: "PAUTA DE JULGAMENTO"
+id: "dou:52471686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DE JULGAMENTO"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Conselho Administrativo de Recursos Fiscais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471686"
+id_materia: "24695645"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "135"
-orgao: "Ministério da Fazenda/Conselho Administrativo de Recursos Fiscais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 03/12/2026
 

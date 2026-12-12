@@ -1,15 +1,20 @@
 ---
-id: "52545219"
-id_materia: "24723397"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52545219"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Banco Central do Brasil/Área de Administração/Departamento de Infraestrutura e Gestão Patrimonial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545219"
+id_materia: "24723397"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "160"
-orgao: "Banco Central do Brasil/Área de Administração/Departamento de Infraestrutura e Gestão Patrimonial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

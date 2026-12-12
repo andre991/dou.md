@@ -1,16 +1,22 @@
 ---
-id: "52519440"
-id_materia: "24716037"
-titulo: "PORTARIA MEC Nº 840, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52519440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 840, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Estabelece os projetos e as ações prioritárias, estruturantes e de interesse nacional ou regional, passíveis de financiamento por emendas individuais, de bancada estadual e de comissão, bem como os critérios e as orientações para sua execução no exercício de 2027, no âmbito do Ministério da Educação e de suas entidades vinculadas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519440"
+id_materia: "24716037"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "67"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Estabelece os projetos e as ações prioritárias, estruturantes e de interesse nacional ou regional, passíveis de financiamento por emendas individuais, de bancada estadual e de comissão, bem como os critérios e as orientações para sua execução no exercício de 2027, no âmbito do Ministério da Educação e de suas entidades vinculadas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

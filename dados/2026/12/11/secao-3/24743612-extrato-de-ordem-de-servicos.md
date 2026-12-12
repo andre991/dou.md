@@ -1,15 +1,20 @@
 ---
-id: "52613353"
-id_materia: "24743612"
-titulo: "EXTRATO DE ORDEM DE SERVIÇOS"
+id: "dou:52613353"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ordem de Serviço"
+titulo: "EXTRATO DE ORDEM DE SERVIÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Córrego Danta"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613353"
+id_materia: "24743612"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "242"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Córrego Danta"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ordem de Serviço — DOU 11/12/2026
 

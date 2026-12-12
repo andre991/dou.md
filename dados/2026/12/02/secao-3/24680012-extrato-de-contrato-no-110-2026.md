@@ -1,15 +1,20 @@
 ---
-id: "52439060"
-id_materia: "24680012"
-titulo: "EXTRATO DE CONTRATO Nº 110/2026"
+id: "dou:52439060"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 110/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Paulo das Missões"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439060"
+id_materia: "24680012"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "304"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de São Paulo das Missões"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

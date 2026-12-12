@@ -1,16 +1,22 @@
 ---
-id: "52466317"
-id_materia: "24692923"
-titulo: "Resolução Nº 106, DE 1º DE dezembro DE 2026"
+id: "dou:52466317"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução Nº 106, DE 1º DE dezembro DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Portos e Aeroportos/Gabinete do Ministro"
+resumo: "Dispõe sobre a homologação dos resultados do Chamamento Público para apresentação de soluções tecnológicas de identificação biométrica perante o Comitê Interinstitucional da Política Nacional Setorial de Biometria e estabelece o cronograma e as condições para realização das apresentações técnicas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466317"
+id_materia: "24692923"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "106"
-orgao: "Ministério de Portos e Aeroportos/Gabinete do Ministro"
 ementa: "Dispõe sobre a homologação dos resultados do Chamamento Público para apresentação de soluções tecnológicas de identificação biométrica perante o Comitê Interinstitucional da Política Nacional Setorial de Biometria e estabelece o cronograma e as condições para realização das apresentações técnicas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52589320"
-id_materia: "24734493"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+id: "dou:52589320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589320"
+id_materia: "24734493"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "209"
-orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

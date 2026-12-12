@@ -1,15 +1,20 @@
 ---
-id: "52610806"
-id_materia: "24742667"
-titulo: "PORTARIA nº 1.914, de 9 de dezembro de 2026"
+id: "dou:52610806"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 1.914, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Departamento de Administração/Divisão de Editais e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610806"
+id_materia: "24742667"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "68"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Departamento de Administração/Divisão de Editais e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

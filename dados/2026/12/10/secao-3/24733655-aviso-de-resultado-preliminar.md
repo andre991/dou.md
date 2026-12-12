@@ -1,15 +1,20 @@
 ---
-id: "52587596"
-id_materia: "24733655"
-titulo: "Aviso de Resultado Preliminar"
+id: "dou:52587596"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Resultado Preliminar"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587596"
+id_materia: "24733655"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "197"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

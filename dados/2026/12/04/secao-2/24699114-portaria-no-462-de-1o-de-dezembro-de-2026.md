@@ -1,15 +1,20 @@
 ---
-id: "52491530"
-id_materia: "24699114"
-titulo: "PORTARIA Nº 462, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52491530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 462, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 1ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491530"
+id_materia: "24699114"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "69"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 1ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

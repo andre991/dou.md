@@ -1,15 +1,20 @@
 ---
-id: "52594053"
-id_materia: "24729943"
-titulo: "RETIFICAÇÃO"
+id: "dou:52594053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional na Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594053"
+id_materia: "24729943"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "122"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional na Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

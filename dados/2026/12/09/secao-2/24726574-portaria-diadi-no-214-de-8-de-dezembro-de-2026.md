@@ -1,15 +1,20 @@
 ---
-id: "52562686"
-id_materia: "24726574"
-titulo: "PORTARIA-DIADI Nº 214, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52562686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA-DIADI Nº 214, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Gestão de Pessoas/Diretoria de Análise de Direitos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562686"
+id_materia: "24726574"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "56"
-orgao: "Tribunal de Contas da União/Secretaria-Geral de Administração/Secretaria Especializada em Gestão de Pessoas/Diretoria de Análise de Direitos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

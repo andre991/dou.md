@@ -1,15 +1,20 @@
 ---
-id: "52547097"
-id_materia: "24722922"
-titulo: "EXTRATO DO CONTRATO Nº 152/2026"
+id: "dou:52547097"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 152/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Santa Luzia do Paruá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547097"
+id_materia: "24722922"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "210"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Santa Luzia do Paruá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612504"
-id_materia: "24743339"
-titulo: "PORTARIA DAP PROGESP UFCSPA Nº 8.548, de 7 DE DEZEMBRO DE 2026"
+id: "dou:52612504"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DAP PROGESP UFCSPA Nº 8.548, de 7 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612504"
+id_materia: "24743339"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "114"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

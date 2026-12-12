@@ -1,15 +1,20 @@
 ---
-id: "52565480"
-id_materia: "24727603"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 33/2026"
+id: "dou:52565480"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 33/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Cachoeirinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=296"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565480"
+id_materia: "24727603"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "296"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Cachoeirinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=296"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 09/12/2026
 

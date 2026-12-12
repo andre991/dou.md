@@ -1,16 +1,22 @@
 ---
-id: "52539082"
-id_materia: "24720326"
-titulo: "DELIBERAÇÃO CVM Nº 909, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52539082"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO CVM Nº 909, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
+resumo: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539082"
+id_materia: "24720326"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
 ementa: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 08/12/2026
 

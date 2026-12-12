@@ -1,15 +1,20 @@
 ---
-id: "52602894"
-id_materia: "24735622"
-titulo: "Extrato de Termo nº 52-393010/2026 de Permissão Especial de Uso da Faixa de Domínio"
+id: "dou:52602894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "Extrato de Termo nº 52-393010/2026 de Permissão Especial de Uso da Faixa de Domínio"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602894"
+id_materia: "24735622"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "172"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 11/12/2026
 

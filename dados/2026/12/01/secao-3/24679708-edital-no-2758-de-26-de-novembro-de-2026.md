@@ -1,15 +1,20 @@
 ---
-id: "52416517"
-id_materia: "24679708"
-titulo: "EDITAL nº 2758, DE 26 DE novembro DE 2026"
+id: "dou:52416517"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL nº 2758, DE 26 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416517"
+id_materia: "24679708"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "46"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

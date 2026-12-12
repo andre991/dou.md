@@ -1,15 +1,20 @@
 ---
-id: "52558427"
-id_materia: "24721111"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52558427"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Mulungu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=277"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558427"
+id_materia: "24721111"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "277"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Mulungu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=277"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 09/12/2026
 

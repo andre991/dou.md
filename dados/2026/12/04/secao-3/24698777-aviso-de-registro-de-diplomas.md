@@ -1,15 +1,20 @@
 ---
-id: "52490816"
-id_materia: "24698777"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52490816"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amapá/Campus Laranjal do Jari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490816"
+id_materia: "24698777"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "47"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amapá/Campus Laranjal do Jari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 04/12/2026
 

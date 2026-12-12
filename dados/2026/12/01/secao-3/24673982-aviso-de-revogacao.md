@@ -1,15 +1,20 @@
 ---
-id: "52415120"
-id_materia: "24673982"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52415120"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Licitações/Coordenação de Licitações de Obras e Serviços de Engenharia e de Receitas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415120"
+id_materia: "24673982"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "119"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Licitações/Coordenação de Licitações de Obras e Serviços de Engenharia e de Receitas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 01/12/2026
 

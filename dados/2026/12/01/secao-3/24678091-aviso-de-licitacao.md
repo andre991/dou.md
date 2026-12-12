@@ -1,15 +1,20 @@
 ---
-id: "52416827"
-id_materia: "24678091"
-titulo: "Aviso de Licitação"
+id: "dou:52416827"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coluna"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416827"
+id_materia: "24678091"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "188"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coluna"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

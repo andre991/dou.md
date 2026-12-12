@@ -1,15 +1,20 @@
 ---
-id: "52479297"
-id_materia: "24694053"
-titulo: "EXTRATO DE CONTRATO Nº 38/BAFZ/2026 - UASG 120014"
+id: "dou:52479297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 38/BAFZ/2026 - UASG 120014"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479297"
+id_materia: "24694053"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

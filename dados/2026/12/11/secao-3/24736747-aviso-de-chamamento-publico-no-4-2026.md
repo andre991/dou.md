@@ -1,15 +1,20 @@
 ---
-id: "52605121"
-id_materia: "24736747"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 4/2026"
+id: "dou:52605121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 4/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Gongogi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605121"
+id_materia: "24736747"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "222"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Gongogi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606762"
-id_materia: "24737622"
-titulo: "Portaria de Pessoal SEGES/MGI Nº 14.834, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52606762"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal SEGES/MGI Nº 14.834, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606762"
+id_materia: "24737622"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "40"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

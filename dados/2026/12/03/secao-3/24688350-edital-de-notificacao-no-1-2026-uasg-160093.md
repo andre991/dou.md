@@ -1,15 +1,20 @@
 ---
-id: "52463369"
-id_materia: "24688350"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026 - UASG 160093"
+id: "dou:52463369"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 1/2026 - UASG 160093"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/38º Batalhão de Infantaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463369"
+id_materia: "24688350"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/38º Batalhão de Infantaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

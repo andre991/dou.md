@@ -1,15 +1,20 @@
 ---
-id: "52570278"
-id_materia: "24727615"
-titulo: "EXTRATO DE CONTRATO Nº 158/2026 - UASG 154032"
+id: "dou:52570278"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 158/2026 - UASG 154032"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570278"
+id_materia: "24727615"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "148"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ciências da Saúde de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

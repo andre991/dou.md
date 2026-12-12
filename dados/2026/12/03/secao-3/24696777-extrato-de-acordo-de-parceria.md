@@ -1,15 +1,20 @@
 ---
-id: "52474518"
-id_materia: "24696777"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52474518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474518"
+id_materia: "24696777"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "41"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 03/12/2026
 

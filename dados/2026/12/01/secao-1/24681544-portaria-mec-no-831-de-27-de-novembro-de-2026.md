@@ -1,16 +1,22 @@
 ---
-id: "52421308"
-id_materia: "24681544"
-titulo: "PORTARIA MEC Nº 831, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52421308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 831, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Altera os Anexos I e II da Portaria MEC nº 2.165, de 27 de dezembro de 2023, para retificar os resultados finais do Censo Escolar da Educação Básica de 2023 do município de Bacuri/MA."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421308"
+id_materia: "24681544"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "121"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Altera os Anexos I e II da Portaria MEC nº 2.165, de 27 de dezembro de 2023, para retificar os resultados finais do Censo Escolar da Educação Básica de 2023 do município de Bacuri/MA."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

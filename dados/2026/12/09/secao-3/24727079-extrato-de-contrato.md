@@ -1,15 +1,20 @@
 ---
-id: "52564003"
-id_materia: "24727079"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52564003"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ACOPIARA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564003"
+id_materia: "24727079"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "248"
-orgao: "Prefeituras/Estado do Ceará/PREFEITURA MUNICIPAL DE ACOPIARA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

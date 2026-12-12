@@ -1,15 +1,20 @@
 ---
-id: "52528504"
-id_materia: "24713866"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 200005"
+id: "dou:52528504"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 200005"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528504"
+id_materia: "24713866"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "98"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

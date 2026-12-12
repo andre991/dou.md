@@ -1,15 +1,20 @@
 ---
-id: "52453485"
-id_materia: "24684267"
-titulo: "EXTRATO DE CONTRATO Nº 38/2026 - UASG 090026"
+id: "dou:52453485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 38/2026 - UASG 090026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453485"
+id_materia: "24684267"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "209"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

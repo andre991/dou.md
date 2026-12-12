@@ -1,15 +1,20 @@
 ---
-id: "52560972"
-id_materia: "24725843"
-titulo: "EXTRATO DE TERMO DE CONVÊNIO"
+id: "dou:52560972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE CONVÊNIO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Dr. Miguel Riet Côrrea Júnior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560972"
+id_materia: "24725843"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "144"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Dr. Miguel Riet Côrrea Júnior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

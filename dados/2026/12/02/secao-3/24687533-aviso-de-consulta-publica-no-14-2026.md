@@ -1,15 +1,20 @@
 ---
-id: "52442868"
-id_materia: "24687533"
-titulo: "AVISO DE CONSULTA PÚBLICA Nº 14/2026"
+id: "dou:52442868"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "AVISO DE CONSULTA PÚBLICA Nº 14/2026"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442868"
+id_materia: "24687533"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "174"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 02/12/2026
 

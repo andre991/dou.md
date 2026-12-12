@@ -1,16 +1,22 @@
 ---
-id: "52416806"
-id_materia: "24679866"
-titulo: "RESOLUÇÃO CGF Nº 185, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52416806"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CGF Nº 185, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
+resumo: "Revoga normas com efeitos jurídicos exauridos e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416806"
+id_materia: "24679866"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "70"
-orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
 ementa: "Revoga normas com efeitos jurídicos exauridos e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

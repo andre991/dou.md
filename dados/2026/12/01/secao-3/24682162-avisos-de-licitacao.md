@@ -1,15 +1,20 @@
 ---
-id: "52422740"
-id_materia: "24682162"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52422740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE AMÉRICA DOURADA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422740"
+id_materia: "24682162"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "165"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE AMÉRICA DOURADA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

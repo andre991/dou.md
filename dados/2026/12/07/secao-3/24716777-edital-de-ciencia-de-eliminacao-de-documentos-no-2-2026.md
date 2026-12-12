@@ -1,15 +1,20 @@
 ---
-id: "52521066"
-id_materia: "24716777"
-titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS Nº 2/2026"
+id: "dou:52521066"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CIÊNCIA DE ELIMINAÇÃO DE DOCUMENTOS Nº 2/2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521066"
+id_materia: "24716777"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "149"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

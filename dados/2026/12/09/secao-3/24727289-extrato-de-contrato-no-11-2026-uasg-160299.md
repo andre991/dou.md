@@ -1,15 +1,20 @@
 ---
-id: "52571565"
-id_materia: "24727289"
-titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 160299"
+id: "dou:52571565"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 11/2026 - UASG 160299"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571565"
+id_materia: "24727289"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "88"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52565357"
-id_materia: "24727608"
-titulo: "EXTRATOS DE TERMO ADITIVO"
+id: "dou:52565357"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PINGO DÁGUA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565357"
+id_materia: "24727608"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "267"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE PINGO DÁGUA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

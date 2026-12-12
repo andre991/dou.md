@@ -1,15 +1,20 @@
 ---
-id: "52474458"
-id_materia: "24696756"
-titulo: "Retificação"
+id: "dou:52474458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificação"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474458"
+id_materia: "24696756"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "97"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

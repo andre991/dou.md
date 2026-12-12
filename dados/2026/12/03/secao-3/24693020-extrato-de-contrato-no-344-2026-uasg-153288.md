@@ -1,15 +1,20 @@
 ---
-id: "52480427"
-id_materia: "24693020"
-titulo: "EXTRATO DE CONTRATO Nº 344/2026 - UASG 153288"
+id: "dou:52480427"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 344/2026 - UASG 153288"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Faculdade de Letras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480427"
+id_materia: "24693020"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "96"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Faculdade de Letras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

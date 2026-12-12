@@ -1,15 +1,20 @@
 ---
-id: "52419730"
-id_materia: "24680969"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52419730"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/28º Grupo de Artilharia de Campanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419730"
+id_materia: "24680969"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/14ª Brigada de Infantaria Motorizada/28º Grupo de Artilharia de Campanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

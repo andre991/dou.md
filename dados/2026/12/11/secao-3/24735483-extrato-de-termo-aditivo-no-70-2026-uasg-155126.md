@@ -1,15 +1,20 @@
 ---
-id: "52622814"
-id_materia: "24735483"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 70/2026 - UASG 155126"
+id: "dou:52622814"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 70/2026 - UASG 155126"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622814"
+id_materia: "24735483"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "94"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

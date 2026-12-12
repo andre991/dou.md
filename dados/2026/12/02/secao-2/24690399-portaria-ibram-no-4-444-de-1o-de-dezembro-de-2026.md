@@ -1,15 +1,20 @@
 ---
-id: "52449050"
-id_materia: "24690399"
-titulo: "PORTARIA IBRAM Nº 4.444, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52449050"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IBRAM Nº 4.444, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Instituto Brasileiro de Museus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449050"
+id_materia: "24690399"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "6"
-orgao: "Ministério da Cultura/Instituto Brasileiro de Museus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

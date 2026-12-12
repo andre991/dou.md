@@ -1,16 +1,22 @@
 ---
-id: "52584943"
-id_materia: "24732821"
-titulo: "Portaria SAES/MS Nº 5.460, DE 30 DE novembro DE 2026"
+id: "dou:52584943"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.460, DE 30 DE novembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Indefere a Renovação do CEBAS da Santa Casa de Monte Alegre de Minas, com sede em Monte Alegre de Minas (MG)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584943"
+id_materia: "24732821"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "151"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Indefere a Renovação do CEBAS da Santa Casa de Monte Alegre de Minas, com sede em Monte Alegre de Minas (MG)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

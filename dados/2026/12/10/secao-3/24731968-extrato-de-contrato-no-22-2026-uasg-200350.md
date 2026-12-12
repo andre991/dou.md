@@ -1,15 +1,20 @@
 ---
-id: "52592196"
-id_materia: "24731968"
-titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 200350"
+id: "dou:52592196"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 200350"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Polícia Federal/Superintendência Regional em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592196"
+id_materia: "24731968"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "119"
-orgao: "Ministério da Justiça/Polícia Federal/Superintendência Regional em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

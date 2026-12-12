@@ -1,16 +1,22 @@
 ---
-id: "52614169"
-id_materia: "24744026"
-titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.795,DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52614169"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.795,DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Concede, à pessoa jurídica que menciona, CANCELAMENTO DE HABILITAÇÃO para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) de que trata a Instrução Normativa RFB nº 2.121/2022."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614169"
+id_materia: "24744026"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Concede, à pessoa jurídica que menciona, CANCELAMENTO DE HABILITAÇÃO para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) de que trata a Instrução Normativa RFB nº 2.121/2022."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

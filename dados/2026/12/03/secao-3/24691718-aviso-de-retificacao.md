@@ -1,15 +1,20 @@
 ---
-id: "52463775"
-id_materia: "24691718"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52463775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463775"
+id_materia: "24691718"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "247"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Salto do Céu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 03/12/2026
 

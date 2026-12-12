@@ -1,15 +1,20 @@
 ---
-id: "52570695"
-id_materia: "24727636"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 413001"
+id: "dou:52570695"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 413001"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570695"
+id_materia: "24727636"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "12"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 09/12/2026
 

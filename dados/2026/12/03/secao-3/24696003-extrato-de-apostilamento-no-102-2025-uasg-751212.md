@@ -1,15 +1,20 @@
 ---
-id: "52479774"
-id_materia: "24696003"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 102/2025 - UASG 751212"
+id: "dou:52479774"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 102/2025 - UASG 751212"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação/Base de Hidrografia da Marinha em Niterói"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479774"
+id_materia: "24696003"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral de Navegação/Diretoria de Hidrografia e Navegação/Base de Hidrografia da Marinha em Niterói"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

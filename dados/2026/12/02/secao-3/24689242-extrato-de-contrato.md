@@ -1,15 +1,20 @@
 ---
-id: "52447405"
-id_materia: "24689242"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52447405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aparecida do Rio Negro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447405"
+id_materia: "24689242"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "315"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aparecida do Rio Negro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=315"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

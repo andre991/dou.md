@@ -1,15 +1,20 @@
 ---
-id: "52620942"
-id_materia: "24735642"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 15/2025 - UASG 160431"
+id: "dou:52620942"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 15/2025 - UASG 160431"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/1ª Brigada de Cavalaria Mecanizada/4º Regimento de Cavalaria Blindado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620942"
+id_materia: "24735642"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/1ª Brigada de Cavalaria Mecanizada/4º Regimento de Cavalaria Blindado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52473960"
-id_materia: "24696589"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52473960"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-03"
+orgao: "Ministério das Cidades/Secretaria Nacional de Desenvolvimento Urbano e Metropolitano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473960"
+id_materia: "24696589"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "11"
-orgao: "Ministério das Cidades/Secretaria Nacional de Desenvolvimento Urbano e Metropolitano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

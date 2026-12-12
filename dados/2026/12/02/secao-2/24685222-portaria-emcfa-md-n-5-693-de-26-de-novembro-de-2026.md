@@ -1,15 +1,20 @@
 ---
-id: "52437686"
-id_materia: "24685222"
-titulo: "PORTARIA EMCFA-MD N° 5.693, de 26 de novembro de 2026"
+id: "dou:52437686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA EMCFA-MD N° 5.693, de 26 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437686"
+id_materia: "24685222"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "12"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

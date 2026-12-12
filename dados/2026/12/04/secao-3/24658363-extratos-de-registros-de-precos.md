@@ -1,15 +1,20 @@
 ---
-id: "52494694"
-id_materia: "24658363"
-titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+id: "dou:52494694"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+data: "2026-12-04"
+orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494694"
+id_materia: "24658363"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "131"
-orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

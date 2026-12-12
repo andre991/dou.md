@@ -1,15 +1,20 @@
 ---
-id: "52528387"
-id_materia: "24717625"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52528387"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-07"
+orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528387"
+id_materia: "24717625"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "92"
-orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52413499"
-id_materia: "24645773"
-titulo: "RESOLUÇÃO CREMESP Nº 406, DE 20 DE OUTUBRO DE 2026"
+id: "dou:52413499"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREMESP Nº 406, DE 20 DE OUTUBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
+resumo: "Cria a Delegacia Regional de São José do Rio Preto, altera o Anexo I da Resolução CREMESP nº 189, de 2 de dezembro de 2008, e revoga parcialmente a Resolução CREMESP nº 392, de 23 de abril de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413499"
+id_materia: "24645773"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "226"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO"
 ementa: "Cria a Delegacia Regional de São José do Rio Preto, altera o Anexo I da Resolução CREMESP nº 189, de 2 de dezembro de 2008, e revoga parcialmente a Resolução CREMESP nº 392, de 23 de abril de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

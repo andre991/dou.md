@@ -1,16 +1,22 @@
 ---
-id: "52517848"
-id_materia: "24715422"
-titulo: "DECRETO LEGISLATIVO Nº 602, DE 2026"
+id: "dou:52517848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto Legislativo"
+titulo: "DECRETO LEGISLATIVO Nº 602, DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Congresso Nacional"
+resumo: "Aprova o ato que renova a autorização outorgada à Associação Comunitária de Jamacaru - ACJ para executar serviço de radiodifusão comunitária no Município de Missão Velha, Estado do Ceará."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517848"
+id_materia: "24715422"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "7"
-orgao: "Atos do Congresso Nacional"
 ementa: "Aprova o ato que renova a autorização outorgada à Associação Comunitária de Jamacaru - ACJ para executar serviço de radiodifusão comunitária no Município de Missão Velha, Estado do Ceará."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto Legislativo — DOU 07/12/2026
 

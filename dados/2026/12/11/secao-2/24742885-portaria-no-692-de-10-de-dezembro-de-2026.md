@@ -1,15 +1,20 @@
 ---
-id: "52611268"
-id_materia: "24742885"
-titulo: "Portaria nº 692, de 10 de dezembro de 2026"
+id: "dou:52611268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 692, de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611268"
+id_materia: "24742885"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "34"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

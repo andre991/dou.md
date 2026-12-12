@@ -1,15 +1,20 @@
 ---
-id: "52449506"
-id_materia: "24686222"
-titulo: "AVISO DE SUSPENSÃO DE LICITAÇÃO"
+id: "dou:52449506"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE SUSPENSÃO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449506"
+id_materia: "24686222"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "237"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

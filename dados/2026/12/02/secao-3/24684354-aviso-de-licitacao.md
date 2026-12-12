@@ -1,15 +1,20 @@
 ---
-id: "52452294"
-id_materia: "24684354"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52452294"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Material de Fuzileiros Navais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452294"
+id_materia: "24684354"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "47"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Comando do Material de Fuzileiros Navais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

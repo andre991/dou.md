@@ -1,15 +1,20 @@
 ---
-id: "52493766"
-id_materia: "24700115"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52493766"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/4º Batalhão de Engenharia de Construção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493766"
+id_materia: "24700115"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/4º Batalhão de Engenharia de Construção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

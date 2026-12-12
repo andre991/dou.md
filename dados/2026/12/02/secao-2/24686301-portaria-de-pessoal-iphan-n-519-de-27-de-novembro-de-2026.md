@@ -1,15 +1,20 @@
 ---
-id: "52440031"
-id_materia: "24686301"
-titulo: "PORTARIA DE PESSOAL IPHAN N° 519, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52440031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL IPHAN N° 519, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440031"
+id_materia: "24686301"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "6"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

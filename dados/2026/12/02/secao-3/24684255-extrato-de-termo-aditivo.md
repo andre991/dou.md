@@ -1,15 +1,20 @@
 ---
-id: "52455771"
-id_materia: "24684255"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52455771"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455771"
+id_materia: "24684255"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "163"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52537014"
-id_materia: "24716442"
-titulo: "AVISOS DE HOMOLOGAÇÃO"
+id: "dou:52537014"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE HOMOLOGAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE MACAJUBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537014"
+id_materia: "24716442"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "197"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE MACAJUBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

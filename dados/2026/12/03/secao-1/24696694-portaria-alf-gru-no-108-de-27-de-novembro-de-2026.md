@@ -1,16 +1,22 @@
 ---
-id: "52474290"
-id_materia: "24696694"
-titulo: "PORTARIA ALF/GRU Nº 108, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52474290"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA ALF/GRU Nº 108, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
+resumo: "Disciplina as condicionantes operacionais, os limites de recepção de cargas de importação, as obrigações de prestação de informações gerenciais pelo depositário e a transmissão e a fidedignidade dos pré-alertas pelas empresas de transporte aéreo no âmbito do recinto alfandegado de código 8.91.11.01."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474290"
+id_materia: "24696694"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "147"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
 ementa: "Disciplina as condicionantes operacionais, os limites de recepção de cargas de importação, as obrigações de prestação de informações gerenciais pelo depositário e a transmissão e a fidedignidade dos pré-alertas pelas empresas de transporte aéreo no âmbito do recinto alfandegado de código 8.91.11.01."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

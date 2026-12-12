@@ -1,16 +1,22 @@
 ---
-id: "52426125"
-id_materia: "24683450"
-titulo: "Resolução CVM nº 252, de 27 de novembro de 2026"
+id: "dou:52426125"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CVM nº 252, de 27 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
+resumo: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426125"
+id_materia: "24683450"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "8"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Gerência Executiva"
 ementa: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

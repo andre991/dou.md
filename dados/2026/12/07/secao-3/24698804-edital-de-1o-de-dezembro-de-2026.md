@@ -1,15 +1,20 @@
 ---
-id: "52514003"
-id_materia: "24698804"
-titulo: "EDITAL DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52514003"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "EDITAL DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 15ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514003"
+id_materia: "24698804"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "164"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Corretores de Imóveis da 15ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52457775"
-id_materia: "24685825"
-titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 154034"
+id: "dou:52457775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 154034"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457775"
+id_materia: "24685825"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "127"
-orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

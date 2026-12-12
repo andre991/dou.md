@@ -1,15 +1,20 @@
 ---
-id: "52564544"
-id_materia: "24726590"
-titulo: "aviso de REVOGAÇÃO"
+id: "dou:52564544"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "aviso de REVOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564544"
+id_materia: "24726590"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "280"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 09/12/2026
 

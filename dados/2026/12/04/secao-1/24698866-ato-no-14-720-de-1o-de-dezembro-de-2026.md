@@ -1,15 +1,20 @@
 ---
-id: "52491029"
-id_materia: "24698866"
-titulo: "Ato nº 14.720, de 1º de dezembro de 2026"
+id: "dou:52491029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato nº 14.720, de 1º de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491029"
+id_materia: "24698866"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "49"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional no Estado de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

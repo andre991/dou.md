@@ -1,16 +1,22 @@
 ---
-id: "52590077"
-id_materia: "24734884"
-titulo: "PORTARIA PGR/MPU Nº 143, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52590077"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGR/MPU Nº 143, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Atos do Vice-Procurador-Geral da República"
+resumo: "Altera a Portaria PGR/MPU nº 114, de 22 de outubro de 2026, que estabelece procedimentos uniformes para a indenização de férias, licença-prêmio e plantões, no âmbito do Ministério Público da União."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590077"
+id_materia: "24734884"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "168"
-orgao: "Ministério Público da União/Atos do Vice-Procurador-Geral da República"
 ementa: "Altera a Portaria PGR/MPU nº 114, de 22 de outubro de 2026, que estabelece procedimentos uniformes para a indenização de férias, licença-prêmio e plantões, no âmbito do Ministério Público da União."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

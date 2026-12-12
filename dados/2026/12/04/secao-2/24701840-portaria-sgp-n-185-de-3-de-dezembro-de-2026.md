@@ -1,15 +1,20 @@
 ---
-id: "52497299"
-id_materia: "24701840"
-titulo: "PORTARIA SGP N° 185, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52497299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGP N° 185, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Distrito Federal/Diretoria-Geral/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497299"
+id_materia: "24701840"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "74"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Distrito Federal/Diretoria-Geral/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

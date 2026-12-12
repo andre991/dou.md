@@ -1,15 +1,20 @@
 ---
-id: "52466722"
-id_materia: "24692561"
-titulo: "Portarias de  1º de dezembro de 2026"
+id: "dou:52466722"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias de  1º de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466722"
+id_materia: "24692561"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "50"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão do Secretariado Parlamentar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

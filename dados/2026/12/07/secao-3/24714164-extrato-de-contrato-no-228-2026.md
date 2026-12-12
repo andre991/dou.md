@@ -1,15 +1,20 @@
 ---
-id: "52520532"
-id_materia: "24714164"
-titulo: "EXTRATO DE CONTRATO Nº 228/2026"
+id: "dou:52520532"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 228/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/FUNDO MUNICIPAL DO TRABALHO E AÇÃO SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520532"
+id_materia: "24714164"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "241"
-orgao: "Prefeituras/Estado do Piauí/PREFEITURA MUNICIPAL DE PIRIPIRI/FUNDO MUNICIPAL DO TRABALHO E AÇÃO SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

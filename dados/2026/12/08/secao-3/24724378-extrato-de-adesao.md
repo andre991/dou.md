@@ -1,15 +1,20 @@
 ---
-id: "52546818"
-id_materia: "24724378"
-titulo: "EXTRATO  DE ADESÃO"
+id: "dou:52546818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Convênio"
+titulo: "EXTRATO  DE ADESÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546818"
+id_materia: "24724378"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "212"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Glória DOeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Convênio — DOU 08/12/2026
 

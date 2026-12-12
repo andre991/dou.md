@@ -1,15 +1,20 @@
 ---
-id: "52465483"
-id_materia: "24692266"
-titulo: "PORTARIA Nº 5.734/REI/IFGOIANO, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52465483"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.734/REI/IFGOIANO, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465483"
+id_materia: "24692266"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Goiano/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

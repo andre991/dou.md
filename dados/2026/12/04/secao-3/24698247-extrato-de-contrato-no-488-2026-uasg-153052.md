@@ -1,15 +1,20 @@
 ---
-id: "52507257"
-id_materia: "24698247"
-titulo: "EXTRATO DE CONTRATO Nº 488/2026 - UASG 153052"
+id: "dou:52507257"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 488/2026 - UASG 153052"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507257"
+id_materia: "24698247"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "72"
-orgao: "Ministério da Educação/Universidade Federal de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

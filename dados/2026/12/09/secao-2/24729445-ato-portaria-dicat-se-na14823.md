@@ -1,15 +1,20 @@
 ---
-id: "52574823"
-id_materia: "24729445"
-titulo: "ATO PORTARIA DICAT-SE NA14823 - "
+id: "dou:52574823"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "ATO PORTARIA DICAT-SE NA14823 - "
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Executiva/Diretoria de Carreiras Transversais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52574823"
+id_materia: "24729445"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "30"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Executiva/Diretoria de Carreiras Transversais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

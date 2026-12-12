@@ -1,15 +1,20 @@
 ---
-id: "52604752"
-id_materia: "24737278"
-titulo: "PORTARIA Nº 5.830, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.830, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Gestão de Pessoas e Qualidade de Vida"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604752"
+id_materia: "24737278"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal de Pernambuco/Pró-Reitoria de Gestão de Pessoas e Qualidade de Vida"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

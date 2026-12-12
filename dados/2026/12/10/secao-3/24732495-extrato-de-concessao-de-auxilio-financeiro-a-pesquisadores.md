@@ -1,15 +1,20 @@
 ---
-id: "52584206"
-id_materia: "24732495"
-titulo: "EXTRATO DE CONCESSÃO DE AUXÍLIO FINANCEIRO À PESQUISADORES"
+id: "dou:52584206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Concessão de Uso"
+titulo: "EXTRATO DE CONCESSÃO DE AUXÍLIO FINANCEIRO À PESQUISADORES"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Avaliação da Pós-Graduação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584206"
+id_materia: "24732495"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "72"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Avaliação da Pós-Graduação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Concessão de Uso — DOU 10/12/2026
 

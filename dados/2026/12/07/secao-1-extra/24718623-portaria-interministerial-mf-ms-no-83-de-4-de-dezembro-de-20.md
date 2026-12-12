@@ -1,16 +1,22 @@
 ---
-id: "52525644"
-id_materia: "24718623"
-titulo: "PORTARIA INTERMINISTERIAL MF/MS Nº 83, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525644"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Interministerial"
+titulo: "PORTARIA INTERMINISTERIAL MF/MS Nº 83, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+resumo: "Fixa, para o ano de 2027, o valor global máximo das deduções do imposto sobre a renda correspondentes às doações e aos patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525644"
+id_materia: "24718623"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "18"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 ementa: "Fixa, para o ano de 2027, o valor global máximo das deduções do imposto sobre a renda correspondentes às doações e aos patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Interministerial — DOU 07/12/2026
 

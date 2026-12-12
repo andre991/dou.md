@@ -1,15 +1,20 @@
 ---
-id: "52614707"
-id_materia: "24737704"
-titulo: "AVISO DE CREDENCIAMENTO"
+id: "dou:52614707"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE CAPELA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614707"
+id_materia: "24737704"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "211"
-orgao: "Prefeituras/Estado de Alagoas/PREFEITURA MUNICIPAL DE CAPELA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

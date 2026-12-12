@@ -1,15 +1,20 @@
 ---
-id: "52495135"
-id_materia: "24700888"
-titulo: "Portaria Nº 1.455, de 3 de dezembro de 2026"
+id: "dou:52495135"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.455, de 3 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495135"
+id_materia: "24700888"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "35"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

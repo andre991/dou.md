@@ -1,15 +1,20 @@
 ---
-id: "52589725"
-id_materia: "24734725"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52589725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Pirajuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589725"
+id_materia: "24734725"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "259"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Pirajuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

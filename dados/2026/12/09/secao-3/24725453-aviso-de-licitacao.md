@@ -1,15 +1,20 @@
 ---
-id: "52561122"
-id_materia: "24725453"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52561122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE CARIRI DO TOCANTINS/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=296"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561122"
+id_materia: "24725453"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "296"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE CARIRI DO TOCANTINS/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=296"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 09/12/2026
 

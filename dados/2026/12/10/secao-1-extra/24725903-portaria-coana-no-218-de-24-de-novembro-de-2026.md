@@ -1,16 +1,22 @@
 ---
-id: "52561245"
-id_materia: "24725903"
-titulo: "PORTARIA COANA Nº 218, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52561245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA COANA Nº 218, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
+resumo: "Altera a Portaria COANA nº 76, de 13 de maio de 2022, que disciplina dispositivos estabelecidos na Portaria RFB nº 143, de 11 de fevereiro de 2022, relativamente às normas gerais e procedimentos para o alfandegamento de local ou recinto."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561245"
+id_materia: "24725903"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "11"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
 ementa: "Altera a Portaria COANA nº 76, de 13 de maio de 2022, que disciplina dispositivos estabelecidos na Portaria RFB nº 143, de 11 de fevereiro de 2022, relativamente às normas gerais e procedimentos para o alfandegamento de local ou recinto."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

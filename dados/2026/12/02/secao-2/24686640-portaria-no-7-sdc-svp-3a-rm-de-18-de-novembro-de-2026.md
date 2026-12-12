@@ -1,15 +1,20 @@
 ---
-id: "52441152"
-id_materia: "24686640"
-titulo: "PORTARIA Nº 7/SDC/SVP/3a RM, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52441152"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Concessório"
+titulo: "PORTARIA Nº 7/SDC/SVP/3a RM, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441152"
+id_materia: "24686640"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Concessório — DOU 02/12/2026
 

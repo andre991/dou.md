@@ -1,15 +1,20 @@
 ---
-id: "52580471"
-id_materia: "24729895"
-titulo: "DESPACHO DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52580471"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Pernambuco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580471"
+id_materia: "24729895"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "28"
-orgao: "Ministério da Educação/Universidade Federal de Pernambuco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

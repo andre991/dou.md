@@ -1,16 +1,22 @@
 ---
-id: "52451230"
-id_materia: "24691433"
-titulo: "PORTARIA STN/MF Nº 3.549, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52451230"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA STN/MF Nº 3.549, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional"
+resumo: "Prorroga, exclusivamente para o exercício de 2026, o prazo para apresentação das versões definitivas do Programa de Reestruturação e de Ajuste Fiscal e do Programa de Acompanhamento e Transparência Fiscal e o prazo para conversão dos programas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451230"
+id_materia: "24691433"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "1"
-orgao: "Ministério da Fazenda/Secretaria do Tesouro Nacional"
 ementa: "Prorroga, exclusivamente para o exercício de 2026, o prazo para apresentação das versões definitivas do Programa de Reestruturação e de Ajuste Fiscal e do Programa de Acompanhamento e Transparência Fiscal e o prazo para conversão dos programas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

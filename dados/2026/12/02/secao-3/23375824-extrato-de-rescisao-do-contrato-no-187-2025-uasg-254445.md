@@ -1,15 +1,20 @@
 ---
-id: "52455678"
-id_materia: "23375824"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 187/2025 - UASG 254445"
+id: "dou:52455678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 187/2025 - UASG 254445"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455678"
+id_materia: "23375824"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "189"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 02/12/2026
 

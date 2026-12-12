@@ -1,16 +1,22 @@
 ---
-id: "52535338"
-id_materia: "24719051"
-titulo: "PORTARIA DRF/CBA Nº 126, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52535338"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DRF/CBA Nº 126, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Delegacia da Receita Federal do Brasil em Cuiabá"
+resumo: "Dispõe sobre o horário de atendimento e os requisitos de comunicação prévia para o controle aduaneiro de voos internacionais no Aeroporto Internacional Marechal Rondon em Várzea Grande/MT."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535338"
+id_materia: "24719051"
 secao: "DO1E"
 data_publicacao: "2026-12-08"
 edicao: "230-A"
 pagina: "1"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Delegacia da Receita Federal do Brasil em Cuiabá"
 ementa: "Dispõe sobre o horário de atendimento e os requisitos de comunicação prévia para o controle aduaneiro de voos internacionais no Aeroporto Internacional Marechal Rondon em Várzea Grande/MT."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

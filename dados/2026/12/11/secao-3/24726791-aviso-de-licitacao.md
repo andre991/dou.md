@@ -1,15 +1,20 @@
 ---
-id: "52601889"
-id_materia: "24726791"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52601889"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Granja"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601889"
+id_materia: "24726791"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "228"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Granja"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

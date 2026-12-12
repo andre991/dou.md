@@ -1,15 +1,20 @@
 ---
-id: "52621563"
-id_materia: "24739247"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158717"
+id: "dou:52621563"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 158717"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621563"
+id_materia: "24739247"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "82"
-orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

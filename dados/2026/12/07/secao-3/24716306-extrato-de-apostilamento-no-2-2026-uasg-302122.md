@@ -1,15 +1,20 @@
 ---
-id: "52527931"
-id_materia: "24716306"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 302122"
+id: "dou:52527931"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 302122"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527931"
+id_materia: "24716306"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "104"
-orgao: "Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

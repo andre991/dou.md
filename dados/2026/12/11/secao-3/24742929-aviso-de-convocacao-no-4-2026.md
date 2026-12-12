@@ -1,15 +1,20 @@
 ---
-id: "52611329"
-id_materia: "24742929"
-titulo: "AVISO DE CONVOCAÇÃO Nº 4/2026"
+id: "dou:52611329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Processo Seletivo"
+titulo: "AVISO DE CONVOCAÇÃO Nº 4/2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Serviço de Recrutamento Distrital 1"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611329"
+id_materia: "24742929"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/6º Distrito Naval/Serviço de Recrutamento Distrital 1"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Processo Seletivo — DOU 11/12/2026
 

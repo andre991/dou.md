@@ -1,15 +1,20 @@
 ---
-id: "52427984"
-id_materia: "24683060"
-titulo: "EXTRATO DE CONTRATOS"
+id: "dou:52427984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATOS"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Moju"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427984"
+id_materia: "24683060"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "198"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Moju"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

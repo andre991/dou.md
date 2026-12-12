@@ -1,15 +1,20 @@
 ---
-id: "52454931"
-id_materia: "24684257"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158740"
+id: "dou:52454931"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158740"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano/Campus Santa Maria da Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454931"
+id_materia: "24684257"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "85"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano/Campus Santa Maria da Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

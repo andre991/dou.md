@@ -1,15 +1,20 @@
 ---
-id: "52479381"
-id_materia: "24691258"
-titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 160224"
+id: "dou:52479381"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 160224"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar/Parque Regional de Manutenção da 5ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479381"
+id_materia: "24691258"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar/Parque Regional de Manutenção da 5ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

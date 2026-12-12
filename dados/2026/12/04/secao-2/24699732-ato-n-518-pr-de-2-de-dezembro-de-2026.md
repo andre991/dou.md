@@ -1,15 +1,20 @@
 ---
-id: "52493151"
-id_materia: "24699732"
-titulo: "ATO N° 518/PR, de 2 de dezembro de 2026"
+id: "dou:52493151"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO N° 518/PR, de 2 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493151"
+id_materia: "24699732"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "58"
-orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

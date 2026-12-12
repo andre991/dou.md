@@ -1,15 +1,20 @@
 ---
-id: "52469809"
-id_materia: "24694666"
-titulo: "EXTRATO DE TERMO DE CREDENCIAMENTO"
+id: "dou:52469809"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Credenciamento"
+titulo: "EXTRATO DE TERMO DE CREDENCIAMENTO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469809"
+id_materia: "24694666"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "208"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Credenciamento — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52526286"
-id_materia: "24718918"
-titulo: "Portaria PROGEPE/UFPR nº 4.107, de 4 de Dezembro de 2026"
+id: "dou:52526286"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PROGEPE/UFPR nº 4.107, de 4 de Dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526286"
+id_materia: "24718918"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

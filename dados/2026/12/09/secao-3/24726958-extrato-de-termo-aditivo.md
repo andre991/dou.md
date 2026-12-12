@@ -1,15 +1,20 @@
 ---
-id: "52570503"
-id_materia: "24726958"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52570503"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570503"
+id_materia: "24726958"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "14"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 09/12/2026
 

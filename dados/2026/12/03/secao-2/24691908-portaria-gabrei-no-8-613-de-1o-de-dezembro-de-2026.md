@@ -1,15 +1,20 @@
 ---
-id: "52464826"
-id_materia: "24691908"
-titulo: "PORTARIA GABREI Nº 8.613, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52464826"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABREI Nº 8.613, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464826"
+id_materia: "24691908"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "25"
-orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

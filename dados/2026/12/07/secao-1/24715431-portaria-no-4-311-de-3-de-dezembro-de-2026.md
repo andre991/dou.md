@@ -1,16 +1,22 @@
 ---
-id: "52517884"
-id_materia: "24715431"
-titulo: "Portaria nº 4.311, de 3 de dezembro de 2026"
+id: "dou:52517884"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.311, de 3 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Altera o artigo 1ºda Portaria n. 320, de 08 de agosto de 2018, que autorizou o empenho e a transferência de recursos ao Município de Eldorado dos Carajás - PA, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517884"
+id_materia: "24715431"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "118"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Altera o artigo 1ºda Portaria n. 320, de 08 de agosto de 2018, que autorizou o empenho e a transferência de recursos ao Município de Eldorado dos Carajás - PA, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

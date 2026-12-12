@@ -1,15 +1,20 @@
 ---
-id: "52497632"
-id_materia: "24701978"
-titulo: "Despacho Decisório nº 38/2026/SNTEP"
+id: "dou:52497632"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho Decisório nº 38/2026/SNTEP"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497632"
+id_materia: "24701978"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

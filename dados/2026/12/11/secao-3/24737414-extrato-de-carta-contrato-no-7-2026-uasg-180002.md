@@ -1,15 +1,20 @@
 ---
-id: "52621443"
-id_materia: "24737414"
-titulo: "EXTRATO DE CARTA CONTRATO Nº 7/2026 - UASG 180002"
+id: "dou:52621443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CARTA CONTRATO Nº 7/2026 - UASG 180002"
+data: "2026-12-11"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621443"
+id_materia: "24737414"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "106"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

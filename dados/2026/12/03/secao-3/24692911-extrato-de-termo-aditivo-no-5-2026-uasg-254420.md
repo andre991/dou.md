@@ -1,15 +1,20 @@
 ---
-id: "52483232"
-id_materia: "24692911"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 254420"
+id: "dou:52483232"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 254420"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483232"
+id_materia: "24692911"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "189"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 03/12/2026
 

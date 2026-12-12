@@ -1,15 +1,20 @@
 ---
-id: "52524551"
-id_materia: "24717329"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52524551"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Rosário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524551"
+id_materia: "24717329"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "205"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Rosário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 07/12/2026
 

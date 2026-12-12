@@ -1,15 +1,20 @@
 ---
-id: "52611931"
-id_materia: "24743098"
-titulo: "Despacho Decisório nº 48/GM-MD"
+id: "dou:52611931"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho Decisório nº 48/GM-MD"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611931"
+id_materia: "24743098"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "70"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

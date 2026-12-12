@@ -1,15 +1,20 @@
 ---
-id: "52445996"
-id_materia: "24689149"
-titulo: "PORTARIA Nº 22.639, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52445996"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 22.639, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445996"
+id_materia: "24689149"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "60"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52448559"
-id_materia: "24644991"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52448559"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE TIMÓTEO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=276"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448559"
+id_materia: "24644991"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "276"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE TIMÓTEO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=276"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52556439"
-id_materia: "24725011"
-titulo: "DECRETO Nº 13.198, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556439"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.198, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Executivo"
+resumo: "Institui a Política Nacional de Fomento da Borracha Natural Brasileira."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556439"
+id_materia: "24725011"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "4"
-orgao: "Atos do Poder Executivo"
 ementa: "Institui a Política Nacional de Fomento da Borracha Natural Brasileira."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 08/12/2026
 

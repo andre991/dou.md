@@ -1,15 +1,20 @@
 ---
-id: "52437056"
-id_materia: "24680501"
-titulo: "AVISO DE CANCELAMENTO DE CERTIDÃO DE ACERVO TÉCNICO - CAT"
+id: "dou:52437056"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Cancelamento"
+titulo: "AVISO DE CANCELAMENTO DE CERTIDÃO DE ACERVO TÉCNICO - CAT"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437056"
+id_materia: "24680501"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "223"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Cancelamento — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52544564"
-id_materia: "24723039"
-titulo: "PORTARIA DE PESSOAL SETE/MGI Nº 14.730, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52544564"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SETE/MGI Nº 14.730, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Extraordinária para a Transformação do Estado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544564"
+id_materia: "24723039"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "27"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Extraordinária para a Transformação do Estado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

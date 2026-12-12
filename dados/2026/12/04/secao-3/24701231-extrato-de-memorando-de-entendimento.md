@@ -1,15 +1,20 @@
 ---
-id: "52495718"
-id_materia: "24701231"
-titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+id: "dou:52495718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE MEMORANDO DE ENTENDIMENTO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Secretaria de Relações Internacionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495718"
+id_materia: "24701231"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "72"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Secretaria de Relações Internacionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

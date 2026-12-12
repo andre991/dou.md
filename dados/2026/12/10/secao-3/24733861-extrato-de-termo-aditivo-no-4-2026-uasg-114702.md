@@ -1,15 +1,20 @@
 ---
-id: "52594407"
-id_materia: "24733861"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 114702"
+id: "dou:52594407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 114702"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública/Diretoria de Gestão Corporativa/Coordenação-Geral de Logística e Contratos/Coordenação de Licitações, Compras e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594407"
+id_materia: "24733861"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "114"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Administração Pública/Diretoria de Gestão Corporativa/Coordenação-Geral de Logística e Contratos/Coordenação de Licitações, Compras e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

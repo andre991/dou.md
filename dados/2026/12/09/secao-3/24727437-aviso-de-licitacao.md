@@ -1,15 +1,20 @@
 ---
-id: "52566893"
-id_materia: "24727437"
-titulo: "Aviso de Licitação"
+id: "dou:52566893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Ponta Grossa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=279"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566893"
+id_materia: "24727437"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "279"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Ponta Grossa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=279"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

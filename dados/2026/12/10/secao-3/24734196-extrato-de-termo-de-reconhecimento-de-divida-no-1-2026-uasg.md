@@ -1,15 +1,20 @@
 ---
-id: "52592643"
-id_materia: "24734196"
-titulo: "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 1/2026 - UASG 303001"
+id: "dou:52592643"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 1/2026 - UASG 303001"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592643"
+id_materia: "24734196"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "127"
-orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

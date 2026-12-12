@@ -1,15 +1,20 @@
 ---
-id: "52578202"
-id_materia: "24725177"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52578202"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE CAPANEMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578202"
+id_materia: "24725177"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "237"
-orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE CAPANEMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 10/12/2026
 

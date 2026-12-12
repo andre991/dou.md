@@ -1,16 +1,22 @@
 ---
-id: "52451582"
-id_materia: "24691529"
-titulo: "PORTARIA N° 302/MB, DE 1° DE DEZEMBRO DE 2026"
+id: "dou:52451582"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 302/MB, DE 1° DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
+resumo: "Estabelece metas globais de desempenho institucional para cálculo do valor da Gratificação de Desempenho de Atividade Técnico Operacional em Tecnologia Militar (GDATEM) no âmbito do Comando da Marinha, para o período avaliativo de 1° de dezembro de 2026 a 30 de novembro de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451582"
+id_materia: "24691529"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "93"
-orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
 ementa: "Estabelece metas globais de desempenho institucional para cálculo do valor da Gratificação de Desempenho de Atividade Técnico Operacional em Tecnologia Militar (GDATEM) no âmbito do Comando da Marinha, para o período avaliativo de 1° de dezembro de 2026 a 30 de novembro de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

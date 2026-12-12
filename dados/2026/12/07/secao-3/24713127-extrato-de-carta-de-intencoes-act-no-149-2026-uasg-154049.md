@@ -1,15 +1,20 @@
 ---
-id: "52529306"
-id_materia: "24713127"
-titulo: "EXTRATO DE CARTA DE INTENÇÕES (ACT) Nº 149/2026 - UASG 154049"
+id: "dou:52529306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE CARTA DE INTENÇÕES (ACT) Nº 149/2026 - UASG 154049"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529306"
+id_materia: "24713127"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "81"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

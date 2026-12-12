@@ -1,15 +1,20 @@
 ---
-id: "52429985"
-id_materia: "24679486"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 35/2020 - UASG 153035"
+id: "dou:52429985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 35/2020 - UASG 153035"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos/Divisão de Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429985"
+id_materia: "24679486"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "71"
-orgao: "Ministério da Educação/Universidade Federal do Triângulo Mineiro/Pró-Reitoria de Administração/Departamento de Licitações e Contratos/Divisão de Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

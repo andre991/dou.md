@@ -1,15 +1,20 @@
 ---
-id: "52435616"
-id_materia: "24679959"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52435616"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Caxias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435616"
+id_materia: "24679959"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "258"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Caxias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

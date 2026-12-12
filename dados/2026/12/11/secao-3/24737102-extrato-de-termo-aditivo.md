@@ -1,15 +1,20 @@
 ---
-id: "52614355"
-id_materia: "24737102"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52614355"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Marabá - PA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614355"
+id_materia: "24737102"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "117"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Marabá - PA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

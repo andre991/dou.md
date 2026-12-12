@@ -1,16 +1,22 @@
 ---
-id: "52423598"
-id_materia: "24682559"
-titulo: "PORTARIA CNMP-PRESI N° 312 DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52423598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CNMP-PRESI N° 312 DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Conselho Nacional do Ministério Público/Presidência"
+resumo: "Abre no Orçamento Fiscal e da Seguridade Social da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar, do tipo 400b, no valor de R$ 60.000,00 (Sessenta mil reais), para reforço de dotação constante da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423598"
+id_materia: "24682559"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Conselho Nacional do Ministério Público/Presidência"
 ementa: "Abre no Orçamento Fiscal e da Seguridade Social da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar, do tipo 400b, no valor de R$ 60.000,00 (Sessenta mil reais), para reforço de dotação constante da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

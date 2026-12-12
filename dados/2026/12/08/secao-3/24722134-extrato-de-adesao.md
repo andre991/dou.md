@@ -1,15 +1,20 @@
 ---
-id: "52542698"
-id_materia: "24722134"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52542698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542698"
+id_materia: "24722134"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "112"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 08/12/2026
 

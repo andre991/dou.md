@@ -1,15 +1,20 @@
 ---
-id: "52577485"
-id_materia: "24720353"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52577485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Nossa Senhora das Dores"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577485"
+id_materia: "24720353"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "261"
-orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Nossa Senhora das Dores"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 10/12/2026
 

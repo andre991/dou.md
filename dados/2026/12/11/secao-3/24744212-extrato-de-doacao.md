@@ -1,15 +1,20 @@
 ---
-id: "52614957"
-id_materia: "24744212"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52614957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Acre/Seção de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614957"
+id_materia: "24744212"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Acre/Seção de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 11/12/2026
 

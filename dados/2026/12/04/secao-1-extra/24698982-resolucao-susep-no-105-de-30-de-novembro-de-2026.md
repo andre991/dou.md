@@ -1,16 +1,22 @@
 ---
-id: "52491308"
-id_materia: "24698982"
-titulo: "RESOLUÇÃO SUSEP Nº 105, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52491308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO SUSEP Nº 105, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Dispõe sobre as regras procedimentais do inquérito administrativo no âmbito da Susep."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491308"
+id_materia: "24698982"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "17"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Dispõe sobre as regras procedimentais do inquérito administrativo no âmbito da Susep."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

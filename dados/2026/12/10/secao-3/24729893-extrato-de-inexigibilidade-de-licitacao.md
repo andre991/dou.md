@@ -1,15 +1,20 @@
 ---
-id: "52578607"
-id_materia: "24729893"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+id: "dou:52578607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578607"
+id_materia: "24729893"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "14"
-orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 10/12/2026
 

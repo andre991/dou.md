@@ -1,15 +1,20 @@
 ---
-id: "52591743"
-id_materia: "24729812"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 153163"
+id: "dou:52591743"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 153163"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591743"
+id_materia: "24729812"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "67"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

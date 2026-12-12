@@ -1,16 +1,22 @@
 ---
-id: "52448978"
-id_materia: "24690352"
-titulo: "ATO DECLARATÓRIO EXECUTIVO CODAR Nº 99, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448978"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO CODAR Nº 99, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório"
+resumo: "Institui código de receita para o recolhimento complementar da contribuição previdenciária pelo transportador autônomo de cargas inscrito como Microempreendedor Individual - MEI Caminhoneiro."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448978"
+id_materia: "24690352"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "1"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório"
 ementa: "Institui código de receita para o recolhimento complementar da contribuição previdenciária pelo transportador autônomo de cargas inscrito como Microempreendedor Individual - MEI Caminhoneiro."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 02/12/2026
 

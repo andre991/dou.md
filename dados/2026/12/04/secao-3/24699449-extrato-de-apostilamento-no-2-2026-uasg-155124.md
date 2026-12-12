@@ -1,15 +1,20 @@
 ---
-id: "52502596"
-id_materia: "24699449"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155124"
+id: "dou:52502596"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155124"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Maria Aparecida Pedrossian"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502596"
+id_materia: "24699449"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "83"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Maria Aparecida Pedrossian"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52567679"
-id_materia: "24728869"
-titulo: "PORTARIA CADE Nº 555, de 4 de dezembro de 2026"
+id: "dou:52567679"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CADE Nº 555, de 4 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica"
+resumo: "Institui, no âmbito do Comitê de Articulação das Instâncias de Controle Interno - Caic do Conselho Administrativo de Defesa Econômica - Cade, o Subcomitê de Prevenção e Enfrentamento ao Assédio e à Discriminação e a Rede de Acolhimento a ele vinculada."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567679"
+id_materia: "24728869"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "11"
-orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica"
 ementa: "Institui, no âmbito do Comitê de Articulação das Instâncias de Controle Interno - Caic do Conselho Administrativo de Defesa Econômica - Cade, o Subcomitê de Prevenção e Enfrentamento ao Assédio e à Discriminação e a Rede de Acolhimento a ele vinculada."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

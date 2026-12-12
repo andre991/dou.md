@@ -1,15 +1,20 @@
 ---
-id: "52536467"
-id_materia: "24715875"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52536467"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE AREADO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536467"
+id_materia: "24715875"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "213"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE AREADO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 08/12/2026
 

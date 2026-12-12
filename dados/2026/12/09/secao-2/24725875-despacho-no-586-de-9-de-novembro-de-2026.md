@@ -1,15 +1,20 @@
 ---
-id: "52560990"
-id_materia: "24725875"
-titulo: "DESPACHO  Nº 586, DE 9 DE NOVEMBRO DE 2026"
+id: "dou:52560990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO  Nº 586, DE 9 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560990"
+id_materia: "24725875"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

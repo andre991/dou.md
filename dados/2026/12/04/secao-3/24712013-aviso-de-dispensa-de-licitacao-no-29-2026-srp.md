@@ -1,15 +1,20 @@
 ---
-id: "52506058"
-id_materia: "24712013"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 29/2026 - SRP"
+id: "dou:52506058"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 29/2026 - SRP"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campos Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506058"
+id_materia: "24712013"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "212"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Campos Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

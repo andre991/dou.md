@@ -1,16 +1,22 @@
 ---
-id: "52534289"
-id_materia: "24719094"
-titulo: "LEI Nº 15.570, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52534289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.570, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Poder Legislativo"
+resumo: "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de concessionárias ou permissionárias de serviços públicos de distribuição de energia elétrica com prestadoras de serviços de telecomunicações; e altera as Leis nºs 9.427, de 26 de dezembro de 1996, 9.472, de 16 de julho de 1997, e 14.947, de 2 de agosto de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52534289"
+id_materia: "24719094"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "2"
-orgao: "Atos do Poder Legislativo"
 ementa: "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de concessionárias ou permissionárias de serviços públicos de distribuição de energia elétrica com prestadoras de serviços de telecomunicações; e altera as Leis nºs 9.427, de 26 de dezembro de 1996, 9.472, de 16 de julho de 1997, e 14.947, de 2 de agosto de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 07/12/2026
 

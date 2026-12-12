@@ -1,15 +1,20 @@
 ---
-id: "52424315"
-id_materia: "24682844"
-titulo: "PORTARIA Nº 82, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52424315"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 82, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Alagoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424315"
+id_materia: "24682844"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "73"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Alagoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

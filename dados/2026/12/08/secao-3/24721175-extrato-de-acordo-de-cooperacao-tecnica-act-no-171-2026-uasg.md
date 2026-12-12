@@ -1,15 +1,20 @@
 ---
-id: "52548925"
-id_materia: "24721175"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 171/2026 - UASG 201057"
+id: "dou:52548925"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 171/2026 - UASG 201057"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548925"
+id_materia: "24721175"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "98"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

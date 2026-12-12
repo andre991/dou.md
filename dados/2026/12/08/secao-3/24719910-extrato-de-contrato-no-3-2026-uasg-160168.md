@@ -1,15 +1,20 @@
 ---
-id: "52549765"
-id_materia: "24719910"
-titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 160168"
+id: "dou:52549765"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 160168"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Hospital de Guarnição de Marabá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549765"
+id_materia: "24719910"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "18"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Hospital de Guarnição de Marabá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

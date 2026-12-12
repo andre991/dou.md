@@ -1,15 +1,20 @@
 ---
-id: "52495267"
-id_materia: "24700954"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52495267"
+fonte: "dou"
+categoria: "ato"
 tipo: "Convênio"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Acre/Superintendência-Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495267"
+id_materia: "24700954"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "118"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional no Acre/Superintendência-Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Convênio — DOU 04/12/2026
 

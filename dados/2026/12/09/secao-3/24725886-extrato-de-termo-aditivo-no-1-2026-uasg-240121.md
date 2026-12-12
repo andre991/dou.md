@@ -1,15 +1,20 @@
 ---
-id: "52569376"
-id_materia: "24725886"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 240121"
+id: "dou:52569376"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 240121"
+data: "2026-12-09"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Brasileiro de Informação em Ciência e Tecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569376"
+id_materia: "24725886"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "9"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Brasileiro de Informação em Ciência e Tecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

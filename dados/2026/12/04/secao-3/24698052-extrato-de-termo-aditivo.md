@@ -1,15 +1,20 @@
 ---
-id: "52506837"
-id_materia: "24698052"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52506837"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública/Diretoria de Gestão do Fundo Nacional  de Segurança Pública/Coordenação-Geral de Fiscalização de Convênios/Coordenação de Celebração/Divisão de Análise"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506837"
+id_materia: "24698052"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "123"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Segurança Pública/Diretoria de Gestão do Fundo Nacional  de Segurança Pública/Coordenação-Geral de Fiscalização de Convênios/Coordenação de Celebração/Divisão de Análise"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=123"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

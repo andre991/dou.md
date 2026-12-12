@@ -1,15 +1,20 @@
 ---
-id: "52497305"
-id_materia: "24696324"
-titulo: "EXTRATO DE CONTRATO Nº 211/2026"
+id: "dou:52497305"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "EXTRATO DE CONTRATO Nº 211/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Capela do Alto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497305"
+id_materia: "24696324"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "193"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Capela do Alto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 04/12/2026
 

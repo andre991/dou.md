@@ -1,15 +1,20 @@
 ---
-id: "52450744"
-id_materia: "24688224"
-titulo: "Aviso de Credenciamento nº 8/2026"
+id: "dou:52450744"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Credenciamento nº 8/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CRISTIANÓPOLIS/FUNDO MUNICIPAL DE SAÚDE DE CRISTIANÓPOLIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450744"
+id_materia: "24688224"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "254"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CRISTIANÓPOLIS/FUNDO MUNICIPAL DE SAÚDE DE CRISTIANÓPOLIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52446392"
-id_materia: "24689266"
-titulo: "PORTARIA CGGP/DIPLAN/ICMBIO Nº 5.307, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52446392"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGGP/DIPLAN/ICMBIO Nº 5.307, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Administração e Tecnologia da Informação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446392"
+id_materia: "24689266"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "52"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Administração e Tecnologia da Informação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

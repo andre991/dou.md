@@ -1,15 +1,20 @@
 ---
-id: "52541275"
-id_materia: "24714124"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52541275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vitória"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541275"
+id_materia: "24714124"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "205"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vitória"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52491071"
-id_materia: "24694437"
-titulo: "EXTRATO DE CONTRATO Nº 285/2026"
+id: "dou:52491071"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 285/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Arraias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491071"
+id_materia: "24694437"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "257"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Arraias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52591428"
-id_materia: "24734483"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 109/2026 - UASG 323102"
+id: "dou:52591428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 109/2026 - UASG 323102"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591428"
+id_materia: "24734483"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "131"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52471136"
-id_materia: "24695396"
-titulo: "PORTARIA GPRE/TRT16 Nº 1.003, de 2 de dezembro de 2026"
+id: "dou:52471136"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GPRE/TRT16 Nº 1.003, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 16ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471136"
+id_materia: "24695396"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "59"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 16ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

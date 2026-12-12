@@ -1,15 +1,20 @@
 ---
-id: "52450072"
-id_materia: "24690825"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52450072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Selbach"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450072"
+id_materia: "24690825"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "304"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Selbach"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

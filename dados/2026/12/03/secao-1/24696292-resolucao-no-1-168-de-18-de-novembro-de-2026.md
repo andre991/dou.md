@@ -1,16 +1,22 @@
 ---
-id: "52478280"
-id_materia: "24696292"
-titulo: "RESOLUÇÃO Nº 1.168, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52478280"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 1.168, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+resumo: "Altera a Resolução nº 1.156, de 24 de outubro de 2025, que consolida normativos acerca das atividades e competências profissionais dos engenheiros da modalidade eletricista."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478280"
+id_materia: "24696292"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "322"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 ementa: "Altera a Resolução nº 1.156, de 24 de outubro de 2025, que consolida normativos acerca das atividades e competências profissionais dos engenheiros da modalidade eletricista."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

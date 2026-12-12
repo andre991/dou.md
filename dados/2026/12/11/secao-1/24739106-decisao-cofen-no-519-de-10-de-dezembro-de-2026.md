@@ -1,16 +1,22 @@
 ---
-id: "52609988"
-id_materia: "24739106"
-titulo: "DECISÃO COFEN Nº 519, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52609988"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO COFEN Nº 519, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
+resumo: "Aprova o Parecer nº 135/2026/Grupo Técnico de Acompanhamento Eleitoral - Eleições Corens 2026, que se manifesta pelo CONHECIMENTO dos recursos apresentados por Juliane Lilian Borges Bastos, representante da Chapa 4 - Quadro I, contra as Decisões nº 4/2026, nº 5/2026 e nº 7/2026 da Comissão Eleitoral do Coren-GO; quanto à Chapa 1 - Quadro II/III, não eleita, pela PERDA DE OBJETO; quanto à Chapa 1 - Quadro I, pelo IMPROVIMENTO da denúncia objeto da Decisão nº 4/2026 e PROVIMENTO das denúncias objetos das Decisões nºs 5/2026 e 7/2026, reconhecendo propaganda eleitoral irregular por violação ao art. 42, I, do Código Eleitoral, com a consequente EXCLUSÃO DA CHAPA 1 - QUADRO I, conforme art. 44, parágrafo único, da Resolução Cofen nº 791/2025, DECLARANDO-SE ELEITA A CHAPA 4,  QUADRO I, no pleito eleitoral do Coren-GO."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609988"
+id_materia: "24739106"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "214"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem"
 ementa: "Aprova o Parecer nº 135/2026/Grupo Técnico de Acompanhamento Eleitoral - Eleições Corens 2026, que se manifesta pelo CONHECIMENTO dos recursos apresentados por Juliane Lilian Borges Bastos, representante da Chapa 4 - Quadro I, contra as Decisões nº 4/2026, nº 5/2026 e nº 7/2026 da Comissão Eleitoral do Coren-GO; quanto à Chapa 1 - Quadro II/III, não eleita, pela PERDA DE OBJETO; quanto à Chapa 1 - Quadro I, pelo IMPROVIMENTO da denúncia objeto da Decisão nº 4/2026 e PROVIMENTO das denúncias objetos das Decisões nºs 5/2026 e 7/2026, reconhecendo propaganda eleitoral irregular por violação ao art. 42, I, do Código Eleitoral, com a consequente EXCLUSÃO DA CHAPA 1 - QUADRO I, conforme art. 44, parágrafo único, da Resolução Cofen nº 791/2025, DECLARANDO-SE ELEITA A CHAPA 4,  QUADRO I, no pleito eleitoral do Coren-GO."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 11/12/2026
 

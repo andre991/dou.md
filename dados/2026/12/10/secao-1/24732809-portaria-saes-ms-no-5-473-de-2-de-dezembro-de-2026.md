@@ -1,16 +1,22 @@
 ---
-id: "52584922"
-id_materia: "24732809"
-titulo: "Portaria SAES/MS Nº 5.473, DE 2 DE dezembro DE 2026"
+id: "dou:52584922"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.473, DE 2 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Indefere a Renovação do CEBAS da Associação Hospitalar Armando Vidal, com sede em São Fidelis (RJ)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584922"
+id_materia: "24732809"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "152"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Indefere a Renovação do CEBAS da Associação Hospitalar Armando Vidal, com sede em São Fidelis (RJ)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

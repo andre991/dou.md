@@ -1,15 +1,20 @@
 ---
-id: "52519485"
-id_materia: "24716084"
-titulo: "PORTARIA PGR/MPF Nº 805, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52519485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGR/MPF Nº 805, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Atos do Vice-Procurador-Geral da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519485"
+id_materia: "24716084"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "69"
-orgao: "Ministério Público da União/Atos do Vice-Procurador-Geral da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

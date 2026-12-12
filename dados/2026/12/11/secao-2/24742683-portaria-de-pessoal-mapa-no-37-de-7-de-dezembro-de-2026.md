@@ -1,15 +1,20 @@
 ---
-id: "52610857"
-id_materia: "24742683"
-titulo: "portaria de Pessoal MAPA  nº 37, de 7 de dezembro de 2026"
+id: "dou:52610857"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "portaria de Pessoal MAPA  nº 37, de 7 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610857"
+id_materia: "24742683"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52502047"
-id_materia: "24700667"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52502047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502047"
+id_materia: "24700667"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "142"
-orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente/Instituto Evandro Chagas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

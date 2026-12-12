@@ -1,15 +1,20 @@
 ---
-id: "52503613"
-id_materia: "24698670"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52503613"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503613"
+id_materia: "24698670"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério do Trabalho e Emprego"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 04/12/2026
 

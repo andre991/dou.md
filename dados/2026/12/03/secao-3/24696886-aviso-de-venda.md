@@ -1,15 +1,20 @@
 ---
-id: "52474749"
-id_materia: "24696886"
-titulo: "AVISO DE VENDA"
+id: "dou:52474749"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE VENDA"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474749"
+id_materia: "24696886"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "131"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

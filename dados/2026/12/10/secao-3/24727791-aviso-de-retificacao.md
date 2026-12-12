@@ -1,15 +1,20 @@
 ---
-id: "52583600"
-id_materia: "24727791"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52583600"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Maracajú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583600"
+id_materia: "24727791"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "211"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Maracajú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

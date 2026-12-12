@@ -1,15 +1,20 @@
 ---
-id: "52568457"
-id_materia: "24729351"
-titulo: "ATOS DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52568457"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Legislativo/Câmara dos Deputados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568457"
+id_materia: "24729351"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "57"
-orgao: "Poder Legislativo/Câmara dos Deputados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

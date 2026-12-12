@@ -1,15 +1,20 @@
 ---
-id: "52604005"
-id_materia: "24736469"
-titulo: "PORTARIA - C Ex Nº 1.633, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52604005"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA - C Ex Nº 1.633, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604005"
+id_materia: "24736469"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "5"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

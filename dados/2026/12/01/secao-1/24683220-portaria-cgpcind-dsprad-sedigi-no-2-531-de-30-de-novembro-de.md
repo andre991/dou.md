@@ -1,15 +1,20 @@
 ---
-id: "52425782"
-id_materia: "24683220"
-titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.531, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52425782"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.531, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425782"
+id_materia: "24683220"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "144"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

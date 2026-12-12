@@ -1,15 +1,20 @@
 ---
-id: "52415418"
-id_materia: "24676330"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 11/2026"
+id: "dou:52415418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 11/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Belmonte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415418"
+id_materia: "24676330"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "165"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Belmonte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52483760"
-id_materia: "24697618"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155180"
+id: "dou:52483760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 155180"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Ensino Dr. Washington Antônio de Barros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483760"
+id_materia: "24697618"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "111"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Ensino Dr. Washington Antônio de Barros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

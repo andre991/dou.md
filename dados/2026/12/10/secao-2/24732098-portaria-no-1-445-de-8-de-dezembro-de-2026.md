@@ -1,15 +1,20 @@
 ---
-id: "52583390"
-id_materia: "24732098"
-titulo: "PORTARIA Nº 1.445, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52583390"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.445, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583390"
+id_materia: "24732098"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

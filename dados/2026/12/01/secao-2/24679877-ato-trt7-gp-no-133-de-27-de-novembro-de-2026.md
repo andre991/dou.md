@@ -1,15 +1,20 @@
 ---
-id: "52416788"
-id_materia: "24679877"
-titulo: "ATO TRT7.GP Nº 133, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52416788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT7.GP Nº 133, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 7ª Região/Presidência/Diretoria-Geral/Secretaria de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416788"
+id_materia: "24679877"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "92"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 7ª Região/Presidência/Diretoria-Geral/Secretaria de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

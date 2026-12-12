@@ -1,15 +1,20 @@
 ---
-id: "52482875"
-id_materia: "24691795"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158126"
+id: "dou:52482875"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158126"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Pró-Reitoria de Administração e de Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482875"
+id_materia: "24691795"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "89"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Pró-Reitoria de Administração e de Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

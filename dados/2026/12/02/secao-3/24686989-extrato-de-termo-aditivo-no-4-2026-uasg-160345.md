@@ -1,15 +1,20 @@
 ---
-id: "52454571"
-id_materia: "24686989"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160345"
+id: "dou:52454571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160345"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar/Hospital de Guarnição de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454571"
+id_materia: "24686989"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "37"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Região Militar/Hospital de Guarnição de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

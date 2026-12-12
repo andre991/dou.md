@@ -1,15 +1,20 @@
 ---
-id: "52586609"
-id_materia: "24730263"
-titulo: "EXTRATOs DE CONTRATOs"
+id: "dou:52586609"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOs DE CONTRATOs"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586609"
+id_materia: "24730263"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "247"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

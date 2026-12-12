@@ -1,15 +1,20 @@
 ---
-id: "52462880"
-id_materia: "24662830"
-titulo: "PORTARIA nº 2.491, de 18 de novembro de 2026"
+id: "dou:52462880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 2.491, de 18 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462880"
+id_materia: "24662830"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "58"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

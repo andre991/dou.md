@@ -1,15 +1,20 @@
 ---
-id: "52583087"
-id_materia: "24732024"
-titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 15/2026"
+id: "dou:52583087"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 15/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Curralinhos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583087"
+id_materia: "24732024"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "243"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Curralinhos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416800"
-id_materia: "24679889"
-titulo: "PORTARIA Nº 959, de 30 de NOVEMBRO de 2026"
+id: "dou:52416800"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 959, de 30 de NOVEMBRO de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Superintendência de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416800"
+id_materia: "24679889"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "41"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Piauí/Superintendência de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52467049"
-id_materia: "24692848"
-titulo: "EXTRATO DE CONTRATO Nº 42/2026-FMS"
+id: "dou:52467049"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 42/2026-FMS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL DE SAÚDE DE ORIXIMINÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467049"
+id_materia: "24692848"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "264"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL DE SAÚDE DE ORIXIMINÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

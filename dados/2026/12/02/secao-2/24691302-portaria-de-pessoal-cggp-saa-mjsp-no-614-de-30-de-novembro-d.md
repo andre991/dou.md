@@ -1,15 +1,20 @@
 ---
-id: "52451091"
-id_materia: "24691302"
-titulo: "PORTARIA DE PESSOAL CGGP/SAA/MJSP nº 614, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52451091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL CGGP/SAA/MJSP nº 614, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451091"
+id_materia: "24691302"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "51"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva/Subsecretaria de Administração/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

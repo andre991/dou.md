@@ -1,15 +1,20 @@
 ---
-id: "52452438"
-id_materia: "24685748"
-titulo: "RETIFICAÇÃO"
+id: "dou:52452438"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/9º Grupamento Logístico/18º Batalhão de Transporte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452438"
+id_materia: "24685748"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "38"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/9º Grupamento Logístico/18º Batalhão de Transporte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

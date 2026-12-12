@@ -1,15 +1,20 @@
 ---
-id: "52506352"
-id_materia: "24712212"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52506352"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Cametá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506352"
+id_materia: "24712212"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "223"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Cametá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

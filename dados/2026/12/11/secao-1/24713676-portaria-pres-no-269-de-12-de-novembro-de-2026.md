@@ -1,15 +1,20 @@
 ---
-id: "52603360"
-id_materia: "24713676"
-titulo: "Portaria PRES Nº 269, de 12 de novembro de 2026"
+id: "dou:52603360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PRES Nº 269, de 12 de novembro de 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603360"
+id_materia: "24713676"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "216"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Contabilidade do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

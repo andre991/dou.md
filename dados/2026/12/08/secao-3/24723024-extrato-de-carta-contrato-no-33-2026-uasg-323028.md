@@ -1,15 +1,20 @@
 ---
-id: "52551469"
-id_materia: "24723024"
-titulo: "EXTRATO DE CARTA CONTRATO Nº 33/2026 - UASG 323028"
+id: "dou:52551469"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CARTA CONTRATO Nº 33/2026 - UASG 323028"
+data: "2026-12-08"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551469"
+id_materia: "24723024"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "131"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52539706"
-id_materia: "24719841"
-titulo: "INSTRUÇÃO NORMATIVA ITI Nº 43, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52539706"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA ITI Nº 43, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Casa Civil/Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil"
+resumo: "Aprova o documento Perfil de Uso Geral para Assinaturas Digitais na ICP-Brasil - DOC-ICP-15.02."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539706"
+id_materia: "24719841"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "30"
-orgao: "Presidência da República/Casa Civil/Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil"
 ementa: "Aprova o documento Perfil de Uso Geral para Assinaturas Digitais na ICP-Brasil - DOC-ICP-15.02."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 08/12/2026
 

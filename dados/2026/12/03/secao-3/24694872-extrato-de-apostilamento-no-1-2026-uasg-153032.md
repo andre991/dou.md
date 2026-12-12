@@ -1,15 +1,20 @@
 ---
-id: "52483745"
-id_materia: "24694872"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153032"
+id: "dou:52483745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153032"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Lavras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483745"
+id_materia: "24694872"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "94"
-orgao: "Ministério da Educação/Universidade Federal de Lavras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

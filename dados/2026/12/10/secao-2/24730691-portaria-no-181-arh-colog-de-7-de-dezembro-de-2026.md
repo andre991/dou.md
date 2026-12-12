@@ -1,15 +1,20 @@
 ---
-id: "52580120"
-id_materia: "24730691"
-titulo: "PORTARIA Nº 181-ARH/COLOG, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52580120"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 181-ARH/COLOG, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580120"
+id_materia: "24730691"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Logístico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

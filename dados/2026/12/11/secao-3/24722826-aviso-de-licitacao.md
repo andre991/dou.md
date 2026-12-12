@@ -1,15 +1,20 @@
 ---
-id: "52602177"
-id_materia: "24722826"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52602177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Banco Nacional de Desenvolvimento Econômico e Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602177"
+id_materia: "24722826"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "36"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Banco Nacional de Desenvolvimento Econômico e Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52502890"
-id_materia: "24701503"
-titulo: "EXTRATO DE CONTRATO Nº 20/2026 - UASG 158435"
+id: "dou:52502890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 20/2026 - UASG 158435"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Senhor do Bonfim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502890"
+id_materia: "24701503"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "49"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Senhor do Bonfim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

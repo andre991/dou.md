@@ -1,15 +1,20 @@
 ---
-id: "52606282"
-id_materia: "24737446"
-titulo: "DELIBERAÇÃO  Nº 30, dE 10 de dezembro de 2026"
+id: "dou:52606282"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO  Nº 30, dE 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência de Recursos e Apoio Técnico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606282"
+id_materia: "24737446"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "170"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência de Recursos e Apoio Técnico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 11/12/2026
 

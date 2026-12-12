@@ -1,15 +1,20 @@
 ---
-id: "52444254"
-id_materia: "24688236"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52444254"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Justiça Federal/4ª Região/Seção Judiciária do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444254"
+id_materia: "24688236"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "214"
-orgao: "Poder Judiciário/Justiça Federal/4ª Região/Seção Judiciária do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

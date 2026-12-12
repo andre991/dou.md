@@ -1,15 +1,20 @@
 ---
-id: "52491173"
-id_materia: "24698918"
-titulo: "DESPACHO DE 2 de dezembro de 2026"
+id: "dou:52491173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 2 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Cooperação Institucional, Internacional e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491173"
+id_materia: "24698918"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "47"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Cooperação Institucional, Internacional e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

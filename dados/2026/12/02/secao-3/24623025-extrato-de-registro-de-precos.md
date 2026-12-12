@@ -1,15 +1,20 @@
 ---
-id: "52441217"
-id_materia: "24623025"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52441217"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/SECRETARIA MUNICIPAL DE EDUCAÇÃO DE SANTANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441217"
+id_materia: "24623025"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "237"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Santana/SECRETARIA MUNICIPAL DE EDUCAÇÃO DE SANTANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 02/12/2026
 

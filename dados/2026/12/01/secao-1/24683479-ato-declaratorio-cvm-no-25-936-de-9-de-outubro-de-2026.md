@@ -1,15 +1,20 @@
 ---
-id: "52426034"
-id_materia: "24683479"
-titulo: "ATO DECLARATÓRIO CVM Nº 25.936, DE 9 DE OUTUBRO DE 2026"
+id: "dou:52426034"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO CVM Nº 25.936, DE 9 DE OUTUBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Relações com o Mercado e Intermediários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426034"
+id_materia: "24683479"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Relações com o Mercado e Intermediários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 01/12/2026
 

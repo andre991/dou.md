@@ -1,15 +1,20 @@
 ---
-id: "52582577"
-id_materia: "24731770"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52582577"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-10"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 21ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582577"
+id_materia: "24731770"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "158"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria Regional do Trabalho da 21ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 10/12/2026
 

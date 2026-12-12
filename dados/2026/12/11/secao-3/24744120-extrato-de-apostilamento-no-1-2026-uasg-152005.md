@@ -1,15 +1,20 @@
 ---
-id: "52621308"
-id_materia: "24744120"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 152005"
+id: "dou:52621308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 152005"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Nacional de Educação de Surdos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621308"
+id_materia: "24744120"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "38"
-orgao: "Ministério da Educação/Instituto Nacional de Educação de Surdos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52590413"
-id_materia: "24735011"
-titulo: "PORTARIA IFAP Nº 3.017, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52590413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IFAP Nº 3.017, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amapá/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590413"
+id_materia: "24735011"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "17"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amapá/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

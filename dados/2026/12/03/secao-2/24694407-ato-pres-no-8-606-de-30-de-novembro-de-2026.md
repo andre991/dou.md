@@ -1,15 +1,20 @@
 ---
-id: "52469368"
-id_materia: "24694407"
-titulo: "Ato PRES Nº 8.606, DE 30 DE novembro DE 2026"
+id: "dou:52469368"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato PRES Nº 8.606, DE 30 DE novembro DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469368"
+id_materia: "24694407"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "54"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

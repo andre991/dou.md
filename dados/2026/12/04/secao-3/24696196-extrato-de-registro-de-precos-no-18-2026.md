@@ -1,15 +1,20 @@
 ---
-id: "52498785"
-id_materia: "24696196"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 18/2026"
+id: "dou:52498785"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 18/2026"
+data: "2026-12-04"
+orgao: "Ineditoriais/Consórcio Intermunicipal de Desenvolvimento Sustentável da Microrregião da Serra Geral de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498785"
+id_materia: "24696196"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "181"
-orgao: "Ineditoriais/Consórcio Intermunicipal de Desenvolvimento Sustentável da Microrregião da Serra Geral de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 04/12/2026
 

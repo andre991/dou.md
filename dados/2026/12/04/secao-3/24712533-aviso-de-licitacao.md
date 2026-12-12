@@ -1,15 +1,20 @@
 ---
-id: "52508229"
-id_materia: "24712533"
-titulo: "Aviso de Licitação"
+id: "dou:52508229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Barroquinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52508229"
+id_materia: "24712533"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "198"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Barroquinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

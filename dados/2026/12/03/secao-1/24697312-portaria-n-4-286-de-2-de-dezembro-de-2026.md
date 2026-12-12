@@ -1,15 +1,20 @@
 ---
-id: "52477320"
-id_materia: "24697312"
-titulo: "PORTARIA N° 4.286, de 2 de dezembro de 2026"
+id: "dou:52477320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 4.286, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477320"
+id_materia: "24697312"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "151"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

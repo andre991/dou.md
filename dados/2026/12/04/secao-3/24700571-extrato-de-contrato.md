@@ -1,15 +1,20 @@
 ---
-id: "52494514"
-id_materia: "24700571"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52494514"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Divisão de Exército/Brigada de Infantaria Aeromóvel/1º Esquadrão de Cavalaria Aeromóvel"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494514"
+id_materia: "24700571"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Divisão de Exército/Brigada de Infantaria Aeromóvel/1º Esquadrão de Cavalaria Aeromóvel"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

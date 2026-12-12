@@ -1,15 +1,20 @@
 ---
-id: "52458433"
-id_materia: "24686663"
-titulo: "EXTRATO DE CONTRATO Nº 29/2026 - UASG 160065"
+id: "dou:52458433"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 29/2026 - UASG 160065"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458433"
+id_materia: "24686663"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "39"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

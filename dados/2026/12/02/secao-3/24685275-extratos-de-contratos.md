@@ -1,15 +1,20 @@
 ---
-id: "52441531"
-id_materia: "24685275"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52441531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Operações de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441531"
+id_materia: "24685275"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "145"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Operações de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

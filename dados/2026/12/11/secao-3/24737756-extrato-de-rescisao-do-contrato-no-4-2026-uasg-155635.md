@@ -1,15 +1,20 @@
 ---
-id: "52622964"
-id_materia: "24737756"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 4/2026 - UASG 155635"
+id: "dou:52622964"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 4/2026 - UASG 155635"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo I"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622964"
+id_materia: "24737756"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "38"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Engenho Novo I"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 11/12/2026
 

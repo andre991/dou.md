@@ -1,15 +1,20 @@
 ---
-id: "52550593"
-id_materia: "24690287"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160152"
+id: "dou:52550593"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160152"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/11º Regimento de Cavalaria Mecanizado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550593"
+id_materia: "24690287"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "18"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/11º Regimento de Cavalaria Mecanizado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

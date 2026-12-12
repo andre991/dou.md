@@ -1,16 +1,22 @@
 ---
-id: "52556490"
-id_materia: "24725018"
-titulo: "LEI Nº 15.576, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556490"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.576, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Legislativo"
+resumo: "Altera a Lei nº 15.473, de 22 de julho de 2026, para ampliar o limite de recursos destinados às linhas de financiamento e estabelecer regras para a sua aplicação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556490"
+id_materia: "24725018"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "2"
-orgao: "Atos do Poder Legislativo"
 ementa: "Altera a Lei nº 15.473, de 22 de julho de 2026, para ampliar o limite de recursos destinados às linhas de financiamento e estabelecer regras para a sua aplicação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 08/12/2026
 

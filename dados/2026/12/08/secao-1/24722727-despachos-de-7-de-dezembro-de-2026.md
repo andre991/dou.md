@@ -1,15 +1,20 @@
 ---
-id: "52543934"
-id_materia: "24722727"
-titulo: "Despachos de 7 de dezembro de 2026"
+id: "dou:52543934"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despachos de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543934"
+id_materia: "24722727"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "174"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

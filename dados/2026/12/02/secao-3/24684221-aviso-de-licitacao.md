@@ -1,15 +1,20 @@
 ---
-id: "52446854"
-id_materia: "24684221"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52446854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE SÃO JOSÉ DOS BASÍLIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446854"
+id_materia: "24684221"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "260"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE SÃO JOSÉ DOS BASÍLIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

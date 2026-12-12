@@ -1,15 +1,20 @@
 ---
-id: "52447009"
-id_materia: "24688584"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52447009"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Leilão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447009"
+id_materia: "24688584"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "146"
-orgao: "Ministério da Fazenda/Banco do Nordeste do Brasil S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Leilão — DOU 02/12/2026
 

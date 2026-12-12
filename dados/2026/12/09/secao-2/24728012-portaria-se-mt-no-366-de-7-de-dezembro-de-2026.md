@@ -1,15 +1,20 @@
 ---
-id: "52565483"
-id_materia: "24728012"
-titulo: "PORTARIA SE/MT Nº 366, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52565483"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MT Nº 366, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565483"
+id_materia: "24728012"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "53"
-orgao: "Ministério dos Transportes/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

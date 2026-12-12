@@ -1,15 +1,20 @@
 ---
-id: "52491002"
-id_materia: "24698862"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52491002"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491002"
+id_materia: "24698862"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "90"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

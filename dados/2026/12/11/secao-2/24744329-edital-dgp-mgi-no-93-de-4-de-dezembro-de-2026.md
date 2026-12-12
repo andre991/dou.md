@@ -1,15 +1,20 @@
 ---
-id: "52618531"
-id_materia: "24744329"
-titulo: "Edital DGP/MGI nº 93, de 4 de Dezembro de 2026"
+id: "dou:52618531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital DGP/MGI nº 93, de 4 de Dezembro de 2026"
+data: "2026-12-11"
+orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618531"
+id_materia: "24744329"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "81"
-orgao: "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52557479"
-id_materia: "24629749"
-titulo: "PORTARIA GP/SGPE N° 3.417, DE 13 DE NOVEMBRO DE 2026"
+id: "dou:52557479"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GP/SGPE N° 3.417, DE 13 DE NOVEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557479"
+id_materia: "24629749"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "66"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

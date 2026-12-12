@@ -1,15 +1,20 @@
 ---
-id: "52586531"
-id_materia: "24730991"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52586531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Saúde Caixa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=108"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586531"
+id_materia: "24730991"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "108"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Saúde Caixa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=108"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

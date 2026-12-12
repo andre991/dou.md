@@ -1,15 +1,20 @@
 ---
-id: "52496450"
-id_materia: "24701260"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52496450"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE BARÃO DO MONTE ALTO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496450"
+id_materia: "24701260"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "212"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE BARÃO DO MONTE ALTO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

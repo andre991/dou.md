@@ -1,15 +1,20 @@
 ---
-id: "52420435"
-id_materia: "24681229"
-titulo: "Portaria GABDPGF DPGU Nº 1.784, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52420435"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GABDPGF DPGU Nº 1.784, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420435"
+id_materia: "24681229"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "76"
-orgao: "Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

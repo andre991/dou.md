@@ -1,15 +1,20 @@
 ---
-id: "52503972"
-id_materia: "24702372"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52503972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503972"
+id_materia: "24702372"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

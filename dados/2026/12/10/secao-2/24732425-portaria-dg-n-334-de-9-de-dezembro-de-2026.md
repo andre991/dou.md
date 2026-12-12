@@ -1,15 +1,20 @@
 ---
-id: "52584101"
-id_materia: "24732425"
-titulo: "PORTARIA DG N° 334, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52584101"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG N° 334, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584101"
+id_materia: "24732425"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "58"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

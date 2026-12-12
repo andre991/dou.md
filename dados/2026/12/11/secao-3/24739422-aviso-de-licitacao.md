@@ -1,15 +1,20 @@
 ---
-id: "52620144"
-id_materia: "24739422"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52620144"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VI Comando Aéreo Regional/Base Aérea de Anápolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620144"
+id_materia: "24739422"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "17"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VI Comando Aéreo Regional/Base Aérea de Anápolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

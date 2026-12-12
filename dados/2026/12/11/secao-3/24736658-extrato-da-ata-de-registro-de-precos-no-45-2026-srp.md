@@ -1,15 +1,20 @@
 ---
-id: "52601370"
-id_materia: "24736658"
-titulo: "EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº 45/2026-SRP"
+id: "dou:52601370"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº 45/2026-SRP"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Santa Helena"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601370"
+id_materia: "24736658"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "236"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Santa Helena"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 11/12/2026
 

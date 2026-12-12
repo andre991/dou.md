@@ -1,15 +1,20 @@
 ---
-id: "52590690"
-id_materia: "24735027"
-titulo: "12710 Torna publico o resultado "
+id: "dou:52590690"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "12710 Torna publico o resultado "
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590690"
+id_materia: "24735027"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "142"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

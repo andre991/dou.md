@@ -1,15 +1,20 @@
 ---
-id: "52563985"
-id_materia: "24727206"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52563985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Poços de Caldas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563985"
+id_materia: "24727206"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "267"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Poços de Caldas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

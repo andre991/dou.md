@@ -1,15 +1,20 @@
 ---
-id: "52471662"
-id_materia: "24692966"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52471662"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação (de Edital)"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VIANA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471662"
+id_materia: "24692966"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "246"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VIANA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação (de Edital) — DOU 03/12/2026
 

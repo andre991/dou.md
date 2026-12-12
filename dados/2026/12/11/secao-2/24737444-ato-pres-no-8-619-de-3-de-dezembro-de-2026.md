@@ -1,15 +1,20 @@
 ---
-id: "52606414"
-id_materia: "24737444"
-titulo: "ATO PRES Nº 8.619, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52606414"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO PRES Nº 8.619, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606414"
+id_materia: "24737444"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "72"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

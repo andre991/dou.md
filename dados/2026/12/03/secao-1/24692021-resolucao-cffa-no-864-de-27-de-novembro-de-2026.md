@@ -1,16 +1,22 @@
 ---
-id: "52468924"
-id_materia: "24692021"
-titulo: "RESOLUÇÃO CFFa Nº 864, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52468924"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFFa Nº 864, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Fonoaudiologia"
+resumo: "Dispõe sobre a alteração da Resolução CFFa no 852, de 17 de outubro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=323"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468924"
+id_materia: "24692021"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "323"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Fonoaudiologia"
 ementa: "Dispõe sobre a alteração da Resolução CFFa no 852, de 17 de outubro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=323"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

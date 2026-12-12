@@ -1,15 +1,20 @@
 ---
-id: "52452402"
-id_materia: "24686618"
-titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 257046"
+id: "dou:52452402"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 257046"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Potiguara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452402"
+id_materia: "24686618"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "186"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Potiguara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

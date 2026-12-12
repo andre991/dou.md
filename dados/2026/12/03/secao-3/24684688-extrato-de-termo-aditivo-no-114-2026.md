@@ -1,15 +1,20 @@
 ---
-id: "52468732"
-id_materia: "24684688"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 114/2026"
+id: "dou:52468732"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 114/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Vale do Paraíso/Secretaria Municipal de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=291"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468732"
+id_materia: "24684688"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "291"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Vale do Paraíso/Secretaria Municipal de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=291"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

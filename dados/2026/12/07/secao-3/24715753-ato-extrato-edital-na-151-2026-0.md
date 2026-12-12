@@ -1,15 +1,20 @@
 ---
-id: "52518839"
-id_materia: "24715753"
-titulo: "ATO EXTRATO EDITAL NA 151_2026_0"
+id: "dou:52518839"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "ATO EXTRATO EDITAL NA 151_2026_0"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518839"
+id_materia: "24715753"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "58"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 07/12/2026
 

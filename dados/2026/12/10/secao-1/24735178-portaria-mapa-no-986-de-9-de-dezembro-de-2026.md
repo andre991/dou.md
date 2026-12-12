@@ -1,16 +1,22 @@
 ---
-id: "52590855"
-id_materia: "24735178"
-titulo: "PORTARIA MAPA Nº 986, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52590855"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MAPA Nº 986, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
+resumo: "Realoca Cargos Comissionados Executivos - CCE do Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério da Agricultura e Pecuária."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590855"
+id_materia: "24735178"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
 ementa: "Realoca Cargos Comissionados Executivos - CCE do Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério da Agricultura e Pecuária."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

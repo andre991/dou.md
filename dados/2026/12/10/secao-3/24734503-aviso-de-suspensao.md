@@ -1,15 +1,20 @@
 ---
-id: "52589891"
-id_materia: "24734503"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52589891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mozarlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589891"
+id_materia: "24734503"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "203"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mozarlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

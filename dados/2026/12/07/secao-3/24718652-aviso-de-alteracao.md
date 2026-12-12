@@ -1,15 +1,20 @@
 ---
-id: "52525360"
-id_materia: "24718652"
-titulo: "Aviso de Alteração"
+id: "dou:52525360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Alteração"
+data: "2026-12-07"
+orgao: "Ineditoriais/INTEGRA BRASIL CONSÓRCIO NACIONAL INTERMUNICIPAL DE POLÍTICAS PÚBLICAS PARA PLANEJAMENTO ESTRATÉGICO  DESENVOLVIMENTO SUSTENTÁVEL E INOVAÇÃO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525360"
+id_materia: "24718652"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "176"
-orgao: "Ineditoriais/INTEGRA BRASIL CONSÓRCIO NACIONAL INTERMUNICIPAL DE POLÍTICAS PÚBLICAS PARA PLANEJAMENTO ESTRATÉGICO  DESENVOLVIMENTO SUSTENTÁVEL E INOVAÇÃO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

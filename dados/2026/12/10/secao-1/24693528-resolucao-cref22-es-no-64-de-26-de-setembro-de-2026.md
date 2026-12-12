@@ -1,16 +1,22 @@
 ---
-id: "52579297"
-id_materia: "24693528"
-titulo: "Resolução CREF22/ES nº 64,  de 26 de setembro de 2026"
+id: "dou:52579297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CREF22/ES nº 64,  de 26 de setembro de 2026"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
+resumo: "Dispõe sobre a anuidade de Pessoa Física e Pessoa Jurídica para o exercício de 2027, na jurisdição do Estado do Espírito Santo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579297"
+id_materia: "24693528"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO"
 ementa: "Dispõe sobre a anuidade de Pessoa Física e Pessoa Jurídica para o exercício de 2027, na jurisdição do Estado do Espírito Santo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

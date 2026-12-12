@@ -1,15 +1,20 @@
 ---
-id: "52483910"
-id_materia: "24695629"
-titulo: "EXTRATO DE CONTRATO Nº 66/2026 - UASG 153037"
+id: "dou:52483910"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 66/2026 - UASG 153037"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho/Departamento de Administração de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483910"
+id_materia: "24695629"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "89"
-orgao: "Ministério da Educação/Universidade Federal de Alagoas/Pró-Reitoria de Gestão de Pessoas e do Trabalho/Departamento de Administração de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52420780"
-id_materia: "24681343"
-titulo: "AVISO DE licitação"
+id: "dou:52420780"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE licitação"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420780"
+id_materia: "24681343"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "146"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

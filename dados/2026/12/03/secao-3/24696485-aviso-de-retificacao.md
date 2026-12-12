@@ -1,15 +1,20 @@
 ---
-id: "52473759"
-id_materia: "24696485"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52473759"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Marias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473759"
+id_materia: "24696485"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "258"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Marias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 03/12/2026
 

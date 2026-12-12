@@ -1,15 +1,20 @@
 ---
-id: "52480678"
-id_materia: "24695017"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52480678"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480678"
+id_materia: "24695017"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/10ª Região Militar/Base Administrativa da Guarnição de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

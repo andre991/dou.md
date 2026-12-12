@@ -1,15 +1,20 @@
 ---
-id: "52449792"
-id_materia: "24690712"
-titulo: "PORTARIA CADE Nº 542, de 30 de novembro de 2026"
+id: "dou:52449792"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CADE Nº 542, de 30 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Diretoria de Administração e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449792"
+id_materia: "24690712"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "133"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Diretoria de Administração e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

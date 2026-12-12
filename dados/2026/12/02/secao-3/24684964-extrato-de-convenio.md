@@ -1,15 +1,20 @@
 ---
-id: "52437299"
-id_materia: "24684964"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52437299"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437299"
+id_materia: "24684964"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "62"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

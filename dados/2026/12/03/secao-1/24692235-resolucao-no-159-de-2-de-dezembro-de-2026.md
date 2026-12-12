@@ -1,15 +1,20 @@
 ---
-id: "52473987"
-id_materia: "24692235"
-titulo: "RESOLUÇÃO Nº 159, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52473987"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 159, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 10ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=326"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473987"
+id_materia: "24692235"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "326"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Educação Física da 10ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=326"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

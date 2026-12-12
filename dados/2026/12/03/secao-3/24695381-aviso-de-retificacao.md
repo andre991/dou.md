@@ -1,15 +1,20 @@
 ---
-id: "52472508"
-id_materia: "24695381"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52472508"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472508"
+id_materia: "24695381"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "253"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

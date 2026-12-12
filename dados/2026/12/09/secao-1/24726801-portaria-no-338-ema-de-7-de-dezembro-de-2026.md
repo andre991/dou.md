@@ -1,16 +1,22 @@
 ---
-id: "52563215"
-id_materia: "24726801"
-titulo: "PORTARIA Nº 338/EMA, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52563215"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "PORTARIA Nº 338/EMA, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada"
+resumo: "Concede autorização ao Navio de Pesquisa Oceanográfica \"Falkor (too)\", de bandeira das Ilhas Cayman, território ultramarino do Reino Unido, para realizar as atividades de pesquisa científica especificadas no Projeto Científico \"Fkt261214\", em Águas Jurisdicionais Brasileiras (AJB)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563215"
+id_materia: "24726801"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "73"
-orgao: "Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada"
 ementa: "Concede autorização ao Navio de Pesquisa Oceanográfica \"Falkor (too)\", de bandeira das Ilhas Cayman, território ultramarino do Reino Unido, para realizar as atividades de pesquisa científica especificadas no Projeto Científico \"Fkt261214\", em Águas Jurisdicionais Brasileiras (AJB)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

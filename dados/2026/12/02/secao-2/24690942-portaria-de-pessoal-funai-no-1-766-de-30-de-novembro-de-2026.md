@@ -1,15 +1,20 @@
 ---
-id: "52450312"
-id_materia: "24690942"
-titulo: "Portaria de Pessoal Funai nº 1.766, de 30 de novembro de 2026"
+id: "dou:52450312"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal Funai nº 1.766, de 30 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450312"
+id_materia: "24690942"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "54"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

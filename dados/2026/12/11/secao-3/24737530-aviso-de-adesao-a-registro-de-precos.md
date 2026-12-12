@@ -1,15 +1,20 @@
 ---
-id: "52610090"
-id_materia: "24737530"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+id: "dou:52610090"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rio Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610090"
+id_materia: "24737530"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "232"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Rio Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 11/12/2026
 

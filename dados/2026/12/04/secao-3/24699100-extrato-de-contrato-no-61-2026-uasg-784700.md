@@ -1,15 +1,20 @@
 ---
-id: "52507572"
-id_materia: "24699100"
-titulo: "EXTRATO DE CONTRATO Nº 61/2026 - UASG 784700"
+id: "dou:52507572"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 61/2026 - UASG 784700"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Hospital Naval de Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507572"
+id_materia: "24699100"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "41"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Hospital Naval de Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

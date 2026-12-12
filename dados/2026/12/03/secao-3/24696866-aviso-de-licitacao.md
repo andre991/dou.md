@@ -1,15 +1,20 @@
 ---
-id: "52474881"
-id_materia: "24696866"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52474881"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE JEQUERI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474881"
+id_materia: "24696866"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "253"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE JEQUERI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

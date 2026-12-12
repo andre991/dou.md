@@ -1,15 +1,20 @@
 ---
-id: "52514036"
-id_materia: "24713305"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 19/2026"
+id: "dou:52514036"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 19/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Mulungu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514036"
+id_materia: "24713305"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "231"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Mulungu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607579"
-id_materia: "24736165"
-titulo: "EXTRATO DO CONTRATO"
+id: "dou:52607579"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Macaíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=276"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607579"
+id_materia: "24736165"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "276"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Macaíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=276"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

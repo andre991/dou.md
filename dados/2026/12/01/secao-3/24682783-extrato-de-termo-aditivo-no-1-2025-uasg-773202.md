@@ -1,15 +1,20 @@
 ---
-id: "52428665"
-id_materia: "24682783"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2025 - UASG 773202"
+id: "dou:52428665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2025 - UASG 773202"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Finanças/Pagadoria de Pessoal da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428665"
+id_materia: "24682783"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Finanças/Pagadoria de Pessoal da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

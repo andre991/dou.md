@@ -1,15 +1,20 @@
 ---
-id: "52622445"
-id_materia: "24736668"
-titulo: "EXTRATO DE CONTRATO Nº 28/2026 - UASG 160017"
+id: "dou:52622445"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 28/2026 - UASG 160017"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/2º Grupamento de Engenharia/Comissão Regional de Obras da 12ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622445"
+id_materia: "24736668"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/2º Grupamento de Engenharia/Comissão Regional de Obras da 12ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

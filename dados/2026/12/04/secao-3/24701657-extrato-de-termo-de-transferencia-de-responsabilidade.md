@@ -1,15 +1,20 @@
 ---
-id: "52496888"
-id_materia: "24701657"
-titulo: "EXTRATO DE TERMO DE TRANSFERÊNCIA DE RESPONSABILIDADE"
+id: "dou:52496888"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Transferência de Posse"
+titulo: "EXTRATO DE TERMO DE TRANSFERÊNCIA DE RESPONSABILIDADE"
+data: "2026-12-04"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496888"
+id_materia: "24701657"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Transferência de Posse — DOU 04/12/2026
 

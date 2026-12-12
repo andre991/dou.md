@@ -1,15 +1,20 @@
 ---
-id: "52436762"
-id_materia: "24684541"
-titulo: "EXTRATO DE CREDENCIAMENTO"
+id: "dou:52436762"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Credenciamento"
+titulo: "EXTRATO DE CREDENCIAMENTO"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Pará/Diretoria do Foro/Secretaria Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436762"
+id_materia: "24684541"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "214"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Pará/Diretoria do Foro/Secretaria Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Credenciamento — DOU 02/12/2026
 

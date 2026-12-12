@@ -1,15 +1,20 @@
 ---
-id: "52416619"
-id_materia: "24679794"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52416619"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adjudicação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim de Piranhas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416619"
+id_materia: "24679794"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "214"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Jardim de Piranhas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adjudicação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52528531"
-id_materia: "24714027"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 16/2025 - UASG 155125"
+id: "dou:52528531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 16/2025 - UASG 155125"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528531"
+id_materia: "24714027"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "66"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 07/12/2026
 

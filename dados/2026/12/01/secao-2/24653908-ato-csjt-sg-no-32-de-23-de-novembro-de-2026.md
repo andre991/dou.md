@@ -1,15 +1,20 @@
 ---
-id: "52413838"
-id_materia: "24653908"
-titulo: "ATO CSJT.SG Nº 32, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52413838"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO CSJT.SG Nº 32, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Conselho Superior da Justiça do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413838"
+id_materia: "24653908"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "82"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Conselho Superior da Justiça do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

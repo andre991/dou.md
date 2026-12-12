@@ -1,15 +1,20 @@
 ---
-id: "52568664"
-id_materia: "24725317"
-titulo: "EXTRATO DE CONTRATO Nº 150/2026 - UASG 257035"
+id: "dou:52568664"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 150/2026 - UASG 257035"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Minas Gerais e Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568664"
+id_materia: "24725317"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "211"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena/Distrito Sanitário Especial Indígena - Minas Gerais e Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

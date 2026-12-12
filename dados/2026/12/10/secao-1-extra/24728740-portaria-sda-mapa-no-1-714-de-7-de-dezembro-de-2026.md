@@ -1,16 +1,22 @@
 ---
-id: "52567253"
-id_materia: "24728740"
-titulo: "PORTARIA SDA/MAPA Nº 1.714, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52567253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SDA/MAPA Nº 1.714, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+resumo: "Altera a Portaria SDA/MAPA nº 1.364, de 8 de setembro de 2025, que estabelece o rito do processo administrativo de fiscalização agropecuária e os procedimentos para celebração do Termo de Ajustamento de Conduta."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567253"
+id_materia: "24728740"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "1"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 ementa: "Altera a Portaria SDA/MAPA nº 1.364, de 8 de setembro de 2025, que estabelece o rito do processo administrativo de fiscalização agropecuária e os procedimentos para celebração do Termo de Ajustamento de Conduta."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

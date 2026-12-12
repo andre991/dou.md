@@ -1,15 +1,20 @@
 ---
-id: "52586351"
-id_materia: "24731598"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52586351"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vargem Alta"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586351"
+id_materia: "24731598"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "201"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Vargem Alta"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

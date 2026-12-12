@@ -1,15 +1,20 @@
 ---
-id: "52578529"
-id_materia: "24723555"
-titulo: "EXTRATO DE CONTRATO Nº 775/2026"
+id: "dou:52578529"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 775/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pombal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578529"
+id_materia: "24723555"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "236"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Pombal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

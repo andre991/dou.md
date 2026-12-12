@@ -1,15 +1,20 @@
 ---
-id: "52478637"
-id_materia: "24697665"
-titulo: "EXTRATO DE ATA DA 11ª REUNIÃO ORDINÁRIA"
+id: "dou:52478637"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE ATA DA 11ª REUNIÃO ORDINÁRIA"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478637"
+id_materia: "24697665"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 03/12/2026
 

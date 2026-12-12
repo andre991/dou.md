@@ -1,15 +1,20 @@
 ---
-id: "52491311"
-id_materia: "24698984"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 30, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52491311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 30, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Departamento Nacional de Auditoria do Sistema Único de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491311"
+id_materia: "24698984"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "136"
-orgao: "Ministério da Saúde/Departamento Nacional de Auditoria do Sistema Único de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 04/12/2026
 

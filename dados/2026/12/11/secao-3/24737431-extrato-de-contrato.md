@@ -1,15 +1,20 @@
 ---
-id: "52606924"
-id_materia: "24737431"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52606924"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Miguel Alves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=273"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606924"
+id_materia: "24737431"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "273"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Miguel Alves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=273"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 11/12/2026
 

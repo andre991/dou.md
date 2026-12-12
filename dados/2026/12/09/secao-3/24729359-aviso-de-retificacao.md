@@ -1,15 +1,20 @@
 ---
-id: "52568580"
-id_materia: "24729359"
-titulo: "Aviso de Retificação"
+id: "dou:52568580"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Retificação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CRISTIANÓPOLIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568580"
+id_materia: "24729359"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "254"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CRISTIANÓPOLIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52563440"
-id_materia: "24726814"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52563440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Arcoverde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563440"
+id_materia: "24726814"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "280"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Arcoverde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52529661"
-id_materia: "24713717"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 79/2026 - UASG 155126"
+id: "dou:52529661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 79/2026 - UASG 155126"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529661"
+id_materia: "24713717"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "66"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Prof. Alberto Antunes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

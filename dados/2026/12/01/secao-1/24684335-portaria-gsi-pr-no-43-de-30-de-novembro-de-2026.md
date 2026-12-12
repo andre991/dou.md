@@ -1,15 +1,20 @@
 ---
-id: "52434581"
-id_materia: "24684335"
-titulo: "PORTARIA GSI/PR Nº 43, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52434581"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GSI/PR Nº 43, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Gabinete de Segurança Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52434581"
+id_materia: "24684335"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "67"
-orgao: "Presidência da República/Gabinete de Segurança Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

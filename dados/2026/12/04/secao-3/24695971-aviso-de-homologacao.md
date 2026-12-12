@@ -1,15 +1,20 @@
 ---
-id: "52489718"
-id_materia: "24695971"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52489718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Paraibano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489718"
+id_materia: "24695971"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "207"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Paraibano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 04/12/2026
 

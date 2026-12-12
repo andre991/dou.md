@@ -1,15 +1,20 @@
 ---
-id: "52472604"
-id_materia: "24696067"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52472604"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472604"
+id_materia: "24696067"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "115"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

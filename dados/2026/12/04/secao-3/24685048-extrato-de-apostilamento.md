@@ -1,15 +1,20 @@
 ---
-id: "52496474"
-id_materia: "24685048"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52496474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496474"
+id_materia: "24685048"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "226"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

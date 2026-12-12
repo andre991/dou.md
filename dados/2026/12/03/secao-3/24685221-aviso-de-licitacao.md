@@ -1,15 +1,20 @@
 ---
-id: "52466662"
-id_materia: "24685221"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52466662"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Lagarto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=299"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466662"
+id_materia: "24685221"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "299"
-orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Lagarto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=299"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 03/12/2026
 

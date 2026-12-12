@@ -1,15 +1,20 @@
 ---
-id: "52577573"
-id_materia: "24729709"
-titulo: "EXTRATO  DE RESCISÃO"
+id: "dou:52577573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO  DE RESCISÃO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577573"
+id_materia: "24729709"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "159"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Ceará/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 10/12/2026
 

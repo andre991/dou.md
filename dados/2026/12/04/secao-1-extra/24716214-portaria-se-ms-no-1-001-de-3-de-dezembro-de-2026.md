@@ -1,16 +1,22 @@
 ---
-id: "52519890"
-id_materia: "24716214"
-titulo: "PORTARIA SE/MS Nº 1.001, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52519890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MS Nº 1.001, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+resumo: "Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519890"
+id_materia: "24716214"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-A"
 pagina: "1"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 ementa: "Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52478859"
-id_materia: "24697829"
-titulo: "Portaria ANM nº 672, de 25 de Novembro de 2026"
+id: "dou:52478859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria ANM nº 672, de 25 de Novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478859"
+id_materia: "24697829"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "37"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

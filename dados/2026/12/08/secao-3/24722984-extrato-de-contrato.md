@@ -1,15 +1,20 @@
 ---
-id: "52546527"
-id_materia: "24722984"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52546527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Silvanópolis/Fundo Municipal de Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546527"
+id_materia: "24722984"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "247"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Silvanópolis/Fundo Municipal de Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

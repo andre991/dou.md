@@ -1,15 +1,20 @@
 ---
-id: "52457256"
-id_materia: "24684957"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 58/2026 - UASG 130005"
+id: "dou:52457256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 58/2026 - UASG 130005"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições/Coordenação-Geral de Aquisições"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457256"
+id_materia: "24684957"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Aquisições/Coordenação-Geral de Aquisições"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 02/12/2026
 

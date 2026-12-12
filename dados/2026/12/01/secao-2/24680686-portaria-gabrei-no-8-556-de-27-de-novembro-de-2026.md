@@ -1,15 +1,20 @@
 ---
-id: "52419106"
-id_materia: "24680686"
-titulo: "PORTARIA GABREI Nº 8.556, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52419106"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABREI Nº 8.556, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Gestão de Pessoas/Departamento de Administração e Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419106"
+id_materia: "24680686"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "35"
-orgao: "Ministério da Educação/Universidade Federal Rural do Rio de Janeiro/Pró-Reitoria de Gestão de Pessoas/Departamento de Administração e Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

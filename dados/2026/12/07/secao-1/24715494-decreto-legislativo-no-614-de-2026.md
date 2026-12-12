@@ -1,16 +1,22 @@
 ---
-id: "52518019"
-id_materia: "24715494"
-titulo: "DECRETO LEGISLATIVO Nº 614, DE 2026"
+id: "dou:52518019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto Legislativo"
+titulo: "DECRETO LEGISLATIVO Nº 614, DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Congresso Nacional"
+resumo: "Aprova o ato que renova a autorização outorgada à Associação de Comunicação Comunitária Liberdade de Três Palmeiras para executar serviço de radiodifusão comunitária no Município de Três Palmeiras, Estado do Rio Grande do Sul."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518019"
+id_materia: "24715494"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "8"
-orgao: "Atos do Congresso Nacional"
 ementa: "Aprova o ato que renova a autorização outorgada à Associação de Comunicação Comunitária Liberdade de Três Palmeiras para executar serviço de radiodifusão comunitária no Município de Três Palmeiras, Estado do Rio Grande do Sul."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto Legislativo — DOU 07/12/2026
 

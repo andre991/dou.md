@@ -1,16 +1,22 @@
 ---
-id: "52504668"
-id_materia: "24711956"
-titulo: "PORTARIA SERES/mec Nº 644, DE 03 DE DEZEMBRO DE 2026"
+id: "dou:52504668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERES/mec Nº 644, DE 03 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
+resumo: "Dispõe sobre os critérios e parâmetros para aplicação de medidas cautelares e dosimetria de penalidades administrativas aos cursos de graduação em Medicina submetidos a processo de supervisão com base nos resultados do Exame Nacional de Avaliação da Formação Médica - Enamed"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504668"
+id_materia: "24711956"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "9"
-orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
 ementa: "Dispõe sobre os critérios e parâmetros para aplicação de medidas cautelares e dosimetria de penalidades administrativas aos cursos de graduação em Medicina submetidos a processo de supervisão com base nos resultados do Exame Nacional de Avaliação da Formação Médica - Enamed"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

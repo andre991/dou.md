@@ -1,15 +1,20 @@
 ---
-id: "52607576"
-id_materia: "24733330"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52607576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607576"
+id_materia: "24733330"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "139"
-orgao: "Ministério de Minas e Energia/Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

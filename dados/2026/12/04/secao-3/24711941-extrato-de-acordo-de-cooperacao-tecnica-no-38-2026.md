@@ -1,15 +1,20 @@
 ---
-id: "52505935"
-id_materia: "24711941"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 38/2026"
+id: "dou:52505935"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 38/2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505935"
+id_materia: "24711941"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "134"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

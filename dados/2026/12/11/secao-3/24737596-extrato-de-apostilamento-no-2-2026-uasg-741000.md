@@ -1,15 +1,20 @@
 ---
-id: "52622472"
-id_materia: "24737596"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 741000"
+id: "dou:52622472"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 741000"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Diretoria Industrial da Marinha/Arsenal de Marinha do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622472"
+id_materia: "24737596"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Diretoria Industrial da Marinha/Arsenal de Marinha do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

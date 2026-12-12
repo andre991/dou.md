@@ -1,15 +1,20 @@
 ---
-id: "52498344"
-id_materia: "24702006"
-titulo: "Extrato do Termo Aditivo"
+id: "dou:52498344"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato do Termo Aditivo"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498344"
+id_materia: "24702006"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "202"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

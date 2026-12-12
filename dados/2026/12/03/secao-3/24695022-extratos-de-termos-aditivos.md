@@ -1,15 +1,20 @@
 ---
-id: "52470563"
-id_materia: "24695022"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52470563"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470563"
+id_materia: "24695022"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "184"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

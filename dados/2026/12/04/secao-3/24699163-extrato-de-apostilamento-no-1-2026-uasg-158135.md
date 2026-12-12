@@ -1,15 +1,20 @@
 ---
-id: "52503625"
-id_materia: "24699163"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 158135"
+id: "dou:52503625"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 158135"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503625"
+id_materia: "24699163"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "55"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

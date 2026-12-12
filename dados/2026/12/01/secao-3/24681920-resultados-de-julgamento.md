@@ -1,15 +1,20 @@
 ---
-id: "52422037"
-id_materia: "24681920"
-titulo: "RESULTADOS DE JULGAMENTO"
+id: "dou:52422037"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADOS DE JULGAMENTO"
+data: "2026-12-01"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422037"
+id_materia: "24681920"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "17"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 01/12/2026
 

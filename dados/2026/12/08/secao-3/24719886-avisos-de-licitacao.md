@@ -1,15 +1,20 @@
 ---
-id: "52541899"
-id_materia: "24719886"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52541899"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE LUZINÓPOLIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541899"
+id_materia: "24719886"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "246"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE LUZINÓPOLIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 08/12/2026
 

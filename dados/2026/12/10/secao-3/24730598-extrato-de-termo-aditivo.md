@@ -1,15 +1,20 @@
 ---
-id: "52581994"
-id_materia: "24730598"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52581994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Marituba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581994"
+id_materia: "24730598"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "227"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Marituba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

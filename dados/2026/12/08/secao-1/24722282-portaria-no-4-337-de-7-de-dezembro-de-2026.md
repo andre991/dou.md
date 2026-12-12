@@ -1,16 +1,22 @@
 ---
-id: "52542947"
-id_materia: "24722282"
-titulo: "PORTARIA Nº 4.337, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52542947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.337, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza o empenho e a transferência de recursos ao município de Salvaterra/PA, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=116"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542947"
+id_materia: "24722282"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "116"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Autoriza o empenho e a transferência de recursos ao município de Salvaterra/PA, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=116"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

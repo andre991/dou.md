@@ -1,15 +1,20 @@
 ---
-id: "52437509"
-id_materia: "24685136"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52437509"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437509"
+id_materia: "24685136"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "15"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria de Análise de Resultados e Soluções Digitais/Coordenação-Geral de Apoio e de Análise dos Resultados do Fomento/Coordenação de Apoio ao Fomento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

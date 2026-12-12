@@ -1,15 +1,20 @@
 ---
-id: "52444875"
-id_materia: "24688292"
-titulo: "Aviso de Adjudicação e Homologação"
+id: "dou:52444875"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Adjudicação e Homologação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itaitinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444875"
+id_materia: "24688292"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "250"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Itaitinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 02/12/2026
 

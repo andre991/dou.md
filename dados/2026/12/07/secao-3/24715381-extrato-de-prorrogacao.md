@@ -1,15 +1,20 @@
 ---
-id: "52520826"
-id_materia: "24715381"
-titulo: "EXTRATO DE PRORROGAÇÃO"
+id: "dou:52520826"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EXTRATO DE PRORROGAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibicuitinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520826"
+id_materia: "24715381"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "193"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibicuitinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

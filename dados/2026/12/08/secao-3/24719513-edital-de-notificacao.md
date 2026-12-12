@@ -1,15 +1,20 @@
 ---
-id: "52537347"
-id_materia: "24719513"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52537347"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/III Comando Aéreo Regional/Base Aérea de Santa Cruz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537347"
+id_materia: "24719513"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "14"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/III Comando Aéreo Regional/Base Aérea de Santa Cruz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

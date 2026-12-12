@@ -1,15 +1,20 @@
 ---
-id: "52437635"
-id_materia: "24684571"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52437635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Taquara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437635"
+id_materia: "24684571"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "304"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Taquara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

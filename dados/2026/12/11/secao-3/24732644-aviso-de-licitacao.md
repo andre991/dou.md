@@ -1,15 +1,20 @@
 ---
-id: "52610674"
-id_materia: "24732644"
-titulo: "aVISO DE LICITAÇÃO"
+id: "dou:52610674"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "aVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE GUARACIAMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610674"
+id_materia: "24732644"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "243"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE GUARACIAMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 11/12/2026
 

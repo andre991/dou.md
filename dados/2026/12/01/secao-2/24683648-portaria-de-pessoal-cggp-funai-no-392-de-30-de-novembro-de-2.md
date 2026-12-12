@@ -1,15 +1,20 @@
 ---
-id: "52426539"
-id_materia: "24683648"
-titulo: "Portaria de Pessoal CGGP/FUNAI Nº 392, DE 30 de novembro de 2026"
+id: "dou:52426539"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria de Pessoal CGGP/FUNAI Nº 392, DE 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426539"
+id_materia: "24683648"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "60"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

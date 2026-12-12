@@ -1,15 +1,20 @@
 ---
-id: "52483829"
-id_materia: "24693456"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52483829"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483829"
+id_materia: "24693456"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "199"
-orgao: "Ministério Público da União/Ministério Público Federal/Secretaria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

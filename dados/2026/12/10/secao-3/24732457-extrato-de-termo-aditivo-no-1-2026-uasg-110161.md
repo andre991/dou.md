@@ -1,15 +1,20 @@
 ---
-id: "52593303"
-id_materia: "24732457"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110161"
+id: "dou:52593303"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110161"
+data: "2026-12-10"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Superintendência Regional de Administração da 1ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593303"
+id_materia: "24732457"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "1"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Superintendência Regional de Administração da 1ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

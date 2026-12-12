@@ -1,15 +1,20 @@
 ---
-id: "52438535"
-id_materia: "24681580"
-titulo: "EXTRATO DE TERMO ADITIVO - UASG 926618"
+id: "dou:52438535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO - UASG 926618"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fonoaudiologia da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438535"
+id_materia: "24681580"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "225"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fonoaudiologia da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

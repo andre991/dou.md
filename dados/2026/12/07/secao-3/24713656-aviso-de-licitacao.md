@@ -1,15 +1,20 @@
 ---
-id: "52519127"
-id_materia: "24713656"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52519127"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licença"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Bujari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519127"
+id_materia: "24713656"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "182"
-orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Bujari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licença — DOU 07/12/2026
 

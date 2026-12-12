@@ -1,15 +1,20 @@
 ---
-id: "52507470"
-id_materia: "24698272"
-titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 158284"
+id: "dou:52507470"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 19/2026 - UASG 158284"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Barra do Corda"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507470"
+id_materia: "24698272"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "53"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus Barra do Corda"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52463697"
-id_materia: "24681072"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52463697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE TRINDADE DO SUL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463697"
+id_materia: "24681072"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "286"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE TRINDADE DO SUL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 03/12/2026
 

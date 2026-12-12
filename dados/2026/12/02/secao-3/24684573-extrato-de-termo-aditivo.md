@@ -1,15 +1,20 @@
 ---
-id: "52452549"
-id_materia: "24684573"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52452549"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452549"
+id_materia: "24684573"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "52"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Secretaria de Agricultura Familiar e Agroecologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

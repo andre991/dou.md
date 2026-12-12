@@ -1,15 +1,20 @@
 ---
-id: "52537897"
-id_materia: "24701637"
-titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52537897"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537897"
+id_materia: "24701637"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "7"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

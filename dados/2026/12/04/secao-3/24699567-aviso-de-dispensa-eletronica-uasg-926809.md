@@ -1,15 +1,20 @@
 ---
-id: "52494151"
-id_materia: "24699567"
-titulo: "AVISO DE DISPENSA ELETRÔNICA - UASG 926809"
+id: "dou:52494151"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE DISPENSA ELETRÔNICA - UASG 926809"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494151"
+id_materia: "24699567"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "238"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

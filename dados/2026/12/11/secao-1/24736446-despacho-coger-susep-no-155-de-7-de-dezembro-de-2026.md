@@ -1,15 +1,20 @@
 ---
-id: "52603027"
-id_materia: "24736446"
-titulo: "DESPACHO COGER/SUSEP nº 155, de 7 de dezembro de 2026"
+id: "dou:52603027"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO COGER/SUSEP nº 155, de 7 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Corregedoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603027"
+id_materia: "24736446"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "128"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Corregedoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

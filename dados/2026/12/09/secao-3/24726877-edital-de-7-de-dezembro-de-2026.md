@@ -1,15 +1,20 @@
 ---
-id: "52563257"
-id_materia: "24726877"
-titulo: "EDITAL DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52563257"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "EDITAL DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563257"
+id_materia: "24726877"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "204"
-orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada/Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 09/12/2026
 

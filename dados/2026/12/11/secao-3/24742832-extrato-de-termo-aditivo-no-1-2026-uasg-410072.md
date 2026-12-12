@@ -1,15 +1,20 @@
 ---
-id: "52622679"
-id_materia: "24742832"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 410072"
+id: "dou:52622679"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 410072"
+data: "2026-12-11"
+orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622679"
+id_materia: "24742832"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "10"
-orgao: "Ministério das Comunicações/Secretaria Executiva/Subsecretaria de Tecnologia da Informação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

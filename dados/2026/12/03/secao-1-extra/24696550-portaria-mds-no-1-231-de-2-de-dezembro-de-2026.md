@@ -1,16 +1,22 @@
 ---
-id: "52473888"
-id_materia: "24696550"
-titulo: "PORTARIA MDS Nº 1.231, de 2 DE DEZEMBRO DE 2026"
+id: "dou:52473888"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MDS Nº 1.231, de 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+resumo: "Aprova a Política Geral de Proteção de Dados Pessoais e Privacidade no âmbito do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473888"
+id_materia: "24696550"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "10"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 ementa: "Aprova a Política Geral de Proteção de Dados Pessoais e Privacidade no âmbito do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

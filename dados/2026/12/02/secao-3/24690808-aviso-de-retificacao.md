@@ -1,15 +1,20 @@
 ---
-id: "52450363"
-id_materia: "24690808"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52450363"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE RIO POMBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450363"
+id_materia: "24690808"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "274"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE RIO POMBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 02/12/2026
 

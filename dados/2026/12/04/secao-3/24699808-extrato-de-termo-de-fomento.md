@@ -1,15 +1,20 @@
 ---
-id: "52493394"
-id_materia: "24699808"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52493394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-04"
+orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=102"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493394"
+id_materia: "24699808"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "102"
-orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=102"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Fomento — DOU 04/12/2026
 

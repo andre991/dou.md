@@ -1,15 +1,20 @@
 ---
-id: "52453221"
-id_materia: "24688391"
-titulo: "EXTRATO DE CONTRATO Nº 2/2026 - UASG 156746"
+id: "dou:52453221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 2/2026 - UASG 156746"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Avançado Boca do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52453221"
+id_materia: "24688391"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "65"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Avançado Boca do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

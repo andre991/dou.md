@@ -1,15 +1,20 @@
 ---
-id: "52436969"
-id_materia: "24684577"
-titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 90019/2026"
+id: "dou:52436969"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE  DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 90019/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Cajazeiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436969"
+id_materia: "24684577"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "286"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Cajazeiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

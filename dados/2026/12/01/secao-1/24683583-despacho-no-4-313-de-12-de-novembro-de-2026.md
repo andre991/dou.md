@@ -1,15 +1,20 @@
 ---
-id: "52426341"
-id_materia: "24683583"
-titulo: "DESPACHO Nº 4.313, DE 12 DE NOVEMBRO DE  2026"
+id: "dou:52426341"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.313, DE 12 DE NOVEMBRO DE  2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426341"
+id_materia: "24683583"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "188"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

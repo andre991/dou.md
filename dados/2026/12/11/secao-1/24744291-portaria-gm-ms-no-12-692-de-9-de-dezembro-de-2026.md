@@ -1,16 +1,22 @@
 ---
-id: "52618312"
-id_materia: "24744291"
-titulo: "Portaria GM/MS Nº 12.692, DE 9 DE dezembro DE 2026"
+id: "dou:52618312"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.692, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Estabelece a suspensão da transferência dos recursos incluídos no Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Avaré, no Estado de São Paulo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618312"
+id_materia: "24744291"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "173"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Estabelece a suspensão da transferência dos recursos incluídos no Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Avaré, no Estado de São Paulo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52425683"
-id_materia: "24683016"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52425683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Araci"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425683"
+id_materia: "24683016"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "165"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Araci"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

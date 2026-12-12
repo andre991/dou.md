@@ -1,15 +1,20 @@
 ---
-id: "52446602"
-id_materia: "24689340"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52446602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Brejão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446602"
+id_materia: "24689340"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "293"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Brejão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

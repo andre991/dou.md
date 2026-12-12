@@ -1,16 +1,22 @@
 ---
-id: "52514555"
-id_materia: "24713846"
-titulo: "PORTARIA  SEF/C Ex Nº 414, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52514555"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  SEF/C Ex Nº 414, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Secretaria de Economia e Finanças"
+resumo: "Convalida a autonomia administrativa plena do Estado-Maior do Exército."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514555"
+id_materia: "24713846"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "58"
-orgao: "Ministério da Defesa/Comando do Exército/Secretaria de Economia e Finanças"
 ementa: "Convalida a autonomia administrativa plena do Estado-Maior do Exército."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

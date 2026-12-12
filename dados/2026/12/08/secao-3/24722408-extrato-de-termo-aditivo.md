@@ -1,15 +1,20 @@
 ---
-id: "52543148"
-id_materia: "24722408"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52543148"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério do Esporte/Secretaria Nacional de Futebol e Defesa dos Direitos do Torcedor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543148"
+id_materia: "24722408"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "94"
-orgao: "Ministério do Esporte/Secretaria Nacional de Futebol e Defesa dos Direitos do Torcedor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

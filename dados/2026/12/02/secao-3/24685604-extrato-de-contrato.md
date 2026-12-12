@@ -1,15 +1,20 @@
 ---
-id: "52444434"
-id_materia: "24685604"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52444434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CAMPO BOM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=302"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444434"
+id_materia: "24685604"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "302"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE CAMPO BOM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=302"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

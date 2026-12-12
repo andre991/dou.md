@@ -1,16 +1,22 @@
 ---
-id: "52474236"
-id_materia: "24696666"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/GRU Nº 29, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52474236"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/GRU Nº 29, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
+resumo: "Renova a habilitação ao Despacho Aduaneiro de Remessa Expressa de empresa que menciona."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474236"
+id_materia: "24696666"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "147"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos"
 ementa: "Renova a habilitação ao Despacho Aduaneiro de Remessa Expressa de empresa que menciona."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

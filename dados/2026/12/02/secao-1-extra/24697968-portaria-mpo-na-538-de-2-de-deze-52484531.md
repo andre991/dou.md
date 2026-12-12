@@ -1,15 +1,20 @@
 ---
-id: "52484531"
-id_materia: "24697968"
-titulo: "Portaria MPO nA 538 de 2 de deze"
+id: "dou:52484531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPO nA 538 de 2 de deze"
+data: "2026-12-02"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=612&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52484531"
+id_materia: "24697968"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-E"
 pagina: "2"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=612&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

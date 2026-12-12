@@ -1,15 +1,20 @@
 ---
-id: "52586606"
-id_materia: "24730260"
-titulo: "aviso de Dispensa de licitação nº 14/2026 - SMS"
+id: "dou:52586606"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "aviso de Dispensa de licitação nº 14/2026 - SMS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586606"
+id_materia: "24730260"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "247"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

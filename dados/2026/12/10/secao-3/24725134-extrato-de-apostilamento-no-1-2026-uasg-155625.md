@@ -1,15 +1,20 @@
 ---
-id: "52591053"
-id_materia: "24725134"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155625"
+id: "dou:52591053"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155625"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Niterói"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591053"
+id_materia: "24725134"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "40"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Niterói"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

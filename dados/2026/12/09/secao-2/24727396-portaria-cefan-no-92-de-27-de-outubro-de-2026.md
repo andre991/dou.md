@@ -1,15 +1,20 @@
 ---
-id: "52564069"
-id_materia: "24727396"
-titulo: "PORTARIA CEFAN Nº 92, DE 27 DE OUTUBRO DE 2026"
+id: "dou:52564069"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CEFAN Nº 92, DE 27 DE OUTUBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Centro de Educação Física Almirante Adalberto Nunes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564069"
+id_materia: "24727396"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "10"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando-Geral do Corpo de Fuzileiros Navais/Centro de Educação Física Almirante Adalberto Nunes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52612816"
-id_materia: "24743540"
-titulo: "Portaria Nº 1.088, de 10 de dezembro de 2026"
+id: "dou:52612816"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.088, de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/Secretaria Executiva"
+resumo: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa Ligga S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612816"
+id_materia: "24743540"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "192"
-orgao: "Ministério dos Transportes/Secretaria Executiva"
 ementa: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa Ligga S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

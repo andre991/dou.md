@@ -1,16 +1,22 @@
 ---
-id: "52603063"
-id_materia: "24736084"
-titulo: "Portaria AN/MGI Nº 301, DE 8 DE dezembro DE 2026"
+id: "dou:52603063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria AN/MGI Nº 301, DE 8 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Arquivo Nacional"
+resumo: "Institui a Comissão Julgadora da 6ª Edição do Prêmio de Pesquisa Memórias Reveladas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603063"
+id_materia: "24736084"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "129"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Arquivo Nacional"
 ementa: "Institui a Comissão Julgadora da 6ª Edição do Prêmio de Pesquisa Memórias Reveladas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

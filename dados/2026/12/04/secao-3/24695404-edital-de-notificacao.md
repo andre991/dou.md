@@ -1,15 +1,20 @@
 ---
-id: "52488227"
-id_materia: "24695404"
-titulo: "EDITAL DE NOTIFICACÃO"
+id: "dou:52488227"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICACÃO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/6º Batalhão de Engenharia de Combate"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488227"
+id_materia: "24695404"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/4º Grupamento de Engenharia/6º Batalhão de Engenharia de Combate"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 04/12/2026
 

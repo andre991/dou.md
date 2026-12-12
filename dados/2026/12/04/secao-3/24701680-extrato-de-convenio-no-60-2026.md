@@ -1,15 +1,20 @@
 ---
-id: "52496969"
-id_materia: "24701680"
-titulo: "EXTRATO DE CONVÊNIO Nº 60/2026"
+id: "dou:52496969"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONVÊNIO Nº 60/2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496969"
+id_materia: "24701680"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "151"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

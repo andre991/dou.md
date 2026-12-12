@@ -1,15 +1,20 @@
 ---
-id: "52470824"
-id_materia: "24695236"
-titulo: "Portaria nº 152/E1/CMA, de 25 de novembro de 2026"
+id: "dou:52470824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 152/E1/CMA, de 25 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/Comando"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470824"
+id_materia: "24695236"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "5"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/Comando"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

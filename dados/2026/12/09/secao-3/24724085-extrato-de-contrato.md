@@ -1,15 +1,20 @@
 ---
-id: "52558920"
-id_materia: "24724085"
-titulo: "Extrato de Contrato"
+id: "dou:52558920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Concessão de Uso"
+titulo: "Extrato de Contrato"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558920"
+id_materia: "24724085"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "99"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Concessão de Uso — DOU 09/12/2026
 

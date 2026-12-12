@@ -1,15 +1,20 @@
 ---
-id: "52467403"
-id_materia: "24693380"
-titulo: "DESPACHO de  2 de dezembo de 2026"
+id: "dou:52467403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO de  2 de dezembo de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467403"
+id_materia: "24693380"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "20"
-orgao: "Ministério da Educação/Universidade Federal Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

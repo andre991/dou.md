@@ -1,15 +1,20 @@
 ---
-id: "52512296"
-id_materia: "24712917"
-titulo: "DESPACHO DECISÓRIO"
+id: "dou:52512296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo/Parque de Material de Eletrônica da Aeronáutica do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512296"
+id_materia: "24712917"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "58"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo/Parque de Material de Eletrônica da Aeronáutica do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 07/12/2026
 

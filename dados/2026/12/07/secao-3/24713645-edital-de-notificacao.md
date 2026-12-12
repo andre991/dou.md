@@ -1,15 +1,20 @@
 ---
-id: "52514096"
-id_materia: "24713645"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52514096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Divisão de Exército/10ª Brigada de Infantaria Motorizada/72º Batalhão de Infantaria de Caatinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514096"
+id_materia: "24713645"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/7ª Divisão de Exército/10ª Brigada de Infantaria Motorizada/72º Batalhão de Infantaria de Caatinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 07/12/2026
 

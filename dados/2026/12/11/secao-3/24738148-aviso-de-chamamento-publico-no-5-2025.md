@@ -1,15 +1,20 @@
 ---
-id: "52607864"
-id_materia: "24738148"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 5/2025"
+id: "dou:52607864"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 5/2025"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Jacaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607864"
+id_materia: "24738148"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "249"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Jacaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

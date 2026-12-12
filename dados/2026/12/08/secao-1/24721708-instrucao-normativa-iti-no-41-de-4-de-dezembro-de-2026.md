@@ -1,16 +1,22 @@
 ---
-id: "52543394"
-id_materia: "24721708"
-titulo: "INSTRUÇÃO NORMATIVA ITI Nº 41, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52543394"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA ITI Nº 41, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Casa Civil/Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil"
+resumo: "Aprova o documento Procedimentos para Identificação Biométrica na ICP-Brasil - DOC-ICP-05.03."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543394"
+id_materia: "24721708"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "13"
-orgao: "Presidência da República/Casa Civil/Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil"
 ementa: "Aprova o documento Procedimentos para Identificação Biométrica na ICP-Brasil - DOC-ICP-05.03."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 08/12/2026
 

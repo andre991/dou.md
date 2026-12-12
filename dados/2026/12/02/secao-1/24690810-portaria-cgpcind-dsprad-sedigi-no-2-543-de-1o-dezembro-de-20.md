@@ -1,15 +1,20 @@
 ---
-id: "52449933"
-id_materia: "24690810"
-titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.543, DE 1º DEZEMBRO DE 2026"
+id: "dou:52449933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGPCIND/DSPRAD/SEDIGI Nº 2.543, DE 1º DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449933"
+id_materia: "24690810"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "132"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Direitos Digitais/Diretoria de Segurança e Prevenção de Riscos no Ambiente Digital/Coordenação-Geral de Políticas de Classificação Indicativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

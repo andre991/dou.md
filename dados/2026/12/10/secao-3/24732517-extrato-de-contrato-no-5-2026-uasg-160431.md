@@ -1,15 +1,20 @@
 ---
-id: "52593363"
-id_materia: "24732517"
-titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 160431"
+id: "dou:52593363"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 160431"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/1ª Brigada de Cavalaria Mecanizada/4º Regimento de Cavalaria Blindado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593363"
+id_materia: "24732517"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/1ª Brigada de Cavalaria Mecanizada/4º Regimento de Cavalaria Blindado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

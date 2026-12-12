@@ -1,15 +1,20 @@
 ---
-id: "52568072"
-id_materia: "24729096"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52568072"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568072"
+id_materia: "24729096"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "218"
-orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 09/12/2026
 

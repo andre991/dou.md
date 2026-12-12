@@ -1,15 +1,20 @@
 ---
-id: "52491695"
-id_materia: "24699217"
-titulo: "PORTARIA Nº 2.569, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52491695"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.569, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491695"
+id_materia: "24699217"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "75"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

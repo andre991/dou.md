@@ -1,16 +1,22 @@
 ---
-id: "52590386"
-id_materia: "24734951"
-titulo: "PORTARIA Nº 23, DE 8 DE dezembro DE 2026"
+id: "dou:52590386"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 23, DE 8 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas"
+resumo: "Altera a Portaria SUROC nº 5, de 29 de fevereiro de 2024, que divulga a relação de aspectos acordados em âmbito bilateral e multilateral relacionados às autorizações de que trata a Resolução nº 6.038, de 8 de fevereiro de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590386"
+id_materia: "24734951"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "160"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas"
 ementa: "Altera a Portaria SUROC nº 5, de 29 de fevereiro de 2024, que divulga a relação de aspectos acordados em âmbito bilateral e multilateral relacionados às autorizações de que trata a Resolução nº 6.038, de 8 de fevereiro de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

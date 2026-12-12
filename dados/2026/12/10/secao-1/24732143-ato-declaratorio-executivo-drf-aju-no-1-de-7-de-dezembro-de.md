@@ -1,16 +1,22 @@
 ---
-id: "52583387"
-id_materia: "24732143"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/AJU Nº 1, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52583387"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/AJU Nº 1, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 5ª Região Fiscal/Delegacia da Receita Federal do Brasil em Aracaju"
+resumo: "Prorroga credenciamento a peritos credenciados por esta Alfândega até 03 de dezembro de 2028."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583387"
+id_materia: "24732143"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "95"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 5ª Região Fiscal/Delegacia da Receita Federal do Brasil em Aracaju"
 ementa: "Prorroga credenciamento a peritos credenciados por esta Alfândega até 03 de dezembro de 2028."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 10/12/2026
 

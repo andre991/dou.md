@@ -1,15 +1,20 @@
 ---
-id: "52463619"
-id_materia: "24691552"
-titulo: "EDITAL nº 251/2026 - GAB-RET/IFSULDEMINAS"
+id: "dou:52463619"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL nº 251/2026 - GAB-RET/IFSULDEMINAS"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463619"
+id_materia: "24691552"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "88"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52618843"
-id_materia: "24729714"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158434"
+id: "dou:52618843"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 158434"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Campus da Cidade de Uruaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618843"
+id_materia: "24729714"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "68"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Campus da Cidade de Uruaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52546842"
-id_materia: "24724473"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52546842"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546842"
+id_materia: "24724473"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "57"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

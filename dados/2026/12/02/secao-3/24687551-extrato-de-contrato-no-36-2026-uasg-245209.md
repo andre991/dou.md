@@ -1,15 +1,20 @@
 ---
-id: "52458207"
-id_materia: "24687551"
-titulo: "EXTRATO DE CONTRATO Nº 36/2026 - UASG 245209"
+id: "dou:52458207"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 36/2026 - UASG 245209"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Tecnologia Eletrônica Avançada S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458207"
+id_materia: "24687551"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "14"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional de Tecnologia Eletrônica Avançada S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

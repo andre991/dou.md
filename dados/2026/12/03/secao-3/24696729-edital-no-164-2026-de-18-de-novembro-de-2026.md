@@ -1,15 +1,20 @@
 ---
-id: "52474404"
-id_materia: "24696729"
-titulo: "EDITAL Nº 164/2026, DE 18 de novembro de 2026"
+id: "dou:52474404"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 164/2026, DE 18 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474404"
+id_materia: "24696729"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "78"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 03/12/2026
 

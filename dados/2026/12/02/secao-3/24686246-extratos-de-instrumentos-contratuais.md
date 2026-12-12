@@ -1,15 +1,20 @@
 ---
-id: "52439995"
-id_materia: "24686246"
-titulo: "EXTRATOS DE INSTRUMENTOS CONTRATUAIS"
+id: "dou:52439995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "EXTRATOS DE INSTRUMENTOS CONTRATUAIS"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 17ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439995"
+id_materia: "24686246"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "213"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 17ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 02/12/2026
 

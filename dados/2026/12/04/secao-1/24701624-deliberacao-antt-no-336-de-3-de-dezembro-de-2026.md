@@ -1,15 +1,20 @@
 ---
-id: "52496843"
-id_materia: "24701624"
-titulo: "DELIBERAÇÃO ANTT Nº 336, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52496843"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO ANTT Nº 336, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496843"
+id_materia: "24701624"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "97"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 04/12/2026
 

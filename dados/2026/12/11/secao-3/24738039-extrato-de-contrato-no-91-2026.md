@@ -1,15 +1,20 @@
 ---
-id: "52609418"
-id_materia: "24738039"
-titulo: "EXTRATO DE CONTRATO Nº 91/2026"
+id: "dou:52609418"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 91/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=251"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609418"
+id_materia: "24738039"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "251"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Vespasiano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=251"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416226"
-id_materia: "24679502"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52416226"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE HIDROLÂNDIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416226"
+id_materia: "24679502"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "176"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE HIDROLÂNDIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

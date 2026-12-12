@@ -1,16 +1,22 @@
 ---
-id: "52614181"
-id_materia: "24744027"
-titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/FLORIANÓPOLIS Nº 40, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52614181"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO DRF/FLORIANÓPOLIS Nº 40, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 9ª Região Fiscal/Delegacia da Receita Federal do Brasil em Florianópolis"
+resumo: "Concede o registro especial de estabelecimento importador de bebidas alcoólicas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614181"
+id_materia: "24744027"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "127"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 9ª Região Fiscal/Delegacia da Receita Federal do Brasil em Florianópolis"
 ementa: "Concede o registro especial de estabelecimento importador de bebidas alcoólicas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 11/12/2026
 

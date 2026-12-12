@@ -1,15 +1,20 @@
 ---
-id: "52482641"
-id_materia: "24696083"
-titulo: "EXTRATO DE CONTRATO Nº 222/2026 - UASG 154045"
+id: "dou:52482641"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 222/2026 - UASG 154045"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482641"
+id_materia: "24696083"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "117"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

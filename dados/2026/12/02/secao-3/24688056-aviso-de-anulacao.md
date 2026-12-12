@@ -1,15 +1,20 @@
 ---
-id: "52444377"
-id_materia: "24688056"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52444377"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Porto Velho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=308"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444377"
+id_materia: "24688056"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "308"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Porto Velho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=308"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 02/12/2026
 

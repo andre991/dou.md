@@ -1,15 +1,20 @@
 ---
-id: "52423133"
-id_materia: "24680936"
-titulo: "EXTRATO DO CONTRATO Nº 73/2026"
+id: "dou:52423133"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO Nº 73/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Itaíba/FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE ITAÍBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423133"
+id_materia: "24680936"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "208"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Itaíba/FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE ITAÍBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

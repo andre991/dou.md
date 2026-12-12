@@ -1,15 +1,20 @@
 ---
-id: "52415881"
-id_materia: "24679609"
-titulo: "EXTRATO DE TERMO DE CESSÃO"
+id: "dou:52415881"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "EXTRATO DE TERMO DE CESSÃO"
+data: "2026-12-01"
+orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual na Bahia/Agência do IBGE em Livramento de Nossa Senhora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415881"
+id_materia: "24679609"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "118"
-orgao: "Ministério do Planejamento e Orçamento/Fundação Instituto Brasileiro de Geografia e Estatística/Unidade Estadual na Bahia/Agência do IBGE em Livramento de Nossa Senhora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 01/12/2026
 

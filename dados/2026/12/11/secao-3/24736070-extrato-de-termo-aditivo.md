@@ -1,15 +1,20 @@
 ---
-id: "52601607"
-id_materia: "24736070"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52601607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601607"
+id_materia: "24736070"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "85"
-orgao: "Ministério da Educação/Universidade Federal do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

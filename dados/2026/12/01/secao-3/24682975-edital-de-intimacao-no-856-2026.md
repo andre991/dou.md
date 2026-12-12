@@ -1,15 +1,20 @@
 ---
-id: "52424804"
-id_materia: "24682975"
-titulo: "EDITAL DE INTIMAÇÃO Nº 856/2026"
+id: "dou:52424804"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO Nº 856/2026"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Pará, Maranhão e Amapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424804"
+id_materia: "24682975"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "18"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Pará, Maranhão e Amapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 01/12/2026
 

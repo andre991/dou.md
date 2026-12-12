@@ -1,15 +1,20 @@
 ---
-id: "52585748"
-id_materia: "24733269"
-titulo: "EXTRATO DE TERMO DE OCUPAÇÃO CULTURAL Nº 171/2026-UFLA"
+id: "dou:52585748"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE OCUPAÇÃO CULTURAL Nº 171/2026-UFLA"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Lavras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585748"
+id_materia: "24733269"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "54"
-orgao: "Ministério da Educação/Universidade Federal de Lavras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

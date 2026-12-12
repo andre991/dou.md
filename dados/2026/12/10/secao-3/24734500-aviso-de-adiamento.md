@@ -1,15 +1,20 @@
 ---
-id: "52589239"
-id_materia: "24734500"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52589239"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Nossa Senhora dos Remédios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589239"
+id_materia: "24734500"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "244"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Nossa Senhora dos Remédios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52543259"
-id_materia: "24716593"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 77/2026"
+id: "dou:52543259"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 77/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Campo Alegre de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543259"
+id_materia: "24716593"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "207"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Campo Alegre de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

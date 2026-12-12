@@ -1,15 +1,20 @@
 ---
-id: "52438739"
-id_materia: "24685611"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52438739"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Autoridade Portuária de Santos S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=608&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438739"
+id_materia: "24685611"
 secao: "DO3E"
 data_publicacao: "2026-12-02"
 edicao: "226-A"
 pagina: "1"
-orgao: "Ministério de Portos e Aeroportos/Autoridade Portuária de Santos S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=608&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 02/12/2026
 

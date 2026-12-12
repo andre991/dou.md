@@ -1,15 +1,20 @@
 ---
-id: "52502656"
-id_materia: "24699902"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 33/2026 - UASG 155905"
+id: "dou:52502656"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 33/2026 - UASG 155905"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Doenças Tropicais da UFTO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502656"
+id_materia: "24699902"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "82"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital de Doenças Tropicais da UFTO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

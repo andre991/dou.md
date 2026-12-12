@@ -1,15 +1,20 @@
 ---
-id: "52558890"
-id_materia: "24702331"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52558890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-09"
+orgao: "Ineditoriais/ASSOCIAÇÃO DE ENSINO E CULTURA PIO DÉCIMO LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558890"
+id_materia: "24702331"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "234"
-orgao: "Ineditoriais/ASSOCIAÇÃO DE ENSINO E CULTURA PIO DÉCIMO LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

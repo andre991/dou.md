@@ -1,15 +1,20 @@
 ---
-id: "52562722"
-id_materia: "24726564"
-titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+id: "dou:52562722"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Protocolo de Intenção"
+titulo: "EXTRATO DE PROTOCOLO DE INTENÇÕES"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562722"
+id_materia: "24726564"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "97"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Protocolo de Intenção — DOU 09/12/2026
 

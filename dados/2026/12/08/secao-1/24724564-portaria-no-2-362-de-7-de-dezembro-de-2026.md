@@ -1,16 +1,22 @@
 ---
-id: "52547049"
-id_materia: "24724564"
-titulo: "Portaria Nº 2.362, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547049"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 2.362, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Prorroga o prazo de duração do Grupo de Trabalho instituído pela Portaria nº 1.856, de 20 de maio de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547049"
+id_materia: "24724564"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "81"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Prorroga o prazo de duração do Grupo de Trabalho instituído pela Portaria nº 1.856, de 20 de maio de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

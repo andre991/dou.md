@@ -1,15 +1,20 @@
 ---
-id: "52452768"
-id_materia: "24685780"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153255"
+id: "dou:52452768"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 153255"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Biblioteca Universitária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452768"
+id_materia: "24685780"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "94"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Biblioteca Universitária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

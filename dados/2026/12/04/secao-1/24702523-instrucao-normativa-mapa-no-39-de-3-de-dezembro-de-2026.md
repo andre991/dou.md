@@ -1,16 +1,22 @@
 ---
-id: "52504608"
-id_materia: "24702523"
-titulo: "INSTRUÇÃO NORMATIVA MAPA Nº 39, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52504608"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA MAPA Nº 39, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
+resumo: "Torna pública a atualização da lista de referência de espécies vegetais domesticadas ou cultivadas que foram introduzidas no território nacional."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504608"
+id_materia: "24702523"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Gabinete do Ministro"
 ementa: "Torna pública a atualização da lista de referência de espécies vegetais domesticadas ou cultivadas que foram introduzidas no território nacional."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 04/12/2026
 

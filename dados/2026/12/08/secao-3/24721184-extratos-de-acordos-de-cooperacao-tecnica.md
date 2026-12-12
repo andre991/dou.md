@@ -1,15 +1,20 @@
 ---
-id: "52540984"
-id_materia: "24721184"
-titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO TÉCNICA"
+id: "dou:52540984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540984"
+id_materia: "24721184"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "168"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

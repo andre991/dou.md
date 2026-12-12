@@ -1,15 +1,20 @@
 ---
-id: "52446341"
-id_materia: "24689265"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52446341"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/15ª Superintendência Regional - Recife/PE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446341"
+id_materia: "24689265"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "157"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/15ª Superintendência Regional - Recife/PE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541638"
-id_materia: "24721023"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52541638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-08"
+orgao: "Ineditoriais/UNIÃO DINÂMICA DE  FACULDADES CATARATAS  UDC LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541638"
+id_materia: "24721023"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "179"
-orgao: "Ineditoriais/UNIÃO DINÂMICA DE  FACULDADES CATARATAS  UDC LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 08/12/2026
 

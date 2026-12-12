@@ -1,15 +1,20 @@
 ---
-id: "52489358"
-id_materia: "24698191"
-titulo: "Despacho dE 3 de dezembro de 2026"
+id: "dou:52489358"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho dE 3 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489358"
+id_materia: "24698191"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "94"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

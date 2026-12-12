@@ -1,16 +1,22 @@
 ---
-id: "52579544"
-id_materia: "24730830"
-titulo: "RESOLUÇÃO NORMATIVA CUNI Nº 211, de  2 DE DEZEMBRO DE 2026"
+id: "dou:52579544"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA CUNI Nº 211, de  2 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Lavras/Conselho Universitário"
+resumo: "Institui as Unidades de Aquisição e Contratação da UFLA e regulamenta a fase preparatória, os fluxos e os prazos das contratações públicas no âmbito da Instituição."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579544"
+id_materia: "24730830"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Federal de Lavras/Conselho Universitário"
 ementa: "Institui as Unidades de Aquisição e Contratação da UFLA e regulamenta a fase preparatória, os fluxos e os prazos das contratações públicas no âmbito da Instituição."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

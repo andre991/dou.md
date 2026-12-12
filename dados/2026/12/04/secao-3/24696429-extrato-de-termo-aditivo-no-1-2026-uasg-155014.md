@@ -1,15 +1,20 @@
 ---
-id: "52504161"
-id_materia: "24696429"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155014"
+id: "dou:52504161"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155014"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Hospital Universitário Ana Bezerra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504161"
+id_materia: "24696429"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Hospital Universitário Ana Bezerra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52493781"
-id_materia: "24700121"
-titulo: "DESPACHO De 3 de dezembro de 2026"
+id: "dou:52493781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO De 3 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493781"
+id_materia: "24700121"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "57"
-orgao: "Ministério de Minas e Energia/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

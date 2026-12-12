@@ -1,15 +1,20 @@
 ---
-id: "52493977"
-id_materia: "24700207"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52493977"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Ibicoara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493977"
+id_materia: "24700207"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "193"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Ibicoara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52451371"
-id_materia: "24691466"
-titulo: "Ato PRES/TRF2 Nº 666, DE 27 DE novembro DE 2026"
+id: "dou:52451371"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "Ato PRES/TRF2 Nº 666, DE 27 DE novembro DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 2ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451371"
+id_materia: "24691466"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "71"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 2ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

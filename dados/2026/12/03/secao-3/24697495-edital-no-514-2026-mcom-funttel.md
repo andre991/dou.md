@@ -1,15 +1,20 @@
 ---
-id: "52477890"
-id_materia: "24697495"
-titulo: "EDITAL Nº 514/2026/MCOM-FUNTTEL"
+id: "dou:52477890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 514/2026/MCOM-FUNTTEL"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477890"
+id_materia: "24697495"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "15"
-orgao: "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

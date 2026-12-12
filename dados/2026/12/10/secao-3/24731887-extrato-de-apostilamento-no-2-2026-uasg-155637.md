@@ -1,15 +1,20 @@
 ---
-id: "52590954"
-id_materia: "24731887"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155637"
+id: "dou:52590954"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155637"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Duque de Caxias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590954"
+id_materia: "24731887"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "40"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Duque de Caxias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

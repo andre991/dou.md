@@ -1,16 +1,22 @@
 ---
-id: "52512995"
-id_materia: "24713222"
-titulo: "PORTARIA SERMOP/MPA Nº 881, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52512995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 881, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Suspende a Autorização de Pesca da embarcação de pesca DO MAR III, inscrita no Registro Geral da Atividade Pesqueira n° BA-0026385-0, na modalidade de permissionamento de Linha de mão (fundo)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512995"
+id_materia: "24713222"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "140"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Suspende a Autorização de Pesca da embarcação de pesca DO MAR III, inscrita no Registro Geral da Atividade Pesqueira n° BA-0026385-0, na modalidade de permissionamento de Linha de mão (fundo)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

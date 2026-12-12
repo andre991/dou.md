@@ -1,15 +1,20 @@
 ---
-id: "52539136"
-id_materia: "24720387"
-titulo: "DECISÃO SUROD Nº 2.059, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52539136"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.059, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539136"
+id_materia: "24720387"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "177"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 08/12/2026
 

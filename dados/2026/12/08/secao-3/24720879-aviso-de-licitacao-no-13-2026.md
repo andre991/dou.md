@@ -1,15 +1,20 @@
 ---
-id: "52542191"
-id_materia: "24720879"
-titulo: "AVISO DE LICITAÇÃO Nº 13/2026"
+id: "dou:52542191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO Nº 13/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de São Bernardino"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542191"
+id_materia: "24720879"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "240"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de São Bernardino"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 08/12/2026
 

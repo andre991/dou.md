@@ -1,15 +1,20 @@
 ---
-id: "52499061"
-id_materia: "24702535"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52499061"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Careaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499061"
+id_materia: "24702535"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "212"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Careaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

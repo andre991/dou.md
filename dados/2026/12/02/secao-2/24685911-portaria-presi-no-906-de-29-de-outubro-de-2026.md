@@ -1,15 +1,20 @@
 ---
-id: "52438712"
-id_materia: "24685911"
-titulo: "PORTARIA PRESI Nº 906, DE 29 DE OUTUBRO DE 2026"
+id: "dou:52438712"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRESI Nº 906, DE 29 DE OUTUBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438712"
+id_materia: "24685911"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "74"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 8ª Região/Gabinete da Presidência/Secretaria/Coordenação de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

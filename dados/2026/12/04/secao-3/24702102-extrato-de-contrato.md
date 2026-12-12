@@ -1,15 +1,20 @@
 ---
-id: "52499022"
-id_materia: "24702102"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52499022"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUAREÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499022"
+id_materia: "24702102"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "253"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUAREÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

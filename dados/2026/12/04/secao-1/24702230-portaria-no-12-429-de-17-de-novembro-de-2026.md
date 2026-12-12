@@ -1,15 +1,20 @@
 ---
-id: "52498116"
-id_materia: "24702230"
-titulo: "Portaria nº 12.429, de 17 de novembro de 2026"
+id: "dou:52498116"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 12.429, de 17 de novembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498116"
+id_materia: "24702230"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "62"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

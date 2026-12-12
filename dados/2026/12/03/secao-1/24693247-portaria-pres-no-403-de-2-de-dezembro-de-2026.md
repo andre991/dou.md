@@ -1,15 +1,20 @@
 ---
-id: "52467190"
-id_materia: "24693247"
-titulo: "PORTARIA PRES Nº 403, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52467190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRES Nº 403, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=298"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467190"
+id_materia: "24693247"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "298"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=298"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

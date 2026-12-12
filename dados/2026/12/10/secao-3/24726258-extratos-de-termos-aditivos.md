@@ -1,15 +1,20 @@
 ---
-id: "52582303"
-id_materia: "24726258"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52582303"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582303"
+id_materia: "24726258"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "226"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Mãe do Rio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

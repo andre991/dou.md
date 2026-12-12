@@ -1,16 +1,22 @@
 ---
-id: "52488863"
-id_materia: "24693081"
-titulo: "DELIBERAÇÃO Nº 711, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52488863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 711, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Goiás"
+resumo: "Dispõe sobre os valores das anuidades para o exercício de 2027 e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488863"
+id_materia: "24693081"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "158"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Farmácia do Estado de Goiás"
 ementa: "Dispõe sobre os valores das anuidades para o exercício de 2027 e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52611607"
-id_materia: "24742991"
-titulo: "AVISO DE EXTINÇÃO CONTRATUAL"
+id: "dou:52611607"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE EXTINÇÃO CONTRATUAL"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Superior Tribunal Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611607"
+id_materia: "24742991"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "178"
-orgao: "Poder Judiciário/Superior Tribunal Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

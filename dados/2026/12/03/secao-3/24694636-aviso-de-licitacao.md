@@ -1,15 +1,20 @@
 ---
-id: "52470151"
-id_materia: "24694636"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52470151"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Santa Quitéria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470151"
+id_materia: "24694636"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "238"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Santa Quitéria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

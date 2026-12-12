@@ -1,16 +1,22 @@
 ---
-id: "52607891"
-id_materia: "24738224"
-titulo: "PORTARIA MSP Nº 13, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52607891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MSP Nº 13, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Gabinete do Ministro"
+resumo: "Dispõe sobre a prorrogação do emprego da Força Nacional de Segurança Pública em apoio ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, do Ministério do Meio Ambiente e Mudança do Clima, na Amazônia Legal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607891"
+id_materia: "24738224"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "133"
-orgao: "Ministério da Justiça/Gabinete do Ministro"
 ementa: "Dispõe sobre a prorrogação do emprego da Força Nacional de Segurança Pública em apoio ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, do Ministério do Meio Ambiente e Mudança do Clima, na Amazônia Legal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

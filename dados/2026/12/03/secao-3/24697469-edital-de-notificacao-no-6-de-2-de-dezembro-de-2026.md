@@ -1,15 +1,20 @@
 ---
-id: "52477683"
-id_materia: "24697469"
-titulo: "Edital de Notificação nº 6, de 2 de Dezembro De 2026"
+id: "dou:52477683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "Edital de Notificação nº 6, de 2 de Dezembro De 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gerência-Geral de Gestão Administrativa e Financeira/Gerência de Gestão da Arrecadação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477683"
+id_materia: "24697469"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "183"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gerência-Geral de Gestão Administrativa e Financeira/Gerência de Gestão da Arrecadação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

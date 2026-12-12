@@ -1,16 +1,22 @@
 ---
-id: "52566887"
-id_materia: "24728478"
-titulo: "PORTARIA SEST/MGI Nº 10.004, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566887"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEST/MGI Nº 10.004, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
+resumo: "Divulga a relação das empresas estatais federais que se enquadram no art. 5º da Resolução CGPAR nº 52, de 17 de abril de 2024, e estabelece prazo para envio das manifestações anuais realizadas pela área de integridade e de gestão de riscos das empresas estatais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566887"
+id_materia: "24728478"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "11"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
 ementa: "Divulga a relação das empresas estatais federais que se enquadram no art. 5º da Resolução CGPAR nº 52, de 17 de abril de 2024, e estabelece prazo para envio das manifestações anuais realizadas pela área de integridade e de gestão de riscos das empresas estatais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

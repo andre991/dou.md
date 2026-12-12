@@ -1,15 +1,20 @@
 ---
-id: "52590004"
-id_materia: "24734849"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52590004"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Serra do Salitre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=220"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590004"
+id_materia: "24734849"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "220"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Serra do Salitre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=220"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

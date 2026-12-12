@@ -1,15 +1,20 @@
 ---
-id: "52588154"
-id_materia: "24734142"
-titulo: "Resultado de JULGAMENTO"
+id: "dou:52588154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Julgamento"
+titulo: "Resultado de JULGAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Coxim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588154"
+id_materia: "24734142"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "211"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Coxim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=211"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Julgamento — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52519154"
-id_materia: "24715912"
-titulo: "Despacho nº 167-E, de 4 de dezembro de 2026"
+id: "dou:52519154"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho nº 167-E, de 4 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Agência Nacional do Cinema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519154"
+id_materia: "24715912"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "57"
-orgao: "Ministério da Cultura/Agência Nacional do Cinema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 07/12/2026
 

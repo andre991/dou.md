@@ -1,15 +1,20 @@
 ---
-id: "52604029"
-id_materia: "24735871"
-titulo: "PORTARIA DE PESSOAL Nº 105, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52604029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 105, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604029"
+id_materia: "24735871"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "65"
-orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

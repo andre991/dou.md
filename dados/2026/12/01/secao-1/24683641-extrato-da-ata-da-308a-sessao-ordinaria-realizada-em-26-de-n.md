@@ -1,15 +1,20 @@
 ---
-id: "52426990"
-id_materia: "24683641"
-titulo: "EXTRATO DA ATA DA 308ª SESSÃO ORDINÁRIA REALIZADA EM 26 DE NOVEMBRO DE 2026"
+id: "dou:52426990"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DA ATA DA 308ª SESSÃO ORDINÁRIA REALIZADA EM 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426990"
+id_materia: "24683641"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "212"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 01/12/2026
 

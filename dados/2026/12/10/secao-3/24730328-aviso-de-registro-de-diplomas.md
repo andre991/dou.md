@@ -1,15 +1,20 @@
 ---
-id: "52577443"
-id_materia: "24730328"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52577443"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577443"
+id_materia: "24730328"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "84"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

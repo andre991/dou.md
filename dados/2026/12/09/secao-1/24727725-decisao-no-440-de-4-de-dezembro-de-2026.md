@@ -1,15 +1,20 @@
 ---
-id: "52564994"
-id_materia: "24727725"
-titulo: "Decisão nº 440, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52564994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "Decisão nº 440, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Controladoria-Geral da União/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564994"
+id_materia: "24727725"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "208"
-orgao: "Controladoria-Geral da União/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

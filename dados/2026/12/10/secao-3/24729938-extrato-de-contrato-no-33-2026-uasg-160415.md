@@ -1,15 +1,20 @@
 ---
-id: "52592328"
-id_materia: "24729938"
-titulo: "EXTRATO DE CONTRATO Nº 33/2026 - UASG 160415"
+id: "dou:52592328"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 33/2026 - UASG 160415"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/3º Grupamento Logístico/Depósito de Subsistência da Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592328"
+id_materia: "24729938"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar/3º Grupamento Logístico/Depósito de Subsistência da Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

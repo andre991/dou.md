@@ -1,15 +1,20 @@
 ---
-id: "52518235"
-id_materia: "24715524"
-titulo: "EXTRATO DE TERMO DE ADESÃO AO PROGRAMA BRASIL DIGITAL Nº 154/2026"
+id: "dou:52518235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO AO PROGRAMA BRASIL DIGITAL Nº 154/2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518235"
+id_materia: "24715524"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "14"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52579988"
-id_materia: "24731146"
-titulo: "PORTARIA MCOM Nº 437, de 7 de DEZEMBRO de 2026"
+id: "dou:52579988"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCOM Nº 437, de 7 de DEZEMBRO de 2026"
+data: "2026-12-10"
+orgao: "Ministério das Comunicações/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579988"
+id_materia: "24731146"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "8"
-orgao: "Ministério das Comunicações/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

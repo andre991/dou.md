@@ -1,16 +1,22 @@
 ---
-id: "52566902"
-id_materia: "24728484"
-titulo: "PORTARIA Nº 756, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 756, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
+resumo: "Concessão de bolsas na modalidade Encomenda do Programa Nacional de Apoio ao Desenvolvimento da Metrologia, Qualidade e Tecnologia do Inmetro (Pronametro)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566902"
+id_materia: "24728484"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "81"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
 ementa: "Concessão de bolsas na modalidade Encomenda do Programa Nacional de Apoio ao Desenvolvimento da Metrologia, Qualidade e Tecnologia do Inmetro (Pronametro)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

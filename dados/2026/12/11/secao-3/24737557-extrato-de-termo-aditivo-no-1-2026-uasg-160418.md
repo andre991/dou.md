@@ -1,15 +1,20 @@
 ---
-id: "52620324"
-id_materia: "24737557"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160418"
+id: "dou:52620324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 160418"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/19º Regimento de Cavalaria Mecanizado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620324"
+id_materia: "24737557"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Divisão de Exército/19º Regimento de Cavalaria Mecanizado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

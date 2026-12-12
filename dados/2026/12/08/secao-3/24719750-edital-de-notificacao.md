@@ -1,15 +1,20 @@
 ---
-id: "52537909"
-id_materia: "24719750"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52537909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola Preparatória de Cadetes do Ar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537909"
+id_materia: "24719750"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "14"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral do Pessoal/Diretoria de Ensino/Escola Preparatória de Cadetes do Ar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=14"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612519"
-id_materia: "24743327"
-titulo: "EDITAL REGULAR"
+id: "dou:52612519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EDITAL REGULAR"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Pós-Graduação/Diretoria Acadêmica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612519"
+id_materia: "24743327"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Pró-Reitoria de Pós-Graduação/Diretoria Acadêmica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

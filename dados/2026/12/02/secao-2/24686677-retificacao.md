@@ -1,15 +1,20 @@
 ---
-id: "52441119"
-id_materia: "24686677"
-titulo: "RETIFICAÇÃO"
+id: "dou:52441119"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Concessório"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441119"
+id_materia: "24686677"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/3ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Concessório — DOU 02/12/2026
 

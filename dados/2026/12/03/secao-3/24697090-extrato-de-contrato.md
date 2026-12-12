@@ -1,15 +1,20 @@
 ---
-id: "52477253"
-id_materia: "24697090"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52477253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Marcelino Ramos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=285"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477253"
+id_materia: "24697090"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "285"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Marcelino Ramos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=285"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

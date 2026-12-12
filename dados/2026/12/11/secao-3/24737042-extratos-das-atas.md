@@ -1,15 +1,20 @@
 ---
-id: "52614433"
-id_materia: "24737042"
-titulo: "EXTRATOS DAS ATAS"
+id: "dou:52614433"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATOS DAS ATAS"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Contratações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614433"
+id_materia: "24737042"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "114"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Centralizadora Nacional Contratações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 11/12/2026
 

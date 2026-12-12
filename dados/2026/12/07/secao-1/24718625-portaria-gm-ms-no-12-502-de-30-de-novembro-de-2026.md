@@ -1,16 +1,22 @@
 ---
-id: "52525677"
-id_materia: "24718625"
-titulo: "PORTARIA GM/MS Nº 12.502, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52525677"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MS Nº 12.502, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Altera a Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, para instituir o Incentivo Financeiro para Qualificação da Hemorrede Brasileira - IQHB, destinado ao fortalecimento, qualificação e modernização da Hemorrede pública do Sistema Único de Saúde - SUS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525677"
+id_materia: "24718625"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "148"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Altera a Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, para instituir o Incentivo Financeiro para Qualificação da Hemorrede Brasileira - IQHB, destinado ao fortalecimento, qualificação e modernização da Hemorrede pública do Sistema Único de Saúde - SUS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

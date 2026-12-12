@@ -1,15 +1,20 @@
 ---
-id: "52415514"
-id_materia: "24671792"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 17/2026"
+id: "dou:52415514"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 17/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Itaguajé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415514"
+id_materia: "24671792"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "206"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Itaguajé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

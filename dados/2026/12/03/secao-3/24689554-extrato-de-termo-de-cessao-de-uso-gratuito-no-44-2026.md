@@ -1,15 +1,20 @@
 ---
-id: "52469311"
-id_materia: "24689554"
-titulo: "EXTRATO DE TERMO DE CESSÃO DE USO GRATUITO Nº 44/2026"
+id: "dou:52469311"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "EXTRATO DE TERMO DE CESSÃO DE USO GRATUITO Nº 44/2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469311"
+id_materia: "24689554"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "213"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia do Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 03/12/2026
 

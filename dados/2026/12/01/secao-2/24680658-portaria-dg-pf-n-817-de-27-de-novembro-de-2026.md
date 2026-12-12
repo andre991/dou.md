@@ -1,15 +1,20 @@
 ---
-id: "52418986"
-id_materia: "24680658"
-titulo: "PORTARIA DG/PF N° 817, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52418986"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/PF N° 817, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418986"
+id_materia: "24680658"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "52"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

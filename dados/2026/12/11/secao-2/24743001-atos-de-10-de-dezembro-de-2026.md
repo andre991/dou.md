@@ -1,15 +1,20 @@
 ---
-id: "52611661"
-id_materia: "24743001"
-titulo: "ATOS DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52611661"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611661"
+id_materia: "24743001"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "35"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

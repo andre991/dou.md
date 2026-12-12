@@ -1,15 +1,20 @@
 ---
-id: "52487930"
-id_materia: "24692334"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52487930"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE NOVO CRUZEIRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487930"
+id_materia: "24692334"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "217"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE NOVO CRUZEIRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

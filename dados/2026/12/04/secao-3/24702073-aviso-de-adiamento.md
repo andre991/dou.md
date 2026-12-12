@@ -1,15 +1,20 @@
 ---
-id: "52498290"
-id_materia: "24702073"
-titulo: "Aviso de Adiamento"
+id: "dou:52498290"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "Aviso de Adiamento"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498290"
+id_materia: "24702073"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "198"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Brejo Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=198"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 04/12/2026
 

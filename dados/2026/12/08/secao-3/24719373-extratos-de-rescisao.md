@@ -1,15 +1,20 @@
 ---
-id: "52536936"
-id_materia: "24719373"
-titulo: "EXTRATOS DE RESCISÃO"
+id: "dou:52536936"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATOS DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536936"
+id_materia: "24719373"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "37"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Pró-Reitoria de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 08/12/2026
 

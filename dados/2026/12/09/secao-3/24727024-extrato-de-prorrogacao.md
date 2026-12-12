@@ -1,15 +1,20 @@
 ---
-id: "52563580"
-id_materia: "24727024"
-titulo: "EXTRATO DE PRORROGAÇÃO"
+id: "dou:52563580"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "EXTRATO DE PRORROGAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563580"
+id_materia: "24727024"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "94"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 09/12/2026
 

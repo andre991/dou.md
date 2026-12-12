@@ -1,15 +1,20 @@
 ---
-id: "52457895"
-id_materia: "24686142"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155199"
+id: "dou:52457895"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155199"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Valença do Piaui"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457895"
+id_materia: "24686142"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "81"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Valença do Piaui"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

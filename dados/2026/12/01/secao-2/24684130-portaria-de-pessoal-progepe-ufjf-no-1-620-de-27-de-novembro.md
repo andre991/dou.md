@@ -1,15 +1,20 @@
 ---
-id: "52428278"
-id_materia: "24684130"
-titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.620, DE 27 de novembro de 2026"
+id: "dou:52428278"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.620, DE 27 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428278"
+id_materia: "24684130"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "31"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

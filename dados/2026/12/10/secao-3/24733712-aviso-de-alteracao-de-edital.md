@@ -1,15 +1,20 @@
 ---
-id: "52591923"
-id_materia: "24733712"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52591923"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Base de Administração e Apoio da 8ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591923"
+id_materia: "24733712"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia Oriental/8ª Região Militar/Base de Administração e Apoio da 8ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 10/12/2026
 

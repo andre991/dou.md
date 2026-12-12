@@ -1,15 +1,20 @@
 ---
-id: "52494307"
-id_materia: "24700383"
-titulo: "EDITAL DE DE INTIMAÇÃO"
+id: "dou:52494307"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE DE INTIMAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Gestão e Governança"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494307"
+id_materia: "24700383"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Gestão e Governança"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 04/12/2026
 

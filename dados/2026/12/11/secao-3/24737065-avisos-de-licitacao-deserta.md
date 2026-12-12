@@ -1,15 +1,20 @@
 ---
-id: "52607002"
-id_materia: "24737065"
-titulo: "AVISOS DE LICITAÇÃO DESERTA"
+id: "dou:52607002"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Deserta"
+titulo: "AVISOS DE LICITAÇÃO DESERTA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Imperatriz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607002"
+id_materia: "24737065"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "235"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Imperatriz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Deserta — DOU 11/12/2026
 

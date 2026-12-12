@@ -1,15 +1,20 @@
 ---
-id: "52566027"
-id_materia: "24728277"
-titulo: "Portaria Nº 1.781, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52566027"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.781, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Corregedoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566027"
+id_materia: "24728277"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "76"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Corregedoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

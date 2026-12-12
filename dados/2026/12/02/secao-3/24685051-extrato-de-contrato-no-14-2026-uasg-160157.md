@@ -1,15 +1,20 @@
 ---
-id: "52457487"
-id_materia: "24685051"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 160157"
+id: "dou:52457487"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 160157"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/9º Batalhão de Engenharia de Construção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457487"
+id_materia: "24685051"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "38"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/9º Batalhão de Engenharia de Construção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52414219"
-id_materia: "24672785"
-titulo: "ATO Nº 761, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52414219"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 761, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414219"
+id_materia: "24672785"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "83"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

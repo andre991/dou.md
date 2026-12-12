@@ -1,15 +1,20 @@
 ---
-id: "52488998"
-id_materia: "24697953"
-titulo: "PORTARIA DE PESSOAL Nº 5.835/UFPEL, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52488998"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 5.835/UFPEL, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Pelotas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488998"
+id_materia: "24697953"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Pelotas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

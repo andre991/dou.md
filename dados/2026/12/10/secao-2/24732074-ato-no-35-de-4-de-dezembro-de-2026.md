@@ -1,15 +1,20 @@
 ---
-id: "52582874"
-id_materia: "24732074"
-titulo: "ATO Nº 35, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52582874"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 35, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582874"
+id_materia: "24732074"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "60"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Secretaria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

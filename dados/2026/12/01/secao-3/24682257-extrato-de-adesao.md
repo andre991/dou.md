@@ -1,15 +1,20 @@
 ---
-id: "52423236"
-id_materia: "24682257"
-titulo: "extrato de adesão"
+id: "dou:52423236"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "extrato de adesão"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423236"
+id_materia: "24682257"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "187"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 01/12/2026
 

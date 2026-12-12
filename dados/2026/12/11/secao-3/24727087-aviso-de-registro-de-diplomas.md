@@ -1,15 +1,20 @@
 ---
-id: "52602657"
-id_materia: "24727087"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52602657"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-11"
+orgao: "Ineditoriais/FACULDADE ALFREDO NASSER LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602657"
+id_materia: "24727087"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "199"
-orgao: "Ineditoriais/FACULDADE ALFREDO NASSER LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

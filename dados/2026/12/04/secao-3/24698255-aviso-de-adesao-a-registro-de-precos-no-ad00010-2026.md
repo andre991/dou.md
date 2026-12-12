@@ -1,15 +1,20 @@
 ---
-id: "52496423"
-id_materia: "24698255"
-titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº AD00010/2026"
+id: "dou:52496423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE ADESÃO A REGISTRO DE PREÇOS Nº AD00010/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Remígio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496423"
+id_materia: "24698255"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "234"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Remígio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 04/12/2026
 

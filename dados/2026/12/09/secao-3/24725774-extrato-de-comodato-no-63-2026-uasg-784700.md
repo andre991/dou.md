@@ -1,15 +1,20 @@
 ---
-id: "52569484"
-id_materia: "24725774"
-titulo: "EXTRATO DE COMODATO Nº 63/2026 - UASG 784700"
+id: "dou:52569484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Comodato"
+titulo: "EXTRATO DE COMODATO Nº 63/2026 - UASG 784700"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Hospital Naval de Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52569484"
+id_materia: "24725774"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "94"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/4º Distrito Naval/Hospital Naval de Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Comodato — DOU 09/12/2026
 

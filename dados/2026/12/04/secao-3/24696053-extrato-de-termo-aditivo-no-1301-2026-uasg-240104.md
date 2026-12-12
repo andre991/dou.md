@@ -1,15 +1,20 @@
 ---
-id: "52506939"
-id_materia: "24696053"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1301/2026 - UASG 240104"
+id: "dou:52506939"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1301/2026 - UASG 240104"
+data: "2026-12-04"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Tecnologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506939"
+id_materia: "24696053"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "10"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Tecnologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

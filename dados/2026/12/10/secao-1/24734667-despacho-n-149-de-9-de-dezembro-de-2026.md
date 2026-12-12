@@ -1,15 +1,20 @@
 ---
-id: "52589221"
-id_materia: "24734667"
-titulo: "DESPACHO N° 149, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589221"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO N° 149, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589221"
+id_materia: "24734667"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "154"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

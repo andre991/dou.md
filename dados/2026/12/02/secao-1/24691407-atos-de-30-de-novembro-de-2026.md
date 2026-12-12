@@ -1,15 +1,20 @@
 ---
-id: "52451203"
-id_materia: "24691407"
-titulo: "ATOS DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52451203"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados da Bahia e Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=62"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451203"
+id_materia: "24691407"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "62"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados da Bahia e Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=62"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

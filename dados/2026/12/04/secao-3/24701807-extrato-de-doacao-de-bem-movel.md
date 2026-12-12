@@ -1,15 +1,20 @@
 ---
-id: "52497254"
-id_materia: "24701807"
-titulo: "EXTRATO DE DOAÇÃO DE BEM MÓVEL"
+id: "dou:52497254"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO DE BEM MÓVEL"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Corte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497254"
+id_materia: "24701807"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Gado de Corte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 04/12/2026
 

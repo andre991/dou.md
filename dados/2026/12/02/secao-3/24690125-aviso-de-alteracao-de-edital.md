@@ -1,15 +1,20 @@
 ---
-id: "52454274"
-id_materia: "24690125"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52454274"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/11º Regimento de Cavalaria Mecanizado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454274"
+id_materia: "24690125"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "38"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/11º Regimento de Cavalaria Mecanizado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 02/12/2026
 

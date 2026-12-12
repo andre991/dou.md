@@ -1,15 +1,20 @@
 ---
-id: "52448493"
-id_materia: "24690176"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52448493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Buíque"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=293"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448493"
+id_materia: "24690176"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "293"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Buíque"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=293"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

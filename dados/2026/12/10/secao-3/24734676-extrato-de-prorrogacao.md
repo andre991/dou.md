@@ -1,15 +1,20 @@
 ---
-id: "52589233"
-id_materia: "24734676"
-titulo: "EXTRATO DE PRORROGAÇÃO"
+id: "dou:52589233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Prorrogação de Ofício"
+titulo: "EXTRATO DE PRORROGAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589233"
+id_materia: "24734676"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "12"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Prorrogação de Ofício — DOU 10/12/2026
 

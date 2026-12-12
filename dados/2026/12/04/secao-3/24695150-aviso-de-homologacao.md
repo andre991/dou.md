@@ -1,15 +1,20 @@
 ---
-id: "52491296"
-id_materia: "24695150"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52491296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Manaíra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491296"
+id_materia: "24695150"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "233"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Manaíra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

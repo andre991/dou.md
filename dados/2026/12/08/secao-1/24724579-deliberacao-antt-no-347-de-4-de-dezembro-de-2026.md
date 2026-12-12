@@ -1,15 +1,20 @@
 ---
-id: "52547085"
-id_materia: "24724579"
-titulo: "DELIBERAÇÃO ANTT Nº 347, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52547085"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO ANTT Nº 347, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547085"
+id_materia: "24724579"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "176"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 08/12/2026
 

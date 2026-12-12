@@ -1,15 +1,20 @@
 ---
-id: "52493592"
-id_materia: "24700022"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52493592"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-04"
+orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493592"
+id_materia: "24700022"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "113"
-orgao: "Ministério da Igualdade Racial/Gabinete da Ministra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 04/12/2026
 

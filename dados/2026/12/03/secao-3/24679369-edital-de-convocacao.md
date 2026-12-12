@@ -1,15 +1,20 @@
 ---
-id: "52464031"
-id_materia: "24679369"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52464031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/Comissão Pró-Fundação da Federação dos Agricultores Familiares e Empreendedores Rurais do Estado de Alagoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464031"
+id_materia: "24679369"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "219"
-orgao: "Ineditoriais/Comissão Pró-Fundação da Federação dos Agricultores Familiares e Empreendedores Rurais do Estado de Alagoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52540249"
-id_materia: "24720190"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52540249"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ulianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540249"
+id_materia: "24720190"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "225"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ulianópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52420024"
-id_materia: "24681076"
-titulo: "Extrato de acordo de Cooperação nº 92/2026"
+id: "dou:52420024"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de acordo de Cooperação nº 92/2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420024"
+id_materia: "24681076"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Federal do Paraná/Superintendência de Parcerias e Relações Institucionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

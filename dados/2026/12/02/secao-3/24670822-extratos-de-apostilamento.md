@@ -1,15 +1,20 @@
 ---
-id: "52436303"
-id_materia: "24670822"
-titulo: "EXTRATOS DE  APOSTILAMENTO"
+id: "dou:52436303"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATOS DE  APOSTILAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Linhares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436303"
+id_materia: "24670822"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "253"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Linhares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

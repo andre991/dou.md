@@ -1,15 +1,20 @@
 ---
-id: "52414910"
-id_materia: "24674290"
-titulo: "AVISO DE LICITAÇÃO FRACASSADA Nº CR2026/5030061-17"
+id: "dou:52414910"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Fracassada"
+titulo: "AVISO DE LICITAÇÃO FRACASSADA Nº CR2026/5030061-17"
+data: "2026-12-01"
+orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414910"
+id_materia: "24674290"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "153"
-orgao: "Ineditoriais/Fundação de Apoio à Tecnologia e Ciência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Fracassada — DOU 01/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52587200"
-id_materia: "24733859"
-titulo: "PORTARIA MCID Nº 1.685, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52587200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.685, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Divulga propostas de empreendimentos habitacionais enquadradas no âmbito da linha de atendimento de provisão subsidiada de unidades habitacionais novas em áreas urbanas, com recursos do Fundo de Arrendamento Residencial, integrante do Programa Minha Casa, Minha Vida, de que trata a Portaria MCID nº 488, de 19 de maio de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587200"
+id_materia: "24733859"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "13"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Divulga propostas de empreendimentos habitacionais enquadradas no âmbito da linha de atendimento de provisão subsidiada de unidades habitacionais novas em áreas urbanas, com recursos do Fundo de Arrendamento Residencial, integrante do Programa Minha Casa, Minha Vida, de que trata a Portaria MCID nº 488, de 19 de maio de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

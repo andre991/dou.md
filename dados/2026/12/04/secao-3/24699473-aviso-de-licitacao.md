@@ -1,15 +1,20 @@
 ---
-id: "52492307"
-id_materia: "24699473"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52492307"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492307"
+id_materia: "24699473"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "158"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 18ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=158"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

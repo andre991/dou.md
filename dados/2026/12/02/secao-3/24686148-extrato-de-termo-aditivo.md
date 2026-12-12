@@ -1,15 +1,20 @@
 ---
-id: "52439366"
-id_materia: "24686148"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52439366"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade do Amazonas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439366"
+id_materia: "24686148"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "117"
-orgao: "Ministério da Educação/Fundação Universidade do Amazonas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

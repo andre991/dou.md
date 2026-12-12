@@ -1,15 +1,20 @@
 ---
-id: "52587530"
-id_materia: "24733979"
-titulo: "PORTARIA PRESIDÊNCIA N° 560, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52587530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRESIDÊNCIA N° 560, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587530"
+id_materia: "24733979"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "58"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

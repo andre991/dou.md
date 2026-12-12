@@ -1,15 +1,20 @@
 ---
-id: "52428020"
-id_materia: "24684062"
-titulo: "PORTARIA INTERMINISTERIAL MINC/MEC Nº 3, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52428020"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria Interministerial"
+titulo: "PORTARIA INTERMINISTERIAL MINC/MEC Nº 3, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428020"
+id_materia: "24684062"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "11"
-orgao: "Ministério da Cultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria Interministerial — DOU 01/12/2026
 

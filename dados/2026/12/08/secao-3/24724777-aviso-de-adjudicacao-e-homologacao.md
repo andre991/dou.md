@@ -1,15 +1,20 @@
 ---
-id: "52547640"
-id_materia: "24724777"
-titulo: "Aviso de Adjudicação e HomologaçãO"
+id: "dou:52547640"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Adjudicação e HomologaçãO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Nova Independência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547640"
+id_materia: "24724777"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "243"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Nova Independência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52577527"
-id_materia: "24727466"
-titulo: "ATA DE ASSEMBLEIA GERAL EXTRAORDINÁRIA"
+id: "dou:52577527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "ATA DE ASSEMBLEIA GERAL EXTRAORDINÁRIA"
+data: "2026-12-10"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DAS INDÚSTRIAS DA CONSTRUÇÃO CIVIL DE MOSSORÓ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577527"
+id_materia: "24727466"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "180"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DAS INDÚSTRIAS DA CONSTRUÇÃO CIVIL DE MOSSORÓ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=180"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 10/12/2026
 

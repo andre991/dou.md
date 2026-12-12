@@ -1,15 +1,20 @@
 ---
-id: "52529781"
-id_materia: "24716504"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 154050"
+id: "dou:52529781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 154050"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529781"
+id_materia: "24716504"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

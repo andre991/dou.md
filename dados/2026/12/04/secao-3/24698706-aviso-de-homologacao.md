@@ -1,15 +1,20 @@
 ---
-id: "52492972"
-id_materia: "24698706"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52492972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492972"
+id_materia: "24698706"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "228"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Rondon do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 04/12/2026
 

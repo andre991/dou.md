@@ -1,15 +1,20 @@
 ---
-id: "52545621"
-id_materia: "24723937"
-titulo: "Portaria SPU/MGI Nº 9.573, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52545621"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.573, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545621"
+id_materia: "24723937"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "105"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

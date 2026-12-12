@@ -1,15 +1,20 @@
 ---
-id: "52449840"
-id_materia: "24690437"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52449840"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=241"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449840"
+id_materia: "24690437"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "241"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Caldeirão Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=241"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52589434"
-id_materia: "24734770"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52589434"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Garanhuns"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589434"
+id_materia: "24734770"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "240"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Garanhuns"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

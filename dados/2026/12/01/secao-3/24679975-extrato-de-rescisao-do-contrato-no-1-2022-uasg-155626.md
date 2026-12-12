@@ -1,15 +1,20 @@
 ---
-id: "52429598"
-id_materia: "24679975"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 1/2022 - UASG 155626"
+id: "dou:52429598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 1/2022 - UASG 155626"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429598"
+id_materia: "24679975"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

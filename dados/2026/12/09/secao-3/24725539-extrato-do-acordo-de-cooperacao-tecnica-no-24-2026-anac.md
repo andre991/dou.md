@@ -1,15 +1,20 @@
 ---
-id: "52560141"
-id_materia: "24725539"
-titulo: "EXTRATO DO ACORDO DE COOPERAÇÃO TÉCNICA Nº 24/2026/ANAC"
+id: "dou:52560141"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DO ACORDO DE COOPERAÇÃO TÉCNICA Nº 24/2026/ANAC"
+data: "2026-12-09"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560141"
+id_materia: "24725539"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "204"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606786"
-id_materia: "24737628"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52606786"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606786"
+id_materia: "24737628"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "167"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=167"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 11/12/2026
 

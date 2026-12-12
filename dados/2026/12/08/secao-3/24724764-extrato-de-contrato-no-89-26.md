@@ -1,15 +1,20 @@
 ---
-id: "52547709"
-id_materia: "24724764"
-titulo: "EXTRATO DE CONTRATO Nº 89/26"
+id: "dou:52547709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO Nº 89/26"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Carapicuíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547709"
+id_materia: "24724764"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "240"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Carapicuíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

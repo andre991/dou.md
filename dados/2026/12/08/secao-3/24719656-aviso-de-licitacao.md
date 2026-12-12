@@ -1,15 +1,20 @@
 ---
-id: "52543721"
-id_materia: "24719656"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52543721"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Camalaú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543721"
+id_materia: "24719656"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "225"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Camalaú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

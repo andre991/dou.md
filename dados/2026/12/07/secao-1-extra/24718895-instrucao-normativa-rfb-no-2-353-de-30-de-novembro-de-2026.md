@@ -1,16 +1,22 @@
 ---
-id: "52526486"
-id_materia: "24718895"
-titulo: "INSTRUÇÃO NORMATIVA RFB Nº 2.353, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52526486"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA RFB Nº 2.353, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Substitui o Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024, que dispõe sobre a apresentação da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária - Dirbi."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526486"
+id_materia: "24718895"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "18"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Substitui o Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024, que dispõe sobre a apresentação da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária - Dirbi."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52503460"
-id_materia: "24699022"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 200128"
+id: "dou:52503460"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 200128"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503460"
+id_materia: "24699022"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "119"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Superintendência Regional em Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

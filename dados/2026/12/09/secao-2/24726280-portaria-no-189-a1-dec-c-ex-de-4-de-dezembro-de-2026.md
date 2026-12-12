@@ -1,15 +1,20 @@
 ---
-id: "52562055"
-id_materia: "24726280"
-titulo: "PORTARIA Nº 189-A1-DEC/C Ex, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52562055"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 189-A1-DEC/C Ex, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento de Engenharia e Construção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562055"
+id_materia: "24726280"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento de Engenharia e Construção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

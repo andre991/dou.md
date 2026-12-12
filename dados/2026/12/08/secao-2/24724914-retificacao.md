@@ -1,15 +1,20 @@
 ---
-id: "52550653"
-id_materia: "24724914"
-titulo: "RETIFICAÇÃO"
+id: "dou:52550653"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550653"
+id_materia: "24724914"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "7"
-orgao: "Ministério da Cultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

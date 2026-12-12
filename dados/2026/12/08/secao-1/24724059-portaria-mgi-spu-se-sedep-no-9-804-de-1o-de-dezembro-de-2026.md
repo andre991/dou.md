@@ -1,15 +1,20 @@
 ---
-id: "52545822"
-id_materia: "24724059"
-titulo: "Portaria MGI SPU SE SEDEP Nº 9.804, DE 1º DE dezembro DE 2026"
+id: "dou:52545822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MGI SPU SE SEDEP Nº 9.804, DE 1º DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência em Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545822"
+id_materia: "24724059"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "106"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência em Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

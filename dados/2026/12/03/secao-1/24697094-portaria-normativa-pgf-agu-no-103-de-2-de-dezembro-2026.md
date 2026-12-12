@@ -1,16 +1,22 @@
 ---
-id: "52476507"
-id_materia: "24697094"
-titulo: "PORTARIA NORMATIVA PGF/AGU Nº 103, DE 2 DE DEZEMBRO 2026"
+id: "dou:52476507"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA NORMATIVA PGF/AGU Nº 103, DE 2 DE DEZEMBRO 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Advocacia-Geral da União/Procuradoria-Geral Federal"
+resumo: "Dispõe, no âmbito da Procuradoria-Geral Federal, sobre o regime de prioridade nos processos relacionados, ainda que indiretamente, ao enfrentamento das consequências das fortes chuvas e dos eventos climáticos adversos ocorridos nos Estados do Rio Grande do Sul e do Paraná, em novembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476507"
+id_materia: "24697094"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "7"
-orgao: "Presidência da República/Advocacia-Geral da União/Procuradoria-Geral Federal"
 ementa: "Dispõe, no âmbito da Procuradoria-Geral Federal, sobre o regime de prioridade nos processos relacionados, ainda que indiretamente, ao enfrentamento das consequências das fortes chuvas e dos eventos climáticos adversos ocorridos nos Estados do Rio Grande do Sul e do Paraná, em novembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

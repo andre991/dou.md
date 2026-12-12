@@ -1,15 +1,20 @@
 ---
-id: "52523588"
-id_materia: "24717816"
-titulo: "AVISO DE CREDENCIAMENTO Nº 5/2026 - FMS"
+id: "dou:52523588"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CREDENCIAMENTO Nº 5/2026 - FMS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Augustinópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=262"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523588"
+id_materia: "24717816"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "262"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Augustinópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=262"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 07/12/2026
 

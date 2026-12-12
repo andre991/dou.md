@@ -1,15 +1,20 @@
 ---
-id: "52467913"
-id_materia: "24693601"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 11/2023"
+id: "dou:52467913"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 11/2023"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Diretoria-Geral da Secretaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467913"
+id_materia: "24693601"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "203"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Diretoria-Geral da Secretaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

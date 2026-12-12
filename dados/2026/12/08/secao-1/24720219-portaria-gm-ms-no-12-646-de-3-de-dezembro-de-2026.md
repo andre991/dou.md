@@ -1,16 +1,22 @@
 ---
-id: "52538821"
-id_materia: "24720219"
-titulo: "Portaria GM/MS Nº 12.646, DE 3 DE dezembro DE 2026"
+id: "dou:52538821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.646, DE 3 DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Autoriza o repasse referente ao incremento financeiro emergencial de custeio de resposta às emergências em saúde pública no âmbito do Sistema Único de Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538821"
+id_materia: "24720219"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "164"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Autoriza o repasse referente ao incremento financeiro emergencial de custeio de resposta às emergências em saúde pública no âmbito do Sistema Único de Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

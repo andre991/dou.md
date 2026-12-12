@@ -1,15 +1,20 @@
 ---
-id: "52540972"
-id_materia: "24720440"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52540972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Caaporã"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540972"
+id_materia: "24720440"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "225"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Caaporã"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

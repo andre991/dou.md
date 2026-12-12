@@ -1,15 +1,20 @@
 ---
-id: "52542920"
-id_materia: "24722279"
-titulo: "PORTARIA N° 12, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52542920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 12, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Relações Exteriores/Embaixada do Brasil em Porto Principe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542920"
+id_materia: "24722279"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "45"
-orgao: "Ministério das Relações Exteriores/Embaixada do Brasil em Porto Principe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52471500"
-id_materia: "24633171"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52471500"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-03"
+orgao: "Governo do Estado/Governo do Estado da Paraíba/Secretaria de Estado da Infraestrutura/Superintendência de Obras do Plano de Desenvolvimento do Estado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471500"
+id_materia: "24633171"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "223"
-orgao: "Governo do Estado/Governo do Estado da Paraíba/Secretaria de Estado da Infraestrutura/Superintendência de Obras do Plano de Desenvolvimento do Estado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

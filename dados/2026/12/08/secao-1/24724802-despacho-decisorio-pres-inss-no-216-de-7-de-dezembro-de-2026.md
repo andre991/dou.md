@@ -1,15 +1,20 @@
 ---
-id: "52547775"
-id_materia: "24724802"
-titulo: "DESPACHO DECISÓRIO PRES/INSS Nº 216, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO PRES/INSS Nº 216, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547775"
+id_materia: "24724802"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "164"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

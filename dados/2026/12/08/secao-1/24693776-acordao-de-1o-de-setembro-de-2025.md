@@ -1,15 +1,20 @@
 ---
-id: "52535866"
-id_materia: "24693776"
-titulo: "ACORDÃO DE 1º DE SETEMBRO DE 2025"
+id: "dou:52535866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACORDÃO DE 1º DE SETEMBRO DE 2025"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535866"
+id_materia: "24693776"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "216"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Odontologia de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 08/12/2026
 

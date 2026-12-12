@@ -1,15 +1,20 @@
 ---
-id: "52471557"
-id_materia: "24695278"
-titulo: "EXTRATO DO CONTRATO ADMINISTRATIVO Nº 180/2026"
+id: "dou:52471557"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO ADMINISTRATIVO Nº 180/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Porto Murtinho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471557"
+id_materia: "24695278"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "249"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Porto Murtinho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=249"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52482866"
-id_materia: "24693669"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52482866"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/2º Distrito Naval/Centro de Intendência da Marinha em Salvador"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482866"
+id_materia: "24693669"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "33"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/2º Distrito Naval/Centro de Intendência da Marinha em Salvador"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 03/12/2026
 

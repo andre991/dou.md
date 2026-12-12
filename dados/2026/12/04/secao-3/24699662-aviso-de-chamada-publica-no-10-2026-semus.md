@@ -1,15 +1,20 @@
 ---
-id: "52493271"
-id_materia: "24699662"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 10/2026 - SEMUS"
+id: "dou:52493271"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 10/2026 - SEMUS"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Russas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52493271"
+id_materia: "24699662"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "201"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Russas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

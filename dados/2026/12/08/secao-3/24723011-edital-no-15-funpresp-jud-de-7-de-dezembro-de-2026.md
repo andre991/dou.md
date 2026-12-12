@@ -1,15 +1,20 @@
 ---
-id: "52547374"
-id_materia: "24723011"
-titulo: "EDITAL Nº 15 - FUNPRESP-JUD, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547374"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 15 - FUNPRESP-JUD, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ineditoriais/Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547374"
+id_materia: "24723011"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "181"
-orgao: "Ineditoriais/Fundação de Previdência Complementar do Servidor Público Federal do Poder Judiciário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

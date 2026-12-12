@@ -1,15 +1,20 @@
 ---
-id: "52583246"
-id_materia: "24730175"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52583246"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Itatuba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583246"
+id_materia: "24730175"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "234"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Itatuba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

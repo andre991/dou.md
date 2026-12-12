@@ -1,16 +1,22 @@
 ---
-id: "52497921"
-id_materia: "24702112"
-titulo: "PORTARIA SECEX Nº  554,  DE 3  DE  DEZEMBRO  DE  2026"
+id: "dou:52497921"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECEX Nº  554,  DE 3  DE  DEZEMBRO  DE  2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+resumo: "Revoga o Edital de Convocação nº 6/2025, referente à seleção de Empresas Embaixadoras do Programa Raízes Comex."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497921"
+id_materia: "24702112"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "9"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 ementa: "Revoga o Edital de Convocação nº 6/2025, referente à seleção de Empresas Embaixadoras do Programa Raízes Comex."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52594209"
-id_materia: "24729850"
-titulo: "EXTRATO DE CONTRATO Nº 352/2026 - UASG 153285"
+id: "dou:52594209"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 352/2026 - UASG 153285"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Faculdade de Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594209"
+id_materia: "24729850"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "61"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Faculdade de Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52611389"
-id_materia: "24742935"
-titulo: "EDITAL Nº 59, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52611389"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 59, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Sertão/Diretoria de Administração e Planejamento/Coordenação-Geral de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611389"
+id_materia: "24742935"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "75"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Sertão/Diretoria de Administração e Planejamento/Coordenação-Geral de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

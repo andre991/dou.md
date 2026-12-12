@@ -1,15 +1,20 @@
 ---
-id: "52600425"
-id_materia: "24735736"
-titulo: "EDITAL Nº 32,  DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52600425"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 32,  DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal de Alfenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600425"
+id_materia: "24735736"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Ministério da Educação/Universidade Federal de Alfenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 11/12/2026
 

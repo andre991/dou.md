@@ -1,15 +1,20 @@
 ---
-id: "52465453"
-id_materia: "24692256"
-titulo: "PORTARIA SCRCE HFA/MD N° 5.609, de 18 de novembro de 2026"
+id: "dou:52465453"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SCRCE HFA/MD N° 5.609, de 18 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465453"
+id_materia: "24692256"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

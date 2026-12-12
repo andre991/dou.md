@@ -1,15 +1,20 @@
 ---
-id: "52470545"
-id_materia: "24692031"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52470545"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE CONQUISTA DOESTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470545"
+id_materia: "24692031"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "246"
-orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE CONQUISTA DOESTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

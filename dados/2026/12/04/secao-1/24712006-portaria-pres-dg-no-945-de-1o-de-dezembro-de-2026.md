@@ -1,15 +1,20 @@
 ---
-id: "52504665"
-id_materia: "24712006"
-titulo: "Portaria  PRES/DG Nº 945, de 1º de dezembro de 2026"
+id: "dou:52504665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria  PRES/DG Nº 945, de 1º de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504665"
+id_materia: "24712006"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "152"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52564814"
-id_materia: "24727626"
-titulo: "EXTRATO DE REGISTROS DE PREÇOS"
+id: "dou:52564814"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE REGISTROS DE PREÇOS"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PALESTINA DE GOIÁS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564814"
+id_materia: "24727626"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "255"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PALESTINA DE GOIÁS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52478277"
-id_materia: "24696293"
-titulo: "RESOLUÇÃO Nº 1.169, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52478277"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 1.169, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
+resumo: "Inclui as atividades e competências profissionais do Engenheiro Físico na Resolução nº 1.156, de 24 de outubro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478277"
+id_materia: "24696293"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "322"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Engenharia e Agronomia"
 ementa: "Inclui as atividades e competências profissionais do Engenheiro Físico na Resolução nº 1.156, de 24 de outubro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=322"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

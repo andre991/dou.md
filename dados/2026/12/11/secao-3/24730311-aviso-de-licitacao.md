@@ -1,15 +1,20 @@
 ---
-id: "52601211"
-id_materia: "24730311"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52601211"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601211"
+id_materia: "24730311"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "209"
-orgao: "Governo do Estado/Governo do Estado do Maranhão/SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52582694"
-id_materia: "24731817"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52582694"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE JUAZEIRINHO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582694"
+id_materia: "24731817"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "234"
-orgao: "Prefeituras/Estado da Paraíba/PREFEITURA MUNICIPAL DE JUAZEIRINHO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

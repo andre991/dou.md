@@ -1,15 +1,20 @@
 ---
-id: "52442136"
-id_materia: "24686940"
-titulo: "AVISO DE  HOMOLOGAÇÃO"
+id: "dou:52442136"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE  HOMOLOGAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Camalaú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442136"
+id_materia: "24686940"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "286"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Camalaú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 02/12/2026
 

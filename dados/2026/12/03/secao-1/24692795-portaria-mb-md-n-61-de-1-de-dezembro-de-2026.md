@@ -1,16 +1,22 @@
 ---
-id: "52466056"
-id_materia: "24692795"
-titulo: "PORTARIA MB/MD N° 61, DE 1° DE DEZEMBRO DE 2026"
+id: "dou:52466056"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MB/MD N° 61, DE 1° DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
+resumo: "Aprova as Instruções Gerais para autorização da concessão de rotina de teletrabalho, no âmbito da Marinha do Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466056"
+id_materia: "24692795"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "42"
-orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
 ementa: "Aprova as Instruções Gerais para autorização da concessão de rotina de teletrabalho, no âmbito da Marinha do Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

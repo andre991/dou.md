@@ -1,15 +1,20 @@
 ---
-id: "52479516"
-id_materia: "24694201"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52479516"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/COMPLEXO HOSPITALAR UNIVERSITÁRIO DA UNIVERSIDADE FEDERAL DO PARÁ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479516"
+id_materia: "24694201"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "109"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/COMPLEXO HOSPITALAR UNIVERSITÁRIO DA UNIVERSIDADE FEDERAL DO PARÁ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=109"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52436447"
-id_materia: "24674440"
-titulo: "DESPACHO DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52436447"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Governo do Estado/Governo do Estado de Rondônia/SECRETARIA DE ESTADO DE FINANÇAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436447"
+id_materia: "24674440"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "235"
-orgao: "Governo do Estado/Governo do Estado de Rondônia/SECRETARIA DE ESTADO DE FINANÇAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

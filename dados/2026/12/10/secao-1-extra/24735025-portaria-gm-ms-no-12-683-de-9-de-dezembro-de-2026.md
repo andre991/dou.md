@@ -1,16 +1,22 @@
 ---
-id: "52590575"
-id_materia: "24735025"
-titulo: "Portaria GM/MS Nº 12.683, DE 9 DE dezembro DE 2026"
+id: "dou:52590575"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.683, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Institui a Sala de Situação Nacional para Mpox, no âmbito do Ministério da Saúde."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590575"
+id_materia: "24735025"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "10"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Institui a Sala de Situação Nacional para Mpox, no âmbito do Ministério da Saúde."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

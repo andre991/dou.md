@@ -1,15 +1,20 @@
 ---
-id: "52456185"
-id_materia: "24686123"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155199"
+id: "dou:52456185"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155199"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Valença do Piaui"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456185"
+id_materia: "24686123"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "81"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí/Campus Valença do Piaui"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

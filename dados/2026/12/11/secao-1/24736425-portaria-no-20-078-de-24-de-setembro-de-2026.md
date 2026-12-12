@@ -1,15 +1,20 @@
 ---
-id: "52603306"
-id_materia: "24736425"
-titulo: "PORTARIA Nº 20.078, DE 24 DE SETEMBRO DE 2026"
+id: "dou:52603306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 20.078, DE 24 DE SETEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Infraestrutura Aeroportuária/Gerência de Certificação e Segurança Operacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603306"
+id_materia: "24736425"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "170"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Infraestrutura Aeroportuária/Gerência de Certificação e Segurança Operacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

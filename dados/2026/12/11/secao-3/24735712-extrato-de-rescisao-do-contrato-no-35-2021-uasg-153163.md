@@ -1,15 +1,20 @@
 ---
-id: "52619411"
-id_materia: "24735712"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 35/2021 - UASG 153163"
+id: "dou:52619411"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 35/2021 - UASG 153163"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619411"
+id_materia: "24735712"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "89"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 11/12/2026
 

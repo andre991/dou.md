@@ -1,15 +1,20 @@
 ---
-id: "52419283"
-id_materia: "24680792"
-titulo: "PORTARIA  CML - C EX Nº 210, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52419283"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  CML - C EX Nº 210, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419283"
+id_materia: "24680792"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "12"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

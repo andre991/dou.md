@@ -1,15 +1,20 @@
 ---
-id: "52582955"
-id_materia: "24731965"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52582955"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582955"
+id_materia: "24731965"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 10/12/2026
 

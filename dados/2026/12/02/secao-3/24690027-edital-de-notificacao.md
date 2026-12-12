@@ -1,15 +1,20 @@
 ---
-id: "52448140"
-id_materia: "24690027"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52448140"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Operações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448140"
+id_materia: "24690027"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "162"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Operações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 02/12/2026
 

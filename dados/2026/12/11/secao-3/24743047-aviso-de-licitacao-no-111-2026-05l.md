@@ -1,15 +1,20 @@
 ---
-id: "52613668"
-id_materia: "24743047"
-titulo: "AVISO DE LICITAÇÃO Nº 111-2026-05L"
+id: "dou:52613668"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO Nº 111-2026-05L"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613668"
+id_materia: "24743047"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "222"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Feira de Santana"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

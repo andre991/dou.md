@@ -1,15 +1,20 @@
 ---
-id: "52501877"
-id_materia: "24700910"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 7/2026-CCP/PMVJ"
+id: "dou:52501877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 7/2026-CCP/PMVJ"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=189"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501877"
+id_materia: "24700910"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "189"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Vitória do Jari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=189"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 04/12/2026
 

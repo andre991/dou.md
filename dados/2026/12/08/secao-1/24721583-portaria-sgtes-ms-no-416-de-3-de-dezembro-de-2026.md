@@ -1,16 +1,22 @@
 ---
-id: "52541782"
-id_materia: "24721583"
-titulo: "PORTARIA SGTES/MS Nº 416, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52541782"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGTES/MS Nº 416, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+resumo: "Altera o Anexo da Portaria SAPS/MS nº 138, de 28 de novembro de 2024, que divulga a lista dos nomes e respectivos Registros Únicos de médicos intercambistas participantes do Projeto Mais Médicos para o Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541782"
+id_materia: "24721583"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "165"
-orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
 ementa: "Altera o Anexo da Portaria SAPS/MS nº 138, de 28 de novembro de 2024, que divulga a lista dos nomes e respectivos Registros Únicos de médicos intercambistas participantes do Projeto Mais Médicos para o Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

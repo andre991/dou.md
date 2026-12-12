@@ -1,15 +1,20 @@
 ---
-id: "52481395"
-id_materia: "24693001"
-titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 250034"
+id: "dou:52481395"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 7/2026 - UASG 250034"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Rondônia/Seção de Gestão de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481395"
+id_materia: "24693001"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "175"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Rondônia/Seção de Gestão de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

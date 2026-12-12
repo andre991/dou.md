@@ -1,15 +1,20 @@
 ---
-id: "52487474"
-id_materia: "24685146"
-titulo: "AVISO DE DISPENSA ELETRÔNICA nº 14/2026"
+id: "dou:52487474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE DISPENSA ELETRÔNICA nº 14/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ARAPORÃ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487474"
+id_materia: "24685146"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "212"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE ARAPORÃ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

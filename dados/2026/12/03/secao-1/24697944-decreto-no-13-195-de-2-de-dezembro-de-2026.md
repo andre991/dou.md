@@ -1,16 +1,22 @@
 ---
-id: "52485935"
-id_materia: "24697944"
-titulo: "DECRETO Nº 13.195, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52485935"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.195, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera o Decreto nº 6.641, de 10 de novembro de 2008, que regulamenta as atribuições da Carreira de Auditoria da Receita Federal do Brasil, composta pelos cargos de nível superior de Auditor-Fiscal da Receita Federal do Brasil e de Analista-Tributário da Receita Federal do Brasil, conforme previsão contida no § 3º do art. 6º da Lei nº 10.593, de 6 de dezembro de 2002."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52485935"
+id_materia: "24697944"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera o Decreto nº 6.641, de 10 de novembro de 2008, que regulamenta as atribuições da Carreira de Auditoria da Receita Federal do Brasil, composta pelos cargos de nível superior de Auditor-Fiscal da Receita Federal do Brasil e de Analista-Tributário da Receita Federal do Brasil, conforme previsão contida no § 3º do art. 6º da Lei nº 10.593, de 6 de dezembro de 2002."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 03/12/2026
 

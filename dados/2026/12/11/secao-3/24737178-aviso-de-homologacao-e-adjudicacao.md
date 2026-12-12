@@ -1,15 +1,20 @@
 ---
-id: "52605307"
-id_materia: "24737178"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52605307"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Governador Lindenberg"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605307"
+id_materia: "24737178"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "230"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Governador Lindenberg"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 11/12/2026
 

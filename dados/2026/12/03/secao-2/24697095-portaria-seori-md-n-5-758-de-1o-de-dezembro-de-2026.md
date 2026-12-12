@@ -1,15 +1,20 @@
 ---
-id: "52476525"
-id_materia: "24697095"
-titulo: "PORTARIA SEORI-MD N° 5.758, de 1º de dezembro de 2026"
+id: "dou:52476525"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEORI-MD N° 5.758, de 1º de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476525"
+id_materia: "24697095"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Ministério da Defesa/Secretaria-Geral/Secretaria de Orçamento e Organização Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52607978"
-id_materia: "24737494"
-titulo: "avisos DE HOMOLOGAÇÃO"
+id: "dou:52607978"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "avisos DE HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=269"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607978"
+id_materia: "24737494"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "269"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Caruaru/SECRETARIA MUNICIPAL DE SAÚDE DE CARUARU"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=269"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

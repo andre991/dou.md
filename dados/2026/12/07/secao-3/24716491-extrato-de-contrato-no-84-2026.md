@@ -1,15 +1,20 @@
 ---
-id: "52524356"
-id_materia: "24716491"
-titulo: "EXTRATO DE CONTRATO Nº 84/2026"
+id: "dou:52524356"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 84/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São José de Princesa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524356"
+id_materia: "24716491"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "232"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de São José de Princesa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

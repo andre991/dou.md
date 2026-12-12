@@ -1,15 +1,20 @@
 ---
-id: "52495273"
-id_materia: "24700361"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52495273"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Cantanhede"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495273"
+id_materia: "24700361"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "206"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Cantanhede"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

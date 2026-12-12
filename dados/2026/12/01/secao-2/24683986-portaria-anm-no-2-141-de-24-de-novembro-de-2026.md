@@ -1,15 +1,20 @@
 ---
-id: "52427906"
-id_materia: "24683986"
-titulo: "Portaria ANM nº 2.141, de 24 de Novembro de 2026"
+id: "dou:52427906"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria ANM nº 2.141, de 24 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427906"
+id_materia: "24683986"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "58"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Mineração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

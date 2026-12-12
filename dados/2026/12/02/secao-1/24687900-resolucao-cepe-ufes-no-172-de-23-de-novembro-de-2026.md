@@ -1,16 +1,22 @@
 ---
-id: "52443717"
-id_materia: "24687900"
-titulo: "RESOLUÇÃO/CEPE/UFES Nº 172, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52443717"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO/CEPE/UFES Nº 172, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Conselho de Ensino Pesquisa e Extensão"
+resumo: "Autoriza excepcionalmente a flexibilização do disposto no art. 2°, § 4°, da Resolução n° 35/2023 do Cepe/Ufes."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443717"
+id_materia: "24687900"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "100"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Conselho de Ensino Pesquisa e Extensão"
 ementa: "Autoriza excepcionalmente a flexibilização do disposto no art. 2°, § 4°, da Resolução n° 35/2023 do Cepe/Ufes."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

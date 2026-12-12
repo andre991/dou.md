@@ -1,15 +1,20 @@
 ---
-id: "52491752"
-id_materia: "24699205"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52491752"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada/Companhia de Comando da 13ª Brigada de Infantaria Motorizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491752"
+id_materia: "24699205"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/13ª Brigada de Infantaria Motorizada/Companhia de Comando da 13ª Brigada de Infantaria Motorizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

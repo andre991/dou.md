@@ -1,16 +1,22 @@
 ---
-id: "52609775"
-id_materia: "24738240"
-titulo: "RESOLUÇÃO NORMATIVA Nº 1.186, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52609775"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA Nº 1.186, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Estabelece os critérios e a metodologia para a prorrogação de outorgas de aproveitamentos hidrelétricos destinada à amortização dos investimentos associados ao acréscimo de potência instalada, nos termos do § 7º do art. 26 da Lei nº 9.427, de 26 de dezembro de 1996."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609775"
+id_materia: "24738240"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "144"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Estabelece os critérios e a metodologia para a prorrogação de outorgas de aproveitamentos hidrelétricos destinada à amortização dos investimentos associados ao acréscimo de potência instalada, nos termos do § 7º do art. 26 da Lei nº 9.427, de 26 de dezembro de 1996."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

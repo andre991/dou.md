@@ -1,15 +1,20 @@
 ---
-id: "52477268"
-id_materia: "24696988"
-titulo: "AVISO DE LICITAÇAO"
+id: "dou:52477268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇAO"
+data: "2026-12-03"
+orgao: "Ineditoriais/Consórcio de Desenvolvimento Sustentável do Território Portal do Sertão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477268"
+id_materia: "24696988"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "215"
-orgao: "Ineditoriais/Consórcio de Desenvolvimento Sustentável do Território Portal do Sertão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

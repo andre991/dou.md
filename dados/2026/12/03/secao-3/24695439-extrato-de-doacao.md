@@ -1,15 +1,20 @@
 ---
-id: "52471235"
-id_materia: "24695439"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52471235"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471235"
+id_materia: "24695439"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "147"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/7ª Superintendência Regional - Teresina/PI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52559184"
-id_materia: "24725117"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52559184"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Dom Eliseu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52559184"
+id_materia: "24725117"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "272"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Dom Eliseu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 09/12/2026
 

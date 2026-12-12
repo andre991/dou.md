@@ -1,15 +1,20 @@
 ---
-id: "52514582"
-id_materia: "24713860"
-titulo: "EDITAL Nº 1.389, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52514582"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1.389, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Ciências da Saúde/Instituto de Biologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514582"
+id_materia: "24713860"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "60"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Ciências da Saúde/Instituto de Biologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

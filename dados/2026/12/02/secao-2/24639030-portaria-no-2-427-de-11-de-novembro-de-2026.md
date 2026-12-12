@@ -1,15 +1,20 @@
 ---
-id: "52435430"
-id_materia: "24639030"
-titulo: "PORTARIA nº 2.427, de 11 de novembro de 2026"
+id: "dou:52435430"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 2.427, de 11 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435430"
+id_materia: "24639030"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "74"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=74"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52582318"
-id_materia: "24731573"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52582318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 5ª Região/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582318"
+id_materia: "24731573"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "162"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 5ª Região/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=162"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

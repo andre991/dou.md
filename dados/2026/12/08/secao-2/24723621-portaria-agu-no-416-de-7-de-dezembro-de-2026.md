@@ -1,15 +1,20 @@
 ---
-id: "52545288"
-id_materia: "24723621"
-titulo: "PORTARIA AGU Nº 416, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52545288"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA AGU Nº 416, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Advocacia-Geral da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545288"
+id_materia: "24723621"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

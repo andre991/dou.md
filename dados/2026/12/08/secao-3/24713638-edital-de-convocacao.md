@@ -1,15 +1,20 @@
 ---
-id: "52536534"
-id_materia: "24713638"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52536534"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-08"
+orgao: "Ineditoriais/Comissão Pró-Fundação do Sindicato das Empresas de Turismo do Estado da Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536534"
+id_materia: "24713638"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "190"
-orgao: "Ineditoriais/Comissão Pró-Fundação do Sindicato das Empresas de Turismo do Estado da Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

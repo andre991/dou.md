@@ -1,16 +1,22 @@
 ---
-id: "52419853"
-id_materia: "24680980"
-titulo: "RESOLUÇÃO Nº 355, DE 13 DE NOVEMBRO DE 2026"
+id: "dou:52419853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 355, DE 13 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Conselho Superior"
+resumo: "Estabelece normas e diretrizes para a elaboração, a redação, a alteração e a publicação dos atos normativos e não normativos no âmbito do Ministério Público do Distrito Federal e Territórios."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419853"
+id_materia: "24680980"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "210"
-orgao: "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Conselho Superior"
 ementa: "Estabelece normas e diretrizes para a elaboração, a redação, a alteração e a publicação dos atos normativos e não normativos no âmbito do Ministério Público do Distrito Federal e Territórios."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=210"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

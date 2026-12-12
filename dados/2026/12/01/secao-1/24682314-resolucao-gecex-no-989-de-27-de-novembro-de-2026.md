@@ -1,16 +1,22 @@
 ---
-id: "52423019"
-id_materia: "24682314"
-titulo: "RESOLUÇÃO GECEX Nº 989, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52423019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 989, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Aplica direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de folhas metálicas, originárias da Alemanha, dos Países Baixos e do Japão."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423019"
+id_materia: "24682314"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "35"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Aplica direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de folhas metálicas, originárias da Alemanha, dos Países Baixos e do Japão."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

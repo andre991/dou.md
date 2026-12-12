@@ -1,16 +1,22 @@
 ---
-id: "52484528"
-id_materia: "24697968"
-titulo: "PORTARIA GM/MPO Nº 538, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52484528"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 538, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre ao Orçamento Fiscal da União, em favor do Supremo Tribunal Federal e dos Ministérios das Relações Exteriores; da Cultura; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 174.000.000,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=612&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52484528"
+id_materia: "24697968"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-E"
 pagina: "1"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre ao Orçamento Fiscal da União, em favor do Supremo Tribunal Federal e dos Ministérios das Relações Exteriores; da Cultura; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 174.000.000,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=612&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

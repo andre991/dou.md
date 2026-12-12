@@ -1,15 +1,20 @@
 ---
-id: "52603639"
-id_materia: "24736690"
-titulo: "DESPACHO DECISÓRIO CD/ANPD Nº 218/2026"
+id: "dou:52603639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO CD/ANPD Nº 218/2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Agência Nacional de Proteção de Dados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603639"
+id_materia: "24736690"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "143"
-orgao: "Ministério da Justiça/Agência Nacional de Proteção de Dados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

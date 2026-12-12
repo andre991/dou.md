@@ -1,15 +1,20 @@
 ---
-id: "52506289"
-id_materia: "24712410"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52506289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-04"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/Diretoria de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506289"
+id_materia: "24712410"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva/Secretaria de Administração/Diretoria de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52482887"
-id_materia: "24692740"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 157/2026 - UASG 154049"
+id: "dou:52482887"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 157/2026 - UASG 154049"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482887"
+id_materia: "24692740"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "121"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=121"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 03/12/2026
 

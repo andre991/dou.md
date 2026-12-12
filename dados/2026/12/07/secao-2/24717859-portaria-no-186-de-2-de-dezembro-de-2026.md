@@ -1,15 +1,20 @@
 ---
-id: "52523429"
-id_materia: "24717859"
-titulo: "Portaria Nº 186, DE 2 DE dezembro DE 2026"
+id: "dou:52523429"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 186, DE 2 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Escola Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523429"
+id_materia: "24717859"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "69"
-orgao: "Ministério Público da União/Escola Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

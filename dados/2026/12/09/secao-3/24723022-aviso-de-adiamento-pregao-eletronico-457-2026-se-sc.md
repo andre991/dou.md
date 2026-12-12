@@ -1,15 +1,20 @@
 ---
-id: "52561161"
-id_materia: "24723022"
-titulo: "AVISO DE ADIAMENTO PREGÃO ELETRÔNICO 457/2026 - SE/SC"
+id: "dou:52561161"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO PREGÃO ELETRÔNICO 457/2026 - SE/SC"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N2 SC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561161"
+id_materia: "24723022"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "12"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N2 SC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 09/12/2026
 

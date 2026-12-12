@@ -1,16 +1,22 @@
 ---
-id: "52564952"
-id_materia: "24727741"
-titulo: "Resolução nº 114, de 8 de dezembro de 2026"
+id: "dou:52564952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução nº 114, de 8 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola"
+resumo: "Altera o Anexo da Resolução nº 110, de 28 de abril de 2026, do Comitê Gestor Interministerial do Seguro Rural (CGSR)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564952"
+id_materia: "24727741"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola"
 ementa: "Altera o Anexo da Resolução nº 110, de 28 de abril de 2026, do Comitê Gestor Interministerial do Seguro Rural (CGSR)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

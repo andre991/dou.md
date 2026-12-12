@@ -1,15 +1,20 @@
 ---
-id: "52419946"
-id_materia: "24680988"
-titulo: "AVISO DE PENALIDADE PAAI Nº 24/CINDACTAII/2025"
+id: "dou:52419946"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE PAAI Nº 24/CINDACTAII/2025"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo/II Centro Integrado de Defesa Aérea e Controle de Tráfego Aéreo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419946"
+id_materia: "24680988"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo/II Centro Integrado de Defesa Aérea e Controle de Tráfego Aéreo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 01/12/2026
 

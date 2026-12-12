@@ -1,15 +1,20 @@
 ---
-id: "52579586"
-id_materia: "24729615"
-titulo: "RETIFICAÇÃO"
+id: "dou:52579586"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=156"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579586"
+id_materia: "24729615"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "156"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=156"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

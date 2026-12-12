@@ -1,15 +1,20 @@
 ---
-id: "52424345"
-id_materia: "24682849"
-titulo: "ATO DECLARATÓRIO CVM  Nº 24.678, DE 24 DE SETEMBRO DE 2026"
+id: "dou:52424345"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO CVM  Nº 24.678, DE 24 DE SETEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Registro de Valores Mobiliários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424345"
+id_materia: "24682849"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Registro de Valores Mobiliários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 01/12/2026
 

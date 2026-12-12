@@ -1,15 +1,20 @@
 ---
-id: "52591206"
-id_materia: "24729607"
-titulo: "EXTRATO DE CONTRATO Nº 67/2026 - UASG 155011"
+id: "dou:52591206"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 67/2026 - UASG 155011"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591206"
+id_materia: "24729607"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "71"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HOSPITAL DE CLÍNICAS DA UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

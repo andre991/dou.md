@@ -1,15 +1,20 @@
 ---
-id: "52466638"
-id_materia: "24691797"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52466638"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Rio Casca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466638"
+id_materia: "24691797"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "256"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Rio Casca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 03/12/2026
 

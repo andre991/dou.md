@@ -1,15 +1,20 @@
 ---
-id: "52612066"
-id_materia: "24737354"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52612066"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Guaraí/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=291"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612066"
+id_materia: "24737354"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "291"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Guaraí/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=291"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

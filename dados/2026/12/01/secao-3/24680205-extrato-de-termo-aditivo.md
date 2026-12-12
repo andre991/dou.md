@@ -1,15 +1,20 @@
 ---
-id: "52429940"
-id_materia: "24680205"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52429940"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429940"
+id_materia: "24680205"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "6"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

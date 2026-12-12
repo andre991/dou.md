@@ -1,15 +1,20 @@
 ---
-id: "52419244"
-id_materia: "24679900"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 6-PMNM/2026"
+id: "dou:52419244"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 6-PMNM/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Nova Mamoré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419244"
+id_materia: "24679900"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "221"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Nova Mamoré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 01/12/2026
 

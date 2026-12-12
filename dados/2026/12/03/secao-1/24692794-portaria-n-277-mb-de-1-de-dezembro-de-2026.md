@@ -1,16 +1,22 @@
 ---
-id: "52466059"
-id_materia: "24692794"
-titulo: "PORTARIA N° 277/MB, DE 1° DE DEZEMBRO DE 2026"
+id: "dou:52466059"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 277/MB, DE 1° DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
+resumo: "Altera a distribuição do efetivo de Oficiais da ativa da Marinha para 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466059"
+id_materia: "24692794"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "43"
-orgao: "Ministério da Defesa/Comando da Marinha/Gabinete do Comandante"
 ementa: "Altera a distribuição do efetivo de Oficiais da ativa da Marinha para 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

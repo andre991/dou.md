@@ -1,15 +1,20 @@
 ---
-id: "52576576"
-id_materia: "24720776"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 130"
+id: "dou:52576576"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 130"
+data: "2026-12-10"
+orgao: "Ineditoriais/Fundação Cultural e de Fomento à Pesquisa, Ensino e Extensão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576576"
+id_materia: "24720776"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "177"
-orgao: "Ineditoriais/Fundação Cultural e de Fomento à Pesquisa, Ensino e Extensão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52426557"
-id_materia: "24683692"
-titulo: "PAUTA DA 309ª SESSÃO ORDINÁRIA A SER REALIZADA EM 3 DE DEZEMBRO DE 2026"
+id: "dou:52426557"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DA 309ª SESSÃO ORDINÁRIA A SER REALIZADA EM 3 DE DEZEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426557"
+id_materia: "24683692"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "214"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 01/12/2026
 

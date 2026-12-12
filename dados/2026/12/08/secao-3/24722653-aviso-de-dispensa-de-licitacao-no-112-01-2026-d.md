@@ -1,15 +1,20 @@
 ---
-id: "52543745"
-id_materia: "24722653"
-titulo: "Aviso de Dispensa de Licitação Nº 112.01/2026-D"
+id: "dou:52543745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "Aviso de Dispensa de Licitação Nº 112.01/2026-D"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Mucambo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543745"
+id_materia: "24722653"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "203"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Mucambo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 08/12/2026
 

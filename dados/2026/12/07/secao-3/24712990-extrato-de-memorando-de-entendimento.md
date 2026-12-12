@@ -1,15 +1,20 @@
 ---
-id: "52512503"
-id_materia: "24712990"
-titulo: "Extrato de Memorando de Entendimento"
+id: "dou:52512503"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Memorando de Entendimento"
+titulo: "Extrato de Memorando de Entendimento"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512503"
+id_materia: "24712990"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "112"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Memorando de Entendimento — DOU 07/12/2026
 

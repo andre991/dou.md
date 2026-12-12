@@ -1,15 +1,20 @@
 ---
-id: "52586264"
-id_materia: "24733429"
-titulo: "RETIFICAÇÃO"
+id: "dou:52586264"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Picos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586264"
+id_materia: "24733429"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "244"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Picos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

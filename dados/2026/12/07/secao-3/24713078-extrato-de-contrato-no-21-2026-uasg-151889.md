@@ -1,15 +1,20 @@
 ---
-id: "52530057"
-id_materia: "24713078"
-titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 151889"
+id: "dou:52530057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 21/2026 - UASG 151889"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Bom Jesus da Lapa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52530057"
+id_materia: "24713078"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "36"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Baiano/Campus Bom Jesus da Lapa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

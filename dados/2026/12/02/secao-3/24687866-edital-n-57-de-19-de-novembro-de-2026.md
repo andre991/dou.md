@@ -1,15 +1,20 @@
 ---
-id: "52443633"
-id_materia: "24687866"
-titulo: "EDITAL N° 57, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52443633"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL N° 57, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Crato"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443633"
+id_materia: "24687866"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "68"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará/Campus Crato"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

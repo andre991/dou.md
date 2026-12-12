@@ -1,15 +1,20 @@
 ---
-id: "52592718"
-id_materia: "24729813"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153029"
+id: "dou:52592718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 153029"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Medianeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592718"
+id_materia: "24729813"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Medianeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

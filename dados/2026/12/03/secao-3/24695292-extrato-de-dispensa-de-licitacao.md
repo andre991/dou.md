@@ -1,15 +1,20 @@
 ---
-id: "52470956"
-id_materia: "24695292"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52470956"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470956"
+id_materia: "24695292"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "115"
-orgao: "Ministério da Educação/Hospital de Clínicas de Porto Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 03/12/2026
 

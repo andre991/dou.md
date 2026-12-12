@@ -1,15 +1,20 @@
 ---
-id: "52591884"
-id_materia: "24733985"
-titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 13/BANT-PANT/2026"
+id: "dou:52591884"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO DE DESPESA Nº 13/BANT-PANT/2026"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591884"
+id_materia: "24733985"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

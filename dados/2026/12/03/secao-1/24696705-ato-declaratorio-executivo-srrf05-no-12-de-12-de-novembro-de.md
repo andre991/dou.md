@@ -1,16 +1,22 @@
 ---
-id: "52474263"
-id_materia: "24696705"
-titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF05 Nº 12, DE 12 DE NOVEMBRO DE 2026"
+id: "dou:52474263"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO SRRF05 Nº 12, DE 12 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 5ª Região Fiscal"
+resumo: "Concede o Regime Especial de Substituição Tributária do Imposto Sobre Produtos Industrializados (IPI)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474263"
+id_materia: "24696705"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "145"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 5ª Região Fiscal"
 ementa: "Concede o Regime Especial de Substituição Tributária do Imposto Sobre Produtos Industrializados (IPI)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

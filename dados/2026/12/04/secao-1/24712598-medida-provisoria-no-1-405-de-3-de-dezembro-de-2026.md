@@ -1,16 +1,22 @@
 ---
-id: "52509734"
-id_materia: "24712598"
-titulo: "MEDIDA PROVISÓRIA Nº 1.405, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509734"
+fonte: "dou"
+categoria: "ato"
 tipo: "Medida Provisória"
+titulo: "MEDIDA PROVISÓRIA Nº 1.405, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera a Lei nº 14.600, de 19 de junho de 2023, para criar o Ministério da Segurança Pública e transformar o Ministério da Justiça e Segurança Pública em Ministério da Justiça; a Lei nº 9.883, de 7 de dezembro de 1999, para integrar a Agência Brasileira de Inteligência ao Ministério da Justiça; a Lei nº 7.560, de 19 de dezembro de 1986, para dispor sobre o Fundo Nacional Antidrogas; a Lei nº 11.343, de 23 de agosto de 2006, para dispor sobre o Sistema Nacional de Políticas Públicas sobre Drogas; a Lei nº 9.008, de 21 de março de 1995, para dispor sobre o Conselho Federal Gestor do Fundo de Defesa de Direitos Difusos; a Lei nº 13.756, de 12 de dezembro de 2018, para dispor sobre o Fundo Nacional de Segurança Pública; a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre a cooperação federativa em segurança pública; a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre o Fundo Penitenciário Nacional; e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509734"
+id_materia: "24712598"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera a Lei nº 14.600, de 19 de junho de 2023, para criar o Ministério da Segurança Pública e transformar o Ministério da Justiça e Segurança Pública em Ministério da Justiça; a Lei nº 9.883, de 7 de dezembro de 1999, para integrar a Agência Brasileira de Inteligência ao Ministério da Justiça; a Lei nº 7.560, de 19 de dezembro de 1986, para dispor sobre o Fundo Nacional Antidrogas; a Lei nº 11.343, de 23 de agosto de 2006, para dispor sobre o Sistema Nacional de Políticas Públicas sobre Drogas; a Lei nº 9.008, de 21 de março de 1995, para dispor sobre o Conselho Federal Gestor do Fundo de Defesa de Direitos Difusos; a Lei nº 13.756, de 12 de dezembro de 2018, para dispor sobre o Fundo Nacional de Segurança Pública; a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre a cooperação federativa em segurança pública; a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre o Fundo Penitenciário Nacional; e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Medida Provisória — DOU 04/12/2026
 

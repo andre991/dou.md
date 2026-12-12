@@ -1,15 +1,20 @@
 ---
-id: "52508960"
-id_materia: "24712544"
-titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52508960"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Presidência da República/Assessoria Especial do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52508960"
+id_materia: "24712544"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Assessoria Especial do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506052"
-id_materia: "24712257"
-titulo: "AVISO DE TOMADA DE SUBSÍDIOS Nº 45/2026"
+id: "dou:52506052"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Tomada de Subsídios"
+titulo: "AVISO DE TOMADA DE SUBSÍDIOS Nº 45/2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506052"
+id_materia: "24712257"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "128"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Tomada de Subsídios — DOU 04/12/2026
 

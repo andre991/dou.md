@@ -1,15 +1,20 @@
 ---
-id: "52457379"
-id_materia: "24681014"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52457379"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457379"
+id_materia: "24681014"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "86"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 02/12/2026
 

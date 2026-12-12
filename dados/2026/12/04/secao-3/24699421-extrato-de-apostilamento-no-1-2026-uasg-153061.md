@@ -1,15 +1,20 @@
 ---
-id: "52507485"
-id_materia: "24699421"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153061"
+id: "dou:52507485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 153061"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507485"
+id_materia: "24699421"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "73"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

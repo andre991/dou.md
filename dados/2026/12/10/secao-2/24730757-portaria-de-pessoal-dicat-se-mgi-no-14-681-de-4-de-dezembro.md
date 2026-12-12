@@ -1,15 +1,20 @@
 ---
-id: "52580537"
-id_materia: "24730757"
-titulo: "PORTARIA DE PESSOAL DICAT/SE/MGI Nº 14.681, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52580537"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL DICAT/SE/MGI Nº 14.681, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Executiva/Diretoria de Carreiras Transversais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580537"
+id_materia: "24730757"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "37"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Executiva/Diretoria de Carreiras Transversais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

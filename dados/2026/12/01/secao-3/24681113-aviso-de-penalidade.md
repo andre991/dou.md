@@ -1,15 +1,20 @@
 ---
-id: "52420114"
-id_materia: "24681113"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52420114"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE COMPRAS E LICITAÇÕES/SEÇÃO DE ELABORAÇÃO DE EDITAIS E CONTRATOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420114"
+id_materia: "24681113"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "145"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE COMPRAS E LICITAÇÕES/SEÇÃO DE ELABORAÇÃO DE EDITAIS E CONTRATOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=145"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 01/12/2026
 

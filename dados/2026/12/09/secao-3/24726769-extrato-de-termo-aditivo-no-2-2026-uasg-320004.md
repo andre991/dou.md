@@ -1,15 +1,20 @@
 ---
-id: "52570218"
-id_materia: "24726769"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 320004"
+id: "dou:52570218"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 320004"
+data: "2026-12-09"
+orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570218"
+id_materia: "24726769"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "199"
-orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

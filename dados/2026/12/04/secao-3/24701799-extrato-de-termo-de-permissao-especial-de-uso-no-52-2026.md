@@ -1,15 +1,20 @@
 ---
-id: "52497212"
-id_materia: "24701799"
-titulo: "EXTRATO DE TERMO DE PERMISSÃO ESPECIAL DE USO Nº 52/2026"
+id: "dou:52497212"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Permissão de Uso"
+titulo: "EXTRATO DE TERMO DE PERMISSÃO ESPECIAL DE USO Nº 52/2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497212"
+id_materia: "24701799"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "148"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Permissão de Uso — DOU 04/12/2026
 

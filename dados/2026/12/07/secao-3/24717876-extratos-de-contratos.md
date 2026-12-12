@@ -1,15 +1,20 @@
 ---
-id: "52524229"
-id_materia: "24717876"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52524229"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ANGELINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524229"
+id_materia: "24717876"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "253"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ANGELINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 07/12/2026
 

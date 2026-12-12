@@ -1,15 +1,20 @@
 ---
-id: "52481519"
-id_materia: "24691846"
-titulo: "EXTRATO DE CONTRATO Nº 26/2026 - UASG 113601"
+id: "dou:52481519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 26/2026 - UASG 113601"
+data: "2026-12-03"
+orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481519"
+id_materia: "24691846"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "169"
-orgao: "Ministério do Planejamento e Orçamento/Instituto de Pesquisa Econômica Aplicada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

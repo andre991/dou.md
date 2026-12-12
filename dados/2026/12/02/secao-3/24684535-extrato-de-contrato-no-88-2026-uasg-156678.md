@@ -1,15 +1,20 @@
 ---
-id: "52456029"
-id_materia: "24684535"
-titulo: "EXTRATO DE CONTRATO Nº 88/2026 - UASG 156678"
+id: "dou:52456029"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 88/2026 - UASG 156678"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Jataí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=92"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456029"
+id_materia: "24684535"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "92"
-orgao: "Ministério da Educação/Universidade Federal de Jataí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=92"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52549309"
-id_materia: "24720508"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 240101"
+id: "dou:52549309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 240101"
+data: "2026-12-08"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549309"
+id_materia: "24720508"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "8"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Recursos Logísticos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 08/12/2026
 

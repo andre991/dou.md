@@ -1,15 +1,20 @@
 ---
-id: "52506429"
-id_materia: "24702461"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160141"
+id: "dou:52506429"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 160141"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506429"
+id_materia: "24702461"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/3º Grupamento de Engenharia/Comissão Regional de Obras da 9ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

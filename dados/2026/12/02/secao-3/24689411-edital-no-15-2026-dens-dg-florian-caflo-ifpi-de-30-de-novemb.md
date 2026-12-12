@@ -1,15 +1,20 @@
 ---
-id: "52446776"
-id_materia: "24689411"
-titulo: "EDITAL Nº 15/2026 - DENS/DG-FLORIAN/CAFLO/IFPI, de 30 de novembro de 2026"
+id: "dou:52446776"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Processo Seletivo"
+titulo: "EDITAL Nº 15/2026 - DENS/DG-FLORIAN/CAFLO/IFPI, de 30 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446776"
+id_materia: "24689411"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "80"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Processo Seletivo — DOU 02/12/2026
 

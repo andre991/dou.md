@@ -1,15 +1,20 @@
 ---
-id: "52437944"
-id_materia: "24685471"
-titulo: "PORTARIA SE/MTE N° 2.154, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52437944"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MTE N° 2.154, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437944"
+id_materia: "24685471"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "59"
-orgao: "Ministério do Trabalho e Emprego/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

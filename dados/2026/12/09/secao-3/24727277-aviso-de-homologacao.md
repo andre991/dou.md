@@ -1,15 +1,20 @@
 ---
-id: "52564511"
-id_materia: "24727277"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52564511"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Capela"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=295"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564511"
+id_materia: "24727277"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "295"
-orgao: "Prefeituras/Estado de Sergipe/Prefeitura Municipal de Capela"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=295"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 09/12/2026
 

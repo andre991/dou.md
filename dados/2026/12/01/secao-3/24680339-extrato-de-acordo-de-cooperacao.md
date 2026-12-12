@@ -1,15 +1,20 @@
 ---
-id: "52418092"
-id_materia: "24680339"
-titulo: "Extrato de Acordo de Cooperação"
+id: "dou:52418092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "Extrato de Acordo de Cooperação"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Rondônia/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418092"
+id_materia: "24680339"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "40"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Rondônia/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 01/12/2026
 

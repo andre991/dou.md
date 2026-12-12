@@ -1,15 +1,20 @@
 ---
-id: "52581961"
-id_materia: "24720642"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52581961"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-10"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DO ESTADO DE SANTA CATARINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581961"
+id_materia: "24720642"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "172"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE MEDICINA VETERINÁRIA DO ESTADO DE SANTA CATARINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

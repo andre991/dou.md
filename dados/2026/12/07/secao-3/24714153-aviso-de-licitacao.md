@@ -1,15 +1,20 @@
 ---
-id: "52516314"
-id_materia: "24714153"
-titulo: "AVISO   DE LICITAÇÃO"
+id: "dou:52516314"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO   DE LICITAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Betânia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516314"
+id_materia: "24714153"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "238"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Betânia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 07/12/2026
 

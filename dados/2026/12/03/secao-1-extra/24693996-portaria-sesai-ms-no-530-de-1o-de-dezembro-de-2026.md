@@ -1,15 +1,20 @@
 ---
-id: "52468585"
-id_materia: "24693996"
-titulo: "PORTARIA SESAI/MS Nº 530, DE 1º DE dezembro DE 2026"
+id: "dou:52468585"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SESAI/MS Nº 530, DE 1º DE dezembro DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Saúde Indígena"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468585"
+id_materia: "24693996"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "106"
-orgao: "Ministério da Saúde/Secretaria de Saúde Indígena"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52426065"
-id_materia: "24683503"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 103/2026 UASG 160247"
+id: "dou:52426065"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 103/2026 UASG 160247"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/32º Batalhão de Infantaria de Montanha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426065"
+id_materia: "24683503"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "25"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Divisão de Exército/Brigada de Infantaria de Montanha/32º Batalhão de Infantaria de Montanha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 01/12/2026
 

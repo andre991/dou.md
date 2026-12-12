@@ -1,15 +1,20 @@
 ---
-id: "52490654"
-id_materia: "24697041"
-titulo: "AVISO DE CREDENCIAMENTO Nº 6/2026"
+id: "dou:52490654"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE CREDENCIAMENTO Nº 6/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PIUM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490654"
+id_materia: "24697041"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "259"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PIUM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 04/12/2026
 

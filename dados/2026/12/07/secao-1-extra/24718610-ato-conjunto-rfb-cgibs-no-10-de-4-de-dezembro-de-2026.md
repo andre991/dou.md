@@ -1,16 +1,22 @@
 ---
-id: "52525153"
-id_materia: "24718610"
-titulo: "ATO CONJUNTO RFB/CGIBS Nº 10, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52525153"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO CONJUNTO RFB/CGIBS Nº 10, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Dispõe sobre a postergação do pagamento da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS devidos na importação de bens materiais em remessas internacionais em que seja aplicado o Regime de Tributação Simplificada - RTS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525153"
+id_materia: "24718610"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "36"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Dispõe sobre a postergação do pagamento da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS devidos na importação de bens materiais em remessas internacionais em que seja aplicado o Regime de Tributação Simplificada - RTS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 07/12/2026
 

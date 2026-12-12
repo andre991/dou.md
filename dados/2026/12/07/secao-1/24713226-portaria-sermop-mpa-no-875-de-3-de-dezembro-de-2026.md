@@ -1,16 +1,22 @@
 ---
-id: "52512965"
-id_materia: "24713226"
-titulo: "PORTARIA SERMOP/MPA Nº 875, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52512965"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 875, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Suspende, pelo prazo de 30 (trinta) dias corridos, a Autorização de Pesca da embarcação de pesca RAYARA II, inscrita no Registro Geral da Atividade Pesqueira nº BA-0002344-4, com início em 1º de maio de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512965"
+id_materia: "24713226"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "139"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Suspende, pelo prazo de 30 (trinta) dias corridos, a Autorização de Pesca da embarcação de pesca RAYARA II, inscrita no Registro Geral da Atividade Pesqueira nº BA-0002344-4, com início em 1º de maio de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52482098"
-id_materia: "24696194"
-titulo: "EXTRATO DE TERMO DE FOMENTO"
+id: "dou:52482098"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO DE FOMENTO"
+data: "2026-12-03"
+orgao: "Ministério das Mulheres/Secretaria Executiva/Coordenação-Geral de Gestão e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482098"
+id_materia: "24696194"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "168"
-orgao: "Ministério das Mulheres/Secretaria Executiva/Coordenação-Geral de Gestão e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 03/12/2026
 

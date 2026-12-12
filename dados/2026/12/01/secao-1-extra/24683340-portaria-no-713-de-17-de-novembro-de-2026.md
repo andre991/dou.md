@@ -1,16 +1,22 @@
 ---
-id: "52425563"
-id_materia: "24683340"
-titulo: "PORTARIA Nº 713, DE 17 DE NOVEMBRO DE 2026"
+id: "dou:52425563"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 713, DE 17 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
+resumo: "Dispõe sobre o regulamento administrativo de fiscalização do Inmetro no âmbito do comércio eletrônico."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425563"
+id_materia: "24683340"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "6"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
 ementa: "Dispõe sobre o regulamento administrativo de fiscalização do Inmetro no âmbito do comércio eletrônico."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

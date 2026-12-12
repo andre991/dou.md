@@ -1,15 +1,20 @@
 ---
-id: "52441504"
-id_materia: "24685411"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52441504"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Petrolina - PE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441504"
+id_materia: "24685411"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "144"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Representação de Filial Negócio Governo Petrolina - PE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=144"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

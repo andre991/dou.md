@@ -1,15 +1,20 @@
 ---
-id: "52507853"
-id_materia: "24712442"
-titulo: "SOLUÇÃO DE CONSULTA Nº 225, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52507853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 225, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=64"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507853"
+id_materia: "24712442"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "64"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=64"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 04/12/2026
 

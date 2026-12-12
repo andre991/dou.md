@@ -1,15 +1,20 @@
 ---
-id: "52462853"
-id_materia: "24655697"
-titulo: "DECISÃO Nº 81 DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52462853"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 81 DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação do Serviço Nacional de Proteção de Cultivares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462853"
+id_materia: "24655697"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "12"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação do Serviço Nacional de Proteção de Cultivares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52606141"
-id_materia: "24730944"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52606141"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606141"
+id_materia: "24730944"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "272"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

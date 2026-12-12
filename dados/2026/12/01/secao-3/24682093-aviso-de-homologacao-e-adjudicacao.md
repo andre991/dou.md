@@ -1,15 +1,20 @@
 ---
-id: "52423679"
-id_materia: "24682093"
-titulo: "Aviso de Homologação e Adjudicação"
+id: "dou:52423679"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Homologação e Adjudicação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jardim"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423679"
+id_materia: "24682093"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "171"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Jardim"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

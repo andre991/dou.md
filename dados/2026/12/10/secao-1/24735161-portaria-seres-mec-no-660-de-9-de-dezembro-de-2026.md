@@ -1,15 +1,20 @@
 ---
-id: "52590831"
-id_materia: "24735161"
-titulo: "Portaria SERES/MEC Nº 660, DE 9 DE dEZEMBRO DE 2026"
+id: "dou:52590831"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SERES/MEC Nº 660, DE 9 DE dEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590831"
+id_materia: "24735161"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "79"
-orgao: "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

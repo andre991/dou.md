@@ -1,15 +1,20 @@
 ---
-id: "52588289"
-id_materia: "24734279"
-titulo: "Retificação"
+id: "dou:52588289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificação"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588289"
+id_materia: "24734279"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "34"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

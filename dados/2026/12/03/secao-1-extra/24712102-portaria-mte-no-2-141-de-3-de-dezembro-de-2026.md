@@ -1,16 +1,22 @@
 ---
-id: "52504650"
-id_materia: "24712102"
-titulo: "PORTARIA /MTE Nº 2.141, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52504650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA /MTE Nº 2.141, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+resumo: "Dispõe sobre a aplicação das regras de duração do trabalho e de repouso semanal aos regimes especiais de jornada e sobre a fruição dos repousos semanais remunerados dos trabalhadores em regime de permanência fora da base contratual ou domicílio, nos termos da Emenda Constitucional nº 141, de 16 de outubro de 2026, e dos arts. 4º e 6º do Decreto nº 13.173, de 19 de novembro de 2026, e altera o Anexo II da Norma Regulamentadora nº 17 - Ergonomia e a Portaria MTE nº 2.041, de 19 de novembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504650"
+id_materia: "24712102"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "114"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 ementa: "Dispõe sobre a aplicação das regras de duração do trabalho e de repouso semanal aos regimes especiais de jornada e sobre a fruição dos repousos semanais remunerados dos trabalhadores em regime de permanência fora da base contratual ou domicílio, nos termos da Emenda Constitucional nº 141, de 16 de outubro de 2026, e dos arts. 4º e 6º do Decreto nº 13.173, de 19 de novembro de 2026, e altera o Anexo II da Norma Regulamentadora nº 17 - Ergonomia e a Portaria MTE nº 2.041, de 19 de novembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

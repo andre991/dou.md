@@ -1,15 +1,20 @@
 ---
-id: "52463919"
-id_materia: "24673787"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52463919"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-03"
+orgao: "Ineditoriais/Federação Nacional dos Clubes Esportivos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463919"
+id_materia: "24673787"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "216"
-orgao: "Ineditoriais/Federação Nacional dos Clubes Esportivos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 03/12/2026
 

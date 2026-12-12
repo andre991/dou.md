@@ -1,15 +1,20 @@
 ---
-id: "52578511"
-id_materia: "24730864"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52578511"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578511"
+id_materia: "24730864"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "68"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=68"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

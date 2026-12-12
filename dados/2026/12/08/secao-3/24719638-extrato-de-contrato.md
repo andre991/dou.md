@@ -1,15 +1,20 @@
 ---
-id: "52539616"
-id_materia: "24719638"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52539616"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Nerópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539616"
+id_materia: "24719638"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "208"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Nerópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

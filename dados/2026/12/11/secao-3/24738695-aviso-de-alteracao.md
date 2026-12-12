@@ -1,15 +1,20 @@
 ---
-id: "52611646"
-id_materia: "24738695"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52611646"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Barcarena"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611646"
+id_materia: "24738695"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "253"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Barcarena"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52570260"
-id_materia: "24726827"
-titulo: "EXTRATO DE CONTRATO Nº 74/2026 - UASG 154049"
+id: "dou:52570260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 74/2026 - UASG 154049"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570260"
+id_materia: "24726827"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "149"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

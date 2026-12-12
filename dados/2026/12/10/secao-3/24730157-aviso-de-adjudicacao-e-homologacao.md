@@ -1,15 +1,20 @@
 ---
-id: "52585952"
-id_materia: "24730157"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52585952"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Serranópolis de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=220"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585952"
+id_materia: "24730157"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "220"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Serranópolis de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=220"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

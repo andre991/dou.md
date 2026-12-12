@@ -1,15 +1,20 @@
 ---
-id: "52480708"
-id_materia: "24692229"
-titulo: "EXTRATO DE CONTRATO Nº 64/2026 - UASG 765720"
+id: "dou:52480708"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 64/2026 - UASG 765720"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Hospital Naval Marcílio Dias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480708"
+id_materia: "24692229"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "36"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Diretoria de Saúde/Hospital Naval Marcílio Dias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

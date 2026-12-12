@@ -1,15 +1,20 @@
 ---
-id: "52612156"
-id_materia: "24743190"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52612156"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE CONTRATOS/Seção de Gestão de Contratos de Serviços Continuados e Obras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612156"
+id_materia: "24743190"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "181"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de São Paulo/Diretoria-Geral/Secretaria de Administração/COORDENADORIA DE CONTRATOS/Seção de Gestão de Contratos de Serviços Continuados e Obras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

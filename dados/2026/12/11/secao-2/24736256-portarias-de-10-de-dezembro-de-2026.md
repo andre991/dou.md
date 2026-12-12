@@ -1,15 +1,20 @@
 ---
-id: "52604368"
-id_materia: "24736256"
-titulo: "PORTARIAS DE 10 de DEZEMBRO DE 2026"
+id: "dou:52604368"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 10 de DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604368"
+id_materia: "24736256"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "46"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

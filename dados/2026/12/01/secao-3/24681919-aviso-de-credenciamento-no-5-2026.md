@@ -1,15 +1,20 @@
 ---
-id: "52422016"
-id_materia: "24681919"
-titulo: "AVISO DE  CREDENCIAMENTO Nº 5/2026"
+id: "dou:52422016"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE  CREDENCIAMENTO Nº 5/2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=130"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422016"
+id_materia: "24681919"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "130"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=130"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 01/12/2026
 

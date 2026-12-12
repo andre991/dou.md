@@ -1,15 +1,20 @@
 ---
-id: "52447813"
-id_materia: "24689884"
-titulo: "PORTARIA SECADI/MEC Nº 108, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52447813"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECADI/MEC Nº 108, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447813"
+id_materia: "24689884"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "16"
-orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

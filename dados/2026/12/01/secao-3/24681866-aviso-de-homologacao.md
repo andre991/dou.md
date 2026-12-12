@@ -1,15 +1,20 @@
 ---
-id: "52422031"
-id_materia: "24681866"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52422031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422031"
+id_materia: "24681866"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "47"
-orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 01/12/2026
 

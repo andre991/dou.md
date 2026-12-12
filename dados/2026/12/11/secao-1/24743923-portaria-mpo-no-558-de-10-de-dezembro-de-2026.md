@@ -1,16 +1,22 @@
 ---
-id: "52613989"
-id_materia: "24743923"
-titulo: "PORTARIA/MPO Nº 558, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52613989"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA/MPO Nº 558, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Modifica fontes de recursos constantes do Orçamento Fiscal da União, no âmbito dos Ministérios da Ciência, Tecnologia e Inovação; e de Minas e Energia; e das Operações Oficiais de Crédito."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613989"
+id_materia: "24743923"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Modifica fontes de recursos constantes do Orçamento Fiscal da União, no âmbito dos Ministérios da Ciência, Tecnologia e Inovação; e de Minas e Energia; e das Operações Oficiais de Crédito."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

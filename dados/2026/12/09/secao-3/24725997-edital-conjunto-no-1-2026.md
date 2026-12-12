@@ -1,15 +1,20 @@
 ---
-id: "52561413"
-id_materia: "24725997"
-titulo: "EDITAL CONJUNTO Nº 1/2026"
+id: "dou:52561413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL CONJUNTO Nº 1/2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=147"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561413"
+id_materia: "24725997"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "147"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=147"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

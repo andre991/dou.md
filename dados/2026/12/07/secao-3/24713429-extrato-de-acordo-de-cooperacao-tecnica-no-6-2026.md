@@ -1,15 +1,20 @@
 ---
-id: "52513565"
-id_materia: "24713429"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 6/2026"
+id: "dou:52513565"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 6/2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional da Política de Cuidados e Família"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513565"
+id_materia: "24713429"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "31"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional da Política de Cuidados e Família"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

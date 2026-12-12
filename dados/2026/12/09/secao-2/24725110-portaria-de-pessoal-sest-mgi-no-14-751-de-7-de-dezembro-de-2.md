@@ -1,15 +1,20 @@
 ---
-id: "52558977"
-id_materia: "24725110"
-titulo: "PORTARIA DE PESSOAL SEST/MGI Nº 14.751, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52558977"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SEST/MGI Nº 14.751, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558977"
+id_materia: "24725110"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "33"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Coordenação e Governança das Empresas Estatais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

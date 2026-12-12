@@ -1,15 +1,20 @@
 ---
-id: "52519698"
-id_materia: "24701248"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 15/2026"
+id: "dou:52519698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 15/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519698"
+id_materia: "24701248"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "206"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 07/12/2026
 

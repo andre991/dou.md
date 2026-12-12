@@ -1,15 +1,20 @@
 ---
-id: "52480995"
-id_materia: "24693027"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 070008"
+id: "dou:52480995"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 6/2026 - UASG 070008"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio Grande do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480995"
+id_materia: "24693027"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "206"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio Grande do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52484275"
-id_materia: "24691544"
-titulo: "EXTRATO DE CREDENCIAMENTO Nº 31/2026 - UASG 070027"
+id: "dou:52484275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Credenciamento"
+titulo: "EXTRATO DE CREDENCIAMENTO Nº 31/2026 - UASG 070027"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52484275"
+id_materia: "24691544"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "207"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Credenciamento — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52441899"
-id_materia: "24685870"
-titulo: "PORTARIA CFBio Nº 715, de 27 DE NOVEMBRO DE 2026"
+id: "dou:52441899"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CFBio Nº 715, de 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Biologia"
+resumo: "Institui o calendário eleitoral destinado ao processo de eleição e posse dos Conselheiros do Conselho Regional de Biologia da 2ª Região - CRBio-02, para o mandato de 11 de julho de 2027 a 10 de julho de 2031."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441899"
+id_materia: "24685870"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "247"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Biologia"
 ementa: "Institui o calendário eleitoral destinado ao processo de eleição e posse dos Conselheiros do Conselho Regional de Biologia da 2ª Região - CRBio-02, para o mandato de 11 de julho de 2027 a 10 de julho de 2031."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

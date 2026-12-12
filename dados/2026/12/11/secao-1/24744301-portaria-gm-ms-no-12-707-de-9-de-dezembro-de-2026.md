@@ -1,16 +1,22 @@
 ---
-id: "52618315"
-id_materia: "24744301"
-titulo: "Portaria GM/MS Nº 12.707, DE 9 DE dezembro DE 2026"
+id: "dou:52618315"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.707, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Divinópolis (Macro Oeste) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do estado de Minas Gerais."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618315"
+id_materia: "24744301"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "175"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Divinópolis (Macro Oeste) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do estado de Minas Gerais."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498494"
-id_materia: "24702308"
-titulo: "PORTARIA GABAER Nº 1.788/GC1, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52498494"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABAER Nº 1.788/GC1, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498494"
+id_materia: "24702308"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "8"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

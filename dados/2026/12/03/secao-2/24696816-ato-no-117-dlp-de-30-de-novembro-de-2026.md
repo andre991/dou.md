@@ -1,15 +1,20 @@
 ---
-id: "52474650"
-id_materia: "24696816"
-titulo: "ATO Nº 117 - DLP, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52474650"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO Nº 117 - DLP, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474650"
+id_materia: "24696816"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "59"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 15ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

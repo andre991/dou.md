@@ -1,16 +1,22 @@
 ---
-id: "52513283"
-id_materia: "24713374"
-titulo: "RESOLUÇÃO PRO-REG Nº 2, DE 3 DE DEZEMBRO de 2026"
+id: "dou:52513283"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO PRO-REG Nº 2, DE 3 DE DEZEMBRO de 2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Comitê Gestor do Programa de Fortalecimento da Capacidade Institucional para Gestão em Regulação - PRO-REG"
+resumo: "Aprova o Plano de Ações 2027-2030 da Estratégia Nacional de Melhoria Regulatória, no âmbito do Programa de Fortalecimento da Capacidade Institucional para Gestão em Regulação - PRO-REG."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513283"
+id_materia: "24713374"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "13"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Comitê Gestor do Programa de Fortalecimento da Capacidade Institucional para Gestão em Regulação - PRO-REG"
 ementa: "Aprova o Plano de Ações 2027-2030 da Estratégia Nacional de Melhoria Regulatória, no âmbito do Programa de Fortalecimento da Capacidade Institucional para Gestão em Regulação - PRO-REG."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

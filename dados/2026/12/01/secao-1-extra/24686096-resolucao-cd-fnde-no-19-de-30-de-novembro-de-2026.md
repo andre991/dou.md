@@ -1,16 +1,22 @@
 ---
-id: "52439156"
-id_materia: "24686096"
-titulo: "RESOLUÇÃO CD/FNDE Nº 19, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52439156"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CD/FNDE Nº 19, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo"
+resumo: "Altera a Resolução CD/FNDE nº 4, de 26 de fevereiro de 2026, para estabelecer o marco inicial da contagem dos mandatos para fins de reeleição consecutiva do Presidente e do Vice-Presidente do Conselho de Alimentação Escolar - CAE."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439156"
+id_materia: "24686096"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "8"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo"
 ementa: "Altera a Resolução CD/FNDE nº 4, de 26 de fevereiro de 2026, para estabelecer o marco inicial da contagem dos mandatos para fins de reeleição consecutiva do Presidente e do Vice-Presidente do Conselho de Alimentação Escolar - CAE."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

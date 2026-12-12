@@ -1,15 +1,20 @@
 ---
-id: "52466047"
-id_materia: "24692810"
-titulo: "RETIFICAÇÃO"
+id: "dou:52466047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Atos do Poder Executivo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466047"
+id_materia: "24692810"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-A"
 pagina: "6"
-orgao: "Atos do Poder Executivo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=600&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

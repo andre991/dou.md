@@ -1,16 +1,22 @@
 ---
-id: "52471584"
-id_materia: "24695584"
-titulo: "PORTARIA SERMOP/MPA Nº 864, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471584"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 864, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca ANTONIO I, na modalidade de permissionamento com método de de emalhe costeiro de superfície, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca ANTONIO I, inscrita no Registro Geral da Atividade Pesqueira sob o nº RN-0031545-4, na modalidade de permissionamento de coleta embarcada de ovas de peixe-voador."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471584"
+id_materia: "24695584"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "176"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
 ementa: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca ANTONIO I, na modalidade de permissionamento com método de de emalhe costeiro de superfície, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca ANTONIO I, inscrita no Registro Geral da Atividade Pesqueira sob o nº RN-0031545-4, na modalidade de permissionamento de coleta embarcada de ovas de peixe-voador."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

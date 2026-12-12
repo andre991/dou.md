@@ -1,15 +1,20 @@
 ---
-id: "52415935"
-id_materia: "24679567"
-titulo: "PORTARIA MIDR N° 4.151, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52415935"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MIDR N° 4.151, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva/Diretoria de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52415935"
+id_materia: "24679567"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "50"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Executiva/Diretoria de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

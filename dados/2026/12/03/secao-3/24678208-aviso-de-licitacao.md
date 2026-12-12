@@ -1,15 +1,20 @@
 ---
-id: "52463658"
-id_materia: "24678208"
-titulo: "aviso de licitação"
+id: "dou:52463658"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "aviso de licitação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE CAMBORIÚ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=291"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463658"
+id_materia: "24678208"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "291"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE CAMBORIÚ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=291"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52611490"
-id_materia: "24742858"
-titulo: "Aviso de Chamada Pública Nº 2026.12.10.1 - AGF"
+id: "dou:52611490"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 2026.12.10.1 - AGF"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Assaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611490"
+id_materia: "24742858"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "227"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Assaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 11/12/2026
 

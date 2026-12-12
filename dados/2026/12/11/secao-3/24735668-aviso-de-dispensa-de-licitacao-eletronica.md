@@ -1,15 +1,20 @@
 ---
-id: "52602525"
-id_materia: "24735668"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA"
+id: "dou:52602525"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal  de Rio das Ostras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602525"
+id_materia: "24735668"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "280"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal  de Rio das Ostras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

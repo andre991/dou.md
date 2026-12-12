@@ -1,15 +1,20 @@
 ---
-id: "52544771"
-id_materia: "24723145"
-titulo: "Retificações"
+id: "dou:52544771"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificações"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544771"
+id_materia: "24723145"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "19"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 08/12/2026
 

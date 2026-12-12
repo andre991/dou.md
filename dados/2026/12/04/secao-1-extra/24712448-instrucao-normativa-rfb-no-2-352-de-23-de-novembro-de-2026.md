@@ -1,16 +1,22 @@
 ---
-id: "52507886"
-id_materia: "24712448"
-titulo: "INSTRUÇÃO NORMATIVA RFB Nº 2.352, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52507886"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA RFB Nº 2.352, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Dispõe sobre os procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção aplicáveis a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela Secretaria Especial da Receita Federal do Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507886"
+id_materia: "24712448"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "11"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Dispõe sobre os procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção aplicáveis a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela Secretaria Especial da Receita Federal do Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 04/12/2026
 

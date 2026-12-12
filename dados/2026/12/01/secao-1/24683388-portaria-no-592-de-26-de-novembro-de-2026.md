@@ -1,16 +1,22 @@
 ---
-id: "52426071"
-id_materia: "24683388"
-titulo: "PORTARIA Nº 592, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52426071"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 592, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa"
+resumo: "Divulga O Resultado Final do Procedimento Estabelecido Na Portaria Incra nº 563/2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426071"
+id_materia: "24683388"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "119"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Diretoria de Gestão Administrativa"
 ementa: "Divulga O Resultado Final do Procedimento Estabelecido Na Portaria Incra nº 563/2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52488731"
-id_materia: "24679856"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52488731"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-04"
+orgao: "Ineditoriais/Fundação Educacional de Criciúma"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488731"
+id_materia: "24679856"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "179"
-orgao: "Ineditoriais/Fundação Educacional de Criciúma"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 04/12/2026
 

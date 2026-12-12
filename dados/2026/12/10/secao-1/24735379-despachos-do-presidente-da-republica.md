@@ -1,15 +1,20 @@
 ---
-id: "52598314"
-id_materia: "24735379"
-titulo: "DESPACHOS DO PRESIDENTE DA REPÚBLICA"
+id: "dou:52598314"
+fonte: "dou"
+categoria: "ato"
 tipo: "Mensagem"
+titulo: "DESPACHOS DO PRESIDENTE DA REPÚBLICA"
+data: "2026-12-10"
+orgao: "Presidência da República/Despachos do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598314"
+id_materia: "24735379"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "5"
-orgao: "Presidência da República/Despachos do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Mensagem — DOU 10/12/2026
 

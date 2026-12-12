@@ -1,15 +1,20 @@
 ---
-id: "52482761"
-id_materia: "24695201"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52482761"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Rescisão"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ourilândia do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482761"
+id_materia: "24695201"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "264"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Ourilândia do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Rescisão — DOU 03/12/2026
 

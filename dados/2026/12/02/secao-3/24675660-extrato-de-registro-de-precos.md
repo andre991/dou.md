@@ -1,15 +1,20 @@
 ---
-id: "52435733"
-id_materia: "24675660"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52435733"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Palotina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52435733"
+id_materia: "24675660"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "292"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Palotina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=292"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 02/12/2026
 

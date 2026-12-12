@@ -1,15 +1,20 @@
 ---
-id: "52445683"
-id_materia: "24687872"
-titulo: "extratos de registro de preços"
+id: "dou:52445683"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "extratos de registro de preços"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Gonçalo do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=275"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445683"
+id_materia: "24687872"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "275"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Gonçalo do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=275"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 02/12/2026
 

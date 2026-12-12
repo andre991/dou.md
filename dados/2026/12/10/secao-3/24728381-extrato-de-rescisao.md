@@ -1,15 +1,20 @@
 ---
-id: "52578343"
-id_materia: "24728381"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52578343"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578343"
+id_materia: "24728381"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "216"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Leopoldina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

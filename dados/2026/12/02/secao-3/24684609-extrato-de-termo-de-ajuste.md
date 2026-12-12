@@ -1,15 +1,20 @@
 ---
-id: "52436783"
-id_materia: "24684609"
-titulo: "EXTRATO DE TERMO DE AJUSTE"
+id: "dou:52436783"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ajuste"
+titulo: "EXTRATO DE TERMO DE AJUSTE"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Traumatologia e Ortopedia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=183"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436783"
+id_materia: "24684609"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "183"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Traumatologia e Ortopedia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=183"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ajuste — DOU 02/12/2026
 

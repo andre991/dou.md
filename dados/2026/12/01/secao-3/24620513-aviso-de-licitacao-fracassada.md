@@ -1,15 +1,20 @@
 ---
-id: "52420618"
-id_materia: "24620513"
-titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+id: "dou:52420618"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Fracassada"
+titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420618"
+id_materia: "24620513"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "227"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Fracassada — DOU 01/12/2026
 

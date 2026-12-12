@@ -1,15 +1,20 @@
 ---
-id: "52420807"
-id_materia: "24681341"
-titulo: "EXTRATO DO CONTRATO"
+id: "dou:52420807"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Tanque do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420807"
+id_materia: "24681341"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "213"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Tanque do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

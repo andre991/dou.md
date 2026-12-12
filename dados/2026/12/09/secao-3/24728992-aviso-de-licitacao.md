@@ -1,15 +1,20 @@
 ---
-id: "52568241"
-id_materia: "24728992"
-titulo: "aviso de licitação"
+id: "dou:52568241"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "aviso de licitação"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ÁGUAS LINDAS DE GOIÁS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568241"
+id_materia: "24728992"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "253"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ÁGUAS LINDAS DE GOIÁS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

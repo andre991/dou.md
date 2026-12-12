@@ -1,15 +1,20 @@
 ---
-id: "52479864"
-id_materia: "24692880"
-titulo: "EXTRATO DE CONTRATO Nº 96/2026 - UASG 153164"
+id: "dou:52479864"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 96/2026 - UASG 153164"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=106"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479864"
+id_materia: "24692880"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "106"
-orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=106"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

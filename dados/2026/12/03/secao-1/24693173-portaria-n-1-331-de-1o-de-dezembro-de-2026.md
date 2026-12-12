@@ -1,16 +1,22 @@
 ---
-id: "52466767"
-id_materia: "24693173"
-titulo: "PORTARIA N° 1.331, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52466767"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.331, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria"
+resumo: "Institui o Grupo de Trabalho para Estruturação de Dados em Submissão de Registros e Mudanças Pós-registro de Medicamentos e Produtos Biológicos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466767"
+id_materia: "24693173"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "233"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria"
 ementa: "Institui o Grupo de Trabalho para Estruturação de Dados em Submissão de Registros e Mudanças Pós-registro de Medicamentos e Produtos Biológicos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

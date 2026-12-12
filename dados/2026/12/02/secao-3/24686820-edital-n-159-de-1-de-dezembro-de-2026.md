@@ -1,15 +1,20 @@
 ---
-id: "52441695"
-id_materia: "24686820"
-titulo: "EDITAL N° 159, DE 1° DE DEZEMBRO DE 2026"
+id: "dou:52441695"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL N° 159, DE 1° DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Assis Chateaubriand"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441695"
+id_materia: "24686820"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "76"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Campus Assis Chateaubriand"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52551421"
-id_materia: "24719645"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52551421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério das Mulheres/Secretaria Executiva/Coordenação-Geral de Gestão e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551421"
+id_materia: "24719645"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "132"
-orgao: "Ministério das Mulheres/Secretaria Executiva/Coordenação-Geral de Gestão e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 08/12/2026
 

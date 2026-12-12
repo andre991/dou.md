@@ -1,15 +1,20 @@
 ---
-id: "52543022"
-id_materia: "24721989"
-titulo: "Extrato De Contrato Nº 203/2026"
+id: "dou:52543022"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Extrato De Contrato Nº 203/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Montividiu do Norte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543022"
+id_materia: "24721989"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "208"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Montividiu do Norte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

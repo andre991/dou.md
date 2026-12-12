@@ -1,15 +1,20 @@
 ---
-id: "52499103"
-id_materia: "24701516"
-titulo: "Taviso DE INEXIGIBILIDADE DE LICITAÇÃO Nº 49/2026"
+id: "dou:52499103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "Taviso DE INEXIGIBILIDADE DE LICITAÇÃO Nº 49/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Touros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499103"
+id_materia: "24701516"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "244"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Touros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 04/12/2026
 

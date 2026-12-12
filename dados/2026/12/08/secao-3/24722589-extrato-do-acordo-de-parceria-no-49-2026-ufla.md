@@ -1,15 +1,20 @@
 ---
-id: "52543493"
-id_materia: "24722589"
-titulo: "EXTRATO DO ACORDO DE PARCERIA Nº 49/2026-UFLA"
+id: "dou:52543493"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO ACORDO DE PARCERIA Nº 49/2026-UFLA"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Lavras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543493"
+id_materia: "24722589"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "59"
-orgao: "Ministério da Educação/Universidade Federal de Lavras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

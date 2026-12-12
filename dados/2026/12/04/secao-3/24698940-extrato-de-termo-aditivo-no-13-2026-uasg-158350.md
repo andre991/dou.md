@@ -1,15 +1,20 @@
 ---
-id: "52507059"
-id_materia: "24698940"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 13/2026 - UASG 158350"
+id: "dou:52507059"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 13/2026 - UASG 158350"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Roraima/Campus Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507059"
+id_materia: "24698940"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "59"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Roraima/Campus Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=59"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

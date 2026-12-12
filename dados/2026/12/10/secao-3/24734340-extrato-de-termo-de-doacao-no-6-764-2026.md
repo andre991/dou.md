@@ -1,15 +1,20 @@
 ---
-id: "52588568"
-id_materia: "24734340"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 6.764/2026"
+id: "dou:52588568"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 6.764/2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588568"
+id_materia: "24734340"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "146"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 10/12/2026
 

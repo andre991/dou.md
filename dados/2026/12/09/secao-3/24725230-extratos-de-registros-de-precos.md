@@ -1,15 +1,20 @@
 ---
-id: "52562121"
-id_materia: "24725230"
-titulo: "EXTRATOS  DE REGISTROS DE PREÇOS"
+id: "dou:52562121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATOS  DE REGISTROS DE PREÇOS"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Ananás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=295"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562121"
+id_materia: "24725230"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "295"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Ananás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=295"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 09/12/2026
 

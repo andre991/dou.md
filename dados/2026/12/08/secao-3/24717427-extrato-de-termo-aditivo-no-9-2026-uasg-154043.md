@@ -1,15 +1,20 @@
 ---
-id: "52549570"
-id_materia: "24717427"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 154043"
+id: "dou:52549570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 9/2026 - UASG 154043"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549570"
+id_materia: "24717427"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "93"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

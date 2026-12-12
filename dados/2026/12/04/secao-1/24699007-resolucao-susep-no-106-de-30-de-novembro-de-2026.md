@@ -1,16 +1,22 @@
 ---
-id: "52491353"
-id_materia: "24699007"
-titulo: "RESOLUÇÃO SUSEP Nº 106, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52491353"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO SUSEP Nº 106, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Revoga as Circulares Susep n° 645, de 18 de outubro de 2021, e n° 547, de 23 de fevereiro de 2017."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491353"
+id_materia: "24699007"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "67"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Revoga as Circulares Susep n° 645, de 18 de outubro de 2021, e n° 547, de 23 de fevereiro de 2017."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

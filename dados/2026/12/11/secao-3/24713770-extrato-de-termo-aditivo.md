@@ -1,15 +1,20 @@
 ---
-id: "52607410"
-id_materia: "24713770"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52607410"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Alegre dos Parecis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607410"
+id_materia: "24713770"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "280"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Alegre dos Parecis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=280"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

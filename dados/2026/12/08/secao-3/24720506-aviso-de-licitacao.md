@@ -1,15 +1,20 @@
 ---
-id: "52548850"
-id_materia: "24720506"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52548850"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Centro de Intendência da Marinha em Niterói"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548850"
+id_materia: "24720506"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/Comando em Chefe da Esquadra/Centro de Intendência da Marinha em Niterói"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 08/12/2026
 

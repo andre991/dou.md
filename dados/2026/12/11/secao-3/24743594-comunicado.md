@@ -1,15 +1,20 @@
 ---
-id: "52612927"
-id_materia: "24743594"
-titulo: "COMUNICADO"
+id: "dou:52612927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "COMUNICADO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE NOVA BANDEIRANTES"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612927"
+id_materia: "24743594"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "238"
-orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE NOVA BANDEIRANTES"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

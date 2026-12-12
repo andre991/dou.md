@@ -1,15 +1,20 @@
 ---
-id: "52578379"
-id_materia: "24727373"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52578379"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itamaraju"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=193"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578379"
+id_materia: "24727373"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "193"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itamaraju"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=193"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

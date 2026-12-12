@@ -1,15 +1,20 @@
 ---
-id: "52496765"
-id_materia: "24701612"
-titulo: "AVISO DE CONSULTA E AUDIÊNCIA PÚBLICA Nº 31/2026"
+id: "dou:52496765"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Audiência Pública"
+titulo: "AVISO DE CONSULTA E AUDIÊNCIA PÚBLICA Nº 31/2026"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496765"
+id_materia: "24701612"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "128"
-orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Audiência Pública — DOU 04/12/2026
 

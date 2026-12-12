@@ -1,15 +1,20 @@
 ---
-id: "52498794"
-id_materia: "24702471"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52498794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498794"
+id_materia: "24702471"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "151"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

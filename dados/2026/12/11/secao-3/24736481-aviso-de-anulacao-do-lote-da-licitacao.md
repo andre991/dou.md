@@ -1,15 +1,20 @@
 ---
-id: "52605718"
-id_materia: "24736481"
-titulo: "AVISO DE ANULAÇÃO DO LOTE DA LICITAÇÃO"
+id: "dou:52605718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO DO LOTE DA LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE PARAÍSO DAS ÁGUAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605718"
+id_materia: "24736481"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "240"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/PREFEITURA MUNICIPAL DE PARAÍSO DAS ÁGUAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 11/12/2026
 

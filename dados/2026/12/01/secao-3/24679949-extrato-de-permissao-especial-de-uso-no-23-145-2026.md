@@ -1,15 +1,20 @@
 ---
-id: "52417022"
-id_materia: "24679949"
-titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 23-145/2026"
+id: "dou:52417022"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE PERMISSÃO ESPECIAL DE USO Nº 23-145/2026"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=134"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52417022"
+id_materia: "24679949"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "134"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em Minas Gerais/Serviço 2-SRE-MG"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=134"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

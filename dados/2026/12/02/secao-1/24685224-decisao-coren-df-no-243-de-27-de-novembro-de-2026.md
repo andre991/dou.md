@@ -1,16 +1,22 @@
 ---
-id: "52438880"
-id_materia: "24685224"
-titulo: "DECISÃO COREN-DF Nº 243, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52438880"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO COREN-DF Nº 243, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Distrito Federal"
+resumo: "Homologa o Processo Eleitoral para composição do Plenário do Conselho Regional de Enfermagem do Distrito Federal, Coren-DF, referente ao triênio 2027/2029, e dá outras providências"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438880"
+id_materia: "24685224"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "248"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enfermagem do Distrito Federal"
 ementa: "Homologa o Processo Eleitoral para composição do Plenário do Conselho Regional de Enfermagem do Distrito Federal, Coren-DF, referente ao triênio 2027/2029, e dá outras providências"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 02/12/2026
 

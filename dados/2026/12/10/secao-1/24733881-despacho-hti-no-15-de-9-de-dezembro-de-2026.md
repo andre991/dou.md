@@ -1,15 +1,20 @@
 ---
-id: "52587440"
-id_materia: "24733881"
-titulo: "DESPACHO HTI Nº 15, de 9 de dezembro de 2026"
+id: "dou:52587440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO HTI Nº 15, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587440"
+id_materia: "24733881"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "129"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Outorgas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

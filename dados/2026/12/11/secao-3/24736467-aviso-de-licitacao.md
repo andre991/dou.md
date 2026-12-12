@@ -1,15 +1,20 @@
 ---
-id: "52602639"
-id_materia: "24736467"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52602639"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-RDC Eletrônico"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Biritinga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=220"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602639"
+id_materia: "24736467"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "220"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Biritinga"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=220"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-RDC Eletrônico — DOU 11/12/2026
 

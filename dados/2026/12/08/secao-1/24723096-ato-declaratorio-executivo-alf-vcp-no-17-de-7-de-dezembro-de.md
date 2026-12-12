@@ -1,16 +1,22 @@
 ---
-id: "52544636"
-id_materia: "24723096"
-titulo: "ATO DECLARATÓRIO EXECUTIVO alf/vcp Nº 17, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52544636"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO alf/vcp Nº 17, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de Viracopos"
+resumo: "Cancela e inclui inscrições no Registro de Despachantes Aduaneiros e no Registro de Ajudantes de Despachantes Aduaneiros."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544636"
+id_materia: "24723096"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "93"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de Viracopos"
 ementa: "Cancela e inclui inscrições no Registro de Despachantes Aduaneiros e no Registro de Ajudantes de Despachantes Aduaneiros."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=93"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 08/12/2026
 

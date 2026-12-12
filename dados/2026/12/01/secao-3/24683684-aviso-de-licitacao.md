@@ -1,15 +1,20 @@
 ---
-id: "52426698"
-id_materia: "24683684"
-titulo: "Aviso de Licitação"
+id: "dou:52426698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Aviso de Licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426698"
+id_materia: "24683684"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "163"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Coari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 01/12/2026
 

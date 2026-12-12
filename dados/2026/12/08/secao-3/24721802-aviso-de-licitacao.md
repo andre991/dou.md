@@ -1,15 +1,20 @@
 ---
-id: "52543175"
-id_materia: "24721802"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52543175"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Presidente Dutra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543175"
+id_materia: "24721802"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "199"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Presidente Dutra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

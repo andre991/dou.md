@@ -1,15 +1,20 @@
 ---
-id: "52539073"
-id_materia: "24720369"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52539073"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Roraima/Pró-Reitoria de Gestão de Pessoas e Desenvolvimento Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539073"
+id_materia: "24720369"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "43"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Roraima/Pró-Reitoria de Gestão de Pessoas e Desenvolvimento Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 08/12/2026
 

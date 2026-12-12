@@ -1,15 +1,20 @@
 ---
-id: "52612366"
-id_materia: "24743279"
-titulo: "PORTARIA SG/MPF Nº 1.298, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52612366"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SG/MPF Nº 1.298, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério Público da União/Ministério Público Federal/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612366"
+id_materia: "24743279"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "66"
-orgao: "Ministério Público da União/Ministério Público Federal/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

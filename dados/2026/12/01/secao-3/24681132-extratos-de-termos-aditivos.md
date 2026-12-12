@@ -1,15 +1,20 @@
 ---
-id: "52420177"
-id_materia: "24681132"
-titulo: "EXTRATOs DE TERMOs ADITIVOs"
+id: "dou:52420177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOs DE TERMOs ADITIVOs"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420177"
+id_materia: "24681132"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "45"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

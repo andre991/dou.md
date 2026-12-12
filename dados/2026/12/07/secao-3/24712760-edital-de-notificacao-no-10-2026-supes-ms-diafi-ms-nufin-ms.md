@@ -1,15 +1,20 @@
 ---
-id: "52510456"
-id_materia: "24712760"
-titulo: "Edital DE NOTIFICAÇÃO nº 10/2026 - Supes-MS/Diafi-MS/Nufin-MS/U-Arre-MS"
+id: "dou:52510456"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital DE NOTIFICAÇÃO nº 10/2026 - Supes-MS/Diafi-MS/Nufin-MS/U-Arre-MS"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510456"
+id_materia: "24712760"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "111"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 07/12/2026
 

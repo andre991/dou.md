@@ -1,15 +1,20 @@
 ---
-id: "52469401"
-id_materia: "24692471"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52469401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SANTANA DO ARAGUAIA/INSTITUTO DE PREVIDÊNCIA DO MUNICÍPIO DE SANTANA DO ARAGUAIA - PA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469401"
+id_materia: "24692471"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "267"
-orgao: "Prefeituras/Estado do Pará/PREFEITURA MUNICIPAL DE SANTANA DO ARAGUAIA/INSTITUTO DE PREVIDÊNCIA DO MUNICÍPIO DE SANTANA DO ARAGUAIA - PA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

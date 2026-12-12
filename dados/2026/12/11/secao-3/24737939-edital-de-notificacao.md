@@ -1,15 +1,20 @@
 ---
-id: "52609031"
-id_materia: "24737939"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52609031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Agência Nacional do Cinema/Superintendência de Fiscalização"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609031"
+id_materia: "24737939"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "12"
-orgao: "Ministério da Cultura/Agência Nacional do Cinema/Superintendência de Fiscalização"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

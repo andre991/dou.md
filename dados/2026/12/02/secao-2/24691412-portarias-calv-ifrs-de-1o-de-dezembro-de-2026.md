@@ -1,15 +1,20 @@
 ---
-id: "52451245"
-id_materia: "24691412"
-titulo: "Portarias CALV/IFRS  de 1º de Dezembro de 2026"
+id: "dou:52451245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portarias CALV/IFRS  de 1º de Dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Alvorada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451245"
+id_materia: "24691412"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "22"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Campus Alvorada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

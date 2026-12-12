@@ -1,15 +1,20 @@
 ---
-id: "52465774"
-id_materia: "24692412"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52465774"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Ipueira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465774"
+id_materia: "24692412"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "282"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Ipueira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

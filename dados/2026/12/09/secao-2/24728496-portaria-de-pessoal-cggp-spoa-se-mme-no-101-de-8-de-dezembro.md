@@ -1,15 +1,20 @@
 ---
-id: "52566965"
-id_materia: "24728496"
-titulo: "PORTARIA DE PESSOAL CGGP/SPOA/SE/MME Nº 101, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52566965"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL CGGP/SPOA/SE/MME Nº 101, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566965"
+id_materia: "24728496"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "47"
-orgao: "Ministério de Minas e Energia/Secretaria Executiva/Subsecretaria de Planejamento, Orçamento e Administração/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52472349"
-id_materia: "24695348"
-titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+id: "dou:52472349"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itaparica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472349"
+id_materia: "24695348"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "231"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Itaparica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 03/12/2026
 

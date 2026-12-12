@@ -1,15 +1,20 @@
 ---
-id: "52606474"
-id_materia: "24737534"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 34/2026 - UASG 135040"
+id: "dou:52606474"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 34/2026 - UASG 135040"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Hortaliças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606474"
+id_materia: "24737534"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Hortaliças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52492902"
-id_materia: "24699528"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52492902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Girau do Ponciano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=187"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492902"
+id_materia: "24699528"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "187"
-orgao: "Prefeituras/Estado de Alagoas/Prefeitura Municipal de Girau do Ponciano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=187"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

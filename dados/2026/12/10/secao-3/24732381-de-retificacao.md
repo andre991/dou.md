@@ -1,15 +1,20 @@
 ---
-id: "52591710"
-id_materia: "24732381"
-titulo: "DE RETIFICAÇÃO"
+id: "dou:52591710"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "DE RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Unidade Avançada de Administração e Finanças 2"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591710"
+id_materia: "24732381"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "131"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Diretoria de Planejamento, Administração e Logística/Unidade Avançada de Administração e Finanças 2"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

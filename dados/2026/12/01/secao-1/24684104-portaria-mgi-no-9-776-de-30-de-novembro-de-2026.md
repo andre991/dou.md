@@ -1,16 +1,22 @@
 ---
-id: "52428308"
-id_materia: "24684104"
-titulo: "Portaria MGI Nº 9.776, DE 30 DE novembro DE 2026"
+id: "dou:52428308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MGI Nº 9.776, DE 30 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
+resumo: "Autoriza a nomeação de pessoas candidatas aprovadas e não classificadas dentro do quantitativo de vagas originalmente previsto no concurso público para o provimento de cargos do Ministério da Gestão e da Inovação em Serviços Públicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428308"
+id_materia: "24684104"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra"
 ementa: "Autoriza a nomeação de pessoas candidatas aprovadas e não classificadas dentro do quantitativo de vagas originalmente previsto no concurso público para o provimento de cargos do Ministério da Gestão e da Inovação em Serviços Públicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

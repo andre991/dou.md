@@ -1,15 +1,20 @@
 ---
-id: "52563562"
-id_materia: "24720951"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 9/2026"
+id: "dou:52563562"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 9/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52563562"
+id_materia: "24720951"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "267"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Santana do Paraiso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 09/12/2026
 

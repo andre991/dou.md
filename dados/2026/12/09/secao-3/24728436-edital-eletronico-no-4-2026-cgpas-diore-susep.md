@@ -1,15 +1,20 @@
 ---
-id: "52566727"
-id_materia: "24728436"
-titulo: "EDITAL ELETRÔNICO Nº 4/2026/CGPAS/DIORE/SUSEP"
+id: "dou:52566727"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL ELETRÔNICO Nº 4/2026/CGPAS/DIORE/SUSEP"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Processos Administrativos Sancionadores"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=154"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566727"
+id_materia: "24728436"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "154"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Processos Administrativos Sancionadores"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=154"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498143"
-id_materia: "24702219"
-titulo: "Extrato de Acordo de Cooperação Técnica nº 39/2026"
+id: "dou:52498143"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "Extrato de Acordo de Cooperação Técnica nº 39/2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Pró-Reitoria de Extensão e Cultura/Diretoria de Cooperação e Sustentabilidade"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498143"
+id_materia: "24702219"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "60"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de São Paulo/Pró-Reitoria de Extensão e Cultura/Diretoria de Cooperação e Sustentabilidade"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 04/12/2026
 

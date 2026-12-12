@@ -1,15 +1,20 @@
 ---
-id: "52463264"
-id_materia: "24691758"
-titulo: "AVISO DE REGISTRO DE PREÇOS"
+id: "dou:52463264"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463264"
+id_materia: "24691758"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Ciência e Tecnologia Aeroespacial/Base Aérea de Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 03/12/2026
 

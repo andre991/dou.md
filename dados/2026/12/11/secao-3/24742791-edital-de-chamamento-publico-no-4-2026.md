@@ -1,15 +1,20 @@
 ---
-id: "52611121"
-id_materia: "24742791"
-titulo: "Edital de Chamamento Público nº 4/2026"
+id: "dou:52611121"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Edital de Chamamento Público nº 4/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611121"
+id_materia: "24742791"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "233"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

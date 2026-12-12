@@ -1,15 +1,20 @@
 ---
-id: "52618471"
-id_materia: "24744324"
-titulo: "Portaria GBR/UFRPE nº 1.320, de 9 de Dezembro de 2026"
+id: "dou:52618471"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GBR/UFRPE nº 1.320, de 9 de Dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618471"
+id_materia: "24744324"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "33"
-orgao: "Ministério da Educação/Universidade Federal Rural de Pernambuco/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

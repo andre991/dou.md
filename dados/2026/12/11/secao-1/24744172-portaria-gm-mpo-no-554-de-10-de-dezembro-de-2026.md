@@ -1,16 +1,22 @@
 ---
-id: "52614996"
-id_materia: "24744172"
-titulo: "PORTARIA GM/MPO Nº 554, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52614996"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 554, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Educação; do Trabalho e Emprego; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 1.544.310.810,00, para reforço de dotações constantes da Lei Orçamentária vigente."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614996"
+id_materia: "24744172"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "163"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Educação; do Trabalho e Emprego; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 1.544.310.810,00, para reforço de dotações constantes da Lei Orçamentária vigente."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

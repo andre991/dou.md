@@ -1,15 +1,20 @@
 ---
-id: "52441680"
-id_materia: "24685877"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 7.2026-001 - SEMED"
+id: "dou:52441680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 7.2026-001 - SEMED"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Concórdia do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=279"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441680"
+id_materia: "24685877"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "279"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Concórdia do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=279"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

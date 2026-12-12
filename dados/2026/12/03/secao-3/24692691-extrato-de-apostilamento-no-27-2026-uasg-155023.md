@@ -1,15 +1,20 @@
 ---
-id: "52482209"
-id_materia: "24692691"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 27/2026 - UASG 155023"
+id: "dou:52482209"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 27/2026 - UASG 155023"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Lauro Wanderley"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482209"
+id_materia: "24692691"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "113"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Hospital Universitário Lauro Wanderley"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

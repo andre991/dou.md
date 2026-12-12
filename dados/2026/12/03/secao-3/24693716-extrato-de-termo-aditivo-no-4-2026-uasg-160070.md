@@ -1,15 +1,20 @@
 ---
-id: "52483340"
-id_materia: "24693716"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160070"
+id: "dou:52483340"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 160070"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52483340"
+id_materia: "24693716"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "31"
-orgao: "Ministério da Defesa/Comando do Exército/Departamento-Geral do Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=31"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

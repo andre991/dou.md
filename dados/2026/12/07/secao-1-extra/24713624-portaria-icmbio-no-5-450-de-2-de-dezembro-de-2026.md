@@ -1,16 +1,22 @@
 ---
-id: "52514021"
-id_materia: "24713624"
-titulo: "Portaria ICMBio Nº 5.450, de 2 de dezembro de 2026"
+id: "dou:52514021"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria ICMBio Nº 5.450, de 2 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
+resumo: "Institui o Comitê de Governança Digital - CGD no âmbito do Instituto Chico Mendes de Conservação da Biodiversidade (processo ICMBio nº 02070.023710/2025-76)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514021"
+id_materia: "24713624"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "43"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade"
 ementa: "Institui o Comitê de Governança Digital - CGD no âmbito do Instituto Chico Mendes de Conservação da Biodiversidade (processo ICMBio nº 02070.023710/2025-76)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

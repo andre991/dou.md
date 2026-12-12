@@ -1,16 +1,22 @@
 ---
-id: "52541350"
-id_materia: "24721408"
-titulo: "PORTARIA CVM/PTE/Nº 260, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52541350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CVM/PTE/Nº 260, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Secretaria-Executiva"
+resumo: "Realoca cargo comissionado executivo na estrutura da Comissão de Valores Mobiliários."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541350"
+id_materia: "24721408"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "96"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Gabinete/Secretaria-Executiva"
 ementa: "Realoca cargo comissionado executivo na estrutura da Comissão de Valores Mobiliários."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

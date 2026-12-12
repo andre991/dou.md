@@ -1,15 +1,20 @@
 ---
-id: "52468498"
-id_materia: "24693940"
-titulo: "EXTRATO ACORDO DE COOPERAÇÃO  Técnica"
+id: "dou:52468498"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO ACORDO DE COOPERAÇÃO  Técnica"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão e Finanças/Coordenação de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468498"
+id_materia: "24693940"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "94"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão e Finanças/Coordenação de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

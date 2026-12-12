@@ -1,16 +1,22 @@
 ---
-id: "52586057"
-id_materia: "24733379"
-titulo: "Ato Declaratório Executivo EQBEN/DELEBEN/SRRF08ª/RFB nº 1.793, de 9 de dezembro de 2026"
+id: "dou:52586057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "Ato Declaratório Executivo EQBEN/DELEBEN/SRRF08ª/RFB nº 1.793, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
+resumo: "Cancela, de ofício, a coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) da pessoa jurídica que menciona, por motivo de cancelamento da habilitação ao REIDI concedida à pessoa jurídica titular do projeto de infraestrutura."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=102"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586057"
+id_materia: "24733379"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "102"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Sorocaba"
 ementa: "Cancela, de ofício, a coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) da pessoa jurídica que menciona, por motivo de cancelamento da habilitação ao REIDI concedida à pessoa jurídica titular do projeto de infraestrutura."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=102"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 10/12/2026
 

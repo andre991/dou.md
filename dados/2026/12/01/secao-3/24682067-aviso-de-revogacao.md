@@ -1,15 +1,20 @@
 ---
-id: "52423712"
-id_materia: "24682067"
-titulo: "Aviso de Revogação"
+id: "dou:52423712"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "Aviso de Revogação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Cedro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423712"
+id_materia: "24682067"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "170"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Cedro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 01/12/2026
 

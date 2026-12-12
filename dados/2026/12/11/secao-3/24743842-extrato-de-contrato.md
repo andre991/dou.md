@@ -1,15 +1,20 @@
 ---
-id: "52619263"
-id_materia: "24743842"
-titulo: "Extrato de Contrato"
+id: "dou:52619263"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619263"
+id_materia: "24743842"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "244"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Janaúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

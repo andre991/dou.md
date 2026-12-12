@@ -1,15 +1,20 @@
 ---
-id: "52568361"
-id_materia: "24729274"
-titulo: "Extrato de Acordo de Cooperação"
+id: "dou:52568361"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de Acordo de Cooperação"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568361"
+id_materia: "24729274"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "215"
-orgao: "Ministério dos Transportes/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

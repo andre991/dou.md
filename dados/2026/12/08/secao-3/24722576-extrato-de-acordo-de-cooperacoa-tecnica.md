@@ -1,15 +1,20 @@
 ---
-id: "52543622"
-id_materia: "24722576"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÕA TÉCNICA"
+id: "dou:52543622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÕA TÉCNICA"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543622"
+id_materia: "24722576"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "169"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52518424"
-id_materia: "24715586"
-titulo: "PORTARIA DE PESSOAL CGGP/DIPLAN/IBAMA Nº 2.539, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52518424"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL CGGP/DIPLAN/IBAMA Nº 2.539, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518424"
+id_materia: "24715586"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "54"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Diretoria de Planejamento, Administração e Logística/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

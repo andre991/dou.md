@@ -1,15 +1,20 @@
 ---
-id: "52542773"
-id_materia: "24722202"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52542773"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Chefia de Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542773"
+id_materia: "24722202"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "40"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás/Chefia de Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

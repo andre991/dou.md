@@ -1,15 +1,20 @@
 ---
-id: "52588142"
-id_materia: "24734199"
-titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-PI Nº 28/2026"
+id: "dou:52588142"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE INCORPORAÇÃO SPU-PI Nº 28/2026"
+data: "2026-12-10"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588142"
+id_materia: "24734199"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "112"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União/Superintendência no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

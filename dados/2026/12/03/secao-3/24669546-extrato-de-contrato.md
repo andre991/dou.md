@@ -1,15 +1,20 @@
 ---
-id: "52463778"
-id_materia: "24669546"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52463778"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-03"
+orgao: "Ineditoriais/Mútua de Assistência dos Profissionais da Engenharia, Arquitetura e Agronomia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463778"
+id_materia: "24669546"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "217"
-orgao: "Ineditoriais/Mútua de Assistência dos Profissionais da Engenharia, Arquitetura e Agronomia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

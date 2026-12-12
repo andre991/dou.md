@@ -1,15 +1,20 @@
 ---
-id: "52505602"
-id_materia: "24712222"
-titulo: "RESULTADO DE CHAMADA PÚBLICA Nº 6/2026"
+id: "dou:52505602"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Chamamento Público"
+titulo: "RESULTADO DE CHAMADA PÚBLICA Nº 6/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Senador Georgino Avelino"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505602"
+id_materia: "24712222"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "243"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Senador Georgino Avelino"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=243"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Chamamento Público — DOU 04/12/2026
 

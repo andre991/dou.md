@@ -1,15 +1,20 @@
 ---
-id: "52608971"
-id_materia: "24738718"
-titulo: "PORTARIA Nº 19, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52608971"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 19, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência no Rio Grande do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608971"
+id_materia: "24738718"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "4"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional/Superintendência no Rio Grande do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

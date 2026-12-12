@@ -1,15 +1,20 @@
 ---
-id: "52446893"
-id_materia: "24689448"
-titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO"
+id: "dou:52446893"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Fornecimento de Material"
+titulo: "EXTRATO DE AUTORIZAÇÃO DE FORNECIMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agropecuária Oeste/Chefia-Adjunta de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446893"
+id_materia: "24689448"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agropecuária Oeste/Chefia-Adjunta de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Fornecimento de Material — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52541077"
-id_materia: "24721248"
-titulo: "PORTARIA Nº 5.020, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52541077"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.020, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência/Secretaria de Planejamento e Gestão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541077"
+id_materia: "24721248"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "2"
-orgao: "Presidência da República/Casa Civil/Agência Brasileira de Inteligência/Secretaria de Planejamento e Gestão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

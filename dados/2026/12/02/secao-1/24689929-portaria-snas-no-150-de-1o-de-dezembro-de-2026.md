@@ -1,16 +1,22 @@
 ---
-id: "52447834"
-id_materia: "24689929"
-titulo: "PORTARIA SNAS Nº 150, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52447834"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SNAS Nº 150, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Assistência Social"
+resumo: "Torna pública lista anexa das programações oriundas de emendas parlamentares, ou de programação orçamentária própria, executadas pelo Fundo Nacional de Assistência Social na modalidade fundo a fundo, por meio do Sistema Estrutura SUAS."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=95"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447834"
+id_materia: "24689929"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "95"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Assistência Social"
 ementa: "Torna pública lista anexa das programações oriundas de emendas parlamentares, ou de programação orçamentária própria, executadas pelo Fundo Nacional de Assistência Social na modalidade fundo a fundo, por meio do Sistema Estrutura SUAS."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=95"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

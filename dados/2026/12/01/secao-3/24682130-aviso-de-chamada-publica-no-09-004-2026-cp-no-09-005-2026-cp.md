@@ -1,15 +1,20 @@
 ---
-id: "52423751"
-id_materia: "24682130"
-titulo: "Aviso de Chamada Pública nº 09.004/2026 CP; nº 09.005/2026 CP e nº 09.006/2026 CP (Repetição)"
+id: "dou:52423751"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública nº 09.004/2026 CP; nº 09.005/2026 CP e nº 09.006/2026 CP (Repetição)"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423751"
+id_materia: "24682130"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "170"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=170"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 01/12/2026
 

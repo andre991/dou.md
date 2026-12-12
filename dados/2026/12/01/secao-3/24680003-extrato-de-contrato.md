@@ -1,15 +1,20 @@
 ---
-id: "52420720"
-id_materia: "24680003"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52420720"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Redentora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420720"
+id_materia: "24680003"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "217"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Redentora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

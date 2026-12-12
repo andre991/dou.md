@@ -1,15 +1,20 @@
 ---
-id: "52605709"
-id_materia: "24736321"
-titulo: "Extratos de Termo de Doação"
+id: "dou:52605709"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "Extratos de Termo de Doação"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605709"
+id_materia: "24736321"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "80"
-orgao: "Ministério da Educação/Universidade Federal de Goiás/Gabinete da Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=80"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 11/12/2026
 

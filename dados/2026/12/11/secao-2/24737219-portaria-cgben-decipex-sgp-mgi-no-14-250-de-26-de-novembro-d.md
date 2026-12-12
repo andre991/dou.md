@@ -1,15 +1,20 @@
 ---
-id: "52604581"
-id_materia: "24737219"
-titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 14.250, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52604581"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 14.250, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604581"
+id_materia: "24737219"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "41"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

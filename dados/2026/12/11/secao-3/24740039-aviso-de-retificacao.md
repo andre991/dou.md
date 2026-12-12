@@ -1,15 +1,20 @@
 ---
-id: "52614091"
-id_materia: "24740039"
-titulo: "Aviso de Retificação"
+id: "dou:52614091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Aviso de Retificação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Quipapá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=271"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614091"
+id_materia: "24740039"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "271"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Quipapá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=271"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

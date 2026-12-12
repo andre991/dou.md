@@ -1,16 +1,22 @@
 ---
-id: "52425389"
-id_materia: "24683281"
-titulo: "Portaria SAES/MS Nº 5.449, DE 26 DE novembro DE 2026"
+id: "dou:52425389"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.449, DE 26 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Defere a Renovação do CEBAS da Associação Hospitalar Mondaí, com sede em Mondaí (SC)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425389"
+id_materia: "24683281"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "199"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Defere a Renovação do CEBAS da Associação Hospitalar Mondaí, com sede em Mondaí (SC)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

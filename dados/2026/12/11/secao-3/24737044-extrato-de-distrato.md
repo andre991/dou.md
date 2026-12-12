@@ -1,15 +1,20 @@
 ---
-id: "52614454"
-id_materia: "24737044"
-titulo: "EXTRATO DE DISTRATO"
+id: "dou:52614454"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Distrato"
+titulo: "EXTRATO DE DISTRATO"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo Goiânia - GO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614454"
+id_materia: "24737044"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "115"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo Goiânia - GO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Distrato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52443177"
-id_materia: "24687479"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52443177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ineditoriais/Fundação Agência das Bacias Hidrográficas dos Rios Piracicaba, Capivaí e Jundiaí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443177"
+id_materia: "24687479"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "228"
-orgao: "Ineditoriais/Fundação Agência das Bacias Hidrográficas dos Rios Piracicaba, Capivaí e Jundiaí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

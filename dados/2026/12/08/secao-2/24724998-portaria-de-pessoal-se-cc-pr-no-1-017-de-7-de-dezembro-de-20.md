@@ -1,15 +1,20 @@
 ---
-id: "52556421"
-id_materia: "24724998"
-titulo: "PORTARIA DE PESSOAL SE/CC/PR Nº 1.017, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556421"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/CC/PR Nº 1.017, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Casa Civil/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556421"
+id_materia: "24724998"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52561383"
-id_materia: "24725538"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52561383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia de Entrepostos e Armazéns Gerais de São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561383"
+id_materia: "24725538"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "97"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Companhia de Entrepostos e Armazéns Gerais de São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=97"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 09/12/2026
 

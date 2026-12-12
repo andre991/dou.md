@@ -1,15 +1,20 @@
 ---
-id: "52560831"
-id_materia: "24725765"
-titulo: "DECISÃO SUPAS Nº 1.610, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52560831"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUPAS Nº 1.610, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560831"
+id_materia: "24725765"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "207"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

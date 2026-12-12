@@ -1,15 +1,20 @@
 ---
-id: "52474878"
-id_materia: "24696934"
-titulo: "PORTARIAS DE 1º DEZEMBRO DE 2026"
+id: "dou:52474878"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "PORTARIAS DE 1º DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474878"
+id_materia: "24696934"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "34"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 03/12/2026
 

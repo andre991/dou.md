@@ -1,15 +1,20 @@
 ---
-id: "52479702"
-id_materia: "24692732"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 24/2026 - UASG 201057"
+id: "dou:52479702"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 24/2026 - UASG 201057"
+data: "2026-12-03"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479702"
+id_materia: "24692732"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "140"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

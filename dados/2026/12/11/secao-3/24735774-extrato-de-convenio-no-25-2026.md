@@ -1,15 +1,20 @@
 ---
-id: "52600527"
-id_materia: "24735774"
-titulo: "EXTRATO DE CONVÊNIO Nº 25/2026"
+id: "dou:52600527"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO Nº 25/2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600527"
+id_materia: "24735774"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "90"
-orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 11/12/2026
 

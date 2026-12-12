@@ -1,15 +1,20 @@
 ---
-id: "52537122"
-id_materia: "24714309"
-titulo: "EXTRATO DE TERMO DE ADITAMENTO"
+id: "dou:52537122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE ADITAMENTO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUARAREMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=242"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537122"
+id_materia: "24714309"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "242"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE GUARAREMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=242"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

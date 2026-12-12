@@ -1,15 +1,20 @@
 ---
-id: "52612786"
-id_materia: "24743214"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 15/2026"
+id: "dou:52612786"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 15/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Queimada Nova"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612786"
+id_materia: "24743214"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "274"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Queimada Nova"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

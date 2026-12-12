@@ -1,15 +1,20 @@
 ---
-id: "52581601"
-id_materia: "24730113"
-titulo: "EDITAL Nº 29/2026 - Supes-PA/Gerex-STM-PA/Seam-STM-PA/U-COAD SEAM-STM-PA"
+id: "dou:52581601"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 29/2026 - Supes-PA/Gerex-STM-PA/Seam-STM-PA/U-COAD SEAM-STM-PA"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52581601"
+id_materia: "24730113"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "128"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência no Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 10/12/2026
 

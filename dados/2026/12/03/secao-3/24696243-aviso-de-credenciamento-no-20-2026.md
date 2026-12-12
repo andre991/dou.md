@@ -1,15 +1,20 @@
 ---
-id: "52474554"
-id_materia: "24696243"
-titulo: "AVISO DE CREDENCIAMENTO Nº 20/2026"
+id: "dou:52474554"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CREDENCIAMENTO Nº 20/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Sítio do Mato"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474554"
+id_materia: "24696243"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "233"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Sítio do Mato"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 03/12/2026
 

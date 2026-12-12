@@ -1,15 +1,20 @@
 ---
-id: "52481870"
-id_materia: "24694154"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155228"
+id: "dou:52481870"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 155228"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Igarassu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481870"
+id_materia: "24694154"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "81"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco/Campus Igarassu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

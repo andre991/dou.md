@@ -1,15 +1,20 @@
 ---
-id: "52592124"
-id_materia: "24731143"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 495600"
+id: "dou:52592124"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 495600"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais em Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592124"
+id_materia: "24731143"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais em Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

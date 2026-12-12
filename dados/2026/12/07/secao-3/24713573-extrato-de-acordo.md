@@ -1,15 +1,20 @@
 ---
-id: "52513937"
-id_materia: "24713573"
-titulo: "EXTRATO DE ACORDO"
+id: "dou:52513937"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513937"
+id_materia: "24713573"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "54"
-orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 07/12/2026
 

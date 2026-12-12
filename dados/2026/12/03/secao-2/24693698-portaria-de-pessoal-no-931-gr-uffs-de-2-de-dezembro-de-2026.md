@@ -1,15 +1,20 @@
 ---
-id: "52468102"
-id_materia: "24693698"
-titulo: "PORTARIA DE PESSOAL Nº 931/GR/UFFS, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52468102"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 931/GR/UFFS, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468102"
+id_materia: "24693698"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "20"
-orgao: "Ministério da Educação/Universidade Federal da Fronteira Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

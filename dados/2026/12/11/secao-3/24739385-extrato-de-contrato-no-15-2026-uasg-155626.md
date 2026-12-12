@@ -1,15 +1,20 @@
 ---
-id: "52620476"
-id_materia: "24739385"
-titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 155626"
+id: "dou:52620476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 15/2026 - UASG 155626"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52620476"
+id_materia: "24739385"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "38"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

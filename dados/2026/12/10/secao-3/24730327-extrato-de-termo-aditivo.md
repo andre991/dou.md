@@ -1,15 +1,20 @@
 ---
-id: "52593324"
-id_materia: "24730327"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52593324"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593324"
+id_materia: "24730327"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "20"
-orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

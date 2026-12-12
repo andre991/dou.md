@@ -1,15 +1,20 @@
 ---
-id: "52426281"
-id_materia: "24683590"
-titulo: "EXTRATOs DE ACORDO DE COOPERAÇÃO"
+id: "dou:52426281"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATOs DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-01"
+orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Secretaria de Administração de Contratações/Comissão Permanente de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426281"
+id_materia: "24683590"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "142"
-orgao: "Poder Legislativo/Senado Federal/Diretoria-Geral/Secretaria de Administração de Contratações/Comissão Permanente de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430309"
-id_materia: "24679576"
-titulo: "EXTRATO DE EXTINÇÃO UNILATERAL DO CONTRATO Nº 23/2026 - UASG 158565"
+id: "dou:52430309"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE EXTINÇÃO UNILATERAL DO CONTRATO Nº 23/2026 - UASG 158565"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430309"
+id_materia: "24679576"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "71"
-orgao: "Ministério da Educação/Universidade da Integração Internacional da Lusofonia Afro-Brasileira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 01/12/2026
 

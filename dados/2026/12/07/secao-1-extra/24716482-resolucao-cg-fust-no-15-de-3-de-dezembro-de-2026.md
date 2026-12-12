@@ -1,16 +1,22 @@
 ---
-id: "52520289"
-id_materia: "24716482"
-titulo: "RESOLUÇÃO CG-FUST Nº 15, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52520289"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CG-FUST Nº 15, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Comunicações/Conselho Gestor do Fundo de Universalização dos Serviços de Telecomunicações"
+resumo: "Altera a Resolução CG-Fust nº 5, de 28 de maio de 2024, para admitir a prorrogação do prazo de atendimento dos estabelecimentos contemplados nos processos seletivos de que trata o art. 6º-A da Lei nº 9.998, de 17 de agosto de 2000."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520289"
+id_materia: "24716482"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "1"
-orgao: "Ministério das Comunicações/Conselho Gestor do Fundo de Universalização dos Serviços de Telecomunicações"
 ementa: "Altera a Resolução CG-Fust nº 5, de 28 de maio de 2024, para admitir a prorrogação do prazo de atendimento dos estabelecimentos contemplados nos processos seletivos de que trata o art. 6º-A da Lei nº 9.998, de 17 de agosto de 2000."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

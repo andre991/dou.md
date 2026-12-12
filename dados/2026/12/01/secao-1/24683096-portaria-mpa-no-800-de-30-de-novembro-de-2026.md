@@ -1,16 +1,22 @@
 ---
-id: "52425032"
-id_materia: "24683096"
-titulo: "Portaria MPA nº 800, de 30 de novembro de 2026"
+id: "dou:52425032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria MPA nº 800, de 30 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
+resumo: "Aprova o Manual de Tratamento de Manifestações de Ouvidoria, no âmbito do Ministério da Pesca e Aquicultura, e dá outras providências."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425032"
+id_materia: "24683096"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "190"
-orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
 ementa: "Aprova o Manual de Tratamento de Manifestações de Ouvidoria, no âmbito do Ministério da Pesca e Aquicultura, e dá outras providências."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

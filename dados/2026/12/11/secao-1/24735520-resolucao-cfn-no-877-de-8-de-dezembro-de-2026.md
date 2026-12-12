@@ -1,16 +1,22 @@
 ---
-id: "52610525"
-id_materia: "24735520"
-titulo: "RESOLUÇÃO CFN Nº 877, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52610525"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFN Nº 877, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
+resumo: "Altera os arts. 2º e 7º da Resolução CFN nº 658, de 10 de julho de 2020, que autoriza os Conselhos Regionais de Nutrição (CRN) a parcelar dívidas de seus inscritos, para estender o parcelamento às dívidas de anuidades até o exercício de 2025 e prorrogar sua vigência até 31 de dezembro de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610525"
+id_materia: "24735520"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "216"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Nutrição"
 ementa: "Altera os arts. 2º e 7º da Resolução CFN nº 658, de 10 de julho de 2020, que autoriza os Conselhos Regionais de Nutrição (CRN) a parcelar dívidas de seus inscritos, para estender o parcelamento às dívidas de anuidades até o exercício de 2025 e prorrogar sua vigência até 31 de dezembro de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

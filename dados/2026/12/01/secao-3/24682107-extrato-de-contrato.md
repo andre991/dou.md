@@ -1,15 +1,20 @@
 ---
-id: "52423745"
-id_materia: "24682107"
-titulo: "Extrato de Contrato"
+id: "dou:52423745"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Alcântaras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423745"
+id_materia: "24682107"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "169"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Alcântaras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

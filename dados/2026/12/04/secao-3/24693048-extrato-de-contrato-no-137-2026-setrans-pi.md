@@ -1,15 +1,20 @@
 ---
-id: "52489214"
-id_materia: "24693048"
-titulo: "EXTRATO DE CONTRATO nº 137.2026- SETRANS/PI"
+id: "dou:52489214"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO nº 137.2026- SETRANS/PI"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado do Piauí/Secretaria Estadual de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489214"
+id_materia: "24693048"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "186"
-orgao: "Governo do Estado/Governo do Estado do Piauí/Secretaria Estadual de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

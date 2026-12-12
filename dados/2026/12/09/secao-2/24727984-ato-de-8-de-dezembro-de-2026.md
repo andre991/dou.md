@@ -1,15 +1,20 @@
 ---
-id: "52565456"
-id_materia: "24727984"
-titulo: "ATO DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565456"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão de Registro e Seguridade Parlamentar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=58"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565456"
+id_materia: "24727984"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "58"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria de Gestão de Pessoas/Departamento de Administração de Pessoal/Coordenação de Gestão de Registro e Seguridade Parlamentar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=58"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 09/12/2026
 

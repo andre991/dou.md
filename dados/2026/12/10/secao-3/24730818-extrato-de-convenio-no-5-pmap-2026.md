@@ -1,15 +1,20 @@
 ---
-id: "52576294"
-id_materia: "24730818"
-titulo: "EXTRATO DE CONVÊNIO Nº 5/PMAP/2026"
+id: "dou:52576294"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO Nº 5/PMAP/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576294"
+id_materia: "24730818"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "252"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Alto Paraíso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52496828"
-id_materia: "24700395"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 2/2026"
+id: "dou:52496828"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 2/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496828"
+id_materia: "24700395"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "221"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Viçosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 04/12/2026
 

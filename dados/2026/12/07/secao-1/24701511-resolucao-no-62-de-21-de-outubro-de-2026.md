@@ -1,16 +1,22 @@
 ---
-id: "52513778"
-id_materia: "24701511"
-titulo: "RESOLUÇÃO Nº 62, DE 21 DE OUTUBRO DE 2026"
+id: "dou:52513778"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 62, DE 21 DE OUTUBRO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA da 18ª Região"
+resumo: "Dispõe sobre a Proposta Orçamentária do Conselho Regional de Educação Física da 18ª Região - CREF18/PA-AP para o exercício financeiro de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513778"
+id_materia: "24701511"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "378"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA da 18ª Região"
 ementa: "Dispõe sobre a Proposta Orçamentária do Conselho Regional de Educação Física da 18ª Região - CREF18/PA-AP para o exercício financeiro de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=378"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

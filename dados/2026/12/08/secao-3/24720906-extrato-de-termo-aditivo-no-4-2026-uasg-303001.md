@@ -1,15 +1,20 @@
 ---
-id: "52551100"
-id_materia: "24720906"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 303001"
+id: "dou:52551100"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 303001"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52551100"
+id_materia: "24720906"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "112"
-orgao: "Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

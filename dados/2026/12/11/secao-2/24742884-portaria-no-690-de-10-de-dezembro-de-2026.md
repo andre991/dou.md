@@ -1,15 +1,20 @@
 ---
-id: "52611271"
-id_materia: "24742884"
-titulo: "Portaria nº 690, de 10 de dezembro de 2026"
+id: "dou:52611271"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 690, de 10 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611271"
+id_materia: "24742884"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "33"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

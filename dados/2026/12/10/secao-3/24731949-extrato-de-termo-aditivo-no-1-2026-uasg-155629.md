@@ -1,15 +1,20 @@
 ---
-id: "52591962"
-id_materia: "24731949"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155629"
+id: "dou:52591962"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 155629"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Humaitá II"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591962"
+id_materia: "24731949"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "39"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Humaitá II"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

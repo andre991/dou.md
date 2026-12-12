@@ -1,15 +1,20 @@
 ---
-id: "52427378"
-id_materia: "24683877"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52427378"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Instrumentos Contratuais"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427378"
+id_materia: "24683877"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "78"
-orgao: "Ministério da Educação/Fundação Universidade de Brasília/Decanato de Pesquisa e Inovação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Instrumentos Contratuais — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52587170"
-id_materia: "24733841"
-titulo: "PORTARIA nº 434/TRE-PB/PTRE/ASPRE, de                                                                          9 de dezembro de 2026"
+id: "dou:52587170"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 434/TRE-PB/PTRE/ASPRE, de                                                                          9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Paraíba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587170"
+id_materia: "24733841"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "63"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral da Paraíba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

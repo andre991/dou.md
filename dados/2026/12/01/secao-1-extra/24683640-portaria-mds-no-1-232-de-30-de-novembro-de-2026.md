@@ -1,16 +1,22 @@
 ---
-id: "52426494"
-id_materia: "24683640"
-titulo: "PORTARIA MDS Nº 1.232, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426494"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MDS Nº 1.232, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+resumo: "Altera a Portaria MDS nº 1.221, de 16 de outubro de 2026, que, no contexto dos efeitos das mudanças climáticas, de forma preventiva, disciplina procedimentos extraordinários relativos ao calendário de pagamentos de benefícios do Programa Bolsa Família."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=6"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426494"
+id_materia: "24683640"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "6"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 ementa: "Altera a Portaria MDS nº 1.221, de 16 de outubro de 2026, que, no contexto dos efeitos das mudanças climáticas, de forma preventiva, disciplina procedimentos extraordinários relativos ao calendário de pagamentos de benefícios do Programa Bolsa Família."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=6"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

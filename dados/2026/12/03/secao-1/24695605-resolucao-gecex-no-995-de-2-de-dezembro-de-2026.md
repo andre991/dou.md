@@ -1,16 +1,22 @@
 ---
-id: "52471569"
-id_materia: "24695605"
-titulo: "RESOLUÇÃO GECEX Nº 995, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52471569"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO GECEX Nº 995, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
+resumo: "Prorroga, por um ano, em razão de interesse público, a suspensão da exigibilidade do direito antidumping definitivo aplicado às importações brasileiras de luvas para procedimentos não cirúrgicos, originárias da China, Malásia e Tailândia."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471569"
+id_materia: "24695605"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "8"
-orgao: "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão"
 ementa: "Prorroga, por um ano, em razão de interesse público, a suspensão da exigibilidade do direito antidumping definitivo aplicado às importações brasileiras de luvas para procedimentos não cirúrgicos, originárias da China, Malásia e Tailândia."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

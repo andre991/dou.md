@@ -1,15 +1,20 @@
 ---
-id: "52592877"
-id_materia: "24714070"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160477"
+id: "dou:52592877"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160477"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Divisão de Exército/2º Batalhão de Engenharia de Combate"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592877"
+id_materia: "24714070"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sudeste/2ª Divisão de Exército/2º Batalhão de Engenharia de Combate"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

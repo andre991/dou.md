@@ -1,15 +1,20 @@
 ---
-id: "52607062"
-id_materia: "24737795"
-titulo: "EDITAL DE HOMOLOGAÇÃO DE AUTO DE INFRAÇÃO"
+id: "dou:52607062"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE HOMOLOGAÇÃO DE AUTO DE INFRAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Norte/Coordenação Territorial de Belém/Serviço de Apoio Técnico CTT-Belém"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=133"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607062"
+id_materia: "24737795"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "133"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Norte/Coordenação Territorial de Belém/Serviço de Apoio Técnico CTT-Belém"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=133"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

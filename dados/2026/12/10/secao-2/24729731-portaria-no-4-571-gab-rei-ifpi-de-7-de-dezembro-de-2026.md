@@ -1,15 +1,20 @@
 ---
-id: "52580126"
-id_materia: "24729731"
-titulo: "PORTARIA Nº 4.571 GAB/REI/IFPI, de 7 de dezembro de 2026"
+id: "dou:52580126"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.571 GAB/REI/IFPI, de 7 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580126"
+id_materia: "24729731"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "22"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

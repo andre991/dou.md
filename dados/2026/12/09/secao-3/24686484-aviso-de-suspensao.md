@@ -1,15 +1,20 @@
 ---
-id: "52560594"
-id_materia: "24686484"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52560594"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-09"
+orgao: "Governo do Estado/Governo do Estado do Tocantins/AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560594"
+id_materia: "24686484"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "240"
-orgao: "Governo do Estado/Governo do Estado do Tocantins/AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

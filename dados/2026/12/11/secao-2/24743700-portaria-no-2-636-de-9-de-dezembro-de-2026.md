@@ -1,15 +1,20 @@
 ---
-id: "52613047"
-id_materia: "24743700"
-titulo: "PORTARIA nº 2.636, de 9 de dezembro de 2026"
+id: "dou:52613047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 2.636, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613047"
+id_materia: "24743700"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "77"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 4ª Região/Presidência/Diretoria-Geral de Coordenação Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

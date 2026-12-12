@@ -1,15 +1,20 @@
 ---
-id: "52605784"
-id_materia: "24736264"
-titulo: "EDITAL PROEN/DES  Nº 160, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52605784"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL PROEN/DES  Nº 160, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Pró-Reitoria de Ensino/Departamento de Seleção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605784"
+id_materia: "24736264"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Pró-Reitoria de Ensino/Departamento de Seleção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

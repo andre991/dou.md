@@ -1,16 +1,22 @@
 ---
-id: "52582841"
-id_materia: "24731956"
-titulo: "PORTARIA GM/MPO Nº 550, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52582841"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MPO Nº 550, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
+resumo: "Adequa, nos Ministérios da Previdência Social; da Saúde; e da Defesa, os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e suas alterações."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=126"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582841"
+id_materia: "24731956"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "126"
-orgao: "Ministério do Planejamento e Orçamento/Gabinete do Ministro"
 ementa: "Adequa, nos Ministérios da Previdência Social; da Saúde; e da Defesa, os limites de movimentação e empenho constantes do Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026, e suas alterações."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=126"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52621419"
-id_materia: "24735739"
-titulo: "aviso de adjudicação e homologação"
+id: "dou:52621419"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "aviso de adjudicação e homologação"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Teixeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621419"
+id_materia: "24735739"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "266"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Teixeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=266"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

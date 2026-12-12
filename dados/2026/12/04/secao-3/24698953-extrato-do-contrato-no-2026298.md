@@ -1,15 +1,20 @@
 ---
-id: "52499028"
-id_materia: "24698953"
-titulo: "EXTRATO DO CONTRATO Nº  2026298"
+id: "dou:52499028"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO CONTRATO Nº  2026298"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de São Mateus do Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499028"
+id_materia: "24698953"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "208"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de São Mateus do Maranhão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 04/12/2026
 

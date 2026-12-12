@@ -1,16 +1,22 @@
 ---
-id: "52449795"
-id_materia: "24690714"
-titulo: "Portaria Nº 2.340, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52449795"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 2.340, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Retifica a área do Projeto de Assentamento Nova Aliança, código PGT RN0297000, localizado no município de Poço Branco, no estado do Rio Grande do Norte, sob a gestão da Superintendência Regional do Rio Grande do Norte - SR(19)RN."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449795"
+id_materia: "24690714"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "94"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Retifica a área do Projeto de Assentamento Nova Aliança, código PGT RN0297000, localizado no município de Poço Branco, no estado do Rio Grande do Norte, sob a gestão da Superintendência Regional do Rio Grande do Norte - SR(19)RN."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

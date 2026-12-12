@@ -1,15 +1,20 @@
 ---
-id: "52495198"
-id_materia: "24700934"
-titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+id: "dou:52495198"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Concessão de Uso"
+titulo: "EXTRATO DE TERMO DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495198"
+id_materia: "24700934"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "86"
-orgao: "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Diretoria de Programas e Bolsas no País"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Concessão de Uso — DOU 04/12/2026
 

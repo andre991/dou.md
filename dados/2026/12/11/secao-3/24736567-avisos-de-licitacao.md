@@ -1,15 +1,20 @@
 ---
-id: "52602705"
-id_materia: "24736567"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52602705"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura de Campo Alegre de Lourdes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602705"
+id_materia: "24736567"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "219"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura de Campo Alegre de Lourdes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52618993"
-id_materia: "24739289"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160136"
+id: "dou:52618993"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160136"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/9º Grupamento Logístico/18º Batalhão de Transporte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618993"
+id_materia: "24739289"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar/9º Grupamento Logístico/18º Batalhão de Transporte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

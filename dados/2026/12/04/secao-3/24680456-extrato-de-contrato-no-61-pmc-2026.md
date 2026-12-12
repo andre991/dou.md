@@ -1,15 +1,20 @@
 ---
-id: "52501883"
-id_materia: "24680456"
-titulo: "EXTRATO DE CONTRATO Nº 61/PMC/2026"
+id: "dou:52501883"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO Nº 61/PMC/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Cacoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52501883"
+id_materia: "24680456"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "248"
-orgao: "Prefeituras/Estado de Rondônia/Prefeitura Municipal de Cacoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=248"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

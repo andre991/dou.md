@@ -1,15 +1,20 @@
 ---
-id: "52494145"
-id_materia: "24700332"
-titulo: "aviso de licitação"
+id: "dou:52494145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "aviso de licitação"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/2ª Brigada de Infantaria de Selva/3º Batalhão de Infantaria de Selva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494145"
+id_materia: "24700332"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "20"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar da Amazônia/2ª Brigada de Infantaria de Selva/3º Batalhão de Infantaria de Selva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

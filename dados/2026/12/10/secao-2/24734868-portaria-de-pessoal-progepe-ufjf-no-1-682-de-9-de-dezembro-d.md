@@ -1,15 +1,20 @@
 ---
-id: "52589789"
-id_materia: "24734868"
-titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.682, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52589789"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.682, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589789"
+id_materia: "24734868"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "27"
-orgao: "Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

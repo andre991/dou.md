@@ -1,16 +1,22 @@
 ---
-id: "52466824"
-id_materia: "24693184"
-titulo: "RESOLUÇÃO Nº 51, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52466824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 51, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
+resumo: "Altera o Regimento Interno do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal - CGPAL."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466824"
+id_materia: "24693184"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "26"
-orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
 ementa: "Altera o Regimento Interno do Comitê Gestor do Programa de Redução Estrutural de Custos de Geração de Energia na Amazônia Legal e de Navegabilidade do Rio Madeira e do Rio Tocantins - Pró-Amazônia Legal - CGPAL."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

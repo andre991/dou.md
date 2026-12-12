@@ -1,15 +1,20 @@
 ---
-id: "52588058"
-id_materia: "24731696"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52588058"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-10"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE CRATO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588058"
+id_materia: "24731696"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "175"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE CRATO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 10/12/2026
 

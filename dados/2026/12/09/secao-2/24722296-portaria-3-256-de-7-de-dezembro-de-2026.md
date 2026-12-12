@@ -1,15 +1,20 @@
 ---
-id: "52557122"
-id_materia: "24722296"
-titulo: "PORTARIA 3.256 DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52557122"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA 3.256 DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557122"
+id_materia: "24722296"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "23"
-orgao: "Ministério da Educação/Universidade Federal dos Vales do Jequitinhonha e Mucuri"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

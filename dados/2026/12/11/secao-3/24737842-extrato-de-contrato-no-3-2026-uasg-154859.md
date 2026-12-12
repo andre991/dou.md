@@ -1,15 +1,20 @@
 ---
-id: "52621644"
-id_materia: "24737842"
-titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 154859"
+id: "dou:52621644"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 3/2026 - UASG 154859"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus São José de Ribamar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=69"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52621644"
+id_materia: "24737842"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "69"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Maranhão/Campus São José de Ribamar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=69"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

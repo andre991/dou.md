@@ -1,15 +1,20 @@
 ---
-id: "52454556"
-id_materia: "24685592"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2024 - UASG 771100"
+id: "dou:52454556"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2024 - UASG 771100"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Controle de Inventário/Base de Abastecimento da Marinha no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454556"
+id_materia: "24685592"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "50"
-orgao: "Ministério da Defesa/Comando da Marinha/Secretaria-Geral/Diretoria de Abastecimento/Centro de Controle de Inventário/Base de Abastecimento da Marinha no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52498485"
-id_materia: "24702324"
-titulo: "PORTARIA Nº 1.636, DE 3 DE NOVEMBRO DE 2026"
+id: "dou:52498485"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.636, DE 3 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Bahia/Reitoria/Pró-Reitoria de Desenvolvimento de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498485"
+id_materia: "24702324"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "28"
-orgao: "Ministério da Educação/Universidade Federal da Bahia/Reitoria/Pró-Reitoria de Desenvolvimento de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

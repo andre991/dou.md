@@ -1,15 +1,20 @@
 ---
-id: "52537233"
-id_materia: "24719417"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52537233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Pedro do Rosário"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537233"
+id_materia: "24719417"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "209"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Pedro do Rosário"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

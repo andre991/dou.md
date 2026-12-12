@@ -1,15 +1,20 @@
 ---
-id: "52482083"
-id_materia: "24694624"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110322"
+id: "dou:52482083"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 110322"
+data: "2026-12-03"
+orgao: "Presidência da República/Gabinete de Segurança Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482083"
+id_materia: "24694624"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Presidência da República/Gabinete de Segurança Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

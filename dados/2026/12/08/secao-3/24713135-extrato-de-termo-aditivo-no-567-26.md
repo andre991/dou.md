@@ -1,15 +1,20 @@
 ---
-id: "52536431"
-id_materia: "24713135"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 567/26"
+id: "dou:52536431"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 567/26"
+data: "2026-12-08"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Empresa Baiana de Águas e Saneamento S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536431"
+id_materia: "24713135"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "190"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Empresa Baiana de Águas e Saneamento S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

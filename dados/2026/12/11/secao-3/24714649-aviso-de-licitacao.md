@@ -1,15 +1,20 @@
 ---
-id: "52607708"
-id_materia: "24714649"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52607708"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riachão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607708"
+id_materia: "24714649"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "265"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Riachão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416598"
-id_materia: "24679497"
-titulo: "AVISO DE CHAMADA PÚBLICA Nº 15/2026"
+id: "dou:52416598"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CHAMADA PÚBLICA Nº 15/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ITUMBIARA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416598"
+id_materia: "24679497"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "177"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE ITUMBIARA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

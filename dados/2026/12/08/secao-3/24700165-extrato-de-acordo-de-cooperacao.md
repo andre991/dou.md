@@ -1,15 +1,20 @@
 ---
-id: "52543133"
-id_materia: "24700165"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52543133"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Araguari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543133"
+id_materia: "24700165"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "213"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Araguari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=213"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52490882"
-id_materia: "24698820"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52490882"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-04"
+orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490882"
+id_materia: "24698820"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "128"
-orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento — DOU 04/12/2026
 

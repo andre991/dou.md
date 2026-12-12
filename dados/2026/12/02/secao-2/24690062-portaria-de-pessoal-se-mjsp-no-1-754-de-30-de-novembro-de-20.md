@@ -1,15 +1,20 @@
 ---
-id: "52448110"
-id_materia: "24690062"
-titulo: "PORTARIA DE PESSOAL SE/MJSP Nº 1.754, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52448110"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SE/MJSP Nº 1.754, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448110"
+id_materia: "24690062"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "51"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

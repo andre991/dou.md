@@ -1,15 +1,20 @@
 ---
-id: "52614894"
-id_materia: "24744064"
-titulo: "RETIFICAÇões"
+id: "dou:52614894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "RETIFICAÇões"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Imigração Laboral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614894"
+id_materia: "24744064"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "138"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Imigração Laboral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

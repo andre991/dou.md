@@ -1,15 +1,20 @@
 ---
-id: "52607194"
-id_materia: "24735539"
-titulo: "AVISO DE CREDENCIAMENTO/CHAMADA PÚBLICA Nº 5/2026 - REPUBLICAÇÃO"
+id: "dou:52607194"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "AVISO DE CREDENCIAMENTO/CHAMADA PÚBLICA Nº 5/2026 - REPUBLICAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=245"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607194"
+id_materia: "24735539"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "245"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=245"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 11/12/2026
 

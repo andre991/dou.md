@@ -1,15 +1,20 @@
 ---
-id: "52606471"
-id_materia: "24731686"
-titulo: "EXTRATO DE CONTRATO Nº 173-PS/2026/0207"
+id: "dou:52606471"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 173-PS/2026/0207"
+data: "2026-12-11"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Processos Administrativos de Contratos não Contínuos, Comerciais e Convênios/Coordenação de Contratos não Contínuos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606471"
+id_materia: "24731686"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "143"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Processos Administrativos de Contratos não Contínuos, Comerciais e Convênios/Coordenação de Contratos não Contínuos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

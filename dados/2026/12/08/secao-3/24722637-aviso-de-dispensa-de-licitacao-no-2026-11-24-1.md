@@ -1,15 +1,20 @@
 ---
-id: "52543793"
-id_materia: "24722637"
-titulo: "Aviso de Dispensa de Licitação Nº 2026.11.24.1"
+id: "dou:52543793"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "Aviso de Dispensa de Licitação Nº 2026.11.24.1"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Abaiara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543793"
+id_materia: "24722637"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Abaiara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 08/12/2026
 

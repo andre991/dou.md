@@ -1,15 +1,20 @@
 ---
-id: "52521721"
-id_materia: "24717118"
-titulo: "PORTARIA UFRB Nº 1.275, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52521721"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA UFRB Nº 1.275, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521721"
+id_materia: "24717118"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "34"
-orgao: "Ministério da Educação/Universidade Federal do Recôncavo da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52562743"
-id_materia: "24719580"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52562743"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Fazenda Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=278"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562743"
+id_materia: "24719580"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "278"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Fazenda Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=278"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

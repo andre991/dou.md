@@ -1,15 +1,20 @@
 ---
-id: "52497794"
-id_materia: "24701851"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52497794"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Eirunepé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497794"
+id_materia: "24701851"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "191"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Eirunepé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 04/12/2026
 

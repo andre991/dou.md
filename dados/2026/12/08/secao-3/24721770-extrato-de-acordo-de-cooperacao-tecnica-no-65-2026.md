@@ -1,15 +1,20 @@
 ---
-id: "52541986"
-id_materia: "24721770"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 65/2026"
+id: "dou:52541986"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 65/2026"
+data: "2026-12-08"
+orgao: "Ministério das Mulheres/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541986"
+id_materia: "24721770"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "132"
-orgao: "Ministério das Mulheres/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 08/12/2026
 

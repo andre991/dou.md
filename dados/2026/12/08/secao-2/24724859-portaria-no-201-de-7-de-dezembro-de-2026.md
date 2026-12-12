@@ -1,15 +1,20 @@
 ---
-id: "52547895"
-id_materia: "24724859"
-titulo: "PORTARIA Nº 201, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52547895"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 201, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Presidência da República/Secretaria de Relações Institucionais/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547895"
+id_materia: "24724859"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "3"
-orgao: "Presidência da República/Secretaria de Relações Institucionais/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

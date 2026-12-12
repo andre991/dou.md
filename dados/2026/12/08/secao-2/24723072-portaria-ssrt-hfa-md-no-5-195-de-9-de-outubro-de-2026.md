@@ -1,15 +1,20 @@
 ---
-id: "52544666"
-id_materia: "24723072"
-titulo: "PORTARIA SSRT HFA-MD Nº 5.195, DE 9 DE OUTUBRO DE 2026"
+id: "dou:52544666"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SSRT HFA-MD Nº 5.195, DE 9 DE OUTUBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52544666"
+id_materia: "24723072"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "11"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

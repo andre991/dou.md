@@ -1,16 +1,22 @@
 ---
-id: "52445151"
-id_materia: "24688578"
-titulo: "Portaria PGFN/MF Nº 3.546, de 1º DE DEZEMBRO DE 2026"
+id: "dou:52445151"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria PGFN/MF Nº 3.546, de 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
+resumo: "Dispõe sobre a racionalização da atuação judicial da Procuradoria-Geral da Fazenda Nacional perante a Justiça Estadual, a desistência de execuções fiscais e o tratamento das intimações judiciais naquela esfera da Justiça."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445151"
+id_materia: "24688578"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "1"
-orgao: "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional"
 ementa: "Dispõe sobre a racionalização da atuação judicial da Procuradoria-Geral da Fazenda Nacional perante a Justiça Estadual, a desistência de execuções fiscais e o tratamento das intimações judiciais naquela esfera da Justiça."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52476318"
-id_materia: "24696502"
-titulo: "CIRCULAR Nº  120,  DE 2  DE  DEZEMBRO  DE  2026"
+id: "dou:52476318"
+fonte: "dou"
+categoria: "ato"
 tipo: "Circular"
+titulo: "CIRCULAR Nº  120,  DE 2  DE  DEZEMBRO  DE  2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476318"
+id_materia: "24696502"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "46"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Circular — DOU 03/12/2026
 

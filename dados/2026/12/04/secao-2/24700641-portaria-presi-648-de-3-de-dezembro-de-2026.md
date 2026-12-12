@@ -1,15 +1,20 @@
 ---
-id: "52494613"
-id_materia: "24700641"
-titulo: "Portaria Presi 648, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52494613"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Presi 648, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52494613"
+id_materia: "24700641"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "73"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 1ª Região/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52576627"
-id_materia: "24729863"
-titulo: "EXTRATO DE CONTRATO nº 059/2026/FMS"
+id: "dou:52576627"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO nº 059/2026/FMS"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aliança do Tocantins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576627"
+id_materia: "24729863"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "261"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Aliança do Tocantins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

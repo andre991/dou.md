@@ -1,16 +1,22 @@
 ---
-id: "52586114"
-id_materia: "24733432"
-titulo: "PORTARIA MCID Nº 1.671, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52586114"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MCID Nº 1.671, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Cidades/Gabinete do Ministro"
+resumo: "Autoriza a contratação das propostas selecionadas no âmbito do Programa Minha Casa, Minha Vida - MCMV Rural, objeto do processo seletivo instituído pela Portaria MCID nº 1.161, de 3 de outubro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52586114"
+id_materia: "24733432"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "13"
-orgao: "Ministério das Cidades/Gabinete do Ministro"
 ementa: "Autoriza a contratação das propostas selecionadas no âmbito do Programa Minha Casa, Minha Vida - MCMV Rural, objeto do processo seletivo instituído pela Portaria MCID nº 1.161, de 3 de outubro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

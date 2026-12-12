@@ -1,15 +1,20 @@
 ---
-id: "52568949"
-id_materia: "24725762"
-titulo: "EXTRATO DE CONTRATO Nº 346/2026 - UASG 194022"
+id: "dou:52568949"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 346/2026 - UASG 194022"
+data: "2026-12-09"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Museu Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568949"
+id_materia: "24725762"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "206"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Museu Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

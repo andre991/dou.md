@@ -1,16 +1,22 @@
 ---
-id: "52466827"
-id_materia: "24693182"
-titulo: "RESOLUÇÃO Nº 49, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52466827"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 49, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
+resumo: "Autoriza a destinação de recursos para reembolso de valores, a título de compensação por impactos socioambientais irreversíveis em terra indígena, à Transnorte Energia S.A., concessionária de transmissão de energia elétrica responsável pela construção, operação e manutenção do Linhão de Tucuruí, objeto do Contrato de Concessão nº 003/2012-Aneel."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466827"
+id_materia: "24693182"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "26"
-orgao: "Ministério de Minas e Energia/Comitê Gestor do Pró-Amazônia Legal"
 ementa: "Autoriza a destinação de recursos para reembolso de valores, a título de compensação por impactos socioambientais irreversíveis em terra indígena, à Transnorte Energia S.A., concessionária de transmissão de energia elétrica responsável pela construção, operação e manutenção do Linhão de Tucuruí, objeto do Contrato de Concessão nº 003/2012-Aneel."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

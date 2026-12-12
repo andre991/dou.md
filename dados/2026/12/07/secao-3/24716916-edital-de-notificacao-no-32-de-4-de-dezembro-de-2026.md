@@ -1,15 +1,20 @@
 ---
-id: "52521345"
-id_materia: "24716916"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 32, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52521345"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Convocação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 32, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Departamento Nacional de Auditoria do Sistema Único de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521345"
+id_materia: "24716916"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "129"
-orgao: "Ministério da Saúde/Departamento Nacional de Auditoria do Sistema Único de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Convocação — DOU 07/12/2026
 

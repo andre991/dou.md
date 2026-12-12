@@ -1,15 +1,20 @@
 ---
-id: "52583621"
-id_materia: "24727614"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 323656/2026 - UASG 806030"
+id: "dou:52583621"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 323656/2026 - UASG 806030"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Serviço Federal de Processamento de Dados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=110"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583621"
+id_materia: "24727614"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "110"
-orgao: "Ministério da Fazenda/Serviço Federal de Processamento de Dados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=110"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52454112"
-id_materia: "24686207"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 070006"
+id: "dou:52454112"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 070006"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Piauí/Secretaria de Administração, Orçamento e Finanças/Coordenadoria de Material e Patrimônio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454112"
+id_materia: "24686207"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "212"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Piauí/Secretaria de Administração, Orçamento e Finanças/Coordenadoria de Material e Patrimônio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

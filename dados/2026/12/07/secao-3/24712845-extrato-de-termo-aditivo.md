@@ -1,15 +1,20 @@
 ---
-id: "52529718"
-id_materia: "24712845"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52529718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529718"
+id_materia: "24712845"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "140"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 07/12/2026
 

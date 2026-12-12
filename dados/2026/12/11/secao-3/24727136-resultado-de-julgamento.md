@@ -1,15 +1,20 @@
 ---
-id: "52600245"
-id_materia: "24727136"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52600245"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600245"
+id_materia: "24727136"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "238"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Lucas do Rio Verde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 11/12/2026
 

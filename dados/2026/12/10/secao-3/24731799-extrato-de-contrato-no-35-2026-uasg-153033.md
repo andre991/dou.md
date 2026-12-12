@@ -1,15 +1,20 @@
 ---
-id: "52591578"
-id_materia: "24731799"
-titulo: "EXTRATO DE CONTRATO Nº 35/2026 - UASG 153033"
+id: "dou:52591578"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 35/2026 - UASG 153033"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=66"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591578"
+id_materia: "24731799"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "66"
-orgao: "Ministério da Educação/Universidade Federal Rural do Semi-Árido"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=66"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

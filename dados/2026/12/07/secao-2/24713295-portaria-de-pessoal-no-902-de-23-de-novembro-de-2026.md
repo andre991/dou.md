@@ -1,15 +1,20 @@
 ---
-id: "52513091"
-id_materia: "24713295"
-titulo: "PORTARIA DE PESSOAL Nº 902, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52513091"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 902, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513091"
+id_materia: "24713295"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "57"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil/Superintendência de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=57"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

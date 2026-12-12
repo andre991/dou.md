@@ -1,15 +1,20 @@
 ---
-id: "52585739"
-id_materia: "24733239"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 740014"
+id: "dou:52585739"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 740014"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52585739"
+id_materia: "24733239"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "30"
-orgao: "Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Material/Centro Logístico do Material da Marinha"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

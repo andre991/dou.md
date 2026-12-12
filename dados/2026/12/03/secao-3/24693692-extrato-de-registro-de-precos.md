@@ -1,15 +1,20 @@
 ---
-id: "52468078"
-id_materia: "24693692"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52468078"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468078"
+id_materia: "24693692"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "206"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Rio de Janeiro/Diretoria-Geral/Secretaria de Administração/Coordenadoria de Material e Patrimônio/Seção de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 03/12/2026
 

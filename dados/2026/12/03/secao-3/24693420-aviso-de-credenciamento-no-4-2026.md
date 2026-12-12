@@ -1,15 +1,20 @@
 ---
-id: "52467739"
-id_materia: "24693420"
-titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+id: "dou:52467739"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 4/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE DÁRIO MEIRA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467739"
+id_materia: "24693420"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "229"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE DÁRIO MEIRA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=229"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430760"
-id_materia: "24684099"
-titulo: "ATO EDITAL DE CONCURSO DOCENTE P"
+id: "dou:52430760"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "ATO EDITAL DE CONCURSO DOCENTE P"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=52"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430760"
+id_materia: "24684099"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "52"
-orgao: "Ministério da Educação/Universidade Federal do Oeste do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=52"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 01/12/2026
 

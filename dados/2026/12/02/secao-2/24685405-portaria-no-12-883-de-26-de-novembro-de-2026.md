@@ -1,15 +1,20 @@
 ---
-id: "52437890"
-id_materia: "24685405"
-titulo: "PORTARIA Nº 12.883, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52437890"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 12.883, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437890"
+id_materia: "24685405"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "28"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=28"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

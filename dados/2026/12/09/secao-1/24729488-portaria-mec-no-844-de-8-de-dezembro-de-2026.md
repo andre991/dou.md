@@ -1,16 +1,22 @@
 ---
-id: "52574832"
-id_materia: "24729488"
-titulo: "PORTARIA MEC Nº 844, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52574832"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MEC Nº 844, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+resumo: "Dispõe sobre a redistribuição de cargos e códigos de vagas a eles referentes da carreira de Docente do Magistério Superior e do Ensino Básico, Técnico e Tecnológico, entre o Ministério da Educação e as Instituições Federais de Ensino Superior - Ifes; e o remanejamento de cargos e códigos de vagas do Ensino Básico, Técnico e Tecnológico das Instituições Federais de Ensino Superior para o Ministério da Educação."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52574832"
+id_materia: "24729488"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "81"
-orgao: "Ministério da Educação/Gabinete do Ministro"
 ementa: "Dispõe sobre a redistribuição de cargos e códigos de vagas a eles referentes da carreira de Docente do Magistério Superior e do Ensino Básico, Técnico e Tecnológico, entre o Ministério da Educação e as Instituições Federais de Ensino Superior - Ifes; e o remanejamento de cargos e códigos de vagas do Ensino Básico, Técnico e Tecnológico das Instituições Federais de Ensino Superior para o Ministério da Educação."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

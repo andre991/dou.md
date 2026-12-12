@@ -1,15 +1,20 @@
 ---
-id: "52438781"
-id_materia: "24685962"
-titulo: "PORTARIA DE PESSOAL Nº 358, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52438781"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 358, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Gabinete do Diretor-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438781"
+id_materia: "24685962"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "60"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Gabinete do Diretor-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

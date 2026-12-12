@@ -1,16 +1,22 @@
 ---
-id: "52588906"
-id_materia: "24734581"
-titulo: "PORTARIA GM/MMA Nº 1.847, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52588906"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM/MMA Nº 1.847, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
+resumo: "Institui, no âmbito do Ministério do Meio Ambiente e Mudança do Clima, o Programa Avaliação e Monitoramento para Conservação da Biodiversidade Marinha e Uso Sustentável dos Recursos Vivos Marinhos - REVIMAR."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588906"
+id_materia: "24734581"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "4"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro"
 ementa: "Institui, no âmbito do Ministério do Meio Ambiente e Mudança do Clima, o Programa Avaliação e Monitoramento para Conservação da Biodiversidade Marinha e Uso Sustentável dos Recursos Vivos Marinhos - REVIMAR."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

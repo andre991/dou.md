@@ -1,15 +1,20 @@
 ---
-id: "52511026"
-id_materia: "24698141"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+id: "dou:52511026"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO Nº 1/2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511026"
+id_materia: "24698141"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "165"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Medicina do Estado da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 07/12/2026
 

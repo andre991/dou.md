@@ -1,15 +1,20 @@
 ---
-id: "52428647"
-id_materia: "23387821"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 60/2025 - UASG 154046"
+id: "dou:52428647"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 60/2025 - UASG 154046"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428647"
+id_materia: "23387821"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "82"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Ouro Preto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=82"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 01/12/2026
 

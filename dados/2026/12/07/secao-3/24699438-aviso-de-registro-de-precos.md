@@ -1,15 +1,20 @@
 ---
-id: "52511341"
-id_materia: "24699438"
-titulo: "AVISO DE REGISTRO DE PREÇOS"
+id: "dou:52511341"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE REGISTRO DE PREÇOS"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=90"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511341"
+id_materia: "24699438"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "90"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A./Diretoria de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=90"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 07/12/2026
 

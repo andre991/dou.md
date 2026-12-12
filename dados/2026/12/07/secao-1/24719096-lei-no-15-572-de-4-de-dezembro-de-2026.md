@@ -1,16 +1,22 @@
 ---
-id: "52534295"
-id_materia: "24719096"
-titulo: "LEI Nº 15.572, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52534295"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.572, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Poder Legislativo"
+resumo: "Dispõe sobre os requisitos essenciais relativos aos implantes cirúrgicos; e estabelece a notificação compulsória das falhas detectadas em implantes."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52534295"
+id_materia: "24719096"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "3"
-orgao: "Atos do Poder Legislativo"
 ementa: "Dispõe sobre os requisitos essenciais relativos aos implantes cirúrgicos; e estabelece a notificação compulsória das falhas detectadas em implantes."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 07/12/2026
 

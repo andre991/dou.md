@@ -1,15 +1,20 @@
 ---
-id: "52527568"
-id_materia: "24712683"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155626"
+id: "dou:52527568"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155626"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52527568"
+id_materia: "24712683"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "34"
-orgao: "Ministério da Educação/Colégio Pedro II/Campus Realengo I"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 07/12/2026
 

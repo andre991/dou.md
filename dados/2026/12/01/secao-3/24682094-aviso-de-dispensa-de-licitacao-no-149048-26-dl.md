@@ -1,15 +1,20 @@
 ---
-id: "52423724"
-id_materia: "24682094"
-titulo: "Aviso de Dispensa DE LICITAÇÃO Nº 149048/26-DL"
+id: "dou:52423724"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "Aviso de Dispensa DE LICITAÇÃO Nº 149048/26-DL"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Maracanaú"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423724"
+id_materia: "24682094"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "171"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Maracanaú"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 01/12/2026
 

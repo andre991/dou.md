@@ -1,15 +1,20 @@
 ---
-id: "52424933"
-id_materia: "24683024"
-titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO TÉCNICA"
+id: "dou:52424933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATOS DE ACORDOS DE COOPERAÇÃO TÉCNICA"
+data: "2026-12-01"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=143"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424933"
+id_materia: "24683024"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "143"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=143"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 01/12/2026
 

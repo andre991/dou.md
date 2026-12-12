@@ -1,15 +1,20 @@
 ---
-id: "52535635"
-id_materia: "24719349"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 090024"
+id: "dou:52535635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 090024"
+data: "2026-12-08"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52535635"
+id_materia: "24719349"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "169"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=169"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

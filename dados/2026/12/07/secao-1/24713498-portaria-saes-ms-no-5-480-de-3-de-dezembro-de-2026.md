@@ -1,16 +1,22 @@
 ---
-id: "52515930"
-id_materia: "24713498"
-titulo: "Portaria SAES/MS Nº 5.480, DE 3 DE dezembro DE 2026"
+id: "dou:52515930"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.480, DE 3 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Inclui no Cadastro Nacional de procedimentos na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde, habilitação relacionada ao Programa Agora Tem Especialistas - Expedições Indígenas."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=160"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515930"
+id_materia: "24713498"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "160"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Inclui no Cadastro Nacional de procedimentos na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde, habilitação relacionada ao Programa Agora Tem Especialistas - Expedições Indígenas."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=160"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

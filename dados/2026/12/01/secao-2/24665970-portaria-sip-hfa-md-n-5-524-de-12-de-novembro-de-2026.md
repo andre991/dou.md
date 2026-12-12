@@ -1,15 +1,20 @@
 ---
-id: "52414147"
-id_materia: "24665970"
-titulo: "PORTARIA SIP HFA-MD N° 5.524, de 12 de novembro de 2026"
+id: "dou:52414147"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SIP HFA-MD N° 5.524, de 12 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52414147"
+id_materia: "24665970"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "15"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas/Comando de Logística"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

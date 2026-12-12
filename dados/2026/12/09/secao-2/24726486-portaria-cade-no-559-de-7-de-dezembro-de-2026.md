@@ -1,15 +1,20 @@
 ---
-id: "52562491"
-id_materia: "24726486"
-titulo: "PORTARIA CADE Nº 559, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52562491"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CADE Nº 559, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica/Diretoria de Administração e Planejamento/Coordenação-Geral de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=46"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562491"
+id_materia: "24726486"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "46"
-orgao: "Ministério da Justiça/Conselho Administrativo de Defesa Econômica/Diretoria de Administração e Planejamento/Coordenação-Geral de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=46"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

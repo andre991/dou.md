@@ -1,15 +1,20 @@
 ---
-id: "52607092"
-id_materia: "24736580"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52607092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Cantá/Comissão Permanente de Licitação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607092"
+id_materia: "24736580"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "282"
-orgao: "Prefeituras/Estado de Roraima/Prefeitura Municipal de Cantá/Comissão Permanente de Licitação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=282"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

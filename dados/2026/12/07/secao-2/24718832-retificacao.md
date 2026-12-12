@@ -1,15 +1,20 @@
 ---
-id: "52525947"
-id_materia: "24718832"
-titulo: "RETIFICAÇÃO"
+id: "dou:52525947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Departamento de Administração e Tecnologia da Informação/Coordenação-Geral de Gestão de Pessoas e Documentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525947"
+id_materia: "24718832"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "42"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados/Departamento de Administração e Tecnologia da Informação/Coordenação-Geral de Gestão de Pessoas e Documentos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

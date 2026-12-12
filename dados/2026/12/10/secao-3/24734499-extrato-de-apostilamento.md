@@ -1,15 +1,20 @@
 ---
-id: "52588837"
-id_materia: "24734499"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52588837"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588837"
+id_materia: "24734499"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "115"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

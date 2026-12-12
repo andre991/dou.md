@@ -1,15 +1,20 @@
 ---
-id: "52437947"
-id_materia: "24685456"
-titulo: "EXTRATOS DE AUTORIZAÇÕES DE FORNECIMENTO"
+id: "dou:52437947"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Autorização de Fornecimento de Material"
+titulo: "EXTRATOS DE AUTORIZAÇÕES DE FORNECIMENTO"
+data: "2026-12-02"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437947"
+id_materia: "24685456"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Autorização de Fornecimento de Material — DOU 02/12/2026
 

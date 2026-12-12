@@ -1,15 +1,20 @@
 ---
-id: "52464400"
-id_materia: "24691760"
-titulo: "EXTRATO DE DOAÇÃO"
+id: "dou:52464400"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE DOAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Espírito Santo/Divisão de Desenvolvimento Rural/Núcleo de Análise e Acompanhamento de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464400"
+id_materia: "24691760"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado do Espírito Santo/Divisão de Desenvolvimento Rural/Núcleo de Análise e Acompanhamento de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 03/12/2026
 

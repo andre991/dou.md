@@ -1,15 +1,20 @@
 ---
-id: "52478736"
-id_materia: "24697722"
-titulo: "Portaria DGP-REI/IFRS nº 827, de 2 de Dezembro de 2026"
+id: "dou:52478736"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria DGP-REI/IFRS nº 827, de 2 de Dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478736"
+id_materia: "24697722"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "16"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

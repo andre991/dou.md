@@ -1,15 +1,20 @@
 ---
-id: "52447453"
-id_materia: "24689726"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52447453"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Banco Central do Brasil/Área de Administração/Gerência Administrativa em Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447453"
+id_materia: "24689726"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "203"
-orgao: "Banco Central do Brasil/Área de Administração/Gerência Administrativa em Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52572840"
-id_materia: "24729513"
-titulo: "PORTARIA NORMATIVA AGU Nº 247, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52572840"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA NORMATIVA AGU Nº 247, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Presidência da República/Advocacia-Geral da União"
+resumo: "Institui a Rede Labori Mulheres no âmbito do Laboratório de Inovação da Advocacia-Geral da União - Labori."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52572840"
+id_materia: "24729513"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "4"
-orgao: "Presidência da República/Advocacia-Geral da União"
 ementa: "Institui a Rede Labori Mulheres no âmbito do Laboratório de Inovação da Advocacia-Geral da União - Labori."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

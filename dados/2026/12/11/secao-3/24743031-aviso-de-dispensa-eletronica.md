@@ -1,15 +1,20 @@
 ---
-id: "52612057"
-id_materia: "24743031"
-titulo: "AVISO DE DISPENSA ELETRÔNICA"
+id: "dou:52612057"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA ELETRÔNICA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612057"
+id_materia: "24743031"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "231"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 11/12/2026
 

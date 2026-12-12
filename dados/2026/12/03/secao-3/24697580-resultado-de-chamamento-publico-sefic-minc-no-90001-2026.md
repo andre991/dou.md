@@ -1,15 +1,20 @@
 ---
-id: "52478181"
-id_materia: "24697580"
-titulo: "RESULTADO DE CHAMAMENTO PÚBLICO SEFIC/MINC Nº 90001/2026"
+id: "dou:52478181"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RESULTADO DE CHAMAMENTO PÚBLICO SEFIC/MINC Nº 90001/2026"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478181"
+id_materia: "24697580"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "18"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

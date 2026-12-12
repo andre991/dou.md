@@ -1,15 +1,20 @@
 ---
-id: "52526483"
-id_materia: "24713201"
-titulo: "EXTRATO DE CONTRATO Nº 82/2026 - SEMAH/PMPBA"
+id: "dou:52526483"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 82/2026 - SEMAH/PMPBA"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526483"
+id_materia: "24713201"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "184"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Pedra Branca do Amapari"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

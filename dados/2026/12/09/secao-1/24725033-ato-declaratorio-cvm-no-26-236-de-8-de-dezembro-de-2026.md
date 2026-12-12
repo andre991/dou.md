@@ -1,15 +1,20 @@
 ---
-id: "52556744"
-id_materia: "24725033"
-titulo: "ATO DECLARATÓRIO CVM Nº 26.236, de 8 de dezembro de 2026"
+id: "dou:52556744"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO CVM Nº 26.236, de 8 de dezembro de 2026"
+data: "2026-12-09"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Securitização e Agronegócio/Gerência de Securitização e Agronegócio 4"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556744"
+id_materia: "24725033"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "117"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Securitização e Agronegócio/Gerência de Securitização e Agronegócio 4"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 09/12/2026
 

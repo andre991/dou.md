@@ -1,15 +1,20 @@
 ---
-id: "52526525"
-id_materia: "24718973"
-titulo: "DOU-Aviso 04-2026 - IFFLU_-_Emis"
+id: "dou:52526525"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "DOU-Aviso 04-2026 - IFFLU_-_Emis"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526525"
+id_materia: "24718973"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "39"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Fluminense"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

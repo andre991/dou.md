@@ -1,15 +1,20 @@
 ---
-id: "52606159"
-id_materia: "24736354"
-titulo: "AVISOS DE DISPENSAS DE LICITAÇÃO ELETRÔNICA"
+id: "dou:52606159"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISOS DE DISPENSAS DE LICITAÇÃO ELETRÔNICA"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606159"
+id_materia: "24736354"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/7º Distrito Naval/Hospital Naval de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

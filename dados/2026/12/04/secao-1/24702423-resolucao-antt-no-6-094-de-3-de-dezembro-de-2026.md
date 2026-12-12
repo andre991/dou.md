@@ -1,16 +1,22 @@
 ---
-id: "52506405"
-id_materia: "24702423"
-titulo: "RESOLUÇÃO ANTT Nº 6.094, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52506405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO ANTT Nº 6.094, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
+resumo: "Institui o regulamento do Custo Médio Ponderado de Capital regulatório - WACC regulatório aplicável às concessões de infraestrutura rodoviária federal, disciplina a avaliação do nível de risco dos projetos e revoga as Resoluções ANTT nos 6.002, 6.003 e 6.004, de 22 de dezembro de 2022, e a Resolução ANTT nº 6.048, de 5 de setembro de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506405"
+id_materia: "24702423"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "98"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada"
 ementa: "Institui o regulamento do Custo Médio Ponderado de Capital regulatório - WACC regulatório aplicável às concessões de infraestrutura rodoviária federal, disciplina a avaliação do nível de risco dos projetos e revoga as Resoluções ANTT nos 6.002, 6.003 e 6.004, de 22 de dezembro de 2022, e a Resolução ANTT nº 6.048, de 5 de setembro de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

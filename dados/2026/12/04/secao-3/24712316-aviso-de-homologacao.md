@@ -1,15 +1,20 @@
 ---
-id: "52506316"
-id_materia: "24712316"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52506316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506316"
+id_materia: "24712316"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "224"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Igarapé-Miri/FUNDO MUNICIPAL DE SAUDE DE IGARAPE MIRI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

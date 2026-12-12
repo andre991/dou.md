@@ -1,16 +1,22 @@
 ---
-id: "52425200"
-id_materia: "24683177"
-titulo: "PORTARIA CHEC-MD N° 5.702, de 26 de novembro de 2026"
+id: "dou:52425200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CHEC-MD N° 5.702, de 26 de novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Educação e Cultura"
+resumo: "Dispõe  sobre  delegação  de  competência  para  aplicação  de penas disciplinares  aos  militares da Marinha do Brasil  lotados no âmbito da administração central do Ministério da Defesa."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425200"
+id_materia: "24683177"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "119"
-orgao: "Ministério da Defesa/Estado-Maior Conjunto das Forças Armadas/Chefia de Educação e Cultura"
 ementa: "Dispõe  sobre  delegação  de  competência  para  aplicação  de penas disciplinares  aos  militares da Marinha do Brasil  lotados no âmbito da administração central do Ministério da Defesa."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

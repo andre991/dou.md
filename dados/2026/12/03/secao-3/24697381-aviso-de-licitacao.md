@@ -1,15 +1,20 @@
 ---
-id: "52478142"
-id_materia: "24697381"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52478142"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Serra Preta"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=233"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478142"
+id_materia: "24697381"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "233"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Serra Preta"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=233"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

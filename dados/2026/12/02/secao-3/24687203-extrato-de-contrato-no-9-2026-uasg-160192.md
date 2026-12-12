@@ -1,15 +1,20 @@
 ---
-id: "52458183"
-id_materia: "24687203"
-titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 160192"
+id: "dou:52458183"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 9/2026 - UASG 160192"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar/Base de Administração e Apoio da 5ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=41"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458183"
+id_materia: "24687203"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "41"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Região Militar/Base de Administração e Apoio da 5ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=41"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

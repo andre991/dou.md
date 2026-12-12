@@ -1,15 +1,20 @@
 ---
-id: "52565063"
-id_materia: "24727781"
-titulo: "DESPACHOS DA REITORA DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52565063"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS DA REITORA DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565063"
+id_materia: "24727781"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "22"
-orgao: "Ministério da Educação/Universidade Federal de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 09/12/2026
 

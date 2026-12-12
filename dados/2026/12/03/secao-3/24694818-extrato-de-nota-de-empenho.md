@@ -1,15 +1,20 @@
 ---
-id: "52470266"
-id_materia: "24694818"
-titulo: "EXTRATO DE NOTA DE EMPENHO"
+id: "dou:52470266"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Compras e Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470266"
+id_materia: "24694818"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "206"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Maranhão/Secretaria/Secretaria de Administração e Orçamento/Coordenadoria de Material e Patrimônio/Seção de Compras e Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 03/12/2026
 

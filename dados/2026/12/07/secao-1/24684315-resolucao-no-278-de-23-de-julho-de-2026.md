@@ -1,16 +1,22 @@
 ---
-id: "52520574"
-id_materia: "24684315"
-titulo: "RESOLUÇÃO Nº 278, DE 23 DE JULHO DE 2026"
+id: "dou:52520574"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 278, DE 23 DE JULHO DE 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
+resumo: "Homologa a Reprogramação do Plano de Ação e Orçamento - Exercício 2026, do CAU/ES."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520574"
+id_materia: "24684315"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "369"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho de Arquitetura e Urbanismo do Brasil"
 ementa: "Homologa a Reprogramação do Plano de Ação e Orçamento - Exercício 2026, do CAU/ES."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=369"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

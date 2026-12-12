@@ -1,15 +1,20 @@
 ---
-id: "52477851"
-id_materia: "24697510"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52477851"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477851"
+id_materia: "24697510"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "197"
-orgao: "Ministério dos Transportes/VALEC - Engenharia, Construções e Ferrovias S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

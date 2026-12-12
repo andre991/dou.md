@@ -1,15 +1,20 @@
 ---
-id: "52604350"
-id_materia: "24735797"
-titulo: "ATO TRT/SGH/DG/GP nº  91, de 9 de dezembro de 2026"
+id: "dou:52604350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO TRT/SGH/DG/GP nº  91, de 9 de dezembro de 2026"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 23ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52604350"
+id_materia: "24735797"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "78"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 23ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52473822"
-id_materia: "24693908"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 11/2026"
+id: "dou:52473822"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 11/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE ICARAIMA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=276"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473822"
+id_materia: "24693908"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "276"
-orgao: "Prefeituras/Estado do Paraná/PREFEITURA MUNICIPAL DE ICARAIMA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=276"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

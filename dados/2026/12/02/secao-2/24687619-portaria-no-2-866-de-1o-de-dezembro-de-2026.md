@@ -1,15 +1,20 @@
 ---
-id: "52442982"
-id_materia: "24687619"
-titulo: "PORTARIA Nº 2.866, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52442982"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.866, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Administração e Pagamento/REI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442982"
+id_materia: "24687619"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "18"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Bahia/Diretoria de Gestão de Pessoas/REI/Departamento de Administração e Pagamento/REI"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=18"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

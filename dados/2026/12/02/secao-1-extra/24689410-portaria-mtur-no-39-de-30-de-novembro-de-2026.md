@@ -1,16 +1,22 @@
 ---
-id: "52446725"
-id_materia: "24689410"
-titulo: "PORTARIA MTUR Nº 39, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52446725"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTUR Nº 39, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Turismo/Gabinete do Ministro"
+resumo: "Institui o grupo de trabalho responsável pela elaboração do Plano de Dados Abertos do Ministério do Turismo para o biênio de 2027 a 2028."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446725"
+id_materia: "24689410"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "5"
-orgao: "Ministério do Turismo/Gabinete do Ministro"
 ementa: "Institui o grupo de trabalho responsável pela elaboração do Plano de Dados Abertos do Ministério do Turismo para o biênio de 2027 a 2028."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52484315"
-id_materia: "24697894"
-titulo: "Portaria GM/MS Nº 12.600, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52484315"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MS Nº 12.600, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Dispõe sobre os valores referentes à parcela do mês de novembro, de que trata o Título IX-A da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, relativos ao repasse da assistência financeira complementar referente ao exercício de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52484315"
+id_materia: "24697894"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "177"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Dispõe sobre os valores referentes à parcela do mês de novembro, de que trata o Título IX-A da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, relativos ao repasse da assistência financeira complementar referente ao exercício de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=177"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

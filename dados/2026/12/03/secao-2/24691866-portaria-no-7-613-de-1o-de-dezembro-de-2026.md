@@ -1,15 +1,20 @@
 ---
-id: "52464703"
-id_materia: "24691866"
-titulo: "Portaria Nº 7.613, de 1º de Dezembro de 2026"
+id: "dou:52464703"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 7.613, de 1º de Dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464703"
+id_materia: "24691866"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "29"
-orgao: "Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

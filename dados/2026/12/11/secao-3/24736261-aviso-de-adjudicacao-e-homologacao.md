@@ -1,15 +1,20 @@
 ---
-id: "52601976"
-id_materia: "24736261"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52601976"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Piancó/Secretaria de Administração e Gestão Pública"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601976"
+id_materia: "24736261"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "265"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Piancó/Secretaria de Administração e Gestão Pública"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=265"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 11/12/2026
 

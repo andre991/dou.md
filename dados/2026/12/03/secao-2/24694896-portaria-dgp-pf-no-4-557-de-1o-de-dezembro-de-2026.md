@@ -1,15 +1,20 @@
 ---
-id: "52470428"
-id_materia: "24694896"
-titulo: "PORTARIA DGP/PF Nº 4.557, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52470428"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF Nº 4.557, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470428"
+id_materia: "24694896"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "35"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

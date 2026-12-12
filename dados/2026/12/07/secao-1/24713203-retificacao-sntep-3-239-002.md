@@ -1,15 +1,20 @@
 ---
-id: "52515555"
-id_materia: "24713203"
-titulo: "Retificacao_SNTEP 3.239_002"
+id: "dou:52515555"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "Retificacao_SNTEP 3.239_002"
+data: "2026-12-07"
+orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515555"
+id_materia: "24713203"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "127"
-orgao: "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 07/12/2026
 

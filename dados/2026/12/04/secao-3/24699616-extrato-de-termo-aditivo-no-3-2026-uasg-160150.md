@@ -1,15 +1,20 @@
 ---
-id: "52502680"
-id_materia: "24699616"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160150"
+id: "dou:52502680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 160150"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/4ª Companhia de Engenharia de Combate Mecanizada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502680"
+id_materia: "24699616"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/4ª Brigada de Cavalaria Mecanizada/4ª Companhia de Engenharia de Combate Mecanizada"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612918"
-id_materia: "24743631"
-titulo: "DESPACHO N° 151, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52612918"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO N° 151, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612918"
+id_materia: "24743631"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 11/12/2026
 

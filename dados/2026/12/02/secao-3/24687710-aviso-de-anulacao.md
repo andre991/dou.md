@@ -1,15 +1,20 @@
 ---
-id: "52443360"
-id_materia: "24687710"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52443360"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Coroatá"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443360"
+id_materia: "24687710"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "259"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Coroatá"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

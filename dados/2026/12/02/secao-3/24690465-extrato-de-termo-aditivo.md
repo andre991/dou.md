@@ -1,15 +1,20 @@
 ---
-id: "52457718"
-id_materia: "24690465"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52457718"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual de Alagoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457718"
+id_materia: "24690465"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "188"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual de Alagoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 02/12/2026
 

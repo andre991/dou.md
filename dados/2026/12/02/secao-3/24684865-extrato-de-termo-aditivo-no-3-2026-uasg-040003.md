@@ -1,15 +1,20 @@
 ---
-id: "52454241"
-id_materia: "24684865"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 040003"
+id: "dou:52454241"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 040003"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Conselho Nacional de Justiça"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52454241"
+id_materia: "24684865"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "209"
-orgao: "Poder Judiciário/Conselho Nacional de Justiça"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52564321"
-id_materia: "24727110"
-titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+id: "dou:52564321"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação Fracassada"
+titulo: "AVISO DE LICITAÇÃO FRACASSADA"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Gonçalo do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52564321"
+id_materia: "24727110"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "268"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de São Gonçalo do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação Fracassada — DOU 09/12/2026
 

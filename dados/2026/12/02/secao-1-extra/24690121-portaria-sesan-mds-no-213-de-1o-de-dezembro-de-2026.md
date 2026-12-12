@@ -1,16 +1,22 @@
 ---
-id: "52448337"
-id_materia: "24690121"
-titulo: "PORTARIA SESAN/MDS Nº 213, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52448337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SESAN/MDS Nº 213, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Segurança Alimentar e Nutricional"
+resumo: "Estabelece metas, limites financeiros, prazos e requisitos para execução da modalidade Compra com Doação Simultânea, via Termo de Adesão."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448337"
+id_materia: "24690121"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-B"
 pagina: "1"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Segurança Alimentar e Nutricional"
 ementa: "Estabelece metas, limites financeiros, prazos e requisitos para execução da modalidade Compra com Doação Simultânea, via Termo de Adesão."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

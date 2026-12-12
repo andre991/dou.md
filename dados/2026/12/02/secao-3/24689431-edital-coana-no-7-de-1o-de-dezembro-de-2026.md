@@ -1,15 +1,20 @@
 ---
-id: "52446749"
-id_materia: "24689431"
-titulo: "EDITAL/COANA Nº 7, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52446749"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL/COANA Nº 7, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446749"
+id_materia: "24689431"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "131"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

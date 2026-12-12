@@ -1,15 +1,20 @@
 ---
-id: "52514198"
-id_materia: "24713701"
-titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 31/2026 - UASG 135040"
+id: "dou:52514198"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Inexigibilidade de Licitação"
+titulo: "EXTRATO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 31/2026 - UASG 135040"
+data: "2026-12-07"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Hortaliças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514198"
+id_materia: "24713701"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Hortaliças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Inexigibilidade de Licitação — DOU 07/12/2026
 

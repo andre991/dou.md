@@ -1,16 +1,22 @@
 ---
-id: "52593522"
-id_materia: "24735110"
-titulo: "RESOLUÇÃO INTERNA ANATEL Nº 605, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52593522"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO INTERNA ANATEL Nº 605, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
+resumo: "Transforma cargos e funções na Anatel"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=603&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593522"
+id_materia: "24735110"
 secao: "DO1E"
 data_publicacao: "2026-12-09"
 edicao: "231-D"
 pagina: "1"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Conselho Diretor/Secretaria do Conselho Diretor"
 ementa: "Transforma cargos e funções na Anatel"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=603&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

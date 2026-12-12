@@ -1,16 +1,22 @@
 ---
-id: "52492670"
-id_materia: "24699586"
-titulo: "RESOLUÇÃO SUSEP N° 107, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52492670"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO SUSEP N° 107, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+resumo: "Dispõe sobre as normas complementares referentes aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária aplicáveis às seguradoras, às sociedades de capitalização, às entidades abertas de previdência complementar, aos resseguradores locais, às cooperativas de seguros e às administradoras de operações de proteção patrimonial mutualista."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492670"
+id_materia: "24699586"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "19"
-orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
 ementa: "Dispõe sobre as normas complementares referentes aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária aplicáveis às seguradoras, às sociedades de capitalização, às entidades abertas de previdência complementar, aos resseguradores locais, às cooperativas de seguros e às administradoras de operações de proteção patrimonial mutualista."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

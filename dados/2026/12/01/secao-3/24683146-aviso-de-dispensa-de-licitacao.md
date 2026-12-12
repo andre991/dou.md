@@ -1,15 +1,20 @@
 ---
-id: "52425464"
-id_materia: "24683146"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52425464"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Mesquita"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425464"
+id_materia: "24683146"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "192"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Mesquita"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 01/12/2026
 

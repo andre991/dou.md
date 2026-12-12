@@ -1,16 +1,22 @@
 ---
-id: "52441032"
-id_materia: "24686586"
-titulo: "RESOLUÇÃO CJF Nº 1.006, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52441032"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CJF Nº 1.006, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
+resumo: "Altera os arts. 4º e 5º da Resolução CJF n. 987, de 1º de junho de 2026, que dispõe sobre a gratificação pelo exercício de atividades de alta complexidade técnica e administrativa no âmbito da Justiça Federal."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52441032"
+id_materia: "24686586"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "247"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Presidência"
 ementa: "Altera os arts. 4º e 5º da Resolução CJF n. 987, de 1º de junho de 2026, que dispõe sobre a gratificação pelo exercício de atividades de alta complexidade técnica e administrativa no âmbito da Justiça Federal."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

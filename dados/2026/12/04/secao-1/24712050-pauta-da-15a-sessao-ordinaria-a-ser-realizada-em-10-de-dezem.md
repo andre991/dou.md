@@ -1,15 +1,20 @@
 ---
-id: "52504686"
-id_materia: "24712050"
-titulo: "PAUTA DA 15ª SESSÃO ORDINÁRIA A SER REALIZADA EM 10 de dezembro de 2026"
+id: "dou:52504686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Pauta"
+titulo: "PAUTA DA 15ª SESSÃO ORDINÁRIA A SER REALIZADA EM 10 de dezembro de 2026"
+data: "2026-12-04"
+orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504686"
+id_materia: "24712050"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "103"
-orgao: "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=103"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Pauta — DOU 04/12/2026
 

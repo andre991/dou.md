@@ -1,16 +1,22 @@
 ---
-id: "52444470"
-id_materia: "24688328"
-titulo: "PORTARIA MTE Nº 2.117, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52444470"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTE Nº 2.117, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+resumo: "Altera a Portaria MTE nº 481, de 28 de março de 2025, que regulamenta o Cadastro Nacional de Empreendimentos Econômicos Solidários - Cadsol."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444470"
+id_materia: "24688328"
 secao: "DO1E"
 data_publicacao: "2026-12-02"
 edicao: "226-D"
 pagina: "3"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 ementa: "Altera a Portaria MTE nº 481, de 28 de março de 2025, que regulamenta o Cadastro Nacional de Empreendimentos Econômicos Solidários - Cadsol."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=603&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52560423"
-id_materia: "24725694"
-titulo: "Portaria Nº 5.953, de 7 DE DEZEMBRO de 2026"
+id: "dou:52560423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 5.953, de 7 DE DEZEMBRO de 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560423"
+id_materia: "24725694"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "208"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

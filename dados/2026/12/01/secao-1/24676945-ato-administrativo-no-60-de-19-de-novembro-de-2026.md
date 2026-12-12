@@ -1,16 +1,22 @@
 ---
-id: "52419817"
-id_materia: "24676945"
-titulo: "ATO ADMINISTRATIVO Nº 60, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52419817"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO ADMINISTRATIVO Nº 60, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DE SÃO PAULO"
+resumo: "Dispõe sobre os valores de Anuidades de Pessoas Físicas e Jurídicas, de Anotação de Responsabilidade Técnica - ART, de Serviços e de Multas no exercício de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419817"
+id_materia: "24676945"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "223"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO ESTADO DE SÃO PAULO"
 ementa: "Dispõe sobre os valores de Anuidades de Pessoas Físicas e Jurídicas, de Anotação de Responsabilidade Técnica - ART, de Serviços e de Multas no exercício de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 01/12/2026
 

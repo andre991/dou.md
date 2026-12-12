@@ -1,15 +1,20 @@
 ---
-id: "52584970"
-id_materia: "24732867"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52584970"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Araguatins/Diretoria de Ensino, Pesquisa e Extensão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584970"
+id_materia: "24732867"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "51"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Tocantins/Campus Araguatins/Diretoria de Ensino, Pesquisa e Extensão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

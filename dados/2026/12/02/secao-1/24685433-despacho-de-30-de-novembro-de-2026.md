@@ -1,15 +1,20 @@
 ---
-id: "52437926"
-id_materia: "24685433"
-titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52437926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437926"
+id_materia: "24685433"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "105"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

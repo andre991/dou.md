@@ -1,15 +1,20 @@
 ---
-id: "52518253"
-id_materia: "24715561"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+id: "dou:52518253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO"
+data: "2026-12-07"
+orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518253"
+id_materia: "24715561"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "152"
-orgao: "Poder Judiciário/Tribunal Regional Federal da 3ª Região/Presidência/Diretoria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 07/12/2026
 

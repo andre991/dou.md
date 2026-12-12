@@ -1,15 +1,20 @@
 ---
-id: "52497320"
-id_materia: "24701842"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+id: "dou:52497320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO"
+data: "2026-12-04"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agrobiologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497320"
+id_materia: "24701842"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agrobiologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 04/12/2026
 

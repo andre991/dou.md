@@ -1,15 +1,20 @@
 ---
-id: "52543112"
-id_materia: "24714840"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52543112"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543112"
+id_materia: "24714840"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "222"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Parauapebas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52487771"
-id_materia: "24696275"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52487771"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Governo do Estado/Governo do Estado do Pará/Secretaria Executiva de Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487771"
+id_materia: "24696275"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "186"
-orgao: "Governo do Estado/Governo do Estado do Pará/Secretaria Executiva de Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=186"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 04/12/2026
 

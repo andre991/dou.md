@@ -1,15 +1,20 @@
 ---
-id: "52545669"
-id_materia: "24723533"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52545669"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Cabaceiras do Paraguaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=195"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545669"
+id_materia: "24723533"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "195"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Cabaceiras do Paraguaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=195"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

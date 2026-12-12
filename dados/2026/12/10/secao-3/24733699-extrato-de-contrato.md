@@ -1,15 +1,20 @@
 ---
-id: "52587275"
-id_materia: "24733699"
-titulo: "EXTRATO DE  CONTRATO"
+id: "dou:52587275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE  CONTRATO"
+data: "2026-12-10"
+orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=185"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587275"
+id_materia: "24733699"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "185"
-orgao: "Governo do Estado/Governo do Estado de Sergipe/Companhia de Saneamento de Sergipe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=185"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

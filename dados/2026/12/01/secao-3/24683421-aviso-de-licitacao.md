@@ -1,15 +1,20 @@
 ---
-id: "52430531"
-id_materia: "24683421"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52430531"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HU BRASIL - Filial Hospital Universitário da Universidade Federal de Catalão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430531"
+id_materia: "24683421"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "75"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/HU BRASIL - Filial Hospital Universitário da Universidade Federal de Catalão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 01/12/2026
 

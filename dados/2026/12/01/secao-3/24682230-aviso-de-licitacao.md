@@ -1,15 +1,20 @@
 ---
-id: "52422788"
-id_materia: "24682230"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52422788"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Espírito Santo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422788"
+id_materia: "24682230"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "137"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado do Espírito Santo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

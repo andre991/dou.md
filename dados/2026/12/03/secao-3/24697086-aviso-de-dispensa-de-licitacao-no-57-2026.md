@@ -1,15 +1,20 @@
 ---
-id: "52476871"
-id_materia: "24697086"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 57/2026"
+id: "dou:52476871"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 57/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Altamira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=260"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476871"
+id_materia: "24697086"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "260"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Altamira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=260"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

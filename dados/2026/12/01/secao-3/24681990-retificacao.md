@@ -1,15 +1,20 @@
 ---
-id: "52427672"
-id_materia: "24681990"
-titulo: "RETIFICAÇÃO"
+id: "dou:52427672"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Dom Eliseu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427672"
+id_materia: "24681990"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "197"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Dom Eliseu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

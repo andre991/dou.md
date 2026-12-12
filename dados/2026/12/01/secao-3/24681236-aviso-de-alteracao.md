@@ -1,15 +1,20 @@
 ---
-id: "52421590"
-id_materia: "24681236"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52421590"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CANDIBA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421590"
+id_materia: "24681236"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "166"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CANDIBA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52517440"
-id_materia: "24692280"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52517440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-07"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517440"
+id_materia: "24692280"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "13"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 07/12/2026
 

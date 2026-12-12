@@ -1,15 +1,20 @@
 ---
-id: "52481276"
-id_materia: "24694223"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 110511"
+id: "dou:52481276"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 6/2026 - UASG 110511"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52481276"
+id_materia: "24694223"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "38"
-orgao: "Ministério da Defesa/Secretaria-Geral/Centro Gestor e Operacional do Sistema de Proteção da Amazônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=38"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 03/12/2026
 

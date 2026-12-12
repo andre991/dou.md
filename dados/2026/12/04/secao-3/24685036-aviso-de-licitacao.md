@@ -1,15 +1,20 @@
 ---
-id: "52492963"
-id_materia: "24685036"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52492963"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pelotas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492963"
+id_materia: "24685036"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "246"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Pelotas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430852"
-id_materia: "24683806"
-titulo: "EXTRATO DE CARTA CONTRATO Nº 19/2026 - UASG 155144"
+id: "dou:52430852"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CARTA CONTRATO Nº 19/2026 - UASG 155144"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Câmpus Lajeado"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430852"
+id_materia: "24683806"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "43"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense/Câmpus Lajeado"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

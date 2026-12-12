@@ -1,15 +1,20 @@
 ---
-id: "52566782"
-id_materia: "24727920"
-titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52566782"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE ANTÔNIO CARDOSO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566782"
+id_materia: "24727920"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "244"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE ANTÔNIO CARDOSO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 09/12/2026
 

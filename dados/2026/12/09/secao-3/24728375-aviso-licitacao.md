@@ -1,15 +1,20 @@
 ---
-id: "52566514"
-id_materia: "24728375"
-titulo: "AVISO LICITAÇÃO"
+id: "dou:52566514"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DO SALTO DO JACUÍ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=286"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566514"
+id_materia: "24728375"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "286"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DO SALTO DO JACUÍ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=286"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

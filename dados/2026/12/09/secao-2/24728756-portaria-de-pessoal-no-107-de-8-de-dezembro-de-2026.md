@@ -1,15 +1,20 @@
 ---
-id: "52567571"
-id_materia: "24728756"
-titulo: "PORTARIA DE PESSOAL Nº 107, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52567571"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 107, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567571"
+id_materia: "24728756"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "53"
-orgao: "Ministério do Trabalho e Emprego/Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

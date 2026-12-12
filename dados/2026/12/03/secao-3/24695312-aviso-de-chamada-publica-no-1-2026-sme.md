@@ -1,15 +1,20 @@
 ---
-id: "52471812"
-id_materia: "24695312"
-titulo: "Aviso de Chamada Pública Nº 1/2026 - SME"
+id: "dou:52471812"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 1/2026 - SME"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Caucaia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471812"
+id_materia: "24695312"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "236"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Caucaia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 03/12/2026
 

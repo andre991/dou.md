@@ -1,15 +1,20 @@
 ---
-id: "52447654"
-id_materia: "24689844"
-titulo: "PORTARIA  Gab Cmt Ex/C Ex Nº 321, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52447654"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  Gab Cmt Ex/C Ex Nº 321, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante/Chefia de Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447654"
+id_materia: "24689844"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante/Chefia de Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

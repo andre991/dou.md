@@ -1,15 +1,20 @@
 ---
-id: "52427927"
-id_materia: "24683998"
-titulo: "Portaria UNIRIO nº 589, de 27 de Novembro de 2026"
+id: "dou:52427927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria UNIRIO nº 589, de 27 de Novembro de 2026"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=42"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427927"
+id_materia: "24683998"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "42"
-orgao: "Ministério da Educação/Universidade Federal do Estado do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=42"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

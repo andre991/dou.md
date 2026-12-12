@@ -1,15 +1,20 @@
 ---
-id: "52437329"
-id_materia: "24685030"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52437329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-02"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437329"
+id_materia: "24685030"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "173"
-orgao: "Ministério da Pesca e Aquicultura/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

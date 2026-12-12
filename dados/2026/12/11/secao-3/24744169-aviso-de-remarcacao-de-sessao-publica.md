@@ -1,15 +1,20 @@
 ---
-id: "52614909"
-id_materia: "24744169"
-titulo: "AVISO DE REMARCAÇÃO DE SESSÃO PÚBLICA"
+id: "dou:52614909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REMARCAÇÃO DE SESSÃO PÚBLICA"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Nioaque"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614909"
+id_materia: "24744169"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "239"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Nioaque"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

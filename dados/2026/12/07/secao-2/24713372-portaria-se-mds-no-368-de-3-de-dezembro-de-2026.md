@@ -1,15 +1,20 @@
 ---
-id: "52513277"
-id_materia: "24713372"
-titulo: "PORTARIA/SE/MDS Nº 368, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52513277"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA/SE/MDS Nº 368, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52513277"
+id_materia: "24713372"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "15"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

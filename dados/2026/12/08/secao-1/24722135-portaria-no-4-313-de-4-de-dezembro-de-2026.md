@@ -1,16 +1,22 @@
 ---
-id: "52542713"
-id_materia: "24722135"
-titulo: "PORTARIA Nº 4.313, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52542713"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.313, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Altera o artigo 1º da Portaria n.º 2860, de 08 de setembro de 2026, que autorizou o empenho e a transferência de recursos ao Município de Rio Bonito do Iguaçu/PR, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=114"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542713"
+id_materia: "24722135"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "114"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 ementa: "Altera o artigo 1º da Portaria n.º 2860, de 08 de setembro de 2026, que autorizou o empenho e a transferência de recursos ao Município de Rio Bonito do Iguaçu/PR, para execução de ações de Proteção e Defesa Civil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=114"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

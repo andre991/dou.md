@@ -1,16 +1,22 @@
 ---
-id: "52521018"
-id_materia: "24716217"
-titulo: "PORTARIA SE/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52521018"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SE/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria Executiva"
+resumo: "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521018"
+id_materia: "24716217"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-A"
 pagina: "8"
-orgao: "Ministério da Saúde/Secretaria Executiva"
 ementa: "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=600&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

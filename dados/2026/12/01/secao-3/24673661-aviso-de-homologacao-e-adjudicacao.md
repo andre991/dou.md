@@ -1,15 +1,20 @@
 ---
-id: "52419943"
-id_materia: "24673661"
-titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52419943"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Dourados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52419943"
+id_materia: "24673661"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "184"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Dourados"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=184"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

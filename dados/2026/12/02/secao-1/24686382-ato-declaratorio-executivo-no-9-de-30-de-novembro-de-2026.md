@@ -1,16 +1,22 @@
 ---
-id: "52440296"
-id_materia: "24686382"
-titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 9, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52440296"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO Nº 9, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
+resumo: "Renova-se o Registro Especial de Fabricante de Cigarros."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440296"
+id_materia: "24686382"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "127"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 6ª Região Fiscal"
 ementa: "Renova-se o Registro Especial de Fabricante de Cigarros."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 02/12/2026
 

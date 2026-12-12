@@ -1,15 +1,20 @@
 ---
-id: "52542512"
-id_materia: "24720754"
-titulo: "Extrato de Contrato nº 72/2026"
+id: "dou:52542512"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "Extrato de Contrato nº 72/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Venha-Ver"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=234"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542512"
+id_materia: "24720754"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "234"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Venha-Ver"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=234"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

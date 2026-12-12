@@ -1,15 +1,20 @@
 ---
-id: "52495706"
-id_materia: "24699529"
-titulo: "AVISO DE COTAÇÃO DE PREÇOS"
+id: "dou:52495706"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Coleta de Preços"
+titulo: "AVISO DE COTAÇÃO DE PREÇOS"
+data: "2026-12-04"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ODONTOLOGIA DE ALAGOAS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495706"
+id_materia: "24699529"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "165"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE ODONTOLOGIA DE ALAGOAS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Coleta de Preços — DOU 04/12/2026
 

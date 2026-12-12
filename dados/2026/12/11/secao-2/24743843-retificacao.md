@@ -1,15 +1,20 @@
 ---
-id: "52613518"
-id_materia: "24743843"
-titulo: "RETIFICAÇÃO"
+id: "dou:52613518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613518"
+id_materia: "24743843"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "77"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 11/12/2026
 

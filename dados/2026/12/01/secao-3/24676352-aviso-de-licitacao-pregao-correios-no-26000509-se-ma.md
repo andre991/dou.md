@@ -1,15 +1,20 @@
 ---
-id: "52418968"
-id_materia: "24676352"
-titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 26000509 SE/MA"
+id: "dou:52418968"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO PREGÃO CORREIOS Nº 26000509 SE/MA"
+data: "2026-12-01"
+orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 MA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418968"
+id_materia: "24676352"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "19"
-orgao: "Ministério das Comunicações/Empresa Brasileira de Correios e Telégrafos/Diretoria de Governança e Estratégia/Superintendência Estadual N4 MA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

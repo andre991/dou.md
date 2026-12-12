@@ -1,16 +1,22 @@
 ---
-id: "52588667"
-id_materia: "24734170"
-titulo: "Portaria TSE nº 815, de 9 de dezembro de 2026"
+id: "dou:52588667"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria TSE nº 815, de 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
+resumo: "Altera parcialmente grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor do Tribunal Superior Eleitoral e de Tribunais Regionais Eleitorais, no valor que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588667"
+id_materia: "24734170"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "175"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade/Gabinete"
 ementa: "Altera parcialmente grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor do Tribunal Superior Eleitoral e de Tribunais Regionais Eleitorais, no valor que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

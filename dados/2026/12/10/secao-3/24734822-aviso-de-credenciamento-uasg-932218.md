@@ -1,15 +1,20 @@
 ---
-id: "52589957"
-id_materia: "24734822"
-titulo: "Aviso de Credenciamento - UASG: 932218"
+id: "dou:52589957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "Aviso de Credenciamento - UASG: 932218"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CARPINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589957"
+id_materia: "24734822"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "239"
-orgao: "Prefeituras/Estado de Pernambuco/PREFEITURA MUNICIPAL DE CARPINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 10/12/2026
 

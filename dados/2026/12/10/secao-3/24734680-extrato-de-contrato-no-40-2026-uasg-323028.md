@@ -1,15 +1,20 @@
 ---
-id: "52592046"
-id_materia: "24734680"
-titulo: "EXTRATO DE CONTRATO Nº 40/2026 - UASG 323028"
+id: "dou:52592046"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 40/2026 - UASG 323028"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=135"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592046"
+id_materia: "24734680"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "135"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=135"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

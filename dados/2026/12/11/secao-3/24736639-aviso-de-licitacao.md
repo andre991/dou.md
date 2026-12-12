@@ -1,15 +1,20 @@
 ---
-id: "52606669"
-id_materia: "24736639"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52606669"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Redentora"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=279"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606669"
+id_materia: "24736639"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "279"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Redentora"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=279"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52591533"
-id_materia: "24729695"
-titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 101/2021 - UASG 160088"
+id: "dou:52591533"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO DO CONTRATO Nº 101/2021 - UASG 160088"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591533"
+id_materia: "24729695"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "26"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar/Hospital Militar de Área de Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=26"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 10/12/2026
 

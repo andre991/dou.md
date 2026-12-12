@@ -1,15 +1,20 @@
 ---
-id: "52425539"
-id_materia: "24683320"
-titulo: "PORTARIA Nº 162, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52425539"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "PORTARIA Nº 162, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério do Esporte/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425539"
+id_materia: "24683320"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "44"
-orgao: "Ministério do Esporte/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

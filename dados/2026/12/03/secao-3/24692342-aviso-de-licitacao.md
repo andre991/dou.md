@@ -1,15 +1,20 @@
 ---
-id: "52465558"
-id_materia: "24692342"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52465558"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério das Cidades/Companhia Brasileira de Trens Urbanos/Superintendência Regional I - Recife"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465558"
+id_materia: "24692342"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "12"
-orgao: "Ministério das Cidades/Companhia Brasileira de Trens Urbanos/Superintendência Regional I - Recife"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

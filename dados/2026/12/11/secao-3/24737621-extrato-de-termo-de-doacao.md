@@ -1,15 +1,20 @@
 ---
-id: "52606738"
-id_materia: "24737621"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+id: "dou:52606738"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/13ª Superintendência Regional - João Pessoa/PB"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=125"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52606738"
+id_materia: "24737621"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "125"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/13ª Superintendência Regional - João Pessoa/PB"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=125"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 11/12/2026
 

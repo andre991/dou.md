@@ -1,16 +1,22 @@
 ---
-id: "52603570"
-id_materia: "24735935"
-titulo: "RESOLUÇÃO CFM Nº 2.475, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52603570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CFM Nº 2.475, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina"
+resumo: "Revoga a Resolução CFM nº 2.418/2024, de 2 de outubro de 2024."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=215"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603570"
+id_materia: "24735935"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "215"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Medicina"
 ementa: "Revoga a Resolução CFM nº 2.418/2024, de 2 de outubro de 2024."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=215"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

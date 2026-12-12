@@ -1,15 +1,20 @@
 ---
-id: "52523812"
-id_materia: "24717752"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52523812"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Porto de Móz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=226"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52523812"
+id_materia: "24717752"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "226"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Porto de Móz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=226"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52451530"
-id_materia: "24691519"
-titulo: "EXTRATO DE NOTA DE EMPENHO Nº 2026NE000278"
+id: "dou:52451530"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Nota de Empenho"
+titulo: "EXTRATO DE NOTA DE EMPENHO Nº 2026NE000278"
+data: "2026-12-02"
+orgao: "Conselho Nacional do Ministério Público/Secretaria-Geral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451530"
+id_materia: "24691519"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "206"
-orgao: "Conselho Nacional do Ministério Público/Secretaria-Geral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Nota de Empenho — DOU 02/12/2026
 

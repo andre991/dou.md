@@ -1,15 +1,20 @@
 ---
-id: "52594008"
-id_materia: "24729996"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 173030"
+id: "dou:52594008"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 5/2026 - UASG 173030"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52594008"
+id_materia: "24729996"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "105"
-orgao: "Ministério da Fazenda/Comissão de Valores Mobiliários"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

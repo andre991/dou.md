@@ -1,15 +1,20 @@
 ---
-id: "52578283"
-id_materia: "24730930"
-titulo: "AVISO DE LICITAÇÃOPREGÃO ELETRÔNICO (SRP) Nº 20/2026 - UASG 195015"
+id: "dou:52578283"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃOPREGÃO ELETRÔNICO (SRP) Nº 20/2026 - UASG 195015"
+data: "2026-12-10"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA/Secretaria Regional de Licitações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578283"
+id_materia: "24730930"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "118"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/8ª Superintendência Regional - São Luís/MA/Secretaria Regional de Licitações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52537353"
-id_materia: "24719544"
-titulo: "Despacho de 2 de dezembro de 2026"
+id: "dou:52537353"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despacho de 2 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Gabinete do Reitor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=22"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537353"
+id_materia: "24719544"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "22"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Gabinete do Reitor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=22"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52473831"
-id_materia: "24696515"
-titulo: "EXTRATO DE DOAÇÃO Nº 452/2026"
+id: "dou:52473831"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE DOAÇÃO Nº 452/2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473831"
+id_materia: "24696515"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "40"
-orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

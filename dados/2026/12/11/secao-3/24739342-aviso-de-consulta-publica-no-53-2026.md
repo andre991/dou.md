@@ -1,15 +1,20 @@
 ---
-id: "52609742"
-id_materia: "24739342"
-titulo: "AVISO DE CONSULTA PÚBLICA Nº 53/2026"
+id: "dou:52609742"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Consulta Pública"
+titulo: "AVISO DE CONSULTA PÚBLICA Nº 53/2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609742"
+id_materia: "24739342"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "139"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Mediação Administrativa e das Relações de Consumo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=139"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Consulta Pública — DOU 11/12/2026
 

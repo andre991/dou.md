@@ -1,15 +1,20 @@
 ---
-id: "52451503"
-id_materia: "24691144"
-titulo: "RETIFICAÇÃO"
+id: "dou:52451503"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52451503"
+id_materia: "24691144"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "284"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santarém/Secretaria Municipal de Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

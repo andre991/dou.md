@@ -1,15 +1,20 @@
 ---
-id: "52567145"
-id_materia: "24728602"
-titulo: "PORTARIA PRES/INSS Nº 2.421, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52567145"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRES/INSS Nº 2.421, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567145"
+id_materia: "24728602"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "49"
-orgao: "Ministério da Previdência Social/Instituto Nacional do Seguro Social/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

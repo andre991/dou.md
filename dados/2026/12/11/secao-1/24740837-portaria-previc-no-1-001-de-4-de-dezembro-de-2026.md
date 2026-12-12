@@ -1,15 +1,20 @@
 ---
-id: "52610297"
-id_materia: "24740837"
-titulo: "Portaria Previc Nº 1.001, DE 4 DE dezembro DE 2026"
+id: "dou:52610297"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Previc Nº 1.001, DE 4 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Previdência Social/Superintendência Nacional de Previdência Complementar/Diretoria de Licenciamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610297"
+id_materia: "24740837"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "173"
-orgao: "Ministério da Previdência Social/Superintendência Nacional de Previdência Complementar/Diretoria de Licenciamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

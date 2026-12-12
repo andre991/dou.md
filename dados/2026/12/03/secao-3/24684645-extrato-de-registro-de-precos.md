@@ -1,15 +1,20 @@
 ---
-id: "52466548"
-id_materia: "24684645"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52466548"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO DA ÁREA MINEIRA DA SUDENE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466548"
+id_materia: "24684645"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "218"
-orgao: "Ineditoriais/CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO DA ÁREA MINEIRA DA SUDENE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

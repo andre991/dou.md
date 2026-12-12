@@ -1,16 +1,22 @@
 ---
-id: "52582610"
-id_materia: "24731745"
-titulo: "PORTARIA MRE Nº 710, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52582610"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MRE Nº 710, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Relações Exteriores/Gabinete do Ministro"
+resumo: "Fixa a taxa de câmbio aplicada à Retribuição no Exterior para fins de verificação do limite remuneratório constitucional."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52582610"
+id_materia: "24731745"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "10"
-orgao: "Ministério das Relações Exteriores/Gabinete do Ministro"
 ementa: "Fixa a taxa de câmbio aplicada à Retribuição no Exterior para fins de verificação do limite remuneratório constitucional."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

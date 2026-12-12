@@ -1,15 +1,20 @@
 ---
-id: "52592790"
-id_materia: "24733854"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 254462"
+id: "dou:52592790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 254462"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Infraestrutura dos Campi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592790"
+id_materia: "24733854"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "150"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Infraestrutura dos Campi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

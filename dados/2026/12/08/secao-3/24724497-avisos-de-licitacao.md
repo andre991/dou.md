@@ -1,15 +1,20 @@
 ---
-id: "52546878"
-id_materia: "24724497"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52546878"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Registro de Preços"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Semi-Árido"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546878"
+id_materia: "24724497"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Semi-Árido"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Registro de Preços — DOU 08/12/2026
 

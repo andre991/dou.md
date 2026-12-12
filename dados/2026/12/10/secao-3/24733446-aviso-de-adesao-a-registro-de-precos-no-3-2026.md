@@ -1,15 +1,20 @@
 ---
-id: "52587149"
-id_materia: "24733446"
-titulo: "Aviso de adesão A Registro de Preços Nº 3/2026"
+id: "dou:52587149"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "Aviso de adesão A Registro de Preços Nº 3/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Vera Cruz do Oeste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587149"
+id_materia: "24733446"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "239"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Vera Cruz do Oeste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 10/12/2026
 

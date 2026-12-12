@@ -1,16 +1,22 @@
 ---
-id: "52506076"
-id_materia: "24712353"
-titulo: "PORTARIA IPHAN Nº 412, de 30 DE NOVEMBRO DE 2026"
+id: "dou:52506076"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA IPHAN Nº 412, de 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
+resumo: "Dispõe sobre a definição de critérios de intervenção para o Conjunto Rural de Rio da Luz e para o entorno da Casa Rux, situados no município de Jaraguá do Sul, estado de Santa Catarina - SC, bens objeto de tombamento federal pelo Instituto do Patrimônio Histórico e Artístico Nacional - Iphan."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506076"
+id_materia: "24712353"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "49"
-orgao: "Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional"
 ementa: "Dispõe sobre a definição de critérios de intervenção para o Conjunto Rural de Rio da Luz e para o entorno da Casa Rux, situados no município de Jaraguá do Sul, estado de Santa Catarina - SC, bens objeto de tombamento federal pelo Instituto do Patrimônio Histórico e Artístico Nacional - Iphan."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=49"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

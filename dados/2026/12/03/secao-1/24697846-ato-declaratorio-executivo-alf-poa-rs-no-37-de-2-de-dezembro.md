@@ -1,16 +1,22 @@
 ---
-id: "52478943"
-id_materia: "24697846"
-titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/POA/RS Nº 37, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52478943"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO ALF/POA/RS Nº 37, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Porto Alegre"
+resumo: "Suspensão do Registro de Despachante Aduaneiro."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478943"
+id_materia: "24697846"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "150"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Alfândega da Receita Federal do Brasil em Porto Alegre"
 ementa: "Suspensão do Registro de Despachante Aduaneiro."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório — DOU 03/12/2026
 

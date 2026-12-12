@@ -1,15 +1,20 @@
 ---
-id: "52611574"
-id_materia: "24735951"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52611574"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Areia  Branca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611574"
+id_materia: "24735951"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "275"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Areia  Branca"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=275"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 11/12/2026
 

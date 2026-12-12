@@ -1,15 +1,20 @@
 ---
-id: "52568334"
-id_materia: "24729208"
-titulo: "EDITAL DE COMUNICAÇÃO"
+id: "dou:52568334"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE COMUNICAÇÃO"
+data: "2026-12-09"
+orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568334"
+id_materia: "24729208"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "222"
-orgao: "Poder Legislativo/Câmara dos Deputados/Diretoria-Geral/Diretoria Administrativa/Departamento de Material e Patrimônio/Coordenação de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 09/12/2026
 

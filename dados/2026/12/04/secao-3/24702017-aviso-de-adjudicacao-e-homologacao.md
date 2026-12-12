@@ -1,15 +1,20 @@
 ---
-id: "52498350"
-id_materia: "24702017"
-titulo: "Aviso de Adjudicação e Homologação"
+id: "dou:52498350"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Adjudicação e Homologação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498350"
+id_materia: "24702017"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "202"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Trairi"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 04/12/2026
 

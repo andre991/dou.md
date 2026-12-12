@@ -1,15 +1,20 @@
 ---
-id: "52439102"
-id_materia: "24686075"
-titulo: "Despachos de 1º de dezembro de 2026"
+id: "dou:52439102"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "Despachos de 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=165"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439102"
+id_materia: "24686075"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "165"
-orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=165"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

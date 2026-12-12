@@ -1,15 +1,20 @@
 ---
-id: "52610728"
-id_materia: "24726338"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1"
+id: "dou:52610728"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Vicente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610728"
+id_materia: "24726338"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "289"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de São Vicente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

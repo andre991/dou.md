@@ -1,15 +1,20 @@
 ---
-id: "52546536"
-id_materia: "24722986"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 3/2026"
+id: "dou:52546536"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 3/2026"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Pindorama do Tocantins/FUNDO MUNICIPAL DE SAÚDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546536"
+id_materia: "24722986"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "247"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Pindorama do Tocantins/FUNDO MUNICIPAL DE SAÚDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=247"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

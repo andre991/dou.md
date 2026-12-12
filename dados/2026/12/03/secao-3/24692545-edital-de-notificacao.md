@@ -1,15 +1,20 @@
 ---
-id: "52465726"
-id_materia: "24692545"
-titulo: "edital de notificação"
+id: "dou:52465726"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "edital de notificação"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465726"
+id_materia: "24692545"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "91"
-orgao: "Ministério da Educação/Universidade Federal do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=91"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52467019"
-id_materia: "24693108"
-titulo: "DECISÃO Nº 67, de 2 de dezembro de 2026"
+id: "dou:52467019"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO Nº 67, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52467019"
+id_materia: "24693108"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 03/12/2026
 

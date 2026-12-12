@@ -1,15 +1,20 @@
 ---
-id: "52601619"
-id_materia: "24732790"
-titulo: "Extrato de Termo Aditivo"
+id: "dou:52601619"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "Extrato de Termo Aditivo"
+data: "2026-12-11"
+orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Companhia de Engenharia Hídrica e Saneamento da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=208"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601619"
+id_materia: "24732790"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "208"
-orgao: "Governo do Estado/Governo do Estado da Bahia/Secretaria de Infraestrutura Hídrica e Saneamento/Companhia de Engenharia Hídrica e Saneamento da Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=208"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

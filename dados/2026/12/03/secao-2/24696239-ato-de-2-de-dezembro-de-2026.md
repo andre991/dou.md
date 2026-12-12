@@ -1,15 +1,20 @@
 ---
-id: "52473135"
-id_materia: "24696239"
-titulo: "ATO DE 2 de dezembro de 2026"
+id: "dou:52473135"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DE 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Poder Legislativo/Câmara dos Deputados/Presidêcia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473135"
+id_materia: "24696239"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "50"
-orgao: "Poder Legislativo/Câmara dos Deputados/Presidêcia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

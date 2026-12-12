@@ -1,15 +1,20 @@
 ---
-id: "52446755"
-id_materia: "24689434"
-titulo: "EXTRATO DE DENÚNCIA"
+id: "dou:52446755"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Denúncia"
+titulo: "EXTRATO DE DENÚNCIA"
+data: "2026-12-02"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Ribeirão Preto"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=141"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446755"
+id_materia: "24689434"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "141"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil em Ribeirão Preto"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=141"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Denúncia — DOU 02/12/2026
 

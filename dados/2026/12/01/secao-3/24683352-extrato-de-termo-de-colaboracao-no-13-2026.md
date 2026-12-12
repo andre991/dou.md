@@ -1,15 +1,20 @@
 ---
-id: "52425551"
-id_materia: "24683352"
-titulo: "Extrato de Termo de Colaboração nº 13/2026"
+id: "dou:52425551"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de Termo de Colaboração nº 13/2026"
+data: "2026-12-01"
+orgao: "Ministério das Cidades/Secretaria Nacional de Periferias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425551"
+id_materia: "24683352"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "10"
-orgao: "Ministério das Cidades/Secretaria Nacional de Periferias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=10"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 01/12/2026
 

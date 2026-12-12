@@ -1,15 +1,20 @@
 ---
-id: "52542476"
-id_materia: "24722050"
-titulo: "ATOS DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52542476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATOS DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542476"
+id_materia: "24722050"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "118"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretoria Área 4/Superintendência de Regulação de Usos de Recursos Hídricos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

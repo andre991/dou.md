@@ -1,15 +1,20 @@
 ---
-id: "52565420"
-id_materia: "24725799"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52565420"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=201"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565420"
+id_materia: "24725799"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "201"
-orgao: "Ministério de Minas e Energia/Petróleo Brasileiro S.A./Petrobrás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=201"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 09/12/2026
 

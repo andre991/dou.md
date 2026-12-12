@@ -1,16 +1,22 @@
 ---
-id: "52426972"
-id_materia: "24683737"
-titulo: "PORTARIA SDA/MAPA Nº 1.717, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52426972"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SDA/MAPA Nº 1.717, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
+resumo: "Aprova o Regulamento Técnico de Identidade e Qualidade do Composto Lácteo, destinado ao consumo humano."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52426972"
+id_materia: "24683737"
 secao: "DO1E"
 data_publicacao: "2026-12-01"
 edicao: "225-B"
 pagina: "1"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária"
 ementa: "Aprova o Regulamento Técnico de Identidade e Qualidade do Composto Lácteo, destinado ao consumo humano."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

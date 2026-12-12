@@ -1,16 +1,22 @@
 ---
-id: "52575875"
-id_materia: "24729536"
-titulo: "RESOLUÇÃO CREDEN Nº 2, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52575875"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREDEN Nº 2, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Presidência da República/Gabinete de Segurança Institucional"
+resumo: "Institui o Grupo de Trabalho Temático sobre a Governança de Biossegurança e Bioproteção no Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52575875"
+id_materia: "24729536"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "5"
-orgao: "Presidência da República/Gabinete de Segurança Institucional"
 ementa: "Institui o Grupo de Trabalho Temático sobre a Governança de Biossegurança e Bioproteção no Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

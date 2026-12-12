@@ -1,15 +1,20 @@
 ---
-id: "52462080"
-id_materia: "24691653"
-titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52462080"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Secretaria de Comunicação Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462080"
+id_materia: "24691653"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "2"
-orgao: "Presidência da República/Secretaria de Comunicação Social"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

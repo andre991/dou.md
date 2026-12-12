@@ -1,15 +1,20 @@
 ---
-id: "52516362"
-id_materia: "24712911"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52516362"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Balsas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516362"
+id_materia: "24712911"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "204"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Balsas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 07/12/2026
 

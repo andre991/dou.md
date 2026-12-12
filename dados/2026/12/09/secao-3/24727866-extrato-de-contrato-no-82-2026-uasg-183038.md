@@ -1,15 +1,20 @@
 ---
-id: "52571994"
-id_materia: "24727866"
-titulo: "EXTRATO DE CONTRATO Nº 82/2026 - UASG 183038"
+id: "dou:52571994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 82/2026 - UASG 183038"
+data: "2026-12-09"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial/Diretoria de Administração/Coordenação-Geral de Logística e Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571994"
+id_materia: "24727866"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "99"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial/Diretoria de Administração/Coordenação-Geral de Logística e Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 09/12/2026
 

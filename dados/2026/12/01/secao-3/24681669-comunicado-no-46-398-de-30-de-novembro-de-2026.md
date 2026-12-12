@@ -1,16 +1,22 @@
 ---
-id: "52421506"
-id_materia: "24681669"
-titulo: "COMUNICADO Nº 46.398, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52421506"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO Nº 46.398, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Banco Central do Brasil/Área de Organização do Sistema Financeiro e de Resolução/Departamento de Resolução e de Ação Sancionadora"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421506"
+id_materia: "24681669"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "136"
-orgao: "Banco Central do Brasil/Área de Organização do Sistema Financeiro e de Resolução/Departamento de Resolução e de Ação Sancionadora"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 01/12/2026
 

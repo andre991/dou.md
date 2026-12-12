@@ -1,15 +1,20 @@
 ---
-id: "52445403"
-id_materia: "24688709"
-titulo: "PORTARIA Nº 5.376, de 1º de dezembro de 2026"
+id: "dou:52445403"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 5.376, de 1º de dezembro de 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445403"
+id_materia: "24688709"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "35"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Maranhão/Gabinete da Reitoria/Pró-Reitoria de Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

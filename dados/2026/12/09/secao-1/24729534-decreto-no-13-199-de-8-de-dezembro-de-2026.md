@@ -1,16 +1,22 @@
 ---
-id: "52575878"
-id_materia: "24729534"
-titulo: "DECRETO Nº 13.199, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52575878"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.199, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera o Decreto nº 11.716, de 26 de setembro de 2023, que institui o Observatório da Democracia da Advocacia-Geral da União."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52575878"
+id_materia: "24729534"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "2"
-orgao: "Atos do Poder Executivo"
 ementa: "Altera o Decreto nº 11.716, de 26 de setembro de 2023, que institui o Observatório da Democracia da Advocacia-Geral da União."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decreto numerado — DOU 09/12/2026
 

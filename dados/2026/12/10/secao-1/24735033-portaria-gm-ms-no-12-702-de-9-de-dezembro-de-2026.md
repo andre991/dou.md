@@ -1,16 +1,22 @@
 ---
-id: "52590569"
-id_materia: "24735033"
-titulo: "Portaria GM/ms Nº 12.702, DE 9 DE dezembro DE 2026"
+id: "dou:52590569"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/ms Nº 12.702, DE 9 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+resumo: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Ampliada Opção VIII - UPA24H - Promorar) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Teresina, no Estado do Piauí."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590569"
+id_materia: "24735033"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "138"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 ementa: "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Ampliada Opção VIII - UPA24H - Promorar) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Teresina, no Estado do Piauí."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

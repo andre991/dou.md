@@ -1,15 +1,20 @@
 ---
-id: "52557359"
-id_materia: "24712705"
-titulo: "Portaria STJ/GDG Nº 1.080, DE 3 DE dezembro DE 2026"
+id: "dou:52557359"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Portaria STJ/GDG Nº 1.080, DE 3 DE dezembro DE 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência/Secretaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557359"
+id_materia: "24712705"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "60"
-orgao: "Poder Judiciário/Superior Tribunal de Justiça/Presidência/Secretaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 09/12/2026
 

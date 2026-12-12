@@ -1,15 +1,20 @@
 ---
-id: "52457925"
-id_materia: "24685714"
-titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 240009"
+id: "dou:52457925"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 5/2026 - UASG 240009"
+data: "2026-12-02"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa/Departamento do Serviço Exterior"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457925"
+id_materia: "24685714"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "179"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa/Departamento do Serviço Exterior"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

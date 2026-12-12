@@ -1,15 +1,20 @@
 ---
-id: "52567379"
-id_materia: "24728782"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 11, DE 15 DE SETEMBRO DE 2026"
+id: "dou:52567379"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 11, DE 15 DE SETEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gerência-Geral de Gestão Administrativa e Financeira/Gerência de Contratos e Parcerias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567379"
+id_materia: "24728782"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "212"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gerência-Geral de Gestão Administrativa e Financeira/Gerência de Contratos e Parcerias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=212"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 09/12/2026
 

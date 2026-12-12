@@ -1,15 +1,20 @@
 ---
-id: "52468717"
-id_materia: "24694054"
-titulo: "PORTARIA PRMG Nº 604, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52468717"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PRMG Nº 604, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Minas Gerais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468717"
+id_materia: "24694054"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "50"
-orgao: "Ministério Público da União/Ministério Público Federal/Procuradoria da República no Estado de Minas Gerais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=50"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

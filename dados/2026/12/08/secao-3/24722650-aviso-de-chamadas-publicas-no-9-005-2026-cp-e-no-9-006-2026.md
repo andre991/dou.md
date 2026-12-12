@@ -1,15 +1,20 @@
 ---
-id: "52543865"
-id_materia: "24722650"
-titulo: "Aviso de ChamadaS PúblicaS  nº 9.005/2026 CP e nº 9.006/2026 CP"
+id: "dou:52543865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de ChamadaS PúblicaS  nº 9.005/2026 CP e nº 9.006/2026 CP"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543865"
+id_materia: "24722650"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "200"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Aquiraz"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=200"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

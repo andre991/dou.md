@@ -1,15 +1,20 @@
 ---
-id: "52424900"
-id_materia: "24681745"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52424900"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-01"
+orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52424900"
+id_materia: "24681745"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "153"
-orgao: "Ineditoriais/CONSÓRCIO DE DESENVOLVIMENTO E VALORIZAÇÃO DE MUNICÍPIOS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=153"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52445220"
-id_materia: "24681753"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52445220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445220"
+id_materia: "24681753"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "310"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Joinville/Secretaria Municipal de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=310"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

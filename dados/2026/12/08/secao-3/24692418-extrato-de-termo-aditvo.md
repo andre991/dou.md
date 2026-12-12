@@ -1,15 +1,20 @@
 ---
-id: "52536819"
-id_materia: "24692418"
-titulo: "EXTRATO DE TERMO ADITVO"
+id: "dou:52536819"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Estreito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536819"
+id_materia: "24692418"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "209"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Estreito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

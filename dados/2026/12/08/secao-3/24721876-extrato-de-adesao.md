@@ -1,15 +1,20 @@
 ---
-id: "52542155"
-id_materia: "24721876"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52542155"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas Penais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542155"
+id_materia: "24721876"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "112"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Políticas Penais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 08/12/2026
 

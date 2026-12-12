@@ -1,16 +1,22 @@
 ---
-id: "52603447"
-id_materia: "24735349"
-titulo: "ATO CONJUNTO RFB/CGIBS Nº 11, DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52603447"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato Declaratório Conjunto"
+titulo: "ATO CONJUNTO RFB/CGIBS Nº 11, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
+resumo: "Dispõe sobre o procedimento específico para estimar o valor de mercado do bem imóvel na hipótese prevista nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=117"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603447"
+id_materia: "24735349"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "117"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil"
 ementa: "Dispõe sobre o procedimento específico para estimar o valor de mercado do bem imóvel na hipótese prevista nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=117"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato Declaratório Conjunto — DOU 11/12/2026
 

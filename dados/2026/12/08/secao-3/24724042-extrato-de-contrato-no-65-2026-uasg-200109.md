@@ -1,15 +1,20 @@
 ---
-id: "52549573"
-id_materia: "24724042"
-titulo: "EXTRATO DE CONTRATO Nº 65/2026 - UASG 200109"
+id: "dou:52549573"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 65/2026 - UASG 200109"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52549573"
+id_materia: "24724042"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "111"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Administração e Logística/Coordenação-Geral de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

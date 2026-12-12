@@ -1,15 +1,20 @@
 ---
-id: "52529408"
-id_materia: "24715657"
-titulo: "EXTRATO DE CONTRATO Nº 520/2026 - UASG 240106"
+id: "dou:52529408"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 520/2026 - UASG 240106"
+data: "2026-12-07"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52529408"
+id_materia: "24715657"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "12"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacional de Pesquisas Espaciais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

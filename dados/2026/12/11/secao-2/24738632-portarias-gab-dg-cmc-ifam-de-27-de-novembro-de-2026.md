@@ -1,15 +1,20 @@
 ---
-id: "52608035"
-id_materia: "24738632"
-titulo: "PORTARIAS GAB/DG/CMC/IFAM de 27 DE NOVEMBRO DE 2026"
+id: "dou:52608035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS GAB/DG/CMC/IFAM de 27 DE NOVEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Manaus Centro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52608035"
+id_materia: "24738632"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "19"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Amazonas/Campus Manaus Centro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

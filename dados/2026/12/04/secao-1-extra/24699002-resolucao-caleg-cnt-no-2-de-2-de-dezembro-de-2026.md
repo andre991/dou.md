@@ -1,16 +1,22 @@
 ---
-id: "52491323"
-id_materia: "24699002"
-titulo: "RESOLUÇÃO CALEG/CNT Nº 2, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52491323"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CALEG/CNT Nº 2, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Turismo/Conselho Nacional de Turismo"
+resumo: "Institui a Subcâmara Temática sobre Condohotéis e empreendimentos similares, no âmbito da Câmara Temática de Legislação Turística do Conselho Nacional de Turismo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52491323"
+id_materia: "24699002"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "30"
-orgao: "Ministério do Turismo/Conselho Nacional de Turismo"
 ementa: "Institui a Subcâmara Temática sobre Condohotéis e empreendimentos similares, no âmbito da Câmara Temática de Legislação Turística do Conselho Nacional de Turismo."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 04/12/2026
 

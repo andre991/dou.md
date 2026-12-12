@@ -1,15 +1,20 @@
 ---
-id: "52560021"
-id_materia: "24725153"
-titulo: "AVISO DE HOMOLOGAÇÃO"
+id: "dou:52560021"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação"
+titulo: "AVISO DE HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de São Domingos do Araguaia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=274"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560021"
+id_materia: "24725153"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "274"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de São Domingos do Araguaia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=274"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52536109"
-id_materia: "24716459"
-titulo: "AVISOS DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52536109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CAETITÉ"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536109"
+id_materia: "24716459"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "196"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE CAETITÉ"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 08/12/2026
 

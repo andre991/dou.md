@@ -1,15 +1,20 @@
 ---
-id: "52439738"
-id_materia: "24650732"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52439738"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-02"
+orgao: "Ineditoriais/SOCIEDADE TÉCNICA EDUCACIONAL DA LAPA S/A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439738"
+id_materia: "24650732"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "230"
-orgao: "Ineditoriais/SOCIEDADE TÉCNICA EDUCACIONAL DA LAPA S/A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

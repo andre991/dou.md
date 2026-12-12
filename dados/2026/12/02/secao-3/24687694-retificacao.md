@@ -1,15 +1,20 @@
 ---
-id: "52443033"
-id_materia: "24687694"
-titulo: "RETIFICAÇÃO"
+id: "dou:52443033"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro Multidisciplinar UFRJ-Macaé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=100"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52443033"
+id_materia: "24687694"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "100"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro Multidisciplinar UFRJ-Macaé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=100"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 02/12/2026
 

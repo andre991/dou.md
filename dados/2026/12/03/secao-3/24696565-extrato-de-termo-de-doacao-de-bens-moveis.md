@@ -1,15 +1,20 @@
 ---
-id: "52474047"
-id_materia: "24696565"
-titulo: "EXTRATO DE TERMO DE DOAÇÃO DE BENS MÓVEIS"
+id: "dou:52474047"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Doação"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO DE BENS MÓVEIS"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474047"
+id_materia: "24696565"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "146"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/3ª Superintendência Regional - Petrolina/PE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Doação — DOU 03/12/2026
 

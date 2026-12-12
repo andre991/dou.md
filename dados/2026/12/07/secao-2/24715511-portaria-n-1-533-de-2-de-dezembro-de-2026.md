@@ -1,15 +1,20 @@
 ---
-id: "52518064"
-id_materia: "24715511"
-titulo: "PORTARIA N° 1.533, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52518064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.533, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=60"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518064"
+id_materia: "24715511"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "60"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=60"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52472538"
-id_materia: "24695995"
-titulo: "PORTARIA GM-MD N° 5.728, de 30 de novembro de 2026"
+id: "dou:52472538"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD N° 5.728, de 30 de novembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+resumo: "Dispõe sobre a delegação e a subdelegação de competências do Ministro de Estado da Defesa para a prática de atos de gestão de pessoas e de desenvolvimento de pessoas, para a concessão de diárias e passagens, para a autorização de afastamento do País e para a autorização de hospitalidades ofertadas por agente privado."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472538"
+id_materia: "24695995"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "40"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 ementa: "Dispõe sobre a delegação e a subdelegação de competências do Ministro de Estado da Defesa para a prática de atos de gestão de pessoas e de desenvolvimento de pessoas, para a concessão de diárias e passagens, para a autorização de afastamento do País e para a autorização de hospitalidades ofertadas por agente privado."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

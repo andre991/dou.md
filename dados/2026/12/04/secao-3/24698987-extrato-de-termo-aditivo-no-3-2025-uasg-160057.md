@@ -1,15 +1,20 @@
 ---
-id: "52503124"
-id_materia: "24698987"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2025 - UASG 160057"
+id: "dou:52503124"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2025 - UASG 160057"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503124"
+id_materia: "24698987"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "23"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=23"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 04/12/2026
 

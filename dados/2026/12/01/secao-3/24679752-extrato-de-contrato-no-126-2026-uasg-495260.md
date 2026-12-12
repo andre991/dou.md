@@ -1,15 +1,20 @@
 ---
-id: "52429994"
-id_materia: "24679752"
-titulo: "EXTRATO DE CONTRATO Nº 126/2026 - UASG 495260"
+id: "dou:52429994"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 126/2026 - UASG 495260"
+data: "2026-12-01"
+orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais em Rondônia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429994"
+id_materia: "24679752"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "115"
-orgao: "Ministério de Minas e Energia/Companhia de Pesquisa de Recursos Minerais/Companhia de Pesquisa de  Recursos Minerais em Rondônia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

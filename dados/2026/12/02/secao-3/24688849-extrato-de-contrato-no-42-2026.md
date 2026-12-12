@@ -1,15 +1,20 @@
 ---
-id: "52448164"
-id_materia: "24688849"
-titulo: "EXTRATO De CONTRATO Nº 42/2026"
+id: "dou:52448164"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO De CONTRATO Nº 42/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Guamaré"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448164"
+id_materia: "24688849"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "299"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Guamaré"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

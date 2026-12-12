@@ -1,15 +1,20 @@
 ---
-id: "52570617"
-id_materia: "24719826"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 81/2026 - UASG 158195"
+id: "dou:52570617"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 81/2026 - UASG 158195"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Universidade Federal de Campina Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52570617"
+id_materia: "24719826"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "128"
-orgao: "Ministério da Educação/Universidade Federal de Campina Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52472484"
-id_materia: "24696014"
-titulo: "PORTARIA FCP Nº 580, DE 2 DE dezembro DE 2026"
+id: "dou:52472484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA FCP Nº 580, DE 2 DE dezembro DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472484"
+id_materia: "24696014"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "40"
-orgao: "Ministério da Cultura/Fundação Cultural Palmares/Coordenação-Geral de Gestão Interna/Divisão de Execução Orçamentária e Financeira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

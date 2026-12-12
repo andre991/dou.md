@@ -1,16 +1,22 @@
 ---
-id: "52517308"
-id_materia: "24715131"
-titulo: "LEI Nº 15.568, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52517308"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei"
+titulo: "LEI Nº 15.568, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Atos do Poder Legislativo"
+resumo: "Abre crédito extraordinário em favor do Ministério do Desenvolvimento Agrário e Agricultura Familiar e do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00 (novecentos e vinte e quatro milhões novecentos e oitenta e cinco mil novecentos e sessenta reais), para os fins que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52517308"
+id_materia: "24715131"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "4"
-orgao: "Atos do Poder Legislativo"
 ementa: "Abre crédito extraordinário em favor do Ministério do Desenvolvimento Agrário e Agricultura Familiar e do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00 (novecentos e vinte e quatro milhões novecentos e oitenta e cinco mil novecentos e sessenta reais), para os fins que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52430570"
-id_materia: "24683802"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52430570"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Secretaria do Audiovisual"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430570"
+id_materia: "24683802"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria do Audiovisual"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

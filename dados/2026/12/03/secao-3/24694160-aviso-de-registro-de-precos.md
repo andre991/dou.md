@@ -1,15 +1,20 @@
 ---
-id: "52470365"
-id_materia: "24694160"
-titulo: "AVISO DE REGISTRO DE PREÇOS"
+id: "dou:52470365"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Preços"
+titulo: "AVISO DE REGISTRO DE PREÇOS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Candeias"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470365"
+id_materia: "24694160"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "228"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Candeias"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Preços — DOU 03/12/2026
 

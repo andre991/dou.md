@@ -1,15 +1,20 @@
 ---
-id: "52466272"
-id_materia: "24692914"
-titulo: "EXTRATO DE ACORDO DE PARCERIA"
+id: "dou:52466272"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Parceria"
+titulo: "EXTRATO DE ACORDO DE PARCERIA"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Pró-Reitoria de Pesquisa, Pós-Graduação e Inovação/Departamento de Fomento a Pesquisa e ao Desenvolvimento Tecnológico/Coordenadoria de Convênios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466272"
+id_materia: "24692914"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "86"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul/Pró-Reitoria de Pesquisa, Pós-Graduação e Inovação/Departamento de Fomento a Pesquisa e ao Desenvolvimento Tecnológico/Coordenadoria de Convênios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Parceria — DOU 03/12/2026
 

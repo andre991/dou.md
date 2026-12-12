@@ -1,15 +1,20 @@
 ---
-id: "52609481"
-id_materia: "24737316"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 21/2026 - PMFA/PI"
+id: "dou:52609481"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 21/2026 - PMFA/PI"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Francisco Ayres"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609481"
+id_materia: "24737316"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "272"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Francisco Ayres"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=272"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 11/12/2026
 

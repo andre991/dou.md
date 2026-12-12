@@ -1,15 +1,20 @@
 ---
-id: "52413031"
-id_materia: "24672141"
-titulo: "EXTRATO CONTRATO"
+id: "dou:52413031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO CONTRATO"
+data: "2026-12-01"
+orgao: "Ineditoriais/AGÊNCIA DE BACIA HIDROGRÁFICA PEIXE VIVO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52413031"
+id_materia: "24672141"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "152"
-orgao: "Ineditoriais/AGÊNCIA DE BACIA HIDROGRÁFICA PEIXE VIVO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=152"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

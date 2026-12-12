@@ -1,15 +1,20 @@
 ---
-id: "52505779"
-id_materia: "24712260"
-titulo: "EDITAL Nº 84, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52505779"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 84, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal/Alfândega da Receita Federal do Brasil em Fortaleza"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505779"
+id_materia: "24712260"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "104"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal/Alfândega da Receita Federal do Brasil em Fortaleza"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

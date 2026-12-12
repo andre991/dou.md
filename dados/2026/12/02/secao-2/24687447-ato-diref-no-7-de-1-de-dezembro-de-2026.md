@@ -1,15 +1,20 @@
 ---
-id: "52442805"
-id_materia: "24687447"
-titulo: "ATO DIREF Nº 7, DE 1° DE dezembro DE 2026"
+id: "dou:52442805"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO DIREF Nº 7, DE 1° DE dezembro DE 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Maranhão/Diretoria do Foro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442805"
+id_materia: "24687447"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "75"
-orgao: "Poder Judiciário/Justiça Federal/1ª Região/Seção Judiciária no Maranhão/Diretoria do Foro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=75"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 02/12/2026
 

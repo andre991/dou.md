@@ -1,15 +1,20 @@
 ---
-id: "52505902"
-id_materia: "24711960"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 45/2026"
+id: "dou:52505902"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO Nº 45/2026"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ANGELINA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505902"
+id_materia: "24711960"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "250"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ANGELINA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 04/12/2026
 

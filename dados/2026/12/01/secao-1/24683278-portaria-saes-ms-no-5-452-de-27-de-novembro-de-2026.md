@@ -1,16 +1,22 @@
 ---
-id: "52425383"
-id_materia: "24683278"
-titulo: "Portaria SAES/MS Nº 5.452, DE 27 DE novembro DE 2026"
+id: "dou:52425383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SAES/MS Nº 5.452, DE 27 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
+resumo: "Indefere a Renovação do CEBAS da Associação de Benemerência Senhor Bom Jesus, com sede em Monte Azul Paulista (SP)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425383"
+id_materia: "24683278"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "199"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde"
 ementa: "Indefere a Renovação do CEBAS da Associação de Benemerência Senhor Bom Jesus, com sede em Monte Azul Paulista (SP)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

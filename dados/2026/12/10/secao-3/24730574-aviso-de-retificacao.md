@@ -1,15 +1,20 @@
 ---
-id: "52578436"
-id_materia: "24730574"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52578436"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=85"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52578436"
+id_materia: "24730574"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "85"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Vale do São Francisco"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=85"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 10/12/2026
 

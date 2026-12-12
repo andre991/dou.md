@@ -1,15 +1,20 @@
 ---
-id: "52591698"
-id_materia: "24730736"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160524"
+id: "dou:52591698"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160524"
+data: "2026-12-10"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada/15º Batalhão Logístico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591698"
+id_materia: "24730736"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "27"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Sul/5ª Divisão de Exército/15ª Brigada de Infantaria Mecanizada/15º Batalhão Logístico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=27"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52456686"
-id_materia: "24684833"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120637"
+id: "dou:52456686"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120637"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VII Comando Aéreo Regional/Base Aérea de Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=29"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456686"
+id_materia: "24684833"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "29"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VII Comando Aéreo Regional/Base Aérea de Boa Vista"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=29"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

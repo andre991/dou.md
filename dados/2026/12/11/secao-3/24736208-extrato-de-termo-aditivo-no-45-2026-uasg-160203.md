@@ -1,15 +1,20 @@
 ---
-id: "52622049"
-id_materia: "24736208"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 45/2026 - UASG 160203"
+id: "dou:52622049"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 45/2026 - UASG 160203"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/2º Batalhão de Engenharia de Construção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622049"
+id_materia: "24736208"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia/2º Batalhão de Engenharia de Construção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52612183"
-id_materia: "24737799"
-titulo: "AVISO DE SUSPENSÃO"
+id: "dou:52612183"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Suspensão"
+titulo: "AVISO DE SUSPENSÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE MARTINÓPOLIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=287"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612183"
+id_materia: "24737799"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "287"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE MARTINÓPOLIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=287"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Suspensão — DOU 11/12/2026
 

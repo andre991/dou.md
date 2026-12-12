@@ -1,16 +1,22 @@
 ---
-id: "52473894"
-id_materia: "24696501"
-titulo: "PORTARIA SECEX Nº 553,  DE 2  DE  DEZEMBRO  DE  2026"
+id: "dou:52473894"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECEX Nº 553,  DE 2  DE  DEZEMBRO  DE  2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
+resumo: "Altera a Portaria Secex nº 87, de 31 de março de 2021, que dispõe sobre o procedimento de verificação de origem não preferencial."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473894"
+id_materia: "24696501"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "12"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Comércio Exterior"
 ementa: "Altera a Portaria Secex nº 87, de 31 de março de 2021, que dispõe sobre o procedimento de verificação de origem não preferencial."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52458195"
-id_materia: "24685603"
-titulo: "EXTRATO DE CONTRATO Nº 103/2026 - UASG 254420"
+id: "dou:52458195"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 103/2026 - UASG 254420"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=190"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458195"
+id_materia: "24685603"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "190"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Diretoria Executiva/Coordenação-Geral de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=190"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

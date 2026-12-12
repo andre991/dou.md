@@ -1,15 +1,20 @@
 ---
-id: "52463000"
-id_materia: "24683126"
-titulo: "PORTARIA PR N° 307, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52463000"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PR N° 307, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Distrito Federal/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463000"
+id_materia: "24683126"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "55"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral do Distrito Federal/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

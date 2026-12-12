@@ -1,15 +1,20 @@
 ---
-id: "52602519"
-id_materia: "24716353"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52602519"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Silves"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602519"
+id_materia: "24716353"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "218"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Silves"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

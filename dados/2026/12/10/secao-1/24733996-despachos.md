@@ -1,15 +1,20 @@
 ---
-id: "52587479"
-id_materia: "24733996"
-titulo: "DESPACHOS"
+id: "dou:52587479"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHOS"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587479"
+id_materia: "24733996"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "113"
-orgao: "Ministério da Justiça/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Política Migratória/Coordenação de Processos Migratórios/Divisão de Naturalização, Nacionalidade e Apatridia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

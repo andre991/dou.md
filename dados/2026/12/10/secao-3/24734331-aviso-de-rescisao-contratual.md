@@ -1,15 +1,20 @@
 ---
-id: "52590329"
-id_materia: "24734331"
-titulo: "AVISO DE RESCISÃO CONTRATUAL"
+id: "dou:52590329"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE RESCISÃO CONTRATUAL"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Viseu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=231"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52590329"
+id_materia: "24734331"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "231"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Viseu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=231"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52490495"
-id_materia: "24698639"
-titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 24/2026"
+id: "dou:52490495"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 24/2026"
+data: "2026-12-04"
+orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490495"
+id_materia: "24698639"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "146"
-orgao: "Ministério do Trabalho e Emprego/Superintendência Regional do Trabalho e Emprego no Estado do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 04/12/2026
 

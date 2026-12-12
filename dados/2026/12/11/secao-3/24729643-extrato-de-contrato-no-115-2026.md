@@ -1,15 +1,20 @@
 ---
-id: "52600920"
-id_materia: "24729643"
-titulo: "EXTRATO DE CONTRATO Nº 115/2026"
+id: "dou:52600920"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE CONTRATO Nº 115/2026"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aratuípe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600920"
+id_materia: "24729643"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "219"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Aratuípe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 11/12/2026
 

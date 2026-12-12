@@ -1,16 +1,22 @@
 ---
-id: "52497927"
-id_materia: "24701924"
-titulo: "PORTARIA Nº 720, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52497927"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 720, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
+resumo: "Aprova os Requisitos de Avaliação da Conformidade para Sustentabilidade de Produtos e Serviços - Selo Verde Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497927"
+id_materia: "24701924"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "2"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia"
 ementa: "Aprova os Requisitos de Avaliação da Conformidade para Sustentabilidade de Produtos e Serviços - Selo Verde Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52602858"
-id_materia: "24732307"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 323859/2026 - UASG 803010"
+id: "dou:52602858"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 323859/2026 - UASG 803010"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Serviço Federal de Processamento de Dados/Regional Brasília"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602858"
+id_materia: "24732307"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "118"
-orgao: "Ministério da Fazenda/Serviço Federal de Processamento de Dados/Regional Brasília"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

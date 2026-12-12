@@ -1,15 +1,20 @@
 ---
-id: "52458147"
-id_materia: "24683360"
-titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 45/2026 - UASG 153045"
+id: "dou:52458147"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO DE COOPERAçãO TéCNICA (ACT) Nº 45/2026 - UASG 153045"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=89"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52458147"
+id_materia: "24683360"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "89"
-orgao: "Ministério da Educação/Universidade Federal do Ceará/Pró-Reitoria de Planejamento e Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=89"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 02/12/2026
 

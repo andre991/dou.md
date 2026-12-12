@@ -1,15 +1,20 @@
 ---
-id: "52528036"
-id_materia: "24713029"
-titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 110792"
+id: "dou:52528036"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 22/2026 - UASG 110792"
+data: "2026-12-07"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Diretoria de Logística e Gestão Documental"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528036"
+id_materia: "24713029"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "3"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Diretoria de Logística e Gestão Documental"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

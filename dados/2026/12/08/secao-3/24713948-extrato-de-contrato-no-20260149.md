@@ -1,15 +1,20 @@
 ---
-id: "52537062"
-id_materia: "24713948"
-titulo: "EXTRATO DE CONTRATO Nº 20260149"
+id: "dou:52537062"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 20260149"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Aveiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=221"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537062"
+id_materia: "24713948"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "221"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Aveiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=221"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

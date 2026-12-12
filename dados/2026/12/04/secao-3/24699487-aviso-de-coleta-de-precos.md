@@ -1,15 +1,20 @@
 ---
-id: "52492586"
-id_materia: "24699487"
-titulo: "AVISO DE COLETA DE PREÇOS"
+id: "dou:52492586"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Coleta de Preços"
+titulo: "AVISO DE COLETA DE PREÇOS"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Cardiologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=137"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492586"
+id_materia: "24699487"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "137"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Cardiologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=137"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Coleta de Preços — DOU 04/12/2026
 

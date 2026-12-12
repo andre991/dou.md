@@ -1,15 +1,20 @@
 ---
-id: "52545240"
-id_materia: "24721466"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52545240"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE TIMÓTEO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=219"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545240"
+id_materia: "24721466"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "219"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE TIMÓTEO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=219"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 08/12/2026
 

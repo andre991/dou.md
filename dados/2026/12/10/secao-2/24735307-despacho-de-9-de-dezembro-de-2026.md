@@ -1,15 +1,20 @@
 ---
-id: "52598320"
-id_materia: "24735307"
-titulo: "DESPACHO DE 9 DE DEZEMBRO DE 2026"
+id: "dou:52598320"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Presidência da República/Gabinete Pessoal do Presidente da República"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52598320"
+id_materia: "24735307"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "2"
-orgao: "Presidência da República/Gabinete Pessoal do Presidente da República"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

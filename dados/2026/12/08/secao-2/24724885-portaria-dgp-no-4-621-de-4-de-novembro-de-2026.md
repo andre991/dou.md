@@ -1,15 +1,20 @@
 ---
-id: "52547859"
-id_materia: "24724885"
-titulo: "PORTARIA DGP Nº 4.621, DE 4 DE NOVEMBRO DE 2026"
+id: "dou:52547859"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP Nº 4.621, DE 4 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas/Serviço de Mobilização de Pessoal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547859"
+id_materia: "24724885"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "34"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Pessoas/Serviço de Mobilização de Pessoal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=34"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

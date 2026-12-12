@@ -1,15 +1,20 @@
 ---
-id: "52538275"
-id_materia: "24719905"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO Nº 17/2026 GR-5 SC"
+id: "dou:52538275"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO Nº 17/2026 GR-5 SC"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=128"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538275"
+id_materia: "24719905"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "128"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade/Gerência Regional Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=128"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 08/12/2026
 

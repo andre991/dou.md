@@ -1,15 +1,20 @@
 ---
-id: "52464505"
-id_materia: "24691783"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52464505"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464505"
+id_materia: "24691783"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "250"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52512476"
-id_materia: "24701721"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 12/2026"
+id: "dou:52512476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS Nº 12/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Francisco Dantas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52512476"
+id_materia: "24701721"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "244"
-orgao: "Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Francisco Dantas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 07/12/2026
 

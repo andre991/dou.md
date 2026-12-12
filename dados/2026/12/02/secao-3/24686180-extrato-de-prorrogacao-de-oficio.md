@@ -1,15 +1,20 @@
 ---
-id: "52439606"
-id_materia: "24686180"
-titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+id: "dou:52439606"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=63"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439606"
+id_materia: "24686180"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "63"
-orgao: "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=63"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

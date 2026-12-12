@@ -1,15 +1,20 @@
 ---
-id: "52487984"
-id_materia: "24686589"
-titulo: "EXTRATOS DE TERMOS ADITIVOS"
+id: "dou:52487984"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-04"
+orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52487984"
+id_materia: "24686589"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "131"
-orgao: "Ministério de Portos e Aeroportos/Companhia Docas do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

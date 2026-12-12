@@ -1,16 +1,22 @@
 ---
-id: "52469887"
-id_materia: "24692058"
-titulo: "RESOLUÇÃO CREF24/TO Nº 9, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52469887"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF24/TO Nº 9, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+resumo: "Dispõe sobre a realização e a participação em reuniões por meio de videoconferência ou outros recursos tecnológicos de comunicação a distância, no âmbito do Conselho Regional de Educação Física da 24ª Região - CREF24/TO, e estabelece normas para controle de presença, participação, votação e demais procedimentos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=317"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469887"
+id_materia: "24692058"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "317"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 ementa: "Dispõe sobre a realização e a participação em reuniões por meio de videoconferência ou outros recursos tecnológicos de comunicação a distância, no âmbito do Conselho Regional de Educação Física da 24ª Região - CREF24/TO, e estabelece normas para controle de presença, participação, votação e demais procedimentos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=317"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

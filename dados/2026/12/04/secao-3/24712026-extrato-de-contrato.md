@@ -1,15 +1,20 @@
 ---
-id: "52505908"
-id_materia: "24712026"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52505908"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mundo Novo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505908"
+id_materia: "24712026"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "205"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Mundo Novo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

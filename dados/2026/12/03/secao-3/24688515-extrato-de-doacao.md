@@ -1,15 +1,20 @@
 ---
-id: "52463535"
-id_materia: "24688515"
-titulo: "Extrato de doação"
+id: "dou:52463535"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "Extrato de doação"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Escola de Educação Básica e Profissional/Centro Pedagógico/Biblioteca Setorial"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463535"
+id_materia: "24688515"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "96"
-orgao: "Ministério da Educação/Universidade Federal de Minas Gerais/Escola de Educação Básica e Profissional/Centro Pedagógico/Biblioteca Setorial"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

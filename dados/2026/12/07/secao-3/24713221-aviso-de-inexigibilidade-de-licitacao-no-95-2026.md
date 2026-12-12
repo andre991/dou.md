@@ -1,15 +1,20 @@
 ---
-id: "52519335"
-id_materia: "24713221"
-titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 95/2026"
+id: "dou:52519335"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Inexigibilidade de Licitação"
+titulo: "AVISO DE INEXIGIBILIDADE DE LICITAÇÃO Nº 95/2026"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Guaçuí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519335"
+id_materia: "24713221"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "197"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Guaçuí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=197"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Inexigibilidade de Licitação — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52466095"
-id_materia: "24692813"
-titulo: "EDITAL DE INTIMAÇÃO"
+id: "dou:52466095"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-03"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52466095"
+id_materia: "24692813"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "21"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/II Comando Aéreo Regional/Base Aérea de Natal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=21"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 03/12/2026
 

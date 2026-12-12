@@ -1,15 +1,20 @@
 ---
-id: "52601526"
-id_materia: "24727301"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52601526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Registro de Diplomas"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-11"
+orgao: "Ineditoriais/Fundação Cultural de Campos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601526"
+id_materia: "24727301"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "202"
-orgao: "Ineditoriais/Fundação Cultural de Campos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Registro de Diplomas — DOU 11/12/2026
 

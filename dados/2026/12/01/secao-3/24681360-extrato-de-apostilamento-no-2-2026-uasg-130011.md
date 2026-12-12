@@ -1,15 +1,20 @@
 ---
-id: "52428458"
-id_materia: "24681360"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 130011"
+id: "dou:52428458"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 130011"
+data: "2026-12-01"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428458"
+id_materia: "24681360"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "1"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Instituto Nacional de Meteorologia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 01/12/2026
 

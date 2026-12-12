@@ -1,15 +1,20 @@
 ---
-id: "52452957"
-id_materia: "24686292"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 198/2026 - UASG 250110"
+id: "dou:52452957"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 198/2026 - UASG 250110"
+data: "2026-12-02"
+orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Coordenação-Geral de Material e Patrimônio/Coordenação de Compras e Licitações/Divisão de Procedimentos Licitatórios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52452957"
+id_materia: "24686292"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "181"
-orgao: "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Coordenação-Geral de Material e Patrimônio/Coordenação de Compras e Licitações/Divisão de Procedimentos Licitatórios"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 02/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52520946"
-id_materia: "24716477"
-titulo: "Extrato de Adesão N° 003/2026-PA"
+id: "dou:52520946"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Adesão"
+titulo: "Extrato de Adesão N° 003/2026-PA"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Mucambo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=196"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520946"
+id_materia: "24716477"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "196"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Mucambo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=196"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Adesão — DOU 07/12/2026
 

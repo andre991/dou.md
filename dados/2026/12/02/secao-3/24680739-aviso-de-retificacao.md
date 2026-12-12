@@ -1,15 +1,20 @@
 ---
-id: "52449515"
-id_materia: "24680739"
-titulo: "aviso de retificação"
+id: "dou:52449515"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "aviso de retificação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=238"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449515"
+id_materia: "24680739"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "238"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Benjamin Constant"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=238"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

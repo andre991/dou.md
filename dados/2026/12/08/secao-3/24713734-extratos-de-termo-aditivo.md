@@ -1,15 +1,20 @@
 ---
-id: "52543544"
-id_materia: "24713734"
-titulo: "EXTRATOS DE TERMO ADITIVO"
+id: "dou:52543544"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Governo do Estado/Governo do Estado de Roraima/Secretaria de Estado da Infraestrutura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=191"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543544"
+id_materia: "24713734"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "191"
-orgao: "Governo do Estado/Governo do Estado de Roraima/Secretaria de Estado da Infraestrutura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=191"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469203"
-id_materia: "24693110"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52469203"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Capão do Leão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=284"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469203"
+id_materia: "24693110"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "284"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Capão do Leão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=284"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

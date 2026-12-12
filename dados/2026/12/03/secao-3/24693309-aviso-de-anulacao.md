@@ -1,15 +1,20 @@
 ---
-id: "52478190"
-id_materia: "24693309"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52478190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Anulação"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmeirópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=301"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478190"
+id_materia: "24693309"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "301"
-orgao: "Prefeituras/Estado do Tocantins/Prefeitura Municipal de Palmeirópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=301"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Anulação — DOU 03/12/2026
 

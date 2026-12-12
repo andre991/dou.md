@@ -1,16 +1,22 @@
 ---
-id: "52614840"
-id_materia: "24744077"
-titulo: "RESOLUÇÃO NORMATIVA DA ANEEL Nº 1.190, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52614840"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO NORMATIVA DA ANEEL Nº 1.190, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+resumo: "Aprova a versão 2.0 do Submódulo 5.2 dos Procedimentos de Regulação Tarifária - PRORET, que regulamenta o limite de arrecadação da Conta de Desenvolvimento Energético - CDE e o Encargo Complementar de Recursos - ECR, instituídos pela Lei nº 15.269, de 24 de novembro de 2025, e dá outras disposições."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614840"
+id_materia: "24744077"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "148"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
 ementa: "Aprova a versão 2.0 do Submódulo 5.2 dos Procedimentos de Regulação Tarifária - PRORET, que regulamenta o limite de arrecadação da Conta de Desenvolvimento Energético - CDE e o Encargo Complementar de Recursos - ECR, instituídos pela Lei nº 15.269, de 24 de novembro de 2025, e dá outras disposições."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

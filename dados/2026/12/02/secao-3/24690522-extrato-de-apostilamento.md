@@ -1,15 +1,20 @@
 ---
-id: "52449383"
-id_materia: "24690522"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52449383"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PROFESSOR JAMIL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449383"
+id_materia: "24690522"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "257"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE PROFESSOR JAMIL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

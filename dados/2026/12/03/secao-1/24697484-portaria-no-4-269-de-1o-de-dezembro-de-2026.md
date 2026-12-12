@@ -1,15 +1,20 @@
 ---
-id: "52477824"
-id_materia: "24697484"
-titulo: "Portaria nº 4.269, de 1º de dezembro de 2026"
+id: "dou:52477824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria nº 4.269, de 1º de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477824"
+id_materia: "24697484"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "151"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

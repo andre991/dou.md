@@ -1,15 +1,20 @@
 ---
-id: "52539448"
-id_materia: "24720460"
-titulo: "PORTARIA DGP/PF Nº 4.613, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52539448"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DGP/PF Nº 4.613, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Cadastro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539448"
+id_materia: "24720460"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "35"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Diretoria de Gestão de Pessoas/Coordenação-Geral de Gestão de Processos/Coordenação de Administração de Pessoas/Serviço de Cadastro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=35"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

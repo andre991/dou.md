@@ -1,15 +1,20 @@
 ---
-id: "52550926"
-id_materia: "24721356"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 129/2026 - UASG 254445"
+id: "dou:52550926"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 129/2026 - UASG 254445"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52550926"
+id_materia: "24721356"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "150"
-orgao: "Ministério da Saúde/Fundação Oswaldo Cruz/Instituto de Tecnologia em Imunobiológicos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=150"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

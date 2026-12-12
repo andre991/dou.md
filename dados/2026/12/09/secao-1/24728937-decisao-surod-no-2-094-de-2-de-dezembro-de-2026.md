@@ -1,16 +1,22 @@
 ---
-id: "52567865"
-id_materia: "24728937"
-titulo: "DECISÃO SUROD Nº 2.094 DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52567865"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.094 DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+resumo: "Autoriza a Concessionária a antecipar a execução das obras de ampliação de capacidade previstas no Programa de Exploração da Rodovia para o segmento da Serra das Araras, na BR-116/RJ."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567865"
+id_materia: "24728937"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "207"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 ementa: "Autoriza a Concessionária a antecipar a execução das obras de ampliação de capacidade previstas no Programa de Exploração da Rodovia para o segmento da Serra das Araras, na BR-116/RJ."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 09/12/2026
 

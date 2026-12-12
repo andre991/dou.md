@@ -1,15 +1,20 @@
 ---
-id: "52566343"
-id_materia: "24725794"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52566343"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-09"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Licitações/Coordenação de Licitações de Despesas, Alienações e Contratações Diretas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566343"
+id_materia: "24725794"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "205"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Licitações/Coordenação de Licitações de Despesas, Alienações e Contratações Diretas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=205"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

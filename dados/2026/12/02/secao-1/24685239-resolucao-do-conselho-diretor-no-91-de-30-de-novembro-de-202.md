@@ -1,16 +1,22 @@
 ---
-id: "52437593"
-id_materia: "24685239"
-titulo: "RESOLUÇÃO DO CONSELHO DIRETOR Nº 91, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52437593"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO DO CONSELHO DIRETOR Nº 91, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Conselho Diretor"
+resumo: "Aprova o Plano Anual de Auditoria Interna (PAINT), do Exercício de 2027, da Auditoria Interna do Instituto Nacional de Colonização e Reforma Agrária (AUDIN/INCRA)."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437593"
+id_materia: "24685239"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "94"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Conselho Diretor"
 ementa: "Aprova o Plano Anual de Auditoria Interna (PAINT), do Exercício de 2027, da Auditoria Interna do Instituto Nacional de Colonização e Reforma Agrária (AUDIN/INCRA)."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 02/12/2026
 

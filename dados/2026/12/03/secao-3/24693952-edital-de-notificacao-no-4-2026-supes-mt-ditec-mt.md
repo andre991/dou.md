@@ -1,15 +1,20 @@
 ---
-id: "52468516"
-id_materia: "24693952"
-titulo: "Edital DE NOTIFICAÇÃO nº 4/2026 - Supes-MT/Ditec-MT"
+id: "dou:52468516"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "Edital DE NOTIFICAÇÃO nº 4/2026 - Supes-MT/Ditec-MT"
+data: "2026-12-03"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=159"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468516"
+id_materia: "24693952"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "159"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência em Mato Grosso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=159"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 03/12/2026
 

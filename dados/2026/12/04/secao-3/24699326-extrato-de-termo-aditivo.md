@@ -1,15 +1,20 @@
 ---
-id: "52492157"
-id_materia: "24699326"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52492157"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Vitória do Xingu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492157"
+id_materia: "24699326"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "230"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Vitória do Xingu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=230"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

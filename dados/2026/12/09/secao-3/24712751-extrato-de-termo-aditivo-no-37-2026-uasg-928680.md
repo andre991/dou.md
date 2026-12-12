@@ -1,15 +1,20 @@
 ---
-id: "52562770"
-id_materia: "24712751"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 37/2026 - UASG 928680"
+id: "dou:52562770"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 37/2026 - UASG 928680"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/NAV Brasil Serviços de Navegação Aérea S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=87"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562770"
+id_materia: "24712751"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "87"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/NAV Brasil Serviços de Navegação Aérea S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=87"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

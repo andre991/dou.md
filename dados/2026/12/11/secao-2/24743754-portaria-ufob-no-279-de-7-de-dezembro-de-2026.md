@@ -1,15 +1,20 @@
 ---
-id: "52613152"
-id_materia: "24743754"
-titulo: "PORTARIA UFOB Nº 279, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52613152"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA UFOB Nº 279, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613152"
+id_materia: "24743754"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "30"
-orgao: "Ministério da Educação/Universidade Federal do Oeste da Bahia/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=30"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

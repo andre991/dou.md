@@ -1,15 +1,20 @@
 ---
-id: "52496867"
-id_materia: "24701633"
-titulo: "EDITAL Nº 1.387, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52496867"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 1.387, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Ciências da Saúde/Instituto de Atenção à Saúde São Francisco de Assis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496867"
+id_materia: "24701633"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "77"
-orgao: "Ministério da Educação/Universidade Federal do Rio de Janeiro/Centro de Ciências da Saúde/Instituto de Atenção à Saúde São Francisco de Assis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=77"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

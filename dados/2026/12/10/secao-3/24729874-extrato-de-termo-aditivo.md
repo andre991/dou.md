@@ -1,15 +1,20 @@
 ---
-id: "52576834"
-id_materia: "24729874"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52576834"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Alto Araguaia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=209"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576834"
+id_materia: "24729874"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "209"
-orgao: "Prefeituras/Estado de Mato Grosso/Prefeitura Municipal de Alto Araguaia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=209"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

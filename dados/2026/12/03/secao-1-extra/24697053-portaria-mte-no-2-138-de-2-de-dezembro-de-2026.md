@@ -1,16 +1,22 @@
 ---
-id: "52476513"
-id_materia: "24697053"
-titulo: "PORTARIA MTE Nº 2.138, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52476513"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MTE Nº 2.138, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
+resumo: "Institui diretrizes de governança, competências e procedimentos de gestão de pessoas no âmbito do Ministério do Trabalho e Emprego - MTE."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52476513"
+id_materia: "24697053"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "112"
-orgao: "Ministério do Trabalho e Emprego/Gabinete do Ministro"
 ementa: "Institui diretrizes de governança, competências e procedimentos de gestão de pessoas no âmbito do Ministério do Trabalho e Emprego - MTE."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

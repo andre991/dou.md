@@ -1,15 +1,20 @@
 ---
-id: "52548220"
-id_materia: "24722375"
-titulo: "EXTRATO DE CONTRATO Nº 17/2026 - UASG 200247"
+id: "dou:52548220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 17/2026 - UASG 200247"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Arquivo Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=98"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548220"
+id_materia: "24722375"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "98"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Arquivo Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=98"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

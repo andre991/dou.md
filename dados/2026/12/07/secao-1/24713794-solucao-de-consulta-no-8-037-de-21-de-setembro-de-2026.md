@@ -1,15 +1,20 @@
 ---
-id: "52514378"
-id_materia: "24713794"
-titulo: "SOLUÇÃO DE CONSULTA Nº 8.037, DE 21 DE SETEMBRO DE 2026"
+id: "dou:52514378"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 8.037, DE 21 DE SETEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Divisão de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514378"
+id_materia: "24713794"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "115"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Divisão de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 07/12/2026
 

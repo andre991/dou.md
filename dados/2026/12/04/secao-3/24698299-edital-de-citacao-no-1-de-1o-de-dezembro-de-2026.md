@@ -1,15 +1,20 @@
 ---
-id: "52489577"
-id_materia: "24698299"
-titulo: "EDITAL  DE CITAÇÃO Nº 1, DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52489577"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Citação"
+titulo: "EDITAL  DE CITAÇÃO Nº 1, DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia/Corregedoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489577"
+id_materia: "24698299"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "44"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia/Corregedoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=44"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Citação — DOU 04/12/2026
 

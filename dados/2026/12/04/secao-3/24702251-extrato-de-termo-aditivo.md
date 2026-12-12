@@ -1,15 +1,20 @@
 ---
-id: "52498197"
-id_materia: "24702251"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52498197"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Izabel do Pará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498197"
+id_materia: "24702251"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "228"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Santa Izabel do Pará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 04/12/2026
 

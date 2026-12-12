@@ -1,15 +1,20 @@
 ---
-id: "52456041"
-id_materia: "24688339"
-titulo: "EXTRATO DE CONTRATO Nº 45/2026 - UASG 160028"
+id: "dou:52456041"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 45/2026 - UASG 160028"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/6ª Região Militar/35º Batalhão de Infantaria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456041"
+id_materia: "24688339"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "37"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/6ª Região Militar/35º Batalhão de Infantaria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=37"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

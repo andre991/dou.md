@@ -1,15 +1,20 @@
 ---
-id: "52546236"
-id_materia: "24724184"
-titulo: "PORTARIA DE PESSOAL SETEC/SOF/MPO Nº 778, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546236"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SETEC/SOF/MPO Nº 778, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Tecnologia e Desenvolvimento Institucional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546236"
+id_materia: "24724184"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "39"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Tecnologia e Desenvolvimento Institucional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

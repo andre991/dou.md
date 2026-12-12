@@ -1,15 +1,20 @@
 ---
-id: "52567217"
-id_materia: "24728666"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52567217"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão Contratual"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-09"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=149"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52567217"
+id_materia: "24728666"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "149"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Pró-reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=149"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão Contratual — DOU 09/12/2026
 

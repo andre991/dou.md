@@ -1,15 +1,20 @@
 ---
-id: "52416673"
-id_materia: "24679871"
-titulo: "DECISÃO SUROD Nº 1.955, DE 24 DE NOVEMBRO DE 2026"
+id: "dou:52416673"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 1.955, DE 24 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416673"
+id_materia: "24679871"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "206"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 01/12/2026
 

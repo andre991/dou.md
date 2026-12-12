@@ -1,15 +1,20 @@
 ---
-id: "52428701"
-id_materia: "24683907"
-titulo: "EXTRATO DE CONTRATO Nº 93/2026 - UASG 150123"
+id: "dou:52428701"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 93/2026 - UASG 150123"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Universidade Federal Fluminense/Pró-Reitoria de Planejamento/Coordenação de Planejamento e Desenvolvimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52428701"
+id_materia: "24683907"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "45"
-orgao: "Ministério da Educação/Universidade Federal Fluminense/Pró-Reitoria de Planejamento/Coordenação de Planejamento e Desenvolvimento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

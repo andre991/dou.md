@@ -1,15 +1,20 @@
 ---
-id: "52542626"
-id_materia: "24721189"
-titulo: "AVISO DE ANULAÇÃO DE Licitação"
+id: "dou:52542626"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "AVISO DE ANULAÇÃO DE Licitação"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibiapina"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542626"
+id_materia: "24721189"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "202"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Ibiapina"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 08/12/2026
 

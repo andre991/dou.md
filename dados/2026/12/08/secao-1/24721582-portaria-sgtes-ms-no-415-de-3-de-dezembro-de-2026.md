@@ -1,16 +1,22 @@
 ---
-id: "52541779"
-id_materia: "24721582"
-titulo: "PORTARIA SGTES/MS Nº 415, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52541779"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGTES/MS Nº 415, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+resumo: "Altera o Anexo da Portaria SAPS/MS nº 92, de 17 de setembro de 2024, que divulga a lista dos nomes e respectivos Registros Únicos de médicos intercambistas participantes do Projeto Mais Médicos para o Brasil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541779"
+id_materia: "24721582"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "164"
-orgao: "Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
 ementa: "Altera o Anexo da Portaria SAPS/MS nº 92, de 17 de setembro de 2024, que divulga a lista dos nomes e respectivos Registros Únicos de médicos intercambistas participantes do Projeto Mais Médicos para o Brasil."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=164"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

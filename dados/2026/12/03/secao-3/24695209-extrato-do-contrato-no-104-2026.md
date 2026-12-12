@@ -1,15 +1,20 @@
 ---
-id: "52470776"
-id_materia: "24695209"
-titulo: "EXTRATO DO CONTRATO Nº 104/2026"
+id: "dou:52470776"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DO CONTRATO Nº 104/2026"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Formosa da Serra Negra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=244"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470776"
+id_materia: "24695209"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "244"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Formosa da Serra Negra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=244"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

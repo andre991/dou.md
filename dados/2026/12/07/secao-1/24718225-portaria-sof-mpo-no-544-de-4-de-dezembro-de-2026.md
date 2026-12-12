@@ -1,16 +1,22 @@
 ---
-id: "52524220"
-id_materia: "24718225"
-titulo: "PORTARIA SOF/MPO Nº 544, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52524220"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 544, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
+resumo: "Modifica fontes de recursos constantes do Orçamento Fiscal da União, no âmbito da Justiça do Distrito Federal e dos Territórios, e de Transferências a Estados, Distrito Federal e Municípios."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52524220"
+id_materia: "24718225"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "146"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal/Subsecretaria de Gestão Orçamentária"
 ementa: "Modifica fontes de recursos constantes do Orçamento Fiscal da União, no âmbito da Justiça do Distrito Federal e dos Territórios, e de Transferências a Estados, Distrito Federal e Municípios."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=146"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

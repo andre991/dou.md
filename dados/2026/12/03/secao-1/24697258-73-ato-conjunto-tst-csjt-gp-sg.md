@@ -1,15 +1,20 @@
 ---
-id: "52477274"
-id_materia: "24697258"
-titulo: "73 - ATO CONJUNTO TST.CSJT.GP.SG"
+id: "dou:52477274"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "73 - ATO CONJUNTO TST.CSJT.GP.SG"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Conselho Superior da Justiça do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=289"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477274"
+id_materia: "24697258"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "289"
-orgao: "Poder Judiciário/Tribunal Superior do Trabalho/Conselho Superior da Justiça do Trabalho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=289"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52497173"
-id_materia: "24681479"
-titulo: "aviso de licitação"
+id: "dou:52497173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Republicação"
+titulo: "aviso de licitação"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497173"
+id_materia: "24681479"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Republicação — DOU 04/12/2026
 

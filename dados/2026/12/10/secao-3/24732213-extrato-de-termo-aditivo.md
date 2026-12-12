@@ -1,15 +1,20 @@
 ---
-id: "52584074"
-id_materia: "24732213"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52584074"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Montes Altos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584074"
+id_materia: "24732213"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "207"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Montes Altos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=207"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

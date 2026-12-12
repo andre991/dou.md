@@ -1,15 +1,20 @@
 ---
-id: "52588595"
-id_materia: "24734413"
-titulo: "PORTARIA CNMP-CN/COCI nº 30, de 8 de dezembro de 2026"
+id: "dou:52588595"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA CNMP-CN/COCI nº 30, de 8 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Conselho Nacional do Ministério Público"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=53"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588595"
+id_materia: "24734413"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "53"
-orgao: "Conselho Nacional do Ministério Público"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=53"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52439096"
-id_materia: "24686022"
-titulo: "AVISO DE ADIAMENTO"
+id: "dou:52439096"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Adiamento"
+titulo: "AVISO DE ADIAMENTO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Pedra/Fundo Municipal de Saúde de Pedra"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=294"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52439096"
+id_materia: "24686022"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "294"
-orgao: "Prefeituras/Estado de Pernambuco/Prefeitura Municipal de Pedra/Fundo Municipal de Saúde de Pedra"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=294"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Adiamento — DOU 02/12/2026
 

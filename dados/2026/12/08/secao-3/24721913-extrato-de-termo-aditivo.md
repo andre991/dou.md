@@ -1,15 +1,20 @@
 ---
-id: "52543526"
-id_materia: "24721913"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52543526"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=216"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52543526"
+id_materia: "24721913"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "216"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=216"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

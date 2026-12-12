@@ -1,15 +1,20 @@
 ---
-id: "52592355"
-id_materia: "24730182"
-titulo: "AVISO DE ANULAÇÃO"
+id: "dou:52592355"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "AVISO DE ANULAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério do Esporte/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592355"
+id_materia: "24730182"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "99"
-orgao: "Ministério do Esporte/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 10/12/2026
 

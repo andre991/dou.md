@@ -1,15 +1,20 @@
 ---
-id: "52499076"
-id_materia: "24669189"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026-FMS/SEMSA/PMO"
+id: "dou:52499076"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026-FMS/SEMSA/PMO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Oiapoque/FUNDO MUNICIPAL DE SAUDE DE OIAPOQUE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52499076"
+id_materia: "24669189"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "188"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Oiapoque/FUNDO MUNICIPAL DE SAUDE DE OIAPOQUE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=188"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 04/12/2026
 

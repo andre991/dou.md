@@ -1,15 +1,20 @@
 ---
-id: "52605082"
-id_materia: "24737267"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52605082"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-11"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/V Comando Aéreo Regional/Base Aérea de Santa Maria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605082"
+id_materia: "24737267"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "17"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/V Comando Aéreo Regional/Base Aérea de Santa Maria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 11/12/2026
 

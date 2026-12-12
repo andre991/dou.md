@@ -1,15 +1,20 @@
 ---
-id: "52609085"
-id_materia: "24738713"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52609085"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Patos do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=273"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609085"
+id_materia: "24738713"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "273"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Patos do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=273"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 11/12/2026
 

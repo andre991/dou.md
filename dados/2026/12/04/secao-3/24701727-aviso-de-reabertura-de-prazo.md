@@ -1,15 +1,20 @@
 ---
-id: "52503064"
-id_materia: "24701727"
-titulo: "AVISO DE REABERTURA DE PRAZO"
+id: "dou:52503064"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REABERTURA DE PRAZO"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 12-SRE-AM"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52503064"
+id_materia: "24701727"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "148"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional no Estado do Amazonas/Serviço 12-SRE-AM"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=148"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

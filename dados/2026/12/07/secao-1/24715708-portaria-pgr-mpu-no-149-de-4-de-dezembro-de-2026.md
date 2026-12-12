@@ -1,16 +1,22 @@
 ---
-id: "52518872"
-id_materia: "24715708"
-titulo: "PORTARIA PGR/MPU Nº 149, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52518872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA PGR/MPU Nº 149, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
+resumo: "Altera parcialmente os grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor do Ministério Público da União."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=368"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518872"
+id_materia: "24715708"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "368"
-orgao: "Ministério Público da União/Atos do Procurador-Geral da República"
 ementa: "Altera parcialmente os grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, em favor do Ministério Público da União."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=368"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

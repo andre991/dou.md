@@ -1,16 +1,22 @@
 ---
-id: "52579237"
-id_materia: "24730493"
-titulo: "Portaria gm/MMULHERES Nº 180, DE 8 DE dezembro DE 2026"
+id: "dou:52579237"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria gm/MMULHERES Nº 180, DE 8 DE dezembro DE 2026"
+data: "2026-12-10"
+orgao: "Ministério das Mulheres/Gabinete da Ministra"
+resumo: "Institui o Protocolo Mulheres e Emergências Climáticas e disciplina a adesão dos Estados, do Distrito Federal e dos Municípios."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579237"
+id_materia: "24730493"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-C"
 pagina: "5"
-orgao: "Ministério das Mulheres/Gabinete da Ministra"
 ementa: "Institui o Protocolo Mulheres e Emergências Climáticas e disciplina a adesão dos Estados, do Distrito Federal e dos Municípios."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=602&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

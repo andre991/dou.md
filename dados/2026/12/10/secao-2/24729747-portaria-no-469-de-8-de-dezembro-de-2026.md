@@ -1,15 +1,20 @@
 ---
-id: "52580697"
-id_materia: "24729747"
-titulo: "PORTARIA Nº 469, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52580697"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 469, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52580697"
+id_materia: "24729747"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "7"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Comissão Nacional de Energia Nuclear/Diretoria de Pesquisa e Desenvolvimento/Instituto de Pesquisas Energéticas e Nucleares"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

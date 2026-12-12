@@ -1,15 +1,20 @@
 ---
-id: "52607717"
-id_materia: "24736829"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52607717"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Cancelamento"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL PARA GESTAO DA MOVIMENTACAO DOS RECURSOS DO FUNDEB"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607717"
+id_materia: "24736829"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "257"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Oriximiná/FUNDO MUNICIPAL PARA GESTAO DA MOVIMENTACAO DOS RECURSOS DO FUNDEB"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Cancelamento — DOU 11/12/2026
 

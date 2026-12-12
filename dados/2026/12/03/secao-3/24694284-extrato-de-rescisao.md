@@ -1,15 +1,20 @@
 ---
-id: "52470848"
-id_materia: "24694284"
-titulo: "EXTRATO DE RESCISÃO"
+id: "dou:52470848"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Rescisão"
+titulo: "EXTRATO DE RESCISÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470848"
+id_materia: "24694284"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "258"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Três Corações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=258"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Rescisão — DOU 03/12/2026
 

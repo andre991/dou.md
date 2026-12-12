@@ -1,16 +1,22 @@
 ---
-id: "52545627"
-id_materia: "24723941"
-titulo: "Portaria SPU/MGI Nº 9.665, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52545627"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.665, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Altera o prazo previsto no art. 3º da Portaria SPU/MGI nº 8.192, de 30 de setembro de 2026."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545627"
+id_materia: "24723941"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "105"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Altera o prazo previsto no art. 3º da Portaria SPU/MGI nº 8.192, de 30 de setembro de 2026."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=105"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

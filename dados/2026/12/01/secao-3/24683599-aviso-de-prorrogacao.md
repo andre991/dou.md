@@ -1,15 +1,20 @@
 ---
-id: "52427200"
-id_materia: "24683599"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52427200"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE HARMONIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52427200"
+id_materia: "24683599"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "217"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE HARMONIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

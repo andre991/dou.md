@@ -1,15 +1,20 @@
 ---
-id: "52442256"
-id_materia: "24687164"
-titulo: "aviso de licitação"
+id: "dou:52442256"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Concorrência"
+titulo: "aviso de licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Santa Cecília do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442256"
+id_materia: "24687164"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "304"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Santa Cecília do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=304"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Concorrência — DOU 02/12/2026
 

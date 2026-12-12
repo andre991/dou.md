@@ -1,15 +1,20 @@
 ---
-id: "52423787"
-id_materia: "24682097"
-titulo: "Aviso de Credenciamento Nº 7.011/2026-CR"
+id: "dou:52423787"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Credenciamento"
+titulo: "Aviso de Credenciamento Nº 7.011/2026-CR"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pentecoste"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=172"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423787"
+id_materia: "24682097"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "172"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Pentecoste"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=172"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Credenciamento — DOU 01/12/2026
 

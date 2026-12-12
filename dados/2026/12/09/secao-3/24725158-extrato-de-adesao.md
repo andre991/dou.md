@@ -1,15 +1,20 @@
 ---
-id: "52561059"
-id_materia: "24725158"
-titulo: "EXTRATO DE ADESÃO"
+id: "dou:52561059"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE ADESÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Resplendor"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561059"
+id_materia: "24725158"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "267"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Resplendor"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=267"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 09/12/2026
 

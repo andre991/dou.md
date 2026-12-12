@@ -1,15 +1,20 @@
 ---
-id: "52587824"
-id_materia: "24734096"
-titulo: "EXTRATO DE TERMO DE CESSÃO DE DIREITOS AUTORAIS"
+id: "dou:52587824"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão"
+titulo: "EXTRATO DE TERMO DE CESSÃO DE DIREITOS AUTORAIS"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587824"
+id_materia: "24734096"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "9"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão — DOU 10/12/2026
 

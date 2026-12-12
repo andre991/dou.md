@@ -1,15 +1,20 @@
 ---
-id: "52583441"
-id_materia: "24732183"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52583441"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Diretoria do Foro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=163"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583441"
+id_materia: "24732183"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "163"
-orgao: "Poder Judiciário/Justiça Federal/5ª Região/Seção Judiciária do Ceará/Diretoria do Foro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=163"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

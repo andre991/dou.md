@@ -1,15 +1,20 @@
 ---
-id: "52495105"
-id_materia: "24700889"
-titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+id: "dou:52495105"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATOS DE REGISTROS DE PREÇOS"
+data: "2026-12-04"
+orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=142"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495105"
+id_materia: "24700889"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "142"
-orgao: "Ministério da Saúde/Grupo Hospitalar Conceição"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=142"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 04/12/2026
 

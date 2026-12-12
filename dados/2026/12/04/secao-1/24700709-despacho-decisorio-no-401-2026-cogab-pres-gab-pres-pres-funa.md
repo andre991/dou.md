@@ -1,15 +1,20 @@
 ---
-id: "52495791"
-id_materia: "24700709"
-titulo: "DESPACHO DECISÓRIO Nº 401/2026/COGAB-PRES/GAB-PRES/PRES-FUNAI"
+id: "dou:52495791"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DECISÓRIO Nº 401/2026/COGAB-PRES/GAB-PRES/PRES-FUNAI"
+data: "2026-12-04"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=83"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52495791"
+id_materia: "24700709"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "83"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=83"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 04/12/2026
 

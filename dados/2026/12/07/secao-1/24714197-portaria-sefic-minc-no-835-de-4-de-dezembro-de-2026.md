@@ -1,15 +1,20 @@
 ---
-id: "52515342"
-id_materia: "24714197"
-titulo: "PORTARIA SEFIC/MINC Nº 835, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52515342"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEFIC/MINC Nº 835, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52515342"
+id_materia: "24714197"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "56"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

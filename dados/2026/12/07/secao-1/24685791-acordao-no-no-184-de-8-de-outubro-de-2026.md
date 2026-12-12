@@ -1,15 +1,20 @@
 ---
-id: "52510174"
-id_materia: "24685791"
-titulo: "ACÓRDÃO nº nº 184, de 8 de outubro de 2026"
+id: "dou:52510174"
+fonte: "dou"
+categoria: "ato"
 tipo: "Acórdão"
+titulo: "ACÓRDÃO nº nº 184, de 8 de outubro de 2026"
+data: "2026-12-07"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=380"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52510174"
+id_materia: "24685791"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "380"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=380"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Acórdão — DOU 07/12/2026
 

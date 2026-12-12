@@ -1,15 +1,20 @@
 ---
-id: "52464169"
-id_materia: "24684888"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52464169"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE IRITUIA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=271"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464169"
+id_materia: "24684888"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "271"
-orgao: "Prefeituras/Estado do Pará/CÂMARA MUNICIPAL DE IRITUIA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=271"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 03/12/2026
 

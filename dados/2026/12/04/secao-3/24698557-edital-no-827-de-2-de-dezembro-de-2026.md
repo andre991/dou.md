@@ -1,15 +1,20 @@
 ---
-id: "52490246"
-id_materia: "24698557"
-titulo: "EDITAL Nº 827, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52490246"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 827, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal de São Paulo/Pró-Reitoria de Gestão com Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=79"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52490246"
+id_materia: "24698557"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "79"
-orgao: "Ministério da Educação/Universidade Federal de São Paulo/Pró-Reitoria de Gestão com Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=79"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 04/12/2026
 

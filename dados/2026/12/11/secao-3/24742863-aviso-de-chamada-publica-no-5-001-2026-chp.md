@@ -1,15 +1,20 @@
 ---
-id: "52611565"
-id_materia: "24742863"
-titulo: "Aviso de Chamada Pública Nº 5.001/2026-CHP"
+id: "dou:52611565"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "Aviso de Chamada Pública Nº 5.001/2026-CHP"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Guaiúba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52611565"
+id_materia: "24742863"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "228"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Guaiúba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=228"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 11/12/2026
 

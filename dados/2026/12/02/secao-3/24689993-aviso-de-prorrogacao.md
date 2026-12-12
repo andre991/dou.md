@@ -1,15 +1,20 @@
 ---
-id: "52448191"
-id_materia: "24689993"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52448191"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-02"
+orgao: "Ineditoriais/CONSÓRCIO MULTIFINALITÁRIO INTERFEDERATIVO DE COOPERAÇÃO E DESENVOLVIMENTO INTEGRADO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=232"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448191"
+id_materia: "24689993"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "232"
-orgao: "Ineditoriais/CONSÓRCIO MULTIFINALITÁRIO INTERFEDERATIVO DE COOPERAÇÃO E DESENVOLVIMENTO INTEGRADO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=232"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 02/12/2026
 

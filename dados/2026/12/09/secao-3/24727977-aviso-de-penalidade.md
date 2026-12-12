@@ -1,15 +1,20 @@
 ---
-id: "52565405"
-id_materia: "24727977"
-titulo: "AVISO DE PENALIDADE"
+id: "dou:52565405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Penalidade"
+titulo: "AVISO DE PENALIDADE"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira em Washington/Divisão de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52565405"
+id_materia: "24727977"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "15"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando-Geral de Apoio/Centro Logístico/Comissão Aeronáutica Brasileira em Washington/Divisão de Licitações e Contratos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Penalidade — DOU 09/12/2026
 

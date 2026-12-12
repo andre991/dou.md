@@ -1,15 +1,20 @@
 ---
-id: "52516440"
-id_materia: "24714585"
-titulo: "AVISO DE  INEXIGIBILIDADE DE LCITAÇÃO Nº 4/2026 - PMJM/PI"
+id: "dou:52516440"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ratificação"
+titulo: "AVISO DE  INEXIGIBILIDADE DE LCITAÇÃO Nº 4/2026 - PMJM/PI"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516440"
+id_materia: "24714585"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "240"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jardim do Mulato"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ratificação — DOU 07/12/2026
 

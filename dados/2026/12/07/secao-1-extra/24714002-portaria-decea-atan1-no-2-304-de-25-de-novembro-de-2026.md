@@ -1,16 +1,22 @@
 ---
-id: "52514946"
-id_materia: "24714002"
-titulo: "PORTARIA DECEA/ATAN1 Nº 2.304, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52514946"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DECEA/ATAN1 Nº 2.304, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo"
+resumo: "Atualiza a Relação dos Aeródromos Públicos Nacionais Classificados para fins específicos de cobrança das Tarifas de Navegação Aérea."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52514946"
+id_materia: "24714002"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "12"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Departamento de Controle do Espaço Aéreo"
 ementa: "Atualiza a Relação dos Aeródromos Públicos Nacionais Classificados para fins específicos de cobrança das Tarifas de Navegação Aérea."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

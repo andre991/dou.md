@@ -1,15 +1,20 @@
 ---
-id: "52448763"
-id_materia: "24686897"
-titulo: "EXTRATO DE ORDEM DE COMPRA"
+id: "dou:52448763"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Ordem de Compra"
+titulo: "EXTRATO DE ORDEM DE COMPRA"
+data: "2026-12-02"
+orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Logística Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448763"
+id_materia: "24686897"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "175"
-orgao: "Ministério de Portos e Aeroportos/Empresa Brasileira de Infraestrutura Aeroportuária/Diretoria de Administração/Superintendência de Administração/Gerência de Logística Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Ordem de Compra — DOU 02/12/2026
 

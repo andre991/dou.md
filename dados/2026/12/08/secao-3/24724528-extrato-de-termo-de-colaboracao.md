@@ -1,15 +1,20 @@
 ---
-id: "52547031"
-id_materia: "24724528"
-titulo: "EXTRATO DE TERMO DE COLABORAÇÃO"
+id: "dou:52547031"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE COLABORAÇÃO"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Nacional de Biodiversidade, Florestas e Direitos Animais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=113"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547031"
+id_materia: "24724528"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "113"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Nacional de Biodiversidade, Florestas e Direitos Animais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=113"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 08/12/2026
 

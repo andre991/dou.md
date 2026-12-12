@@ -1,15 +1,20 @@
 ---
-id: "52422476"
-id_materia: "24682145"
-titulo: "ATA DE REUNIÃO DE SÓCIOS QUOTISTAS"
+id: "dou:52422476"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "ATA DE REUNIÃO DE SÓCIOS QUOTISTAS"
+data: "2026-12-01"
+orgao: "Ineditoriais/ALVORECER PARTICIPACÕES LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=157"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422476"
+id_materia: "24682145"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "157"
-orgao: "Ineditoriais/ALVORECER PARTICIPACÕES LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=157"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 01/12/2026
 

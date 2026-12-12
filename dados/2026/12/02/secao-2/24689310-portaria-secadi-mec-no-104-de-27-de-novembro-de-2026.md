@@ -1,15 +1,20 @@
 ---
-id: "52446401"
-id_materia: "24689310"
-titulo: "PORTARIA SECADI/MEC Nº 104, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52446401"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SECADI/MEC Nº 104, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52446401"
+id_materia: "24689310"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "15"
-orgao: "Ministério da Educação/Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

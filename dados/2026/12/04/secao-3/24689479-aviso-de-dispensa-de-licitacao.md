@@ -1,15 +1,20 @@
 ---
-id: "52488533"
-id_materia: "24689479"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+id: "dou:52488533"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Ineditoriais/Fundação de Amparo e Desenvolvimento da Pesquisa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52488533"
+id_materia: "24689479"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "178"
-orgao: "Ineditoriais/Fundação de Amparo e Desenvolvimento da Pesquisa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 04/12/2026
 

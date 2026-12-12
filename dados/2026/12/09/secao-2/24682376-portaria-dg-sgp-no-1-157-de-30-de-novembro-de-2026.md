@@ -1,15 +1,20 @@
 ---
-id: "52557407"
-id_materia: "24682376"
-titulo: "PORTARIA DG/SGP nº 1.157, de 30 de novembro de 2026"
+id: "dou:52557407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/SGP nº 1.157, de 30 de novembro de 2026"
+data: "2026-12-09"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região/Diretoria-Geral da Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52557407"
+id_materia: "24682376"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "65"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 2ª Região/Diretoria-Geral da Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=65"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

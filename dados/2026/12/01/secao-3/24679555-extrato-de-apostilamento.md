@@ -1,15 +1,20 @@
 ---
-id: "52430405"
-id_materia: "24679555"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52430405"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-01"
+orgao: "Ministério dos Direitos Humanos e da Cidadania"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=32"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430405"
+id_materia: "24679555"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "32"
-orgao: "Ministério dos Direitos Humanos e da Cidadania"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=32"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

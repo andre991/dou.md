@@ -1,15 +1,20 @@
 ---
-id: "52579429"
-id_materia: "24730254"
-titulo: "DELIBERAÇÃO Nº 65, dE 9 de dezembro de 2026"
+id: "dou:52579429"
+fonte: "dou"
+categoria: "ato"
 tipo: "Deliberação"
+titulo: "DELIBERAÇÃO Nº 65, dE 9 de dezembro de 2026"
+data: "2026-12-10"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência de Recursos e Apoio Técnico"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579429"
+id_materia: "24730254"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "129"
-orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários/Superintendência de Fiscalização e Coordenação das Unidades Regionais/Gerência de Recursos e Apoio Técnico"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Deliberação — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52469821"
-id_materia: "24694332"
-titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 36/2026 - REPETIÇÃO"
+id: "dou:52469821"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Dispensa de Licitação"
+titulo: "AVISO DE DISPENSA DE LICITAÇÃO ELETRÔNICA Nº 36/2026 - REPETIÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE MANGA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469821"
+id_materia: "24694332"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "254"
-orgao: "Prefeituras/Estado de Minas Gerais/PREFEITURA MUNICIPAL DE MANGA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=254"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Dispensa de Licitação — DOU 03/12/2026
 

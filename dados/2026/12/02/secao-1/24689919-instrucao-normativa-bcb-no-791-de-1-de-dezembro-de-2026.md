@@ -1,16 +1,22 @@
 ---
-id: "52447909"
-id_materia: "24689919"
-titulo: "INSTRUÇÃO NORMATIVA BCB Nº 791, DE 1° DE DEZEMBRO DE 2026"
+id: "dou:52447909"
+fonte: "dou"
+categoria: "ato"
 tipo: "Instrução Normativa"
+titulo: "INSTRUÇÃO NORMATIVA BCB Nº 791, DE 1° DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Banco Central do Brasil/Área de Regulação/Departamento de Regulação, Supervisão e Controle das Operações do Crédito Rurais e do Proagro"
+resumo: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária (Proagro), relativo à utilização de Conta de Liquidação ou conta Reservas Bancárias de outra instituição financeira."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=174"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447909"
+id_materia: "24689919"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "174"
-orgao: "Banco Central do Brasil/Área de Regulação/Departamento de Regulação, Supervisão e Controle das Operações do Crédito Rurais e do Proagro"
 ementa: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária (Proagro), relativo à utilização de Conta de Liquidação ou conta Reservas Bancárias de outra instituição financeira."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=174"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Instrução Normativa — DOU 02/12/2026
 

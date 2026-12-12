@@ -1,15 +1,20 @@
 ---
-id: "52520367"
-id_materia: "24715390"
-titulo: "EXTRATO DE TERMO DE ADESÃO"
+id: "dou:52520367"
+fonte: "dou"
+categoria: "ato"
 tipo: "Termo de Autorização"
+titulo: "EXTRATO DE TERMO DE ADESÃO"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Araraquara"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52520367"
+id_materia: "24715390"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "255"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Araraquara"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Termo de Autorização — DOU 07/12/2026
 

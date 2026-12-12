@@ -1,15 +1,20 @@
 ---
-id: "52465963"
-id_materia: "24680889"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52465963"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Alagoa Grande/FUNDO MUNICIPAL DE SAÚDE DE ALAGOA GRANDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=271"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465963"
+id_materia: "24680889"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "271"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Alagoa Grande/FUNDO MUNICIPAL DE SAÚDE DE ALAGOA GRANDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=271"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52423306"
-id_materia: "24679864"
-titulo: "RESOLUÇÃO Nº 67, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52423306"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 67, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO"
+resumo: "Altera o Anexo Único da Resolução nº 63, de 21 de novembro de 2025."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423306"
+id_materia: "24679864"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "225"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4ª REGIÃO"
 ementa: "Altera o Anexo Único da Resolução nº 63, de 21 de novembro de 2025."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 01/12/2026
 

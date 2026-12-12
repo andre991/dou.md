@@ -1,15 +1,20 @@
 ---
-id: "52445872"
-id_materia: "24688767"
-titulo: "EXTRATO DE CONTRATO Nº 168/2026"
+id: "dou:52445872"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 168/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jurema"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=298"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445872"
+id_materia: "24688767"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "298"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Jurema"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=298"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

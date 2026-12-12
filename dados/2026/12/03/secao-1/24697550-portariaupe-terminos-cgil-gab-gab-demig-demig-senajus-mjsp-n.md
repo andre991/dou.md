@@ -1,15 +1,20 @@
 ---
-id: "52477944"
-id_materia: "24697550"
-titulo: "PORTARIAUPE-TERMINOS/CGIL-GAB/GAB-DEMIG/DEMIG/SENAJUS/MJSP Nº 233, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52477944"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAUPE-TERMINOS/CGIL-GAB/GAB-DEMIG/DEMIG/SENAJUS/MJSP Nº 233, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Imigração Laboral"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477944"
+id_materia: "24697550"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "161"
-orgao: "Ministério da Justiça e Segurança Pública/Secretaria Nacional de Justiça/Departamento de Migrações/Coordenação-Geral de Imigração Laboral"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

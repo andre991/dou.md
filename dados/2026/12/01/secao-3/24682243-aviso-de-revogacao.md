@@ -1,15 +1,20 @@
 ---
-id: "52430264"
-id_materia: "24682243"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52430264"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52430264"
+id_materia: "24682243"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Secretaria Executiva/Subsecretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 01/12/2026
 

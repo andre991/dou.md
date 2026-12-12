@@ -1,16 +1,22 @@
 ---
-id: "52545630"
-id_materia: "24723939"
-titulo: "Portaria SPU/MGI Nº 9.491, DE 19 DE NOVEMBRO DE 2026"
+id: "dou:52545630"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 9.491, DE 19 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+resumo: "Altera a Portaria SPU/MGI nº 4217, de 17 de junho de 2024, para modificar o prazo de início das obras e de efetiva ocupação do imóvel."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545630"
+id_materia: "24723939"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "104"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
 ementa: "Altera a Portaria SPU/MGI nº 4217, de 17 de junho de 2024, para modificar o prazo de início das obras e de efetiva ocupação do imóvel."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

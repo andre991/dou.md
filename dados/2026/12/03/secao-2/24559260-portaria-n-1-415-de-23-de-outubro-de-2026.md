@@ -1,15 +1,20 @@
 ---
-id: "52462985"
-id_materia: "24559260"
-titulo: "PORTARIA N° 1.415, DE 23 DE OUTUBRO DE 2026"
+id: "dou:52462985"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.415, DE 23 DE OUTUBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462985"
+id_materia: "24559260"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "43"
-orgao: "Ministério das Relações Exteriores/Secretaria-Geral das Relações Exteriores/Secretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

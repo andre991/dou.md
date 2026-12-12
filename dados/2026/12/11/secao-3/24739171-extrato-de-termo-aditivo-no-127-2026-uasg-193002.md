@@ -1,15 +1,20 @@
 ---
-id: "52622133"
-id_materia: "24739171"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 127/2026 - UASG 193002"
+id: "dou:52622133"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 127/2026 - UASG 193002"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622133"
+id_materia: "24739171"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "122"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Departamento Nacional de Obras Contra as Secas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

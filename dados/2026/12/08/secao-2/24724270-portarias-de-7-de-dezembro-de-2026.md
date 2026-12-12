@@ -1,15 +1,20 @@
 ---
-id: "52546392"
-id_materia: "24724270"
-titulo: "PORTARIAS DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52546392"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIAS DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gabinete do Diretor-Presidente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52546392"
+id_materia: "24724270"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "45"
-orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Gabinete do Diretor-Presidente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

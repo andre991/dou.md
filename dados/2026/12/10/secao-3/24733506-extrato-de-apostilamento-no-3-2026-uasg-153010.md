@@ -1,15 +1,20 @@
 ---
-id: "52592490"
-id_materia: "24733506"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 153010"
+id: "dou:52592490"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 3/2026 - UASG 153010"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52592490"
+id_materia: "24733506"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "39"
-orgao: "Ministério da Educação/Universidade Federal de Ciência e Inovação do Rio de Janeiro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

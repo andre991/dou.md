@@ -1,16 +1,22 @@
 ---
-id: "52472136"
-id_materia: "24695850"
-titulo: "PORTARIA NORMATIVA INPI/PR Nº 106, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52472136"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA NORMATIVA INPI/PR Nº 106, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial"
+resumo: "Institui o formulário inteligente para depósito de pedidos de registro de marca."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52472136"
+id_materia: "24695850"
 secao: "DO1E"
 data_publicacao: "2026-12-03"
 edicao: "227-C"
 pagina: "12"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial"
 ementa: "Institui o formulário inteligente para depósito de pedidos de registro de marca."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=602&pagina=12"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

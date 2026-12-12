@@ -1,15 +1,20 @@
 ---
-id: "52497227"
-id_materia: "24701815"
-titulo: "PORTARIA  C Ex Nº 1.613, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52497227"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA  C Ex Nº 1.613, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=9"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52497227"
+id_materia: "24701815"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "9"
-orgao: "Ministério da Defesa/Comando do Exército/Gabinete do Comandante"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=9"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

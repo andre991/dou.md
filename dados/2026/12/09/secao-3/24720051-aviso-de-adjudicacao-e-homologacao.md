@@ -1,15 +1,20 @@
 ---
-id: "52558716"
-id_materia: "24720051"
-titulo: "AVISO DE  ADJUDICAÇÃO E HOMOLOGAÇÃO"
+id: "dou:52558716"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO DE  ADJUDICAÇÃO E HOMOLOGAÇÃO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Marechal Floriano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558716"
+id_materia: "24720051"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "253"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Marechal Floriano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 09/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52498092"
-id_materia: "24702196"
-titulo: "Portaria GM/MDIC Nº 356, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52498092"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria GM/MDIC Nº 356, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
+resumo: "Institui o Programa Emprega + Indústria Verde, no âmbito do Ministério do Desenvolvimento, Indústria, Comércio e Serviços."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498092"
+id_materia: "24702196"
 secao: "DO1E"
 data_publicacao: "2026-12-04"
 edicao: "228-B"
 pagina: "1"
-orgao: "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro"
 ementa: "Institui o Programa Emprega + Indústria Verde, no âmbito do Ministério do Desenvolvimento, Indústria, Comércio e Serviços."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=601&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

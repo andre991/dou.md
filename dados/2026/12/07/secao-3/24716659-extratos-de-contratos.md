@@ -1,15 +1,20 @@
 ---
-id: "52521453"
-id_materia: "24716659"
-titulo: "EXTRATOS DE CONTRATOs"
+id: "dou:52521453"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOs"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=199"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52521453"
+id_materia: "24716659"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "199"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE CAVALCANTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=199"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 07/12/2026
 

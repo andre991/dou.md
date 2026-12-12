@@ -1,15 +1,20 @@
 ---
-id: "52474407"
-id_materia: "24696648"
-titulo: "EDITAL Nº 168/2026, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52474407"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Concurso Público"
+titulo: "EDITAL Nº 168/2026, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=78"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52474407"
+id_materia: "24696648"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "78"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Paraíba/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=78"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Concurso Público — DOU 03/12/2026
 

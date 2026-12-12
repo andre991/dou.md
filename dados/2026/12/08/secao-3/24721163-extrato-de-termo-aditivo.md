@@ -1,15 +1,20 @@
 ---
-id: "52540867"
-id_materia: "24721163"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52540867"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Acre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=86"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540867"
+id_materia: "24721163"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "86"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Acre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=86"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 08/12/2026
 

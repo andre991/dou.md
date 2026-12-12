@@ -1,15 +1,20 @@
 ---
-id: "52561011"
-id_materia: "24725877"
-titulo: "PORTARIA MINC Nº 728, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52561011"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MINC Nº 728, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52561011"
+id_materia: "24725877"
 secao: "DO2"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "7"
-orgao: "Ministério da Cultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

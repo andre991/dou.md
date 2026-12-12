@@ -1,15 +1,20 @@
 ---
-id: "52607233"
-id_materia: "24737875"
-titulo: "PORTARIA MF Nº 314, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52607233"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA MF Nº 314, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=39"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607233"
+id_materia: "24737875"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "39"
-orgao: "Ministério da Fazenda/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=39"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

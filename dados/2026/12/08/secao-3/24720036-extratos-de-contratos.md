@@ -1,15 +1,20 @@
 ---
-id: "52538953"
-id_materia: "24720036"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52538953"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PALMEIRAS DO TOCANTINS/FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538953"
+id_materia: "24720036"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "246"
-orgao: "Prefeituras/Estado do Tocantins/PREFEITURA MUNICIPAL DE PALMEIRAS DO TOCANTINS/FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

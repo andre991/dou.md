@@ -1,15 +1,20 @@
 ---
-id: "52577095"
-id_materia: "24729705"
-titulo: "EDITAL DE NOTIFICAÇÃO"
+id: "dou:52577095"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=72"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577095"
+id_materia: "24729705"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "72"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Superintendência da Empresa Brasileira de Serviços Hospitalares no Estado do Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=72"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 10/12/2026
 

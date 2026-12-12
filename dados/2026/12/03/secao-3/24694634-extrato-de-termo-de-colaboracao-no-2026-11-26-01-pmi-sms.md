@@ -1,15 +1,20 @@
 ---
-id: "52470190"
-id_materia: "24694634"
-titulo: "EXTRATO DE TERMO DE COLABORAÇÃO Nº 2026.11.26.01-PMI/SMS"
+id: "dou:52470190"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE COLABORAÇÃO Nº 2026.11.26.01-PMI/SMS"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Iguatu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470190"
+id_materia: "24694634"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "236"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Iguatu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=236"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 03/12/2026
 

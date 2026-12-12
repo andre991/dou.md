@@ -1,16 +1,22 @@
 ---
-id: "52469869"
-id_materia: "24692059"
-titulo: "RESOLUÇÃO CREF25/AP Nº 7, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52469869"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO CREF25/AP Nº 7, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
+resumo: "Dispõe sobre os procedimentos para criação, instalação e funcionamento das Câmaras Permanentes e Temporárias do Conselho Regional de Educação Física da 25ª Região - CREF25/AP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=307"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52469869"
+id_materia: "24692059"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "307"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educação Física"
 ementa: "Dispõe sobre os procedimentos para criação, instalação e funcionamento das Câmaras Permanentes e Temporárias do Conselho Regional de Educação Física da 25ª Região - CREF25/AP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=307"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 03/12/2026
 

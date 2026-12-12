@@ -1,15 +1,20 @@
 ---
-id: "52425413"
-id_materia: "24683301"
-titulo: "PORTARIA Nº 4.064, DE 25 DE novembro DE 2026"
+id: "dou:52425413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 4.064, DE 25 DE novembro DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=54"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425413"
+id_materia: "24683301"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "54"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal/Diretoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=54"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 01/12/2026
 

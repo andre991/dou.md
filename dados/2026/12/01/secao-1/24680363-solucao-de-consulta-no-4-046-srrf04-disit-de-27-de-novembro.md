@@ -1,15 +1,20 @@
 ---
-id: "52418173"
-id_materia: "24680363"
-titulo: "SOLUÇÃO DE CONSULTA Nº 4.046 - SRRF04/DISIT, DE 27 DE NOVEMBRO DE 2026"
+id: "dou:52418173"
+fonte: "dou"
+categoria: "ato"
 tipo: "Solução de Consulta"
+titulo: "SOLUÇÃO DE CONSULTA Nº 4.046 - SRRF04/DISIT, DE 27 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Divisão de Tributação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52418173"
+id_materia: "24680363"
 secao: "DO1"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "140"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 4ª Região Fiscal/Divisão de Tributação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Solução de Consulta — DOU 01/12/2026
 

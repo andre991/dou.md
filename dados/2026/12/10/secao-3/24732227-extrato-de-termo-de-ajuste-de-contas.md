@@ -1,15 +1,20 @@
 ---
-id: "52583588"
-id_materia: "24732227"
-titulo: "EXTRATO DE TERMO DE AJUSTE DE CONTAS"
+id: "dou:52583588"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo de Ajustamento de Conduta"
+titulo: "EXTRATO DE TERMO DE AJUSTE DE CONTAS"
+data: "2026-12-10"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Soja"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583588"
+id_materia: "24732227"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Soja"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo de Ajustamento de Conduta — DOU 10/12/2026
 

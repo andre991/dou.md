@@ -1,15 +1,20 @@
 ---
-id: "52619507"
-id_materia: "24736974"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 080002"
+id: "dou:52619507"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 3/2026 - UASG 080002"
+data: "2026-12-11"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 11ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52619507"
+id_materia: "24736974"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "182"
-orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 11ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

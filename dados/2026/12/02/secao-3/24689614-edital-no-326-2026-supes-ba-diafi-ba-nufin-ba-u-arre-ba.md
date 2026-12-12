@@ -1,15 +1,20 @@
 ---
-id: "52447183"
-id_materia: "24689614"
-titulo: "EDITAL Nº 326/2026 - Supes-BA/Diafi-BA/Nufin-BA/U-Arre-BA"
+id: "dou:52447183"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital"
+titulo: "EDITAL Nº 326/2026 - Supes-BA/Diafi-BA/Nufin-BA/U-Arre-BA"
+data: "2026-12-02"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência na Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447183"
+id_materia: "24689614"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "166"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis/Superintendência na Bahia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=166"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital — DOU 02/12/2026
 

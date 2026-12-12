@@ -1,15 +1,20 @@
 ---
-id: "52479084"
-id_materia: "24696677"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 154054"
+id: "dou:52479084"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 154054"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52479084"
+id_materia: "24696677"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "119"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

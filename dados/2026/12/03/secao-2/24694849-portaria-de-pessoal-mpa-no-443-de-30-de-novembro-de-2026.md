@@ -1,15 +1,20 @@
 ---
-id: "52470226"
-id_materia: "24694849"
-titulo: "PORTARIA DE PESSOAL MPA Nº 443, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52470226"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL MPA Nº 443, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470226"
+id_materia: "24694849"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "40"
-orgao: "Ministério da Pesca e Aquicultura/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=40"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

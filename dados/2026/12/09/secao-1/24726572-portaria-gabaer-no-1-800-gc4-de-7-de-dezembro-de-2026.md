@@ -1,16 +1,22 @@
 ---
-id: "52562665"
-id_materia: "24726572"
-titulo: "PORTARIA GABAER Nº 1.800/GC4, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52562665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GABAER Nº 1.800/GC4, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Logística, Patrimônio e Finanças"
+resumo: "Protocolo COMAER nº 67000.011204/2026-94"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52562665"
+id_materia: "24726572"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "73"
-orgao: "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante/Assessoria de Logística, Patrimônio e Finanças"
 ementa: "Protocolo COMAER nº 67000.011204/2026-94"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=73"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52536702"
-id_materia: "24699176"
-titulo: "EXTRATO DE CONVENIO"
+id: "dou:52536702"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVENIO"
+data: "2026-12-08"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Técnicos em Radiologia da 6ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52536702"
+id_materia: "24699176"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "178"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Técnicos em Radiologia da 6ª Região"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=178"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 08/12/2026
 

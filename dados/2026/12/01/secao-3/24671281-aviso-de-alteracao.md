@@ -1,15 +1,20 @@
 ---
-id: "52420627"
-id_materia: "24671281"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52420627"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420627"
+id_materia: "24671281"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "227"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Mogi Guaçu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=227"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

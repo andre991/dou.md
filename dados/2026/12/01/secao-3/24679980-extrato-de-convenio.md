@@ -1,15 +1,20 @@
 ---
-id: "52429886"
-id_materia: "24679980"
-titulo: "EXTRATO DE CONVÊNIO"
+id: "dou:52429886"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-01"
+orgao: "Ministério da Cultura/Secretaria de Economia Criativa/Gabinete da SEC"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52429886"
+id_materia: "24679980"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "19"
-orgao: "Ministério da Cultura/Secretaria de Economia Criativa/Gabinete da SEC"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=19"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Convênio — DOU 01/12/2026
 

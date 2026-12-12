@@ -1,15 +1,20 @@
 ---
-id: "52457337"
-id_materia: "24686098"
-titulo: "EXTRATO DE CONTRATO Nº 42/2026 - UASG 154080"
+id: "dou:52457337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 42/2026 - UASG 154080"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Roraima"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=124"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52457337"
+id_materia: "24686098"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "124"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Roraima"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=124"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

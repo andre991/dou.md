@@ -1,15 +1,20 @@
 ---
-id: "52423103"
-id_materia: "24682361"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52423103"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52423103"
+id_materia: "24682361"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "33"
-orgao: "Ministério da Educação/Secretaria de Educação Profissional e Tecnológica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=33"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 01/12/2026
 

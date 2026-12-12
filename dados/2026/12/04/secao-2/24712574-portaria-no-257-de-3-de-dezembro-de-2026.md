@@ -1,15 +1,20 @@
 ---
-id: "52509005"
-id_materia: "24712574"
-titulo: "PORTARIA Nº 257, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52509005"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 257, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Presidência da República/Gabinete de Segurança Institucional/Secretaria Executiva/Departamento de Gestão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52509005"
+id_materia: "24712574"
 secao: "DO2"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "3"
-orgao: "Presidência da República/Gabinete de Segurança Institucional/Secretaria Executiva/Departamento de Gestão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=529&pagina=3"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

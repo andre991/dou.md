@@ -1,15 +1,20 @@
 ---
-id: "52566845"
-id_materia: "24728306"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52566845"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-09"
+orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES E EMPREGADOS EM CONCRETEIRAS E EMPRESAS DE BOMBEAMENTO DE CONCRETO NO ESTADO DE MINAS GERAIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52566845"
+id_materia: "24728306"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "237"
-orgao: "Ineditoriais/Sindicatos/SINDICATO DOS TRABALHADORES E EMPREGADOS EM CONCRETEIRAS E EMPRESAS DE BOMBEAMENTO DE CONCRETO NO ESTADO DE MINAS GERAIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 09/12/2026
 

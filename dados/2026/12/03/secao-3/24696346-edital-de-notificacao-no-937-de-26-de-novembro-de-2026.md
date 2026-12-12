@@ -1,15 +1,20 @@
 ---
-id: "52473357"
-id_materia: "24696346"
-titulo: "EDITAL DE NOTIFICAÇÃO Nº 937, DE 26 DE NOVEMBRO DE 2026"
+id: "dou:52473357"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO Nº 937, DE 26 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52473357"
+id_materia: "24696346"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "176"
-orgao: "Ministério da Saúde/Secretaria de Atenção Primária à Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

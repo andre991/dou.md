@@ -1,15 +1,20 @@
 ---
-id: "52447765"
-id_materia: "24689889"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52447765"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-02"
+orgao: "Ministério da Defesa/Hospital das Forças Armadas/Divisão de Coordenação Administrativa e Financeira/Subdivisão de Saúde Suplementar/Seção de Credenciamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52447765"
+id_materia: "24689889"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "51"
-orgao: "Ministério da Defesa/Hospital das Forças Armadas/Divisão de Coordenação Administrativa e Financeira/Subdivisão de Saúde Suplementar/Seção de Credenciamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 02/12/2026
 

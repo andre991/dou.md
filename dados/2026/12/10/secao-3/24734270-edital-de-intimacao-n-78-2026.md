@@ -1,15 +1,20 @@
 ---
-id: "52588253"
-id_materia: "24734270"
-titulo: "EDITAL DE INTIMAÇÃO N° 78/2026"
+id: "dou:52588253"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO N° 78/2026"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal/Alfândega da Receita Federal do Brasil em Fortaleza/Seção de Gestão Corporativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=104"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52588253"
+id_materia: "24734270"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "104"
-orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 3ª Região Fiscal/Alfândega da Receita Federal do Brasil em Fortaleza/Seção de Gestão Corporativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=104"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Intimação — DOU 10/12/2026
 

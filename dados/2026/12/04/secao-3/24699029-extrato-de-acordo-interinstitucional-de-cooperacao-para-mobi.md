@@ -1,15 +1,20 @@
 ---
-id: "52504196"
-id_materia: "24699029"
-titulo: "EXTRATO DE ACORDO INTERINSTITUCIONAL (DE COOPERAçãO) PARA MOBILIDADE"
+id: "dou:52504196"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Acordo de Cooperação Técnica"
+titulo: "EXTRATO DE ACORDO INTERINSTITUCIONAL (DE COOPERAçãO) PARA MOBILIDADE"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52504196"
+id_materia: "24699029"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "96"
-orgao: "Ministério da Educação/Fundação Universidade Federal de São Carlos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=96"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Acordo de Cooperação Técnica — DOU 04/12/2026
 

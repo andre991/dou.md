@@ -1,16 +1,22 @@
 ---
-id: "52492160"
-id_materia: "24699348"
-titulo: "PORTARIA Nº 2.358, DE 2 DE DEZEMBRO DE 2026 (*)"
+id: "dou:52492160"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.358, DE 2 DE DEZEMBRO DE 2026 (*)"
+data: "2026-12-04"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Retifica a área do Projeto de Assentamento Jaguaribe, código MA0541000, localizado no município de Pedro do Rosário, no estado do Maranhão."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52492160"
+id_materia: "24699348"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "61"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Retifica a área do Projeto de Assentamento Jaguaribe, código MA0541000, localizado no município de Pedro do Rosário, no estado do Maranhão."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 04/12/2026
 

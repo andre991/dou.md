@@ -1,15 +1,20 @@
 ---
-id: "52455939"
-id_materia: "24688101"
-titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 240120"
+id: "dou:52455939"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 14/2026 - UASG 240120"
+data: "2026-12-02"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Brasileiro de Pesquisas Físicas/Coordenação de Administração"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52455939"
+id_materia: "24688101"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "11"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Centro Brasileiro de Pesquisas Físicas/Coordenação de Administração"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=11"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 02/12/2026
 

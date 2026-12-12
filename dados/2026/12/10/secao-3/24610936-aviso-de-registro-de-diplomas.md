@@ -1,15 +1,20 @@
 ---
-id: "52576711"
-id_materia: "24610936"
-titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+id: "dou:52576711"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE REGISTRO DE DIPLOMAS"
+data: "2026-12-10"
+orgao: "Ineditoriais/UNIÃO DAS INSTITUIÇÕES DE ENSINO SUPERIOR SAPIENS LTDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=181"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52576711"
+id_materia: "24610936"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "181"
-orgao: "Ineditoriais/UNIÃO DAS INSTITUIÇÕES DE ENSINO SUPERIOR SAPIENS LTDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=181"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

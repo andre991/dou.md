@@ -1,15 +1,20 @@
 ---
-id: "52558818"
-id_materia: "24723566"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52558818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Julgamento de Licitação"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Fátima do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52558818"
+id_materia: "24723566"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "261"
-orgao: "Prefeituras/Estado do Mato Grosso do Sul/Prefeitura Municipal de Fátima do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=261"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Julgamento de Licitação — DOU 09/12/2026
 

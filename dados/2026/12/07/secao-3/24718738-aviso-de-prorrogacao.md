@@ -1,15 +1,20 @@
 ---
-id: "52525797"
-id_materia: "24718738"
-titulo: "AVISO DE PRORROGAÇÃO"
+id: "dou:52525797"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "AVISO DE PRORROGAÇÃO"
+data: "2026-12-07"
+orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL DE INOVAÇÃO E DESENVOLVIMENTO DO ESTADO DE SÃO PAULO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=171"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525797"
+id_materia: "24718738"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "171"
-orgao: "Ineditoriais/CONSÓRCIO PÚBLICO INTERMUNICIPAL DE INOVAÇÃO E DESENVOLVIMENTO DO ESTADO DE SÃO PAULO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=171"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 07/12/2026
 

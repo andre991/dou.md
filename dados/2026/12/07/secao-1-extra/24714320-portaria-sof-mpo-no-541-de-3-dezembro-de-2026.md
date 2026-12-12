@@ -1,16 +1,22 @@
 ---
-id: "52519218"
-id_materia: "24714320"
-titulo: "PORTARIA SOF/MPO Nº 541, DE 3 DEZEMBRO DE 2026"
+id: "dou:52519218"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SOF/MPO Nº 541, DE 3 DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal"
+resumo: "Institui procedimentos para solicitação de alteração nas estimativas e reestimativas de arrecadação das receitas orçamentárias da União, referentes ao exercício de 2027 e à elaboração do Projeto de Lei de Diretrizes Orçamentárias para 2028 e do Projeto de Lei Orçamentária Anual de 2028, visando ao aperfeiçoamento do processo de alocação de recursos."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=43"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519218"
+id_materia: "24714320"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "43"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal"
 ementa: "Institui procedimentos para solicitação de alteração nas estimativas e reestimativas de arrecadação das receitas orçamentárias da União, referentes ao exercício de 2027 e à elaboração do Projeto de Lei de Diretrizes Orçamentárias para 2028 e do Projeto de Lei Orçamentária Anual de 2028, visando ao aperfeiçoamento do processo de alocação de recursos."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=43"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

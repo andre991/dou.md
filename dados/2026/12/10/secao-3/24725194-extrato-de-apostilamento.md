@@ -1,15 +1,20 @@
 ---
-id: "52577035"
-id_materia: "24725194"
-titulo: "EXTRATO DE APOSTILAMENTO"
+id: "dou:52577035"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO"
+data: "2026-12-10"
+orgao: "Ministério da Fazenda/Banco do Brasil S.A./BB Tecnologia e Serviços S.A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=111"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577035"
+id_materia: "24725194"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "111"
-orgao: "Ministério da Fazenda/Banco do Brasil S.A./BB Tecnologia e Serviços S.A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=111"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

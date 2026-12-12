@@ -1,15 +1,20 @@
 ---
-id: "52538482"
-id_materia: "24720005"
-titulo: "COMUNICADO RELEVANTE Nº 1, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52538482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Comunicado"
+titulo: "COMUNICADO RELEVANTE Nº 1, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=102"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52538482"
+id_materia: "24720005"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "102"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Segurança Hídrica"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=102"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Comunicado — DOU 08/12/2026
 

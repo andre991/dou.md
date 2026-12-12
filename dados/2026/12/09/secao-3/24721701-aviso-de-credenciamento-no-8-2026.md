@@ -1,15 +1,20 @@
 ---
-id: "52560528"
-id_materia: "24721701"
-titulo: "AVISO DE CREDENCIAMENTO Nº 8/2026"
+id: "dou:52560528"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CREDENCIAMENTO Nº 8/2026"
+data: "2026-12-09"
+orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52560528"
+id_materia: "24721701"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "259"
-orgao: "Prefeituras/Estado de Mato Grosso/PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=259"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 09/12/2026
 

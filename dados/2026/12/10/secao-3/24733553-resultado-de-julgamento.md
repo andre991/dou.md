@@ -1,15 +1,20 @@
 ---
-id: "52587002"
-id_materia: "24733553"
-titulo: "RESULTADO DE JULGAMENTO"
+id: "dou:52587002"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resultado de Chamamento Público"
+titulo: "RESULTADO DE JULGAMENTO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Fortaleza dos Nogueiras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587002"
+id_materia: "24733553"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "206"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Fortaleza dos Nogueiras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resultado de Chamamento Público — DOU 10/12/2026
 

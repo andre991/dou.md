@@ -1,15 +1,20 @@
 ---
-id: "52449816"
-id_materia: "24689233"
-titulo: "AVISO DE CREDENCIAMENTO Nº 5/2026"
+id: "dou:52449816"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISO DE CREDENCIAMENTO Nº 5/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE PONTO NOVO"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=246"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449816"
+id_materia: "24689233"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "246"
-orgao: "Prefeituras/Estado da Bahia/PREFEITURA MUNICIPAL DE PONTO NOVO"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=246"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 02/12/2026
 

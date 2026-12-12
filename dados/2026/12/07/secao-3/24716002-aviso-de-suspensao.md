@@ -1,15 +1,20 @@
 ---
-id: "52519413"
-id_materia: "24716002"
-titulo: "Aviso de Suspensão"
+id: "dou:52519413"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Suspensão"
+data: "2026-12-07"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=203"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519413"
+id_materia: "24716002"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "203"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=203"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 07/12/2026
 

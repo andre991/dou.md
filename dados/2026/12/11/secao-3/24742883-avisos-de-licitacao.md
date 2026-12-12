@@ -1,15 +1,20 @@
 ---
-id: "52612129"
-id_materia: "24742883"
-titulo: "AVISOS DE LICITAÇÃO"
+id: "dou:52612129"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "AVISOS DE LICITAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE HULHA NEGRA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=278"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52612129"
+id_materia: "24742883"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "278"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/PREFEITURA MUNICIPAL DE HULHA NEGRA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=278"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 11/12/2026
 

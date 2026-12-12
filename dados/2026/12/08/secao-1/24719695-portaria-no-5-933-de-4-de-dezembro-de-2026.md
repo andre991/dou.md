@@ -1,15 +1,20 @@
 ---
-id: "52537740"
-id_materia: "24719695"
-titulo: "Portaria Nº 5.933, DE 4 DE dezembro DE 2026"
+id: "dou:52537740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 5.933, DE 4 DE dezembro DE 2026"
+data: "2026-12-08"
+orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=179"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537740"
+id_materia: "24719695"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "179"
-orgao: "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Superintendência Regional em São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=179"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

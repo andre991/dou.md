@@ -1,15 +1,20 @@
 ---
-id: "52421857"
-id_materia: "24679619"
-titulo: "AVISO DE RETIFICAÇÃO"
+id: "dou:52421857"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "AVISO DE RETIFICAÇÃO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VARGEM GRANDE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=182"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421857"
+id_materia: "24679619"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "182"
-orgao: "Prefeituras/Estado do Maranhão/PREFEITURA MUNICIPAL DE VARGEM GRANDE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=182"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 01/12/2026
 

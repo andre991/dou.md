@@ -1,15 +1,20 @@
 ---
-id: "52489802"
-id_materia: "24698224"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52489802"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Magalhães de Almeida"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=206"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52489802"
+id_materia: "24698224"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "206"
-orgao: "Prefeituras/Estado do Maranhão/Prefeitura Municipal de Magalhães de Almeida"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=206"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 04/12/2026
 

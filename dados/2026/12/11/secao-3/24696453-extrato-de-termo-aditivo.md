@@ -1,15 +1,20 @@
 ---
-id: "52605622"
-id_materia: "24696453"
-titulo: "EXTRATO DE Termo Aditivo"
+id: "dou:52605622"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE Termo Aditivo"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Indianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=268"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605622"
+id_materia: "24696453"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "268"
-orgao: "Prefeituras/Estado do Paraná/Prefeitura Municipal de Indianópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=268"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

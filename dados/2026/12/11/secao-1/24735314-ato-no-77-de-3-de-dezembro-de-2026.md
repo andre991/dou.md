@@ -1,15 +1,20 @@
 ---
-id: "52603381"
-id_materia: "24735314"
-titulo: "ATO  Nº 77, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52603381"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "ATO  Nº 77, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação-Geral de Agrotóxicos e Afins"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=8"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603381"
+id_materia: "24735314"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "8"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária/Departamento de Sanidade Vegetal e Insumos Agrícolas/Coordenação-Geral de Agrotóxicos e Afins"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=8"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 11/12/2026
 

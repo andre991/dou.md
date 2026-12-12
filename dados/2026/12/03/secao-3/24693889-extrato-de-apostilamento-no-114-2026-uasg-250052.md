@@ -1,15 +1,20 @@
 ---
-id: "52482470"
-id_materia: "24693889"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 114/2026 - UASG 250052"
+id: "dou:52482470"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 114/2026 - UASG 250052"
+data: "2026-12-03"
+orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482470"
+id_materia: "24693889"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "175"
-orgao: "Ministério da Saúde/Secretaria de Atenção Especializada à Saúde/Instituto Nacional de Câncer"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=175"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 03/12/2026
 

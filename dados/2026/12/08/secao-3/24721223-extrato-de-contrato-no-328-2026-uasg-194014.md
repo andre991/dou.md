@@ -1,15 +1,20 @@
 ---
-id: "52548688"
-id_materia: "24721223"
-titulo: "EXTRATO DE CONTRATO Nº 328/2026 - UASG 194014"
+id: "dou:52548688"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 328/2026 - UASG 194014"
+data: "2026-12-08"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Suporte São Luís"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=138"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52548688"
+id_materia: "24721223"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "138"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Coordenação Regional de Suporte São Luís"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=138"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52468975"
-id_materia: "24694241"
-titulo: "PORTARIA Nº 24.833, DE 18 DE NOVEMBRO DE 2026"
+id: "dou:52468975"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 24.833, DE 18 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52468975"
+id_materia: "24694241"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "15"
-orgao: "Ministério das Comunicações/Secretaria de Radiodifusão/Departamento de Inovação, Regulamentação e Fiscalização/Coordenação-Geral de Fiscalização, Monitoramento e Apuração de Infrações"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=15"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

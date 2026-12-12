@@ -1,16 +1,22 @@
 ---
-id: "52511689"
-id_materia: "24712734"
-titulo: "Portaria Nº 1.057, DE 1º DE dezembro DE 2026"
+id: "dou:52511689"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.057, DE 1º DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Secretaria Executiva"
+resumo: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa MRS Logística S/A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52511689"
+id_materia: "24712734"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "360"
-orgao: "Ministério dos Transportes/Secretaria Executiva"
 ementa: "Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa MRS Logística S/A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

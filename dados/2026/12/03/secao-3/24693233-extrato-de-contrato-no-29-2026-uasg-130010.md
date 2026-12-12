@@ -1,15 +1,20 @@
 ---
-id: "52482239"
-id_materia: "24693233"
-titulo: "EXTRATO DE CONTRATO Nº 29/2026 - UASG 130010"
+id: "dou:52482239"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 29/2026 - UASG 130010"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural/Comissão Executiva do Plano da Lavoura Cacaueira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=4"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52482239"
+id_materia: "24693233"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "4"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria de Desenvolvimento Rural/Comissão Executiva do Plano da Lavoura Cacaueira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=4"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

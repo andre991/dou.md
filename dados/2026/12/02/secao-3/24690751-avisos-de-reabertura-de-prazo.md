@@ -1,15 +1,20 @@
 ---
-id: "52449981"
-id_materia: "24690751"
-titulo: "AVISOS DE  REABERTURA de prazo"
+id: "dou:52449981"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE  REABERTURA de prazo"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Urânia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52449981"
+id_materia: "24690751"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "314"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Urânia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=314"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

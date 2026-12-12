@@ -1,15 +1,20 @@
 ---
-id: "52589482"
-id_materia: "24734760"
-titulo: "DESPACHO Nº 4.628, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52589482"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO Nº 4.628, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52589482"
+id_materia: "24734760"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "122"
-orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Inovação e Transição Energética"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 10/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52422914"
-id_materia: "24681108"
-titulo: "Aviso de Adjudicação e Homologação"
+id: "dou:52422914"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "Aviso de Adjudicação e Homologação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Sapucaia do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=218"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52422914"
+id_materia: "24681108"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "218"
-orgao: "Prefeituras/Estado do Rio Grande do Sul/Prefeitura Municipal de Sapucaia do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=218"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 01/12/2026
 

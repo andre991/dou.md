@@ -1,15 +1,20 @@
 ---
-id: "52591518"
-id_materia: "24732525"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 194035"
+id: "dou:52591518"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 194035"
+data: "2026-12-10"
+orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Diretoria de Administração e Gestão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=140"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52591518"
+id_materia: "24732525"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "140"
-orgao: "Ministério dos Povos Indígenas/Fundação Nacional dos Povos Indígenas/Diretoria de Administração e Gestão"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=140"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

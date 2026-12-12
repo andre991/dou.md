@@ -1,15 +1,20 @@
 ---
-id: "52465516"
-id_materia: "24682416"
-titulo: "NOTIFICAÇÃO POR EDITAL Nº 28/2026 (CTCE)"
+id: "dou:52465516"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "NOTIFICAÇÃO POR EDITAL Nº 28/2026 (CTCE)"
+data: "2026-12-03"
+orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465516"
+id_materia: "24682416"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "13"
-orgao: "Ministério da Ciência, Tecnologia e Inovação/Financiadora de Estudos e Projetos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=13"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 03/12/2026
 

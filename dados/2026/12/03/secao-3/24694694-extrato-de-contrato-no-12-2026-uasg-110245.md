@@ -1,15 +1,20 @@
 ---
-id: "52480908"
-id_materia: "24694694"
-titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 110245"
+id: "dou:52480908"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 12/2026 - UASG 110245"
+data: "2026-12-03"
+orgao: "Presidência da República/Casa Civil/Imprensa Nacional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52480908"
+id_materia: "24694694"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "1"
-orgao: "Presidência da República/Casa Civil/Imprensa Nacional"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

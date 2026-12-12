@@ -1,15 +1,20 @@
 ---
-id: "52502665"
-id_materia: "24698124"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 153066"
+id: "dou:52502665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 153066"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52502665"
+id_materia: "24698124"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "76"
-orgao: "Ministério da Educação/Universidade Federal da Paraíba/Superintendência de Orçamento e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=76"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

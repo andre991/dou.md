@@ -1,15 +1,20 @@
 ---
-id: "52607603"
-id_materia: "24737634"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52607603"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Marcação"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52607603"
+id_materia: "24737634"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "264"
-orgao: "Prefeituras/Estado da Paraíba/Prefeitura Municipal de Marcação"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=264"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 11/12/2026
 

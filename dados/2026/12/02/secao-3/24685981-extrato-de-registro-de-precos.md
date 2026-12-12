@@ -1,15 +1,20 @@
 ---
-id: "52438790"
-id_materia: "24685981"
-titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+id: "dou:52438790"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato da Ata"
+titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+data: "2026-12-02"
+orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=17"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52438790"
+id_materia: "24685981"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "17"
-orgao: "Ministério das Comunicações/Telecomunicações Brasileiras S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=17"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato da Ata — DOU 02/12/2026
 

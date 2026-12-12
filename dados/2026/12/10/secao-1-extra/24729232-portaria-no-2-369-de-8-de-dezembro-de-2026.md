@@ -1,16 +1,22 @@
 ---
-id: "52568316"
-id_materia: "24729232"
-titulo: "PORTARIA Nº 2.369, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52568316"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 2.369, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
+resumo: "Dispõe sobre as diretrizes para a atuação internacional do Instituto Nacional de Colonização e Reforma Agrária - INCRA, institui os fluxos para padronização da instrução processual de missões internacionais e fixa os critérios para autorização de afastamento do País."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568316"
+id_materia: "24729232"
 secao: "DO1E"
 data_publicacao: "2026-12-10"
 edicao: "232-A"
 pagina: "5"
-orgao: "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete"
 ementa: "Dispõe sobre as diretrizes para a atuação internacional do Instituto Nacional de Colonização e Reforma Agrária - INCRA, institui os fluxos para padronização da instrução processual de missões internacionais e fixa os critérios para autorização de afastamento do País."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=600&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 10/12/2026
 

@@ -1,16 +1,22 @@
 ---
-id: "52603630"
-id_materia: "24735538"
-titulo: "RESOLUÇÃO Nº 1.587, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52603630"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO Nº 1.587, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
+resumo: "PROCESSO nº: 59522.000066/2026-09-e"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=132"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52603630"
+id_materia: "24735538"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "132"
-orgao: "Ministério da Integração e do Desenvolvimento Regional/Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba/2ª Superintendência Regional - Bom Jesus da Lapa/BA"
 ementa: "PROCESSO nº: 59522.000066/2026-09-e"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=132"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52464337"
-id_materia: "24685691"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52464337"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Volta Redonda/FUNDAÇÃO EDUCACIONAL DE VOLTA REDONDA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52464337"
+id_materia: "24685691"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "288"
-orgao: "Prefeituras/Estado do Rio de Janeiro/Prefeitura Municipal de Volta Redonda/FUNDAÇÃO EDUCACIONAL DE VOLTA REDONDA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=288"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 03/12/2026
 

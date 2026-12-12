@@ -1,15 +1,20 @@
 ---
-id: "52477581"
-id_materia: "24697273"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52477581"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Campinorte"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477581"
+id_materia: "24697273"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "240"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Campinorte"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

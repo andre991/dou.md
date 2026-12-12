@@ -1,15 +1,20 @@
 ---
-id: "52618423"
-id_materia: "24744340"
-titulo: "PORTARIA DE PESSOAL GM/MS Nº 1.008, DE 10 DE DEZEMBRO DE 2026"
+id: "dou:52618423"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL GM/MS Nº 1.008, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=55"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52618423"
+id_materia: "24744340"
 secao: "DO2"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "55"
-orgao: "Ministério da Saúde/Gabinete do Ministro"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=529&pagina=55"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

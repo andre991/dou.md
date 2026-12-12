@@ -1,15 +1,20 @@
 ---
-id: "52613851"
-id_materia: "24743937"
-titulo: "AVISO DE CREDENCIAMENTO Nº 12/2026"
+id: "dou:52613851"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Credenciamento"
+titulo: "AVISO DE CREDENCIAMENTO Nº 12/2026"
+data: "2026-12-11"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52613851"
+id_materia: "24743937"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "119"
-orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão e Inovação/Central de Compras"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Credenciamento — DOU 11/12/2026
 

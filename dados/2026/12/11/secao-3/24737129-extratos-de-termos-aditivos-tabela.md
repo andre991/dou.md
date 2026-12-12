@@ -1,15 +1,20 @@
 ---
-id: "52614863"
-id_materia: "24737129"
-titulo: "EXTRATOS DE TERMOS ADITIVOS - TABELA"
+id: "dou:52614863"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATOS DE TERMOS ADITIVOS - TABELA"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Caixa Econômica Federal/Vice-Presidência Governo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=112"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52614863"
+id_materia: "24737129"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "112"
-orgao: "Ministério da Fazenda/Caixa Econômica Federal/Vice-Presidência Governo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=112"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52496699"
-id_materia: "24701464"
-titulo: "DECISÃO SUROD Nº 2.073, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52496699"
+fonte: "dou"
+categoria: "ato"
 tipo: "Decisão"
+titulo: "DECISÃO SUROD Nº 2.073, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=99"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52496699"
+id_materia: "24701464"
 secao: "DO1"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "99"
-orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Infraestrutura Rodoviária"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=99"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Decisão — DOU 04/12/2026
 

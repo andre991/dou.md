@@ -1,16 +1,22 @@
 ---
-id: "52518208"
-id_materia: "24715064"
-titulo: "PORTARIA GM-MD N° 5.775, de 2 de dezembro de 2026"
+id: "dou:52518208"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GM-MD N° 5.775, de 2 de dezembro de 2026"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Gabinete do Ministro"
+resumo: "Aprova a Instrução de Obtenção Conjunta (IOC) dos Sistemas de Artilharia Antiaérea de Média Altura/Médio Alcance e de Grande Altura/Longo Alcance."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52518208"
+id_materia: "24715064"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "1"
-orgao: "Ministério da Defesa/Gabinete do Ministro"
 ementa: "Aprova a Instrução de Obtenção Conjunta (IOC) dos Sistemas de Artilharia Antiaérea de Média Altura/Médio Alcance e de Grande Altura/Longo Alcance."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

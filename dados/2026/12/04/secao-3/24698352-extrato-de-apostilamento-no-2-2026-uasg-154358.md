@@ -1,15 +1,20 @@
 ---
-id: "52507584"
-id_materia: "24698352"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 154358"
+id: "dou:52507584"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 154358"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Campus Curitiba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52507584"
+id_materia: "24698352"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Campus Curitiba"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 04/12/2026
 

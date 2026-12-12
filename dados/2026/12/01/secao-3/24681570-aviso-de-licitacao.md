@@ -1,15 +1,20 @@
 ---
-id: "52421878"
-id_materia: "24681570"
-titulo: "Aviso de Licitação"
+id: "dou:52421878"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação"
+titulo: "Aviso de Licitação"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Porto Walter"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421878"
+id_materia: "24681570"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "161"
-orgao: "Prefeituras/Estado do Acre/Prefeitura Municipal de Porto Walter"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação — DOU 01/12/2026
 

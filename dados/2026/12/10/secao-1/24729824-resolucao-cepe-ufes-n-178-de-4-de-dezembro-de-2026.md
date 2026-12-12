@@ -1,16 +1,22 @@
 ---
-id: "52579174"
-id_materia: "24729824"
-titulo: "RESOLUÇÃO/CEPE/UFES N° 178, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52579174"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "RESOLUÇÃO/CEPE/UFES N° 178, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Conselho de Ensino Pesquisa e Extensão"
+resumo: "Homologa a ordem de alocação para contratação de professor(a) visitante na Universidade Federal do Espírito Santo - Ufes para o ano letivo de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=81"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52579174"
+id_materia: "24729824"
 secao: "DO1"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "81"
-orgao: "Ministério da Educação/Universidade Federal do Espírito Santo/Conselho de Ensino Pesquisa e Extensão"
 ementa: "Homologa a ordem de alocação para contratação de professor(a) visitante na Universidade Federal do Espírito Santo - Ufes para o ano letivo de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=81"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 10/12/2026
 

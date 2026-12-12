@@ -1,15 +1,20 @@
 ---
-id: "52471488"
-id_materia: "24694004"
-titulo: "AVISO DE ALTERAÇÃO"
+id: "dou:52471488"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itanhandu"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471488"
+id_materia: "24694004"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "253"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Itanhandu"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52540138"
-id_materia: "24717056"
-titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+id: "dou:52540138"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ata"
+titulo: "EXTRATO  DE REGISTRO DE PREÇOS"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52540138"
+id_materia: "24717056"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "214"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Coronel Fabriciano"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=214"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ata — DOU 08/12/2026
 

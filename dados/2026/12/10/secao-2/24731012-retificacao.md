@@ -1,15 +1,20 @@
 ---
-id: "52583267"
-id_materia: "24731012"
-titulo: "RETIFICAÇÃO"
+id: "dou:52583267"
+fonte: "dou"
+categoria: "ato"
 tipo: "Retificação"
+titulo: "RETIFICAÇÃO"
+data: "2026-12-10"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52583267"
+id_materia: "24731012"
 secao: "DO2"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Retificação — DOU 10/12/2026
 

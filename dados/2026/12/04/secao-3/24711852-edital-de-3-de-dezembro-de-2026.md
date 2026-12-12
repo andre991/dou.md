@@ -1,15 +1,20 @@
 ---
-id: "52505680"
-id_materia: "24711852"
-titulo: "EDITAL DE  3 DE DEZEMBRO DE 2026"
+id: "dou:52505680"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL DE  3 DE DEZEMBRO DE 2026"
+data: "2026-12-04"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=88"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52505680"
+id_materia: "24711852"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "88"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=88"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 04/12/2026
 

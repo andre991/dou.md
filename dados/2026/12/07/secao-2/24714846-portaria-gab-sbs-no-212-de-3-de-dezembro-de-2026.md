@@ -1,15 +1,20 @@
 ---
-id: "52516804"
-id_materia: "24714846"
-titulo: "PORTARIA GAB/SBS Nº 212, DE 3 DE DEZEMBRO DE 2026"
+id: "dou:52516804"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA GAB/SBS Nº 212, DE 3 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Campus São Bento do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516804"
+id_materia: "24714846"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "20"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Catarinense/Campus São Bento do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=20"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52416700"
-id_materia: "24679481"
-titulo: "EXTRATO DO CONTRATO  Nº 107/2026"
+id: "dou:52416700"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DO CONTRATO  Nº 107/2026"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE EUCLIDES DA CUNHA PAULISTA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52416700"
+id_materia: "24679481"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "225"
-orgao: "Prefeituras/Estado de São Paulo/PREFEITURA MUNICIPAL DE EUCLIDES DA CUNHA PAULISTA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

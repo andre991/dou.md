@@ -1,15 +1,20 @@
 ---
-id: "52587554"
-id_materia: "24721461"
-titulo: "aviso de Dispensa de Licitação nº 59/2026"
+id: "dou:52587554"
+fonte: "dou"
+categoria: "ato"
 tipo: "Ato"
+titulo: "aviso de Dispensa de Licitação nº 59/2026"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal da Estância Turística de Batatais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=256"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52587554"
+id_materia: "24721461"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "256"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal da Estância Turística de Batatais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=256"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Ato — DOU 10/12/2026
 

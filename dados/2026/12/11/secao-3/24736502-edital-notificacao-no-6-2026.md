@@ -1,15 +1,20 @@
 ---
-id: "52601841"
-id_materia: "24736502"
-titulo: "EDITAL NOTIFICAÇÃO Nº 6/2026"
+id: "dou:52601841"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL NOTIFICAÇÃO Nº 6/2026"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Amazonas/Divisão de Defesa Agropecuária/Serviço de Inspeção, Fiscalização de Insumos e Sanidade Vegetal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52601841"
+id_materia: "24736502"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "2"
-orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Amazonas/Divisão de Defesa Agropecuária/Serviço de Inspeção, Fiscalização de Insumos e Sanidade Vegetal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 11/12/2026
 

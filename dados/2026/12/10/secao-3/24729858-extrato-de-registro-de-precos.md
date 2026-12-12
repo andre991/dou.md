@@ -1,15 +1,20 @@
 ---
-id: "52577374"
-id_materia: "24729858"
-titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+id: "dou:52577374"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-10"
+orgao: "Ministério de Minas e Energia/Nuclebrás Equipamentos Pesados S/A"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52577374"
+id_materia: "24729858"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "136"
-orgao: "Ministério de Minas e Energia/Nuclebrás Equipamentos Pesados S/A"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=136"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Registro de Preços — DOU 10/12/2026
 

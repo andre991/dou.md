@@ -1,16 +1,22 @@
 ---
-id: "52444014"
-id_materia: "24687844"
-titulo: "Portaria TSE nº 783, de 28 de novembro de 2026"
+id: "dou:52444014"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria TSE nº 783, de 28 de novembro de 2026"
+data: "2026-12-02"
+orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade"
+resumo: "Abre crédito suplementar em favor do Tribunal Superior Eleitoral e de Tribunais Regionais Eleitorais no valor que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=235"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444014"
+id_materia: "24687844"
 secao: "DO1"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "235"
-orgao: "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade"
 ementa: "Abre crédito suplementar em favor do Tribunal Superior Eleitoral e de Tribunais Regionais Eleitorais no valor que especifica."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=235"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 02/12/2026
 

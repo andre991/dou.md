@@ -1,16 +1,22 @@
 ---
-id: "52556481"
-id_materia: "24724967"
-titulo: "LEI COMPLEMENTAR Nº 241, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52556481"
+fonte: "dou"
+categoria: "ato"
 tipo: "Lei Complementar"
+titulo: "LEI COMPLEMENTAR Nº 241, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Atos do Poder Legislativo"
+resumo: "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52556481"
+id_materia: "24724967"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "1"
-orgao: "Atos do Poder Legislativo"
 ementa: "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Lei Complementar — DOU 08/12/2026
 

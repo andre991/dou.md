@@ -1,15 +1,20 @@
 ---
-id: "52593198"
-id_materia: "24729856"
-titulo: "EXTRATO DE CONTRATO Nº 37/2026 - UASG 200127"
+id: "dou:52593198"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO Nº 37/2026 - UASG 200127"
+data: "2026-12-10"
+orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593198"
+id_materia: "24729856"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "122"
-orgao: "Ministério da Justiça/Polícia Rodoviária Federal/Superintendência Regional no Piauí"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=122"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 10/12/2026
 

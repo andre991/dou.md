@@ -1,15 +1,20 @@
 ---
-id: "52498260"
-id_materia: "24702011"
-titulo: "Resultado DA Chamada Pública Nº 3/2026-SEDUC"
+id: "dou:52498260"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Resultado DA Chamada Pública Nº 3/2026-SEDUC"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Viçosa do Ceará"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52498260"
+id_materia: "24702011"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "202"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Viçosa do Ceará"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=202"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 

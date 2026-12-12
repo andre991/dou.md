@@ -1,16 +1,22 @@
 ---
-id: "52526055"
-id_materia: "24718744"
-titulo: "Resolução CIF Nº 30, DE 4 DE dezembro DE 2026"
+id: "dou:52526055"
+fonte: "dou"
+categoria: "ato"
 tipo: "Resolução"
+titulo: "Resolução CIF Nº 30, DE 4 DE dezembro DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Educação/Secretaria de Educação Básica"
+resumo: "Especifica, por ente federado, os indicadores de nível socioeconômico e de disponibilidade de recursos vinculados à educação para a distribuição dos recursos do Fundeb no exercício de 2027."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52526055"
+id_materia: "24718744"
 secao: "DO1"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "71"
-orgao: "Ministério da Educação/Secretaria de Educação Básica"
 ementa: "Especifica, por ente federado, os indicadores de nível socioeconômico e de disponibilidade de recursos vinculados à educação para a distribuição dos recursos do Fundeb no exercício de 2027."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Resolução — DOU 07/12/2026
 

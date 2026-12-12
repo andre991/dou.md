@@ -1,15 +1,20 @@
 ---
-id: "52465216"
-id_materia: "24692084"
-titulo: "EXTRATO DE TERMO DE COMPROMISSO DE CONFIDENCIALIDADE"
+id: "dou:52465216"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Compromisso"
+titulo: "EXTRATO DE TERMO DE COMPROMISSO DE CONFIDENCIALIDADE"
+data: "2026-12-03"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agroindústria de Alimentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=5"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465216"
+id_materia: "24692084"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "5"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Agroindústria de Alimentos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=5"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Compromisso — DOU 03/12/2026
 

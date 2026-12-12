@@ -1,15 +1,20 @@
 ---
-id: "52525147"
-id_materia: "24718584"
-titulo: "Portaria Nº 1.064, de 3 de dezembro deE 2026"
+id: "dou:52525147"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria Nº 1.064, de 3 de dezembro deE 2026"
+data: "2026-12-07"
+orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=47"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52525147"
+id_materia: "24718584"
 secao: "DO1E"
 data_publicacao: "2026-12-07"
 edicao: "229-A"
 pagina: "47"
-orgao: "Ministério dos Transportes/Secretaria Nacional de Trânsito"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=600&pagina=47"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

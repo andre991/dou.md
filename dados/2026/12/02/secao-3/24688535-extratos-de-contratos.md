@@ -1,15 +1,20 @@
 ---
-id: "52445445"
-id_materia: "24688535"
-titulo: "EXTRATOS DE CONTRATOS"
+id: "dou:52445445"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato"
+titulo: "EXTRATOS DE CONTRATOS"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cananéia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=311"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52445445"
+id_materia: "24688535"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "311"
-orgao: "Prefeituras/Estado de São Paulo/Prefeitura Municipal de Cananéia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=311"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato — DOU 02/12/2026
 

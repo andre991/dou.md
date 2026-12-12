@@ -1,15 +1,20 @@
 ---
-id: "52442175"
-id_materia: "24687130"
-titulo: "EXTRATO DE CESSÃO DE USO"
+id: "dou:52442175"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão de Uso"
+titulo: "EXTRATO DE CESSÃO DE USO"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa/Campus Florestal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52442175"
+id_materia: "24687130"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "127"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Viçosa/Campus Florestal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=127"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão de Uso — DOU 02/12/2026
 

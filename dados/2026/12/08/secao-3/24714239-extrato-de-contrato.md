@@ -1,15 +1,20 @@
 ---
-id: "52537179"
-id_materia: "24714239"
-titulo: "EXTRATO DE CONTRATO"
+id: "dou:52537179"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ABDON BATISTA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=239"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52537179"
+id_materia: "24714239"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "239"
-orgao: "Prefeituras/Estado de Santa Catarina/PREFEITURA MUNICIPAL DE ABDON BATISTA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=239"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 08/12/2026
 

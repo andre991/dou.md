@@ -1,15 +1,20 @@
 ---
-id: "52437542"
-id_materia: "24684723"
-titulo: "AVISO DE  ADESÃO A REGISTRO DE PREÇOS Nº 38/2026"
+id: "dou:52437542"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE  ADESÃO A REGISTRO DE PREÇOS Nº 38/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Mantenópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52437542"
+id_materia: "24684723"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "253"
-orgao: "Prefeituras/Estado do Espírito Santo/Prefeitura Municipal de Mantenópolis"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=253"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

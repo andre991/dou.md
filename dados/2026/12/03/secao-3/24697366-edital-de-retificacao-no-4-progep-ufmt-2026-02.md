@@ -1,15 +1,20 @@
 ---
-id: "52478310"
-id_materia: "24697366"
-titulo: "EDITAL DE RETIFICAÇÃO Nº 4/PROGEP/UFMT/2026/02"
+id: "dou:52478310"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Concurso Público"
+titulo: "EDITAL DE RETIFICAÇÃO Nº 4/PROGEP/UFMT/2026/02"
+data: "2026-12-03"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52478310"
+id_materia: "24697366"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "118"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Mato Grosso/Pró-Reitoria de Gestão de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Concurso Público — DOU 03/12/2026
 

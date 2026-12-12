@@ -1,15 +1,20 @@
 ---
-id: "52600740"
-id_materia: "24735501"
-titulo: "EXTRATO DE TERMO ADITIVO"
+id: "dou:52600740"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=131"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52600740"
+id_materia: "24735501"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "131"
-orgao: "Ministério da Justiça/Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=131"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

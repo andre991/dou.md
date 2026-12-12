@@ -1,15 +1,20 @@
 ---
-id: "52421635"
-id_materia: "24681720"
-titulo: "EDITAL DE NOTIFICAÇÃO SCTIE/MS Nº 547, DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52421635"
+fonte: "dou"
+categoria: "ato"
 tipo: "Edital de Notificação"
+titulo: "EDITAL DE NOTIFICAÇÃO SCTIE/MS Nº 547, DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52421635"
+id_materia: "24681720"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "129"
-orgao: "Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=129"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Edital de Notificação — DOU 01/12/2026
 

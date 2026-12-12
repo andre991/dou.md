@@ -1,15 +1,20 @@
 ---
-id: "52610626"
-id_materia: "24741516"
-titulo: "Portaria SVSA/MS Nº 206, DE 9 DE dezembro DE 2026"
+id: "dou:52610626"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "Portaria SVSA/MS Nº 206, DE 9 DE dezembro DE 2026"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52610626"
+id_materia: "24741516"
 secao: "DO1"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "176"
-orgao: "Ministério da Saúde/Secretaria de Vigilância em Saúde e Ambiente"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 11/12/2026
 

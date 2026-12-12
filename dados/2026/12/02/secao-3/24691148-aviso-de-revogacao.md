@@ -1,15 +1,20 @@
 ---
-id: "52450854"
-id_materia: "24691148"
-titulo: "AVISO DE REVOGAÇÃO"
+id: "dou:52450854"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Revogação"
+titulo: "AVISO DE REVOGAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Itaubal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450854"
+id_materia: "24691148"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "237"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Itaubal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=237"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Revogação — DOU 02/12/2026
 

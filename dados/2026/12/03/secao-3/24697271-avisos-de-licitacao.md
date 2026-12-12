@@ -1,15 +1,20 @@
 ---
-id: "52477599"
-id_materia: "24697271"
-titulo: "AVISOS DE licitação"
+id: "dou:52477599"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISOS DE licitação"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE FIRMINOPOLIS"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=240"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477599"
+id_materia: "24697271"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "240"
-orgao: "Prefeituras/Estado de Goiás/PREFEITURA MUNICIPAL DE FIRMINOPOLIS"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=240"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 03/12/2026
 

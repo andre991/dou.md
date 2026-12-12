@@ -1,15 +1,20 @@
 ---
-id: "52568784"
-id_materia: "24725498"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 7/2026 - UASG 200382"
+id: "dou:52568784"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 7/2026 - UASG 200382"
+data: "2026-12-09"
+orgao: "Ministério da Justiça/Polícia Federal/Superintendência Regional no Amazonas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=161"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52568784"
+id_materia: "24725498"
 secao: "DO3"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "161"
-orgao: "Ministério da Justiça/Polícia Federal/Superintendência Regional no Amazonas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=161"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 09/12/2026
 

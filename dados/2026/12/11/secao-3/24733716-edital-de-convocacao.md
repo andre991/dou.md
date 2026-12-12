@@ -1,15 +1,20 @@
 ---
-id: "52602444"
-id_materia: "24733716"
-titulo: "EDITAL DE CONVOCAÇÃO"
+id: "dou:52602444"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-11"
+orgao: "Ineditoriais/SOCIEDADE BRASILEIRA DE AUTORES, COMPOSITORES E ESCRITORES DE MÚSICA"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602444"
+id_materia: "24733716"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "204"
-orgao: "Ineditoriais/SOCIEDADE BRASILEIRA DE AUTORES, COMPOSITORES E ESCRITORES DE MÚSICA"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=204"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 11/12/2026
 

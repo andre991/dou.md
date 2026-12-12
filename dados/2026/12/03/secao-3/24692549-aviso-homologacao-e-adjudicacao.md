@@ -1,15 +1,20 @@
 ---
-id: "52465801"
-id_materia: "24692549"
-titulo: "AVISO HOMOLOGAÇÃO E ADJUDICAÇÃO"
+id: "dou:52465801"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Homologação e Adjudicação"
+titulo: "AVISO HOMOLOGAÇÃO E ADJUDICAÇÃO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52465801"
+id_materia: "24692549"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "250"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Bela Vista de Minas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=250"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Homologação e Adjudicação — DOU 03/12/2026
 

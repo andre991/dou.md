@@ -1,15 +1,20 @@
 ---
-id: "52528555"
-id_materia: "24713535"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160176"
+id: "dou:52528555"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 160176"
+data: "2026-12-07"
+orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=24"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52528555"
+id_materia: "24713535"
 secao: "DO3"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "24"
-orgao: "Ministério da Defesa/Comando do Exército/Comando Militar do Nordeste/1º Grupamento de Engenharia"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=24"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 07/12/2026
 

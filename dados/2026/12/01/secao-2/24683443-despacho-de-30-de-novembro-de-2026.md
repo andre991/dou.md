@@ -1,15 +1,20 @@
 ---
-id: "52425836"
-id_materia: "24683443"
-titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+id: "dou:52425836"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 30 DE NOVEMBRO DE 2026"
+data: "2026-12-01"
+orgao: "Ministério da Fazenda/Secretaria de Assuntos Internacionais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=45"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52425836"
+id_materia: "24683443"
 secao: "DO2"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "45"
-orgao: "Ministério da Fazenda/Secretaria de Assuntos Internacionais"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=529&pagina=45"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 01/12/2026
 

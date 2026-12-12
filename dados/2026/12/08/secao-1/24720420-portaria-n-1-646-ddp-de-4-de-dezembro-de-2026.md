@@ -1,15 +1,20 @@
 ---
-id: "52539241"
-id_materia: "24720420"
-titulo: "PORTARIA N° 1.646/DDP, de 4 de dezembro de 2026"
+id: "dou:52539241"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA N° 1.646/DDP, de 4 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Pró-Reitoria de Desenvolvimento e Gestão de Pessoas/Departamento de Desenvolvimento de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52539241"
+id_materia: "24720420"
 secao: "DO1"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "84"
-orgao: "Ministério da Educação/Universidade Federal de Santa Catarina/Pró-Reitoria de Desenvolvimento e Gestão de Pessoas/Departamento de Desenvolvimento de Pessoas"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

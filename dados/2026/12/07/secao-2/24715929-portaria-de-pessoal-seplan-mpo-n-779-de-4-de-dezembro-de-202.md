@@ -1,15 +1,20 @@
 ---
-id: "52519199"
-id_materia: "24715929"
-titulo: "PORTARIA DE PESSOAL SEPLAN/MPO N° 779, DE 4 DE DEZEMBRO DE 2026"
+id: "dou:52519199"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SEPLAN/MPO N° 779, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério do Planejamento e Orçamento/Secretaria Nacional de Planejamento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=56"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52519199"
+id_materia: "24715929"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "56"
-orgao: "Ministério do Planejamento e Orçamento/Secretaria Nacional de Planejamento"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=56"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

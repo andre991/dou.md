@@ -1,15 +1,20 @@
 ---
-id: "52622409"
-id_materia: "24736650"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155906"
+id: "dou:52622409"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 1/2026 - UASG 155906"
+data: "2026-12-11"
+orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Maternidade Climério de Oliveira"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=94"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52622409"
+id_materia: "24736650"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "94"
-orgao: "Ministério da Educação/Empresa Brasileira de Serviços Hospitalares/Filial Maternidade Climério de Oliveira"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=94"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52463075"
-id_materia: "24683350"
-titulo: "PORTARIA SGA/AGU Nº 1.787, DE 23 DE NOVEMBRO DE 2026"
+id: "dou:52463075"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SGA/AGU Nº 1.787, DE 23 DE NOVEMBRO DE 2026"
+data: "2026-12-03"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52463075"
+id_materia: "24683350"
 secao: "DO2"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "2"
-orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=529&pagina=2"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

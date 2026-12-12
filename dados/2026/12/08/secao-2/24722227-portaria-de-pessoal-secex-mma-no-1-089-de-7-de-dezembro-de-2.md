@@ -1,15 +1,20 @@
 ---
-id: "52542851"
-id_materia: "24722227"
-titulo: "PORTARIA DE PESSOAL SECEX/MMA Nº 1.089, DE 7 DE DEZEMBRO DE 2026"
+id: "dou:52542851"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL SECEX/MMA Nº 1.089, DE 7 DE DEZEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52542851"
+id_materia: "24722227"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "36"
-orgao: "Ministério do Meio Ambiente e Mudança do Clima/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=36"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

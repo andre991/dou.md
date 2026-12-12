@@ -1,15 +1,20 @@
 ---
-id: "52448376"
-id_materia: "24689657"
-titulo: "Aviso de Licitação"
+id: "dou:52448376"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso de Licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52448376"
+id_materia: "24689657"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "257"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Senador Canedo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=257"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

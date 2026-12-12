@@ -1,15 +1,20 @@
 ---
-id: "52571268"
-id_materia: "24729291"
-titulo: "PORTARIA SEFIC/MINC Nº 839, DE 8 DE DEZEMBRO DE 2026"
+id: "dou:52571268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA SEFIC/MINC Nº 839, DE 8 DE DEZEMBRO DE 2026"
+data: "2026-12-09"
+orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52571268"
+id_materia: "24729291"
 secao: "DO1"
 data_publicacao: "2026-12-09"
 edicao: "231"
 pagina: "16"
-orgao: "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=16"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 09/12/2026
 

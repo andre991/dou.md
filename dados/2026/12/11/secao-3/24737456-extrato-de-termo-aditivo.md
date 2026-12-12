@@ -1,15 +1,20 @@
 ---
-id: "52605109"
-id_materia: "24737456"
-titulo: "EXTRATO De  TERMO ADITIVO"
+id: "dou:52605109"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO De  TERMO ADITIVO"
+data: "2026-12-11"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual em São Paulo"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605109"
+id_materia: "24737456"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "168"
-orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual em São Paulo"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=168"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 11/12/2026
 

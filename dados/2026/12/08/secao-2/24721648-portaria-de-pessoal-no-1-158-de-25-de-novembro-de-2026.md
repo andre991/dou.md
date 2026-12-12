@@ -1,15 +1,20 @@
 ---
-id: "52541818"
-id_materia: "24721648"
-titulo: "PORTARIA DE PESSOAL Nº 1.158, DE 25 DE NOVEMBRO DE 2026"
+id: "dou:52541818"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 1.158, DE 25 DE NOVEMBRO DE 2026"
+data: "2026-12-08"
+orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Administração e Finanças"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52541818"
+id_materia: "24721648"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "7"
-orgao: "Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Administração e Finanças"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

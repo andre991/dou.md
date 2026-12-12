@@ -1,15 +1,20 @@
 ---
-id: "52602870"
-id_materia: "24730615"
-titulo: "Aviso de Retificação"
+id: "dou:52602870"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Retificação"
+titulo: "Aviso de Retificação"
+data: "2026-12-11"
+orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52602870"
+id_materia: "24730615"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "119"
-orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=119"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Retificação — DOU 11/12/2026
 

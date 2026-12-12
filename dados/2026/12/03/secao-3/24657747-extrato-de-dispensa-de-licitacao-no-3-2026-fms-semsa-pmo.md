@@ -1,15 +1,20 @@
 ---
-id: "52471115"
-id_materia: "24657747"
-titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 3/2026-FMS/SEMSA/PMO"
+id: "dou:52471115"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Dispensa de Licitação"
+titulo: "EXTRATO DE DISPENSA DE LICITAÇÃO Nº 3/2026-FMS/SEMSA/PMO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Oiapoque/FUNDO MUNICIPAL DE SAUDE DE OIAPOQUE"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52471115"
+id_materia: "24657747"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "224"
-orgao: "Prefeituras/Estado do Amapá/Prefeitura Municipal de Oiapoque/FUNDO MUNICIPAL DE SAUDE DE OIAPOQUE"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Dispensa de Licitação — DOU 03/12/2026
 

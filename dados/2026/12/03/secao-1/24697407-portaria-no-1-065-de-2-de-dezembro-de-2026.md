@@ -1,15 +1,20 @@
 ---
-id: "52477665"
-id_materia: "24697407"
-titulo: "PORTARIA Nº 1.065, de 2 de dezembro de 2026"
+id: "dou:52477665"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA Nº 1.065, de 2 de dezembro de 2026"
+data: "2026-12-03"
+orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Rondônia/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=298"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52477665"
+id_materia: "24697407"
 secao: "DO1"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "298"
-orgao: "Poder Judiciário/Tribunal Regional Eleitoral de Rondônia/Presidência"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=298"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 03/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52420585"
-id_materia: "24658608"
-titulo: "EXTRATO DE  CONTRATO"
+id: "dou:52420585"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE  CONTRATO"
+data: "2026-12-01"
+orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Caxambu do Sul"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52420585"
+id_materia: "24658608"
 secao: "DO3"
 data_publicacao: "2026-12-01"
 edicao: "225"
 pagina: "223"
-orgao: "Prefeituras/Estado de Santa Catarina/Prefeitura Municipal de Caxambu do Sul"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=530&pagina=223"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 01/12/2026
 

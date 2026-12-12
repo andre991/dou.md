@@ -1,15 +1,20 @@
 ---
-id: "52456464"
-id_materia: "24686004"
-titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158610"
+id: "dou:52456464"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 4/2026 - UASG 158610"
+data: "2026-12-02"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=71"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52456464"
+id_materia: "24686004"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "71"
-orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Goiás"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=71"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Termo Aditivo — DOU 02/12/2026
 

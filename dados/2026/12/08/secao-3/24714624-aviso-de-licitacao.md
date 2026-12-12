@@ -1,15 +1,20 @@
 ---
-id: "52545177"
-id_materia: "24714624"
-titulo: "AVISO DE LICITAÇÃO"
+id: "dou:52545177"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-08"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Redenção"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=224"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52545177"
+id_materia: "24714624"
 secao: "DO3"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "224"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Redenção"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=224"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 08/12/2026
 

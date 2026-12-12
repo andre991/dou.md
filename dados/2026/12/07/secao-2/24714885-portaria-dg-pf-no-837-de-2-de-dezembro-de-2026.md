@@ -1,15 +1,20 @@
 ---
-id: "52516933"
-id_materia: "24714885"
-titulo: "PORTARIA DG/PF Nº 837, DE 2 DE DEZEMBRO DE 2026"
+id: "dou:52516933"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA DG/PF Nº 837, DE 2 DE DEZEMBRO DE 2026"
+data: "2026-12-07"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=51"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52516933"
+id_materia: "24714885"
 secao: "DO2"
 data_publicacao: "2026-12-07"
 edicao: "229"
 pagina: "51"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Federal/Gabinete"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=529&pagina=51"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 07/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52609484"
-id_materia: "24739213"
-titulo: "Extrato de Termo de Cessão de Direitos Autorais"
+id: "dou:52609484"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Cessão"
+titulo: "Extrato de Termo de Cessão de Direitos Autorais"
+data: "2026-12-11"
+orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52609484"
+id_materia: "24739213"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "7"
-orgao: "Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Uva e Vinho"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=7"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Cessão — DOU 11/12/2026
 

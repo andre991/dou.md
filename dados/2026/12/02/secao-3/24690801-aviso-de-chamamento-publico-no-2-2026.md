@@ -1,15 +1,20 @@
 ---
-id: "52450348"
-id_materia: "24690801"
-titulo: "AVISO DE CHAMAMENTO PÚBLICO nº 2/2026"
+id: "dou:52450348"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Chamamento Público"
+titulo: "AVISO DE CHAMAMENTO PÚBLICO nº 2/2026"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Alpercata"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=266"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52450348"
+id_materia: "24690801"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "266"
-orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Alpercata"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=266"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Chamamento Público — DOU 02/12/2026
 

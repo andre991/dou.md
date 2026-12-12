@@ -1,15 +1,20 @@
 ---
-id: "52547043"
-id_materia: "24724508"
-titulo: "PORTARIA nº 1.184/GR/UNIR, de 7 de dezembro de 2026"
+id: "dou:52547043"
+fonte: "dou"
+categoria: "ato"
 tipo: "Portaria"
+titulo: "PORTARIA nº 1.184/GR/UNIR, de 7 de dezembro de 2026"
+data: "2026-12-08"
+orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Reitoria"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=25"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52547043"
+id_materia: "24724508"
 secao: "DO2"
 data_publicacao: "2026-12-08"
 edicao: "230"
 pagina: "25"
-orgao: "Ministério da Educação/Fundação Universidade Federal de Rondônia/Reitoria"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=529&pagina=25"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Portaria — DOU 08/12/2026
 

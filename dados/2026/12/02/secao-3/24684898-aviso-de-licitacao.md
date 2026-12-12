@@ -1,15 +1,20 @@
 ---
-id: "52444695"
-id_materia: "24684898"
-titulo: "Aviso De Licitação"
+id: "dou:52444695"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "Aviso De Licitação"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Formoso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=255"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52444695"
+id_materia: "24684898"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "255"
-orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Formoso"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=255"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

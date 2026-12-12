@@ -1,15 +1,20 @@
 ---
-id: "52470278"
-id_materia: "24694414"
-titulo: "EXTRATO  DE CONTRATO"
+id: "dou:52470278"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Contrato"
+titulo: "EXTRATO  DE CONTRATO"
+data: "2026-12-03"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Eirunepé"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=225"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52470278"
+id_materia: "24694414"
 secao: "DO3"
 data_publicacao: "2026-12-03"
 edicao: "227"
 pagina: "225"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Eirunepé"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=225"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Contrato — DOU 03/12/2026
 

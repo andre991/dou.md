@@ -1,15 +1,20 @@
 ---
-id: "52593891"
-id_materia: "24730625"
-titulo: "EXTRATO DE APOSTILAMENTO Nº 47/2026 - UASG 154042"
+id: "dou:52593891"
+fonte: "dou"
+categoria: "ato"
 tipo: "Extrato de Apostilamento"
+titulo: "EXTRATO DE APOSTILAMENTO Nº 47/2026 - UASG 154042"
+data: "2026-12-10"
+orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52593891"
+id_materia: "24730625"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "84"
-orgao: "Ministério da Educação/Fundação Universidade Federal do Rio Grande"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=84"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Extrato de Apostilamento — DOU 10/12/2026
 

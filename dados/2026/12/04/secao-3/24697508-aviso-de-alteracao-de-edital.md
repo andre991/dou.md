@@ -1,15 +1,20 @@
 ---
-id: "52506978"
-id_materia: "24697508"
-titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+id: "dou:52506978"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Alteração"
+titulo: "AVISO DE ALTERAÇÃO DE EDITAL"
+data: "2026-12-04"
+orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506978"
+id_materia: "24697508"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "118"
-orgao: "Ministério da Justiça e Segurança Pública/Polícia Rodoviária Federal"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=118"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Alteração — DOU 04/12/2026
 

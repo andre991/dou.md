@@ -1,15 +1,20 @@
 ---
-id: "52436636"
-id_materia: "24663309"
-titulo: "AVISO DE LICITAÇÃO - CCP-SEMA"
+id: "dou:52436636"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Licitação-Pregão"
+titulo: "AVISO DE LICITAÇÃO - CCP-SEMA"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/Secretaria Municipal de Administração e Recursos Humanos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52436636"
+id_materia: "24663309"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "299"
-orgao: "Prefeituras/Estado do Piauí/Prefeitura Municipal de Teresina/Secretaria Municipal de Administração e Recursos Humanos"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=299"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Licitação-Pregão — DOU 02/12/2026
 

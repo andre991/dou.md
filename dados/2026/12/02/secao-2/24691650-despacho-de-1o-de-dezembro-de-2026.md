@@ -1,15 +1,20 @@
 ---
-id: "52462071"
-id_materia: "24691650"
-titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+id: "dou:52462071"
+fonte: "dou"
+categoria: "ato"
 tipo: "Despacho"
+titulo: "DESPACHO DE 1º DE DEZEMBRO DE 2026"
+data: "2026-12-02"
+orgao: "Presidência da República/Secretaria-Geral/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52462071"
+id_materia: "24691650"
 secao: "DO2"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "1"
-orgao: "Presidência da República/Secretaria-Geral/Secretaria Executiva"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=529&pagina=1"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Despacho — DOU 02/12/2026
 

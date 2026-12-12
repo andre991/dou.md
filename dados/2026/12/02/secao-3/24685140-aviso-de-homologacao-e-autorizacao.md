@@ -1,15 +1,20 @@
 ---
-id: "52440106"
-id_materia: "24685140"
-titulo: "AVISO DE HOMOLOGAÇÃO E AUTORIZAÇÃO"
+id: "dou:52440106"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE HOMOLOGAÇÃO E AUTORIZAÇÃO"
+data: "2026-12-02"
+orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52440106"
+id_materia: "24685140"
 secao: "DO3"
 data_publicacao: "2026-12-02"
 edicao: "226"
 pagina: "252"
-orgao: "Prefeituras/Estado do Ceará/Prefeitura Municipal de Várzea Alegre"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=252"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 02/12/2026
 

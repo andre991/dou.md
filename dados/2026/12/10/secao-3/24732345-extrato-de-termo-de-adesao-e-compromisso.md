@@ -1,15 +1,20 @@
 ---
-id: "52584062"
-id_materia: "24732345"
-titulo: "EXTRATO DE TERMO DE ADESÃO E COMPROMISSO"
+id: "dou:52584062"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "EXTRATO DE TERMO DE ADESÃO E COMPROMISSO"
+data: "2026-12-10"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Jacuípe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=192"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52584062"
+id_materia: "24732345"
 secao: "DO3"
 data_publicacao: "2026-12-10"
 edicao: "232"
 pagina: "192"
-orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Jacuípe"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=192"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 10/12/2026
 

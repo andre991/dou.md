@@ -1,15 +1,20 @@
 ---
-id: "52605721"
-id_materia: "24736768"
-titulo: "EXTRATO DE PRORROGAÇÃO"
+id: "dou:52605721"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso de Prorrogação"
+titulo: "EXTRATO DE PRORROGAÇÃO"
+data: "2026-12-11"
+orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=217"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52605721"
+id_materia: "24736768"
 secao: "DO3"
 data_publicacao: "2026-12-11"
 edicao: "233"
 pagina: "217"
-orgao: "Prefeituras/Estado do Amazonas/Prefeitura Municipal de Manacapuru"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=217"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso de Prorrogação — DOU 11/12/2026
 

@@ -1,15 +1,20 @@
 ---
-id: "52506268"
-id_materia: "24712335"
-titulo: "AVISO DE CREDENCIAMENTO Nº 1/2026 - PMB/SEGBEL"
+id: "dou:52506268"
+fonte: "dou"
+categoria: "ato"
 tipo: "Aviso"
+titulo: "AVISO DE CREDENCIAMENTO Nº 1/2026 - PMB/SEGBEL"
+data: "2026-12-04"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/SECRETARIA MUNICIPAL DE COORDENAÇÃO GERAL DO PLANEJAMENTO E GESTÃO - SEGEP"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=222"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52506268"
+id_materia: "24712335"
 secao: "DO3"
 data_publicacao: "2026-12-04"
 edicao: "228"
 pagina: "222"
-orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Belém/SECRETARIA MUNICIPAL DE COORDENAÇÃO GERAL DO PLANEJAMENTO E GESTÃO - SEGEP"
 url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=222"
-fonte: "Imprensa Nacional - Diário Oficial da União"
 ---
 # Aviso — DOU 04/12/2026
 
