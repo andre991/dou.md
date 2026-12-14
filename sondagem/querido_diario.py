@@ -7,7 +7,7 @@ try:
     CTX.set_ciphers("DEFAULT:@SECLEVEL=1")
 except Exception: pass
 API = None
-for cand in ["https://api.queridodiario.ok.org.br", "https://queridodiario.ok.org.br/api"]:
+for cand in ["https://api.queridodiario.org.br", "https://api.queridodiario.ok.org.br"]:
     try:
         with urllib.request.urlopen(cand + "/gazettes?size=1", timeout=30, context=CTX) as r:
             json.load(r); API = cand; break
