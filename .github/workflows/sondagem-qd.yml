@@ -16,7 +16,7 @@ jobs:
             curl -sS -m 20 -o /dev/null -w "%{http_code} %{ssl_verify_result}\n" https://$h/ || true
             echo | timeout 15 openssl s_client -connect $h:443 -servername $h 2>&1 | grep -E "Protocol|Cipher|subject|issuer|alert|error" | head -5 || true
           done
-                          - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: cd sondagem && mkdir -p saida && PYTHONUNBUFFERED=1 python querido_diario.py 2>&1 | tee saida/log.txt
         env:
