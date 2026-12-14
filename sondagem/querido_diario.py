@@ -2,6 +2,8 @@
 import json, os, time, urllib.request, urllib.parse, collections
 
 import ssl, sys
+UA = {"User-Agent": "dou-md-avaliacao/0.1 (+https://github.com/andre991/dou.md)", "Accept": "application/json"}
+def req(u): return urllib.request.Request(u, headers=UA)
 CTX = ssl.create_default_context()
 try:
     CTX.set_ciphers("DEFAULT:@SECLEVEL=1")
@@ -9,7 +11,7 @@ except Exception: pass
 API = None
 for cand in ["https://api.queridodiario.org.br", "https://api.queridodiario.ok.org.br"]:
     try:
-        with urllib.request.urlopen(cand + "/gazettes?size=1", timeout=30, context=CTX) as r:
+        with urllib.request.urlopen(req(cand + "/gazettes?size=1"), timeout=30, context=CTX) as r:
             json.load(r); API = cand; break
     except Exception as e:
         print("candidato falhou", cand, e)
@@ -22,7 +24,7 @@ def get(path, **params):
     url = API + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
     for i in range(2):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "avaliacao-md/0.1"}), timeout=60, context=CTX) as r:
+            with urllib.request.urlopen(req(url), timeout=60, context=CTX) as r:
                 return json.load(r)
         except Exception as e:
             print("erro", url, e); time.sleep(3 * (i + 1))
@@ -65,11 +67,11 @@ for tid in amostra:
         t = g.get("txt_url")
         if t:
             try:
-                with urllib.request.urlopen(t, timeout=120, context=CTX) as resp:
+                with urllib.request.urlopen(req(t), timeout=120, context=CTX) as resp:
                     txt = resp.read()
                 fn = f"{OUT}/txt_{tid}_{g.get('date')}_{g.get('edition') or 'x'}.txt"
                 open(fn, "wb").write(txt)
-                print("   txt bytes:", len(txt))
+                print("   txt bytes:", len(txt)); print("   ---INICIO---"); print(txt[:1500].decode("utf-8","replace")); print("   ---FIM---")
             except Exception as e:
                 print("   txt erro", e)
     time.sleep(1)
@@ -78,10 +80,21 @@ for tid in amostra:
 for p in ["/docs", "/openapi.json", "/aggregates/SP", "/cities/3550308"]:
     r = None
     try:
-        with urllib.request.urlopen(API + p, timeout=60, context=CTX) as resp:
+        with urllib.request.urlopen(req(API + p), timeout=60, context=CTX) as resp:
             b = resp.read(); r = len(b)
             if p.endswith(".json"): open(f"{OUT}/openapi.json", "wb").write(b)
             if p.startswith("/aggregates") or p.startswith("/cities/"): open(f"{OUT}/{p.strip('/').replace('/','_')}.json", "wb").write(b)
     except Exception as e:
         r = str(e)
     print("endpoint", p, r)
+
+try:
+    spec = json.load(open(f"{OUT}/openapi.json"))
+    for path, ops in spec.get("paths", {}).items():
+        for m, op in ops.items():
+            print("rota", m.upper(), path, [x.get("name") for x in op.get("parameters", [])])
+except Exception as e:
+    print("openapi erro", e)
+try:
+    g = json.load(open(f"{OUT}/gazettes_3550308.json"))["gazettes"][0]; print("exemplo campos:", json.dumps(g, ensure_ascii=False)[:1200])
+except Exception as e: print("exemplo erro", e)
