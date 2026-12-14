@@ -1,0 +1,31 @@
+---
+id: "dou:52633067"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 14.758, DE 7 DE OUTUBRO DE 2026"
+data: "2026-12-14"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria de Gestão de Pessoas/Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos/Coordenação-Geral de Benefícios"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=529&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52633067"
+id_materia: "24748129"
+secao: "DO2"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "38"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=529&pagina=38"
+---
+# Portaria — DOU 14/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria de Gestão de Pessoas › Diretoria de Serviços de Aposentados e de Pensionistas e Órgãos Extintos › Coordenação-Geral de Benefícios
+
+## PORTARIA CGBEN/DECIPEX/SGP/MGI Nº 14.758, DE 7 DE OUTUBRO DE 2026
+
+O COORDENADOR-GERAL DE BENEFÍCIOS DA DIRETORIA DE SERVIÇOS DE APOSENTADOS E DE PENSIONISTAS E ÓRGÃOS EXTINTOS, DA SECRETARIA DE GESTÃO DE PESSOAS, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso da competência atribuída pela Portaria DECIP/SGP/MPDG nº 13.530, de 27 de dezembro de 2018, publicada no DOU de 28 de dezembro de 2018, e tendo em vista o que consta no Processo nº 14021.049981/2026-05, resolve:
+
+Art. 1º Conceder pensão à GILVANE SOARES PASSOS, na qualidade de companheira do ex-servidor JORGE MALAFAIA NOBRE, ocupante do cargo de Escrivão de Policia Civil Especial, matrícula SIAPE nº ***48**, do quadro de pessoal deste Ministério da Gestão e da Inovação em Serviços Públicos, falecido em inatividade, em 28 de abril de 2026, com fundamento no inciso IV do art. 3º da Portaria SGP/SEDGG/ME Nº 4645, de 24 de maio de 2022, c/c o art. 217 da Lei nº 8.112, de 11 de dezembro de 1990, e art. 23 da Emenda Constitucional nº 103, de 12 de novembro de 2019.
+
+Art. 2º Os efeitos desta Portaria entram em vigor em 28 de abril de 2026.
+
+ROBERTO FAGNER DE FIGUEIREDO BRAGA

@@ -1,0 +1,29 @@
+---
+id: "dou:52634234"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA ANA Nº 597, DE 11 DE DEZEMBRO DE 2026"
+data: "2026-12-14"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Agência Nacional de Águas e Saneamento Básico/Diretor-Presidente"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=529&pagina=49"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52634234"
+id_materia: "24748479"
+secao: "DO2"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "49"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=529&pagina=49"
+---
+# Portaria — DOU 14/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Agência Nacional de Águas e Saneamento Básico › Diretor-Presidente
+
+## PORTARIA ANA Nº 597, DE 11 DE DEZEMBRO DE 2026
+
+A DIRETORA-PRESIDENTE INTERINA DA AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA, no uso da atribuição que lhe confere o art. 13, inciso VI, da Lei nº 9.984, de 17 de julho de 2000, o art. 18, inciso VII, do Anexo I, do Decreto nº 10.639, de 1º de março de 2021, e o art. 140, inciso VII, do Anexo I da Resolução ANA nº 242, de 24 de fevereiro de 2025, que aprova o Regimento Interno da ANA, e tendo em vista o art. 9º, inciso II, da Lei nº 8.112, de 11 de dezembro de 1990, resolve:
+
+Nomear TIAGO SOUZA REIS DA FONSECA para ocupar o Cargo Comissionado Executivo de Superintendente Adjunto de Recursos Logísticos - SAREL, código CCE 1.15, ficando dispensado da função que atualmente ocupa.
+
+LARISSA OLVEIRA RÊGO

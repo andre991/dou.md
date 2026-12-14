@@ -1,0 +1,25 @@
+---
+id: "dou:52633454"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATO"
+data: "2026-12-14"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Pojuca"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=207"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52633454"
+id_materia: "24747110"
+secao: "DO3"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "207"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=207"
+---
+# Extrato de Contrato — DOU 14/12/2026
+
+> **Órgão:** Prefeituras › Estado da Bahia › Prefeitura Municipal de Pojuca
+
+## EXTRATO DE CONTRATO
+
+EXTRATOS DE CONTRATOS DO CREDENCIAMENTO Nº 003/2026 O Município de Pojuca, Estado da Bahia, torna públicos os EXTRATOS DOS CONTRATOS decorrentes do Credenciamento nº 003/2026, cujo objeto é o credenciamento de pessoas jurídicas para prestação de serviços médicos, em caráter complementar ao Sistema Único de Saúde (SUS), no Hospital Municipal Dr. Carlito Silva, em Pojuca-BA. CONTRATOS: Contratos nº 255/2026 a 269/2026 Nº 255/2026 - VSF Serviços Médicos Ltda. - CNPJ nº 67.938.680/0001-60. Nº 256/2026 - SENA Serviços Médicos Ltda. - CNPJ nº 53.502.776/0001-76. Nº 257/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 258/2026 - RSF Serviços Médicos e Urgência Ltda. - CNPJ nº 50.836.370/0001-31. Nº 259/2026 - L.P. Rosa Serviços Médicos Ltda. - CNPJ nº 53.478.420/0001-44. Nº 260/2026 - HB Serviços Médicos Ltda. - CNPJ nº 60.951.949/0001-07. Nº 261/2026 - GSBRS Serviços Médicos Ltda. - CNPJ nº 67.937.245/0001-10. Nº 262/2026 - Almanza Serviços Médicos Ltda. - CNPJ nº 52.791.990/0001-27. Nº 263/2026 - RLA Serviços Médicos Ltda. - CNPJ nº 45.763.937/0001-57. Nº 264/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 265/2026 - Illus Silva Sancho - CNPJ nº 63.442.528/0001-30. Nº 266/2026 - MMR Serviços Ltda. - CNPJ nº 51.847.384/0001-13. Nº 267/2026 - SADS Serviços de Anestesia e Dor de Salvador Ltda. - CNPJ nº 80.000.165/0001-75. Nº 268/2026 - SENA Serviços Médicos Ltda. - CNPJ nº 53.502.776/0001-76. Nº 269/2026 - RSF Serviços Médicos e Urgência Ltda. - CNPJ nº 50.836.370/0001-31. Contratos nº 277/2026 a 311/2026 Nº 277/2026 - SENA Serviços Médicos Ltda. - CNPJ nº 53.502.776/0001-76. Nº 278/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 279/2026 - Karine Bitancourt Sol Assistência Médica - CNPJ nº 53.848.991/0001-23. Nº 280/2026 - HB Serviços Médicos Ltda. - CNPJ nº 60.951.949/0001-07. Nº 281/2026 - RLA Serviços Médicos Ltda. - CNPJ nº 45.763.937/0001-57. Nº 282/2026 - Almanza Serviços Médicos Ltda. - CNPJ nº 52.791.990/0001-27. Nº 283/2026 - Instituto Excelência em Saúde - CNPJ nº 52.194.013/0001-42. Nº 284/2026 - L.P. Rosa Serviços Médicos Ltda. - CNPJ nº 53.478.420/0001-44. Nº 285/2026 - L.P. Rosa Serviços Médicos Ltda. - CNPJ nº 53.478.420/0001-44. Nº 286/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 287/2026 - Karine Bitancourt Sol Assistência Médica - CNPJ nº 53.848.991/0001-23. Nº 288/2026 - HB Serviços Médicos Ltda. - CNPJ nº 60.951.949/0001-07. Nº 289/2026 - RLA Serviços Médicos Ltda. - CNPJ nº 45.763.937/0001-57. Nº 290/2026 - Almanza Serviços Médicos Ltda. - CNPJ nº 52.791.990/0001-27. Nº 291/2026 - Instituto Excelência em Saúde - CNPJ nº 52.194.013/0001-42. Nº 292/2026 - VSF Serviços Médicos Ltda. - CNPJ nº 67.938.680/0001-60. Nº 293/2026 - L.P. Rosa Serviços Médicos Ltda. - CNPJ nº 53.478.420/0001-44. Nº 294/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 295/2026 - RSF Serviços Médicos e Urgência Ltda. - CNPJ nº 50.836.370/0001-31. Nº 296/2026 - SENA Serviços Médicos Ltda. - CNPJ nº 53.502.776/0001-76. Nº 297/2026 - LRC Santos Serviços Médicos Ltda. - CNPJ nº 52.491.478/0001-65. Nº 298/2026 - GSBRS Serviços Médicos Ltda. - CNPJ nº 67.937.245/0001-10. Nº 299/2026 - Karine Bitancourt Sol Assistência Médica - CNPJ nº 53.848.991/0001-23. Nº 300/2026 - HB Serviços Médicos Ltda. - CNPJ nº 60.951.949/0001-07. Nº 301/2026 - Almanza Serviços Médicos Ltda. - CNPJ nº 52.791.990/0001-27. Nº 302/2026 - Yasmin Rodrigues Serviços Médicos Ltda. - CNPJ nº 48.754.222/0001-26. Nº 303/2026 - Instituto Excelência em Saúde - CNPJ nº 52.194.013/0001-42. Nº 304/2026 - Instituto Dr. Fabia Ltda. - CNPJ nº 59.761.798/0001-37. Nº 305/2026 - Fernando L. Alonso Serviços Médicos Ltda. - CNPJ nº 62.997.749/0001-02. Nº 306/2026 - RSF Serviços Médicos e Urgência Ltda. - CNPJ nº 50.836.370/0001-31. Nº 307/2026 - SENA Serviços Médicos Ltda. - CNPJ nº 53.502.776/0001-76. Nº 308/2026 - LRC Santos Serviços Médicos Ltda. - CNPJ nº 52.491.478/0001-65. Nº 309/2026 - Karine Bitancourt Sol Assistência Médica - CNPJ nº 53.848.991/0001-23. Nº 310/2026 - RLA Serviços Médicos Ltda. - CNPJ nº 45.763.937/0001-57. Nº 311/2026 - Instituto Excelência em Saúde - CNPJ nº 52.194.013/0001-42. Publique-se Claudia dos Santos França Secretária Municipal de Saúde.

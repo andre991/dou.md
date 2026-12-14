@@ -1,0 +1,33 @@
+---
+id: "dou:52624902"
+fonte: "dou"
+categoria: "ato"
+tipo: "Aviso"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-14"
+orgao: "Prefeituras/Estado da Bahia/Prefeitura Municipal de Conceição do Almeida"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=205"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52624902"
+id_materia: "24739114"
+secao: "DO3"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "205"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=205"
+---
+# Aviso — DOU 14/12/2026
+
+> **Órgão:** Prefeituras › Estado da Bahia › Prefeitura Municipal de Conceição do Almeida
+
+## AVISO DE LICITAÇÃO
+
+## CONCORRÊNCIA ELETRÔNICA Nº 6/2026
+
+A Prefeitura Municipal de Conceição do Almeida-Bahia torna público que realizará processo licitatório na modalidade Concorrência sob o nº. 006/2026, do Tipo Eletrônica. Objeto: Contratação de empresa de engenharia para a execução de obras e serviços de pavimentação em paralelepípedos de vias no perímetro urbano do município de Conceição do Almeida-Bahia, através do Convênio nº. 979799/2025, OP nº. 1101550-43-Caixa. Critério de Julgamento: Empreitada pelo Menor Preço Global. Início do Acolhimento de Propostas: A partir das 09h:00min (horário de Brasília) do dia 15/12/2026. Abertura das Propostas: A partir das 09h:00min (horário de Brasília) do dia 22/01/2027. Local: Plataforma BNC no sítio eletrônico www.bnc.org.br. Edital completo para consulta e retirada nos endereços eletrônicos: www.bnc.org.br e https://www.conceicaodoalmeida.ba.gov.br/diario.html.
+
+Conceição do Almeida - BA, 11 de dezembro de 2026.
+
+Carlos José Santos
+
+Agente de Contratação

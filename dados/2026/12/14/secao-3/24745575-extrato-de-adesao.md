@@ -1,0 +1,47 @@
+---
+id: "dou:52627001"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Adesão"
+titulo: "extrato de adesão"
+data: "2026-12-14"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Nacional de Segurança Alimentar e Nutricional"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=35"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52627001"
+id_materia: "24745575"
+secao: "DO3"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "35"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=530&pagina=35"
+---
+# Extrato de Adesão — DOU 14/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Nacional de Segurança Alimentar e Nutricional
+
+## extrato de adesão
+
+TERMOS DE ADESÃO AO PROGRAMA DE AQUISIÇÃO DE ALIMENTOS
+
+OBJETO: Adesão dos Municípios ao Programa de Aquisição de Alimentos, conforme previsto no Art. 10º da Lei nº 14.628, de 20 de julho de 2023, a fim de cooperar, no âmbito de seu território, para a execução do Programa.
+
+VIGÊNCIA: por tempo indeterminado, a partir da data da publicação do extrato do Termo de Adesão no Diário Oficial da União.
+
+DATA DE ASSINATURA: 10/12/2026
+
+|  |  |  |  |  |  |
+|---|---|---|---|---|---|
+| EXTRATOS DE ADESÃO |  |  |  |  |  |
+| Nº Termo de Adesão | Nº Processo | UF | Município | Prefeito (a) Municipal | CPF |
+| 02915/2026 | 71000.115904/2012-29 | BA | BARRA DA ESTIVA | UILSON ROBSON DA SILVA ALVES | 657 *** *** 49 |
+| 02909/2026 | 71000.084599/2021-15 | AM | NOVA OLINDA DO NORTE | ARACI RODRIGUES DA CUNHA | 637 *** *** 06 |
+| 02917/2026 | 71000.096153/2026-30 | CE | MILHÃ | LUIZ ALAN PINHEIRO MACÊDO | 009 *** *** 01 |
+| 02906/2026 | 71000.092781/2026-46 | SP | FRANCISCO MORATO | ILDO DA SILVA GUSMÃO | 199 *** *** 60 |
+| 02895/2026 | 71000.084768/2026-13 | AL | CAMPESTRE | NELSON MENDES DA SILVA NETO | 101 *** *** 65 |
+| 02912/2026 | 71000.093624/2026-58 | CE | MILAGRES | ANDERSON EUGENIO DE OLIVEIRA | 017 *** *** 32 |
+| 02911/2026 | 71000.093571/2026-75 | MG | MANGA | ANASTACIO GUEDES SARAIVA | 000 *** *** 12 |
+| 02905/2026 | 71000.092668/2026-61 | SP | LOURDES | ODECIO RODRIGUES DA SILVA | 704 *** *** 63 |
+| 02862/2026 | 71000.070781/2026-95 | PB | SÃO JOSÉ DE ESPINHARAS | THAISE GOMES DE SOUSA | 094 *** *** 95 |
+| 02914/2026 | 71000.111400/2014-00 | PR | ASTORGA | SUZIE APARECIDA PUCILLO ZANATTA | 650 *** *** 97 |
+| 02913/2026 | 71000.108555/2014-51 | PR | MARIALVA | FLÁVIA CHERONI DA SILVA BRITA | 017 *** *** 54 |

@@ -1,0 +1,45 @@
+---
+id: "dou:52632664"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA Nº 4.394, de 9 de DEZEMBRO de 2026"
+data: "2026-12-14"
+orgao: "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil"
+resumo: "Autoriza a transferência de recursos ao município de Agudo/RS, para execução de ações de Proteção e Defesa Civil."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=84"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52632664"
+id_materia: "24748002"
+secao: "DO1"
+data_publicacao: "2026-12-14"
+edicao: "234"
+pagina: "84"
+ementa: "Autoriza a transferência de recursos ao município de Agudo/RS, para execução de ações de Proteção e Defesa Civil."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14/12/2026&jornal=515&pagina=84"
+---
+# Portaria — DOU 14/12/2026
+
+> **Órgão:** Ministério da Integração e do Desenvolvimento Regional › Secretaria Nacional de Proteção e Defesa Civil
+
+## PORTARIA Nº 4.394, de 9 de DEZEMBRO de 2026
+
+Autoriza a transferência de recursos ao município de Agudo/RS, para execução de ações de Proteção e Defesa Civil.
+
+A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 1º de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, no Decreto n.º 11.219, de 5 de outubro de 2022, no Decreto n.º 11.655, de 23 de agosto de 2023, e no Decreto n.º 7.983, de 8 de abril de 2013, resolve:
+
+Art. 1º Autorizar a transferência de recursos ao município de Agudo/RS para a execução de ações de Recuperação descritas no Plano de Trabalho aprovado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59053.018930/2024-22, no valor de R$ 877.000,00 (oitocentos e setenta e sete mil reais).
+
+Art. 2º Os recursos financeiros serão transferidos, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil.
+
+Art. 3º A liberação dos recursos da União somente será efetuada após atendimento, pelo ente federado, do disposto no § 2º do art. 13 da Portaria n.º 3.033, de 4 de dezembro de 2020, acompanhado da comprovação, por meio de relatório fotográfico georreferenciado, da instalação de placa no local da obra, conforme o art. 4º desta Portaria e o modelo disponível no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em "Assuntos", 'Proteção e Defesa Civil", "Solicitação de Recursos".
+
+Art. 4º O cronograma de desembolso dos recursos, nos termos do Art. 14 da Portaria n.º 3.033, de 4 de dezembro de 2020, está previsto para liberação em duas parcelas e a liberação dos recursos está condicionada ao atendimento do disposto no § 2º do Art. 13 da mesma Portaria, pelo ente federado.
+
+Art. 5º Considerando a natureza e o volume de ações a serem implementadas, o prazo de execução será de 365 dias, a partir da publicação desta Portaria no Diário Oficial da União (DOU).
+
+Art. 6º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 (trinta) dias, contado do término da vigência para a execução do objeto ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento da vigência, nos termos do art. 21 da Portaria n.º 3.033, de 4 de dezembro de 2020.
+
+Art. 7º Esta Portaria entra em vigor na data de sua publicação.
+
+WOLNEI WOLFF BARREIROS
