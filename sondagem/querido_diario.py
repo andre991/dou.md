@@ -11,8 +11,13 @@ except Exception: pass
 API = None
 for cand in ["https://api.queridodiario.org.br", "https://api.queridodiario.ok.org.br"]:
     try:
-        with urllib.request.urlopen(req(cand + "/gazettes?size=1"), timeout=30, context=CTX) as r:
-            json.load(r); API = cand; break
+        for rota in ["/health", "/cities?city_name=Salvador", "/gazettes?size=1&territory_ids=2927408"]:
+            try:
+                with urllib.request.urlopen(req(cand + rota), timeout=90, context=CTX) as r:
+                    print("ok", cand + rota, r.status, r.read(300)); API = cand
+            except Exception as e:
+                print("falhou", cand + rota, e)
+        if API: break
     except Exception as e:
         print("candidato falhou", cand, e)
 print("API usada:", API)
@@ -24,7 +29,7 @@ def get(path, **params):
     url = API + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
     for i in range(2):
         try:
-            with urllib.request.urlopen(req(url), timeout=60, context=CTX) as r:
+            with urllib.request.urlopen(req(url), timeout=90, context=CTX) as r:
                 return json.load(r)
         except Exception as e:
             print("erro", url, e); time.sleep(3 * (i + 1))
