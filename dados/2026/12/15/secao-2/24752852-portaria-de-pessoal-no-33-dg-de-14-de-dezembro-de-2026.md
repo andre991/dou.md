@@ -1,0 +1,33 @@
+---
+id: "dou:52653086"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL Nº 33/DG, DE 14 DE DEZEMBRO DE 2026"
+data: "2026-12-15"
+orgao: "Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=529&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52653086"
+id_materia: "24752852"
+secao: "DO2"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "38"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=529&pagina=38"
+---
+# Portaria — DOU 15/12/2026
+
+> **Órgão:** Ministério de Portos e Aeroportos › Agência Nacional de Transportes Aquaviários
+
+## PORTARIA DE PESSOAL Nº 33/DG, DE 14 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS - ANTAQ, no uso das atribuições que lhe são conferidas nos incisos III e V do art. 12 do Regimento Interno, aprovado pela Resolução nº 116, de 20 de agosto de 2024, considerando o disposto no art. 10 da Lei nº 9.986, de 18 de julho de 2000, a lista de substituição aprovada pelo Decreto s/n de 30 de janeiro de 2025, publicada no Diário Oficial da União de 31 de janeiro de 2020, e o que consta no processo nº 50300.023330/2024-42, resolve:
+
+Art. 1º Convocar a servidora CRISTINA CASTRO LUCAS DE SOUZA, matrícula SIAPE nº 1972200, para exercer interinamente o encargo de Diretora Substituta, na vaga decorrente do término do mandato do Diretor Alber Furtado de Vasconcelos Neto.
+
+Art. 2º Após o término do período de interinidade a servidora retornará ao cargo de Superintendente de ESG e Inovação.
+
+Art. 3º Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
+
+FREDERICO DIAS

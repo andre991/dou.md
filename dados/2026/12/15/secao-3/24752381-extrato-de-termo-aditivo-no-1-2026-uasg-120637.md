@@ -1,0 +1,31 @@
+---
+id: "dou:52666590"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120637"
+data: "2026-12-15"
+orgao: "Ministério da Defesa/Comando da Aeronáutica/Comando de Preparo/VII Comando Aéreo Regional/Base Aérea de Boa Vista"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=16"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52666590"
+id_materia: "24752381"
+secao: "DO3"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "16"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=16"
+---
+# Extrato de Termo Aditivo — DOU 15/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Aeronáutica › Comando de Preparo › VII Comando Aéreo Regional › Base Aérea de Boa Vista
+
+## EXTRATO DE TERMO ADITIVO Nº 1/2026 - UASG 120637
+
+Número do Contrato: 69/2025.
+
+Nº Processo: 67291.004674/2024-10.
+
+Pregão. Nº 90050/2024. Contratante: BASE AEREA DE BOA VISTA. Contratado: 43.273.828/0001-26 - OFICINA TEXTIL LTDA. Objeto: Prorrogação do prazo de vigência do contrato por mais 12 meses, a partir de 18/12/2026 a 18/12/2027 e reajuste ipca de 5,267020 porcento.. Vigência: 18/12/2026 a 18/12/2027. Valor Total Atualizado do Contrato: R$ 53.748,50. Data de Assinatura: 08/12/2026.
+
+(COMPRASNET 4.0 - 08/12/2026).

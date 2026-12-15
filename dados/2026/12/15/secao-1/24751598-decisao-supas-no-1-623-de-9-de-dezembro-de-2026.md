@@ -1,0 +1,150 @@
+---
+id: "dou:52650478"
+fonte: "dou"
+categoria: "ato"
+tipo: "Decisão"
+titulo: "DECISÃO SUPAS Nº 1.623, DE 9 DE DEZEMBRO DE 2026"
+data: "2026-12-15"
+orgao: "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52650478"
+id_materia: "24751598"
+secao: "DO1"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "212"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=212"
+---
+# Decisão — DOU 15/12/2026
+
+> **Órgão:** Ministério dos Transportes › Agência Nacional de Transportes Terrestres › Superintendência de Serviços de Transporte Rodoviário de Passageiros
+
+## DECISÃO SUPAS Nº 1.623, DE 9 DE DEZEMBRO DE 2026
+
+O Superintendente de Serviços de Transporte Rodoviário de Passageiros da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso XV do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018, e com o inciso IV do art. 29, e inciso VIII do art. 105, ambos da Resolução nº 5.976, de 7 de abril de 2022, e pelo o que consta no processo nº 50505.065067/2025-43, decide:
+
+Art. 1º Deferir o pedido da EXPRESSO ITAMARATI S.A., CNPJ nº 59.965.038/0001-41, para modificar o Termo de Autorização - TAR nº GOSP0100021, linha RIO VERDE/GO-SAO PAULO/SP, com a implantação das seções indicadas de 104 a 109, no anexo da Decisão.
+
+Parágrafo único: A implantação de nova seção intermediária na linha implica no reinício da contagem do período mínimo de atendimento da linha.
+
+Art. 2º Alterar o anexo da Decisão SUPAS nº 1.738, de 24 de novembro de 2025, publicada no Diário Oficial da União (DOU) de 28 de novembro de 2025, páginas 404 e 405, que passa a vigorar conforme anexo da presente decisão.
+
+Art. 3º Esta Decisão entra em vigor na data de sua publicação.
+
+JULIANO DE BARROS SAMÔR
+
+ANEXO
+
+|  |  |
+|---|---|
+| **Ref.** | SEÇÕES |
+| 1 | APARECIDA DO TABOADO/MS-AMERICANA/SP |
+| 2 | APARECIDA DO TABOADO/MS-ARARAQUARA/SP |
+| 3 | APARECIDA DO TABOADO/MS-CAMPINAS/SP |
+| 4 | APARECIDA DO TABOADO/MS-CATANDUVA/SP |
+| 5 | APARECIDA DO TABOADO/MS-FERNANDOPOLIS/SP |
+| 6 | APARECIDA DO TABOADO/MS-JALES/SP |
+| 7 | APARECIDA DO TABOADO/MS-JUNDIAI/SP |
+| 8 | APARECIDA DO TABOADO/MS-LIMEIRA/SP |
+| 9 | APARECIDA DO TABOADO/MS-RIO CLARO/SP |
+| 10 | APARECIDA DO TABOADO/MS-SANTA FE DO SUL/SP |
+| 11 | APARECIDA DO TABOADO/MS-SAO CARLOS/SP |
+| 12 | APARECIDA DO TABOADO/MS-SAO JOSE DO RIO PRETO/SP |
+| 13 | APARECIDA DO TABOADO/MS-SAO PAULO/SP |
+| 14 | APARECIDA DO TABOADO/MS-VOTUPORANGA/SP |
+| 15 | CACU/GO-APARECIDA DO TABOADO/MS |
+| 16 | CACU/GO-ARARAQUARA/SP |
+| 17 | CACU/GO-CAMPINAS/SP |
+| 18 | CACU/GO-FERNANDOPOLIS/SP |
+| 19 | CACU/GO-JALES/SP |
+| 20 | CACU/GO-PARANAIBA/MS |
+| 21 | CACU/GO-RIO CLARO/SP |
+| 22 | CACU/GO-SANTA FE DO SUL/SP |
+| 23 | CACU/GO-SAO CARLOS/SP |
+| 24 | CACU/GO-SAO JOSE DO RIO PRETO/SP |
+| 25 | CACU/GO-SAO PAULO/SP |
+| 26 | CACU/GO-VOTUPORANGA/SP |
+| 27 | CASSILANDIA/MS-AMERICANA/SP |
+| 28 | CASSILANDIA/MS-ARARAQUARA/SP |
+| 29 | CASSILANDIA/MS-CAMPINAS/SP |
+| 30 | CASSILANDIA/MS-CATANDUVA/SP |
+| 31 | CASSILANDIA/MS-FERNANDOPOLIS/SP |
+| 32 | CASSILANDIA/MS-JALES/SP |
+| 33 | CASSILANDIA/MS-JUNDIAI/SP |
+| 34 | CASSILANDIA/MS-LIMEIRA/SP |
+| 35 | CASSILANDIA/MS-RIO CLARO/SP |
+| 36 | CASSILANDIA/MS-SANTA FE DO SUL/SP |
+| 37 | CASSILANDIA/MS-SAO CARLOS/SP |
+| 38 | CASSILANDIA/MS-SAO JOSE DO RIO PRETO/SP |
+| 39 | CASSILANDIA/MS-SAO PAULO/SP |
+| 40 | CASSILANDIA/MS-VOTUPORANGA/SP |
+| 41 | ITAJA/GO-AMERICANA/SP |
+| 42 | ITAJA/GO-APARECIDA DO TABOADO/MS |
+| 43 | ITAJA/GO-CAMPINAS/SP |
+| 44 | ITAJA/GO-FERNANDOPOLIS/SP |
+| 45 | ITAJA/GO-JALES/SP |
+| 46 | ITAJA/GO-JUNDIAI/SP |
+| 47 | ITAJA/GO-PARANAIBA/MS |
+| 48 | ITAJA/GO-RIO CLARO/SP |
+| 49 | ITAJA/GO-SANTA FE DO SUL/SP |
+| 50 | ITAJA/GO-SAO CARLOS/SP |
+| 51 | ITAJA/GO-SAO JOSE DO RIO PRETO/SP |
+| 52 | ITAJA/GO-SAO PAULO/SP |
+| 53 | ITAJA/GO-VOTUPORANGA/SP |
+| 54 | ITARUMA/GO-AMERICANA/SP |
+| 55 | ITARUMA/GO-APARECIDA DO TABOADO/MS |
+| 56 | ITARUMA/GO-ARARAQUARA/SP |
+| 57 | ITARUMA/GO-CAMPINAS/SP |
+| 58 | ITARUMA/GO-FERNANDOPOLIS/SP |
+| 59 | ITARUMA/GO-JALES/SP |
+| 60 | ITARUMA/GO-JUNDIAI/SP |
+| 61 | ITARUMA/GO-PARANAIBA/MS |
+| 62 | ITARUMA/GO-SANTA FE DO SUL/SP |
+| 63 | ITARUMA/GO-SAO CARLOS/SP |
+| 64 | ITARUMA/GO-SAO JOSE DO RIO PRETO/SP |
+| 65 | ITARUMA/GO-SAO PAULO/SP |
+| 66 | ITARUMA/GO-VOTUPORANGA/SP |
+| 67 | JATAI/GO-AMERICANA/SP |
+| 68 | JATAI/GO-ARARAQUARA/SP |
+| 69 | JATAI/GO-CATANDUVA/SP |
+| 70 | JATAI/GO-JUNDIAI/SP |
+| 71 | JATAI/GO-LIMEIRA/SP |
+| 72 | JATAI/GO-RIO CLARO/SP |
+| 73 | JATAI/GO-SAO CARLOS/SP |
+| 74 | PARANAIBA/MS-AMERICANA/SP |
+| 75 | PARANAIBA/MS-ARARAQUARA/SP |
+| 76 | PARANAIBA/MS-CAMPINAS/SP |
+| 77 | PARANAIBA/MS-CATANDUVA/SP |
+| 78 | PARANAIBA/MS-FERNANDOPOLIS/SP |
+| 79 | PARANAIBA/MS-JALES/SP |
+| 80 | PARANAIBA/MS-JUNDIAI/SP |
+| 81 | PARANAIBA/MS-LIMEIRA/SP |
+| 82 | PARANAIBA/MS-RIO CLARO/SP |
+| 83 | PARANAIBA/MS-SANTA FE DO SUL/SP |
+| 84 | PARANAIBA/MS-SAO CARLOS/SP |
+| 85 | PARANAIBA/MS-SAO JOSE DO RIO PRETO/SP |
+| 86 | PARANAIBA/MS-SAO PAULO/SP |
+| 87 | PARANAIBA/MS-VOTUPORANGA/SP |
+| 88 | RIO VERDE/GO-AMERICANA/SP |
+| 89 | RIO VERDE/GO-APARECIDA DO TABOADO/MS |
+| 90 | RIO VERDE/GO-ARARAQUARA/SP |
+| 91 | RIO VERDE/GO-CASSILANDIA/MS |
+| 92 | RIO VERDE/GO-CATANDUVA/SP |
+| 93 | RIO VERDE/GO-FERNANDOPOLIS/SP |
+| 94 | RIO VERDE/GO-JALES/SP |
+| 95 | RIO VERDE/GO-JUNDIAI/SP |
+| 96 | RIO VERDE/GO-LIMEIRA/SP |
+| 97 | RIO VERDE/GO-PARANAIBA/MS |
+| 98 | RIO VERDE/GO-RIO CLARO/SP |
+| 99 | RIO VERDE/GO-SANTA FE DO SUL/SP |
+| 100 | RIO VERDE/GO-SAO CARLOS/SP |
+| 101 | RIO VERDE/GO-SAO JOSE DO RIO PRETO/SP |
+| 102 | RIO VERDE/GO-SAO PAULO/SP |
+| 103 | RIO VERDE/GO-VOTUPORANGA/SP |
+| 104 | CACU/GO-MIRASSOL/SP |
+| 105 | CASSILANDIA/MS-MIRASSOL/SP |
+| 106 | ITAJA/GO-MIRASSOL/SP |
+| 107 | ITARUMA/GO-MIRASSOL/SP |
+| 108 | JATAI/GO-MIRASSOL/SP |
+| 109 | RIO VERDE/GO-MIRASSOL/SP |

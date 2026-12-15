@@ -1,0 +1,43 @@
+---
+id: "dou:52661577"
+fonte: "dou"
+categoria: "ato"
+tipo: "Despacho"
+titulo: "DESPACHOS MEC DE 14 DE DEZEMBRO DE 2026"
+data: "2026-12-15"
+orgao: "Ministério da Educação/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=76"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52661577"
+id_materia: "24756282"
+secao: "DO1"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "76"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=76"
+---
+# Despacho — DOU 15/12/2026
+
+> **Órgão:** Ministério da Educação › Gabinete do Ministro
+
+## DESPACHOS MEC DE 14 DE DEZEMBRO DE 2026
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 00845/2026/CONJUR-MEC/CGU/AGU, de 23 de setembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 390/2026, da Câmara de Educação Superior, do Conselho Nacional de Educação, que não conheceu do recurso, por intempestividade, e, ainda que ultrapassada a preliminar, manifestou-se pela manutenção da decisão expressa na Portaria nº 177, de 6 de maio de 2024, da Secretaria de Regulação e Supervisão da Educação Superior, que indeferiu o pedido de autorização para funcionamento do curso superior de tecnologia em Gestão de Recursos Humanos, no formato a distância, que seria oferecido pela Faculdade Univr, antiga Faculdade Uniftb, com sede na Rua Largo do Glicerino Cerqueira, nº 387, Centro, no município de Tobias Barreto, no estado de Sergipe, mantida pelo Sistema Imobiliário de Sergipe Unises Ltda., CNPJ nº 58.999.117/0001-00, conforme consta do Processo nº 00732.004270/2026-72 (e-MEC nº 201610417).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 01004/2026/CONJUR-MEC/CGU/AGU, de 4 de novembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 417/2026, da Câmara de Educação Superior, do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 296, de 3 de julho de 2026, da Secretaria de Regulação e Supervisão da Educação Superior - SERES, que determinou a desativação do curso superior de Comunicação Social - Publicidade e Propaganda, bacharelado, no formato presencial, ofertado pela Faculdade do Litoral Sul Paulista - FALS, com sede na Rua Marechal Eurico Gaspar Dutra, nº 836, bairro Canto do Forte, no município de Praia Grande, no estado de São Paulo, mantida pelo Serviços Educacionais do Litoral Paulista Ltda., CNPJ nº 03.931.429/0001-90, conforme consta do Processo nº 00732.004837/2026-19 (e-MEC nº 201803432).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 01005/2026/CONJUR-MEC/CGU/AGU, de 4 de novembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 415/2026, da Câmara de Educação Superior do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 294, de 3 de julho de 2026, da Secretaria de Regulação e Supervisão da Educação Superior, que determinou a aplicação de penalidades em face do curso superior de Filosofia, licenciatura, no formato presencial, ofertado pela Faculdade Mozarteum de São Paulo - Famosp, com sede na Rua Nova dos Portugueses, nº 365, bairro Santa Terezinha, no município de São Paulo, no estado de São Paulo, mantida pela Sociedade de Ensino Superior Mozarteum, CNPJ nº 43.926.567/0001-04, conforme consta do Processo nº 00732.004841/2026-79 (e-MEC nº 201815654).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 00943/2026/CONJUR-MEC/CGU/AGU, de 19 de outubro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 419/2026, da Câmara de Educação Superior, do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 289, de 3 de julho de 2026, da Secretaria de Regulação e Supervisão da Educação Superior, que determinou a redução de vagas no curso superior de Fisioterapia, bacharelado, no formato presencial, para oitenta vagas totais anuais, ofertado pela Faculdade Paraense de Ensino - Fapen, com sede na Avenida Generalíssimo Deodoro, nº 1.152, bairro Nazaré, no município de Belém, no estado do Pará, mantida pela Assobes Ensino Superior Ltda., CNPJ nº 01.711.282/0001-06, conforme consta do Processo nº 00732.004617/2026-87 (e-MEC nº 202020433).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 00978/2026/CONJUR-MEC/CGU/AGU, de 26 de outubro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 412/2026, da Câmara de Educação Superior, do Conselho Nacional de Educação, que, em sede de reexame, reformou o Parecer CNE/CES nº 947, de 6 de dezembro de 2023, para manter a decisão expressa na Portaria nº 378, de 28 de setembro de 2023, da Secretaria de Regulação e Supervisão da Educação Superior, que autorizou o funcionamento do curso superior de Gastronomia, bacharelado, no formato presencial, com treze vagas anuais, pleiteado pela Faculdade Santo Ângelo - Fasa, com sede na Rua do Seminário, 188, bairro Vera Cruz, no município de Santo Ângelo, no estado do Rio Grande do Sul, mantida pela Faculdade Educacional Santo Ângelo Eireli, CNPJ nº 31.434.485/0001-55, conforme consta do Processo nº 00732.001912/2024-10 (e-MEC nº 202126903).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 01041/2026/CONJUR-MEC/CGU/AGU, de 13 de novembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 451/2026, da Câmara de Educação Superior do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 197, de 29 de maio de 2026, da Secretaria de Regulação e Supervisão da Educação Superior, que indeferiu o pedido de autorização para funcionamento do curso superior de Tecnologia em Logística, no formato a distância, que seria oferecido pela Faculdade Novoeste, com sede na Rua Rui Barbosa, nº 1.792, Centro, no município de Campo Grande, no estado de Mato Grosso do Sul, mantida pela Novoeste Educacional Ltda. - EPP, CNPJ nº 17.343.172/0001-60, conforme consta do Processo nº 00732.004996/2026-13 (e-MEC nº 202223174).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 01079/2026/CONJUR-MEC/CGU/AGU, de 25 de novembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 458/2026, da Câmara de Educação Superior, do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 190, de 8 de maio de 2026, da Secretaria de Regulação e Supervisão da Educação Superior, que autorizou o funcionamento do curso superior de Pedagogia, com cinquenta vagas anuais, no formato presencial, pleiteado pela Faculdade Goianira - FG, com sede na Avenida Juruena, s/n, bairro Parque Solimões, no município de Goianira, no estado de Goiás, mantida pelo Instituto Sumaré, CNPJ nº 11.924.397/0001-24, conforme consta do Processo nº 00732.004995/2026-61 (e-MEC nº 202402667).
+
+Nos termos do art. 2º da Lei nº 9.131, de 24 de novembro de 1995, e conforme os fundamentos expostos no Parecer nº 01044/2026/CONJUR-MEC/CGU/AGU, de 13 de novembro de 2026, da Consultoria Jurídica junto ao Ministério da Educação, homologo o Parecer CNE/CES nº 452/2026, da Câmara de Educação Superior do Conselho Nacional de Educação, que conheceu do recurso e, no mérito, negou-lhe provimento, para manter a decisão expressa na Portaria nº 410, de 21 de agosto de 2026, da Secretaria de Regulação e Supervisão da Educação Superior, que indeferiu o pedido de autorização para funcionamento do curso superior de Administração, bacharelado, no formato presencial, que seria oferecido pela Faculdade União Paulista de Ensino - Fupe, com sede na Rua Barão do Rio Branco, nº 864, bairro Santo Amaro, no município de São Paulo, no estado de São Paulo, mantida pela Faup - Faculdade União Paulistana Ltda. - ME, CNPJ nº 27.184.503/0001-10, conforme consta do Processo nº 00732.004994/2026-16 (e-MEC nº 202522923).
+
+LEONARDO OSVALDO BARCHINI ROSA
+
+Ministro

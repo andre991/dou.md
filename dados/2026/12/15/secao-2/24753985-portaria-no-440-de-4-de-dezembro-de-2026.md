@@ -1,0 +1,42 @@
+---
+id: "dou:52655491"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA Nº 440, DE 4 DE DEZEMBRO DE 2026"
+data: "2026-12-15"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=529&pagina=36"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52655491"
+id_materia: "24753985"
+secao: "DO2"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "36"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=529&pagina=36"
+---
+# Portaria — DOU 15/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Diretoria Colegiada
+
+## PORTARIA Nº 440, DE 4 DE DEZEMBRO DE 2026
+
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso das atribuições constantes do art. 6º, incisos IX e XIII, do Regimento Interno da ANEEL, de acordo com deliberação da Diretoria e com o que consta no Processo nº 48500.033592/2026-89, resolve:
+
+Art. 1º Alterar o item 3 do Anexo X da Portaria nº 194, de 22 de junho de 2026, publicada no D.O. de 29.06.2026, seção 2, p. 62, v. 67, nº 119, e retificada no D.O. de 06.07.2026, que passará a vigorar com a seguinte redação:
+
+Anexo X
+
+Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica - SCE
+
+|  |  |  |  |  |
+|---|---|---|---|---|
+| Nº | Cargo | Código | Titular | Substituto(a) |
+| 3 | Gerente de Outorgas de Geração de Energia Elétrica | FCE 1.13 | Paola Bembom Garcia Torres | Tatiana de Araújo Colares |
+
+Art. 2º Convalidar a atuação da servidora Tatiana de Araújo Colares como substituta da Gerente de Outorgas de Geração de Energia Elétrica em suas ausências e afastamentos legais a contar de 4/12/2026.
+
+Art. 3º Esta portaria entra em vigor na data da publicação.
+
+SANDOVAL DE ARAÚJO FEITOSA NETO

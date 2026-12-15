@@ -1,0 +1,27 @@
+---
+id: "dou:52656073"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Contrato"
+titulo: "EXTRATO DE CONTRATOS"
+data: "2026-12-15"
+orgao: "Prefeituras/Estado de Goiás/Prefeitura Municipal de Santa Rita do Araguaia/Fundo Municipal de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=213"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52656073"
+id_materia: "24751438"
+secao: "DO3"
+data_publicacao: "2026-12-15"
+edicao: "235"
+pagina: "213"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=213"
+---
+# Extrato de Contrato — DOU 15/12/2026
+
+> **Órgão:** Prefeituras › Estado de Goiás › Prefeitura Municipal de Santa Rita do Araguaia › Fundo Municipal de Saúde
+
+## EXTRATO DE CONTRATOS
+
+PREGAO ELETRONICO 030-2026.
+
+EXTRATO DE PUBLICAÇÃO DOS CONTRATOS DE N° 171/2026 com a D.R EMPREENDIMENTOS E SERVIÇOS LTDA CNPJ n.º 23.276.468/0001-09 valor de R$ 8.304,00, CONTRATO Nº 172/2026 com a L2 COMERCIO E SOLUÇÕES LTDA CNPJ n.º 54.043.075/0001-89 valor de R$ 10.320,00, CONTRATO Nº 173/2026 com a V4 COMERCIO E SERVIÇOS LTDA, CNPJ n.º 50.752.343/0001-80 valor de R$ 4.960,30, CONTRATO Nº 174/2026 PUBLITEK TI TECNOLOGIA LTDA CNPJ n.º 40.192.091/0001-valor de R$ 8.632,50,CONTRATO Nº 175/2026 MN COMERCIO DE MOVEIS E MATERIAIS DE CONSTRUÇÃO LTDA CNPJ n.º 07.730.553/0001-49 valor de R$ 7.988,00, CONTRATO DE Nº 176/2026 CENTRAL HOLDING LOGISTICA LTDA CNPJ nº 10.735.873/0001-04 valor de R$ 1.290,00, CONTRATO DE Nº 177/2026 D M R BICAS CNPJ nº 41.141.952/0001-02 valor de R$ 10.276,64, CONTRATO DE Nº178/2026 BETANIAMEDCOMERCIALEIRELI-EPP CNPJ º09.560.267/0001-08 valor de R$ 21.000,00, CONTRATO DE Nº 179/2026E TUDO BARATO COMERCIO DE ELETROELETRONICOS LTDA CNPJ nº 37.165.739/0002-44 valor de R$ 934,00, CONTRATO DE Nº 180/2026 VENTISOL DA AMAZONIA INDUSTRIA DE APARELHOS ELETRICOS LTDA CNPJ nº17.417.928/0001-79valor de R$ 15.317,52, CONTRATO DE Nº 181/2026 DISTRIBUIDORA FXO LTDA CNPJ sob nº 30.149.559/0001-49 valor de R$ 1.440,00, CONTRATO DE Nº 182/2026 EXX COMÉRCIO LTDA CNPJ nº 68.416.989/0001-52valor de R$ 5.259,80, CONTRATO DE Nº 183/2026 IMPACTO ADMINISTRAÇÃO E EFICIÊNCIA LTDA CNPJ nº 60.173.263/0001-24valor de R$ 1.882,84, CONTRATO DE Nº 184/2026 S.M.S COMERCIO DE PRODUTOS E SERVIÇOS LTDA CNPJ o n.º 05.009.647/0001-06 valor de R$ 5.220,00,REFERENTE AO PREGAO ELETRONICO 029-2026, Objeto: AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, ELETRODOMÉSTICO, MOBILIÁRIOS E MATERIAIS PERMANENTES PARA A UBS - UNIDADE BÁSICA DE SAÚDE - JOAQUIM DOS SANTOS BORGES E PSF - JÚLIO ALVES DE OLIVEIRA, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE, NO MUNICÍPIO DE SANTA RITA DO ARAGUAIA - GO. Vigência do Contrato do Dia 14/12/2026 à 14/12/2027. As cópias completas dos Contratos estão disponíveis no site: https://acessoainformacao.santaritadoaraguaia.go.gov.br/ cidadao/informacao/licitacoes_mg.
