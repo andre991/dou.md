@@ -1,0 +1,33 @@
+---
+id: "dou:52672579"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA GP Nº 329, DE 10 DE DEZEMBRO DE 2026"
+data: "2026-12-16"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 3ª Região/Presidência/Diretoria-Geral/Diretoria de Administração/Secretaria de Licitações e Contratos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=529&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52672579"
+id_materia: "24757136"
+secao: "DO2"
+data_publicacao: "2026-12-16"
+edicao: "236"
+pagina: "75"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=529&pagina=75"
+---
+# Portaria — DOU 16/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 3ª Região › Presidência › Diretoria-Geral › Diretoria de Administração › Secretaria de Licitações e Contratos
+
+## PORTARIA GP Nº 329, DE 10 DE DEZEMBRO DE 2026
+
+O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 3ª REGIÃO, no uso de suas atribuições legais e regimentais; CONSIDERANDO o disposto no art. 9º, inciso I, e no art. 10 da Lei n. 8.112, de 11 de dezembro de 1990; CONSIDERANDO o disposto no art. 1º da Lei n. 12.990, de 9 de junho de 2014, resolve:
+
+Art. 1º Nomear, em virtude de habilitação em Concurso Público, o seguinte candidato para exercer, em caráter efetivo, o cargo da Carreira Judiciária de Técnico Judiciário, Área Administrativa, Classe A, Padrão 1, do Quadro Permanente de Pessoal deste Tribunal, em vaga reservada aos candidatos negros:
+
+LINNYKER DA SILVA GONZAGA, para Belo Horizonte, em vaga decorrente da posse em cargo inacumulável de BRUNA TINOCO DE MELO, vaga 325.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+SEBASTIÃO GERALDO DE OLIVEIRA

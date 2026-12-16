@@ -1,0 +1,119 @@
+---
+id: "dou:52682660"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIAS SE/MINC DE 15 DE DEZEMBRO DE 2026"
+data: "2026-12-16"
+orgao: "Ministério da Cultura/Secretaria Executiva"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=529&pagina=12"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52682660"
+id_materia: "24761916"
+secao: "DO2"
+data_publicacao: "2026-12-16"
+edicao: "236"
+pagina: "12"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=529&pagina=12"
+---
+# Portaria — DOU 16/12/2026
+
+> **Órgão:** Ministério da Cultura › Secretaria Executiva
+
+## PORTARIAS SE/MINC DE 15 DE DEZEMBRO DE 2026
+
+O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA CULTURA, no uso de suas atribuições e tendo em vista o disposto no art. 38 da Lei nº 8.112, de 11 de dezembro de 1990, e no Decreto nº 11.336, de 1º de janeiro de 2023, bem como na delegação de competência prevista na Portaria MinC nº 185, de 26 de fevereiro de 2025, resolve:
+
+Nº 263 - Designar LINDALVA RIBEIRO DE SENA, matrícula Siape nº 1152338, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Controle Interno da Assessoria Especial de Controle Interno do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 264 - Designar JÚLIO CÉSAR WINCKLER JASKULSKI, matrícula Siape nº 1560366, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Ouvidoria da Ouvidoria do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 265 - Designar NATÁLIA DE CASTRO SOARES, matrícula Siape nº 2342187, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Estruturação de Projetos de Ensino da Diretoria de Preservação e Difusão Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 266 - Designar ROSIANE DA FONSECA, matrícula Siape nº 0222359, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Apoio à Produção e Preservação Audiovisual da Coordenação-Geral do Centro Técnico do Audiovisual da Diretoria de Formação e Inovação Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 267 - Designar BEATRIZ SOUZA VILELA, matrícula Siape nº 2232361, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Suporte e Gestão de Acervos da Coordenação de Gestão e Contratos da Cinemateca Brasileira da Coordenação-Geral de Políticas para Preservação Audiovisual da Diretoria de Preservação e Difusão Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 268 - Designar LUÍSA RAMOS CAETANO, matrícula Siape nº 1769397, para exercer o encargo de substituta eventual do cargo de Chefe de Divisão, código CCE 1.07, da Divisão de Promoção da Rede Cineclubista e Educação da Coordenação de Políticas para Cineclubismo, Educação e Festivais da Coordenação-Geral de Políticas para Difusão e Internacionalização Audiovisual da Diretoria de Preservação e Difusão Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 269 - Designar LUCIANA PIRES DE SÁ REQUIÃO, matrícula Siape nº 1544977, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Programas de Qualificação da Coordenação de Capacitação e Qualificação Profissional da Coordenação-Geral de Formação e Qualificação para o Mundo do Trabalho em Cultura e Economia Criativa da Diretoria de Políticas para Trabalhadores da Cultura e da Economia Criativa da Secretaria de Economia Criativa do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 270 - Designar JAQUELINE SILVA CAMPOS MAGALHÃES, matrícula Siape nº 1850798, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão do Programa de Cultura do Trabalhador da Coordenação do Programa de Cultura do Trabalhador da Coordenação-Geral de Direitos e Programas para Trabalhadores da Cultura e da Economia Criativa da Diretoria de Políticas para Trabalhadores da Cultura e da Economia Criativa da Secretaria de Economia Criativa do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 271 - Designar RODRIGO SABOYA PEREIRA GUIMARÃES, matrícula Siape nº 1530229, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Apoio Técnico da Coordenação de Capacitação e Qualificação Profissional da Coordenação-Geral de Formação e Qualificação para o Mundo do Trabalho em Cultura e Economia Criativa da Diretoria de Políticas para Trabalhadores da Cultura e da Economia Criativa da Secretaria de Economia Criativa do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 272 - Designar LUANNA DE SOUZA RIBEIRO, matrícula Siape nº 1844480, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Competitividade e Promoção Comercial da Coordenação de Empreendedorismo e Inovação da Coordenação-Geral de Estratégia Produtiva da Diretoria de Desenvolvimento da Economia Criativa da Secretaria de Economia Criativa do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 273 - Designar VÂNIA LINHARES SANTOS, matrícula Siape nº 1922897, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Planos Internos da Coordenação-Geral de Planejamento Estratégico da Subsecretaria de Gestão Estratégica da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 274 - Designar NATÁLIA CRISTINA RAMOS DOS SANTOS, matrícula Siape nº 1743714, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Protocolo da Coordenação de Documentação e Informação da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 275 - Designar DENISE SANTOS AGUIAR DE SÁ, matrícula Siape nº 1092679, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Planejamento e Cadastro da Cultura Viva da Coordenação de Planejamento e Sistemas da Cultura Viva da Coordenação-Geral de Articulação da Cultura Viva da Diretoria da Política Nacional de Cultura Viva da Secretaria de Cidadania e Diversidade Cultural do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 276 - Designar DENISE SANTOS AGUIAR DE SÁ, matrícula Siape nº 1092679, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Articulação da Cultura Viva da Coordenação de Promoção das Culturas Indígenas da Coordenação-Geral de Articulação da Cultura Viva da Diretoria da Política Nacional de Cultura Viva da Secretaria de Cidadania e Diversidade Cultural do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 277 - Designar NATHALY ALMEIDA LEAL SILVA, matrícula Siape nº 1479691, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Formalização das Parcerias da Coordenação de Promoção da Diversidade Cultural da Coordenação-Geral de Cidadania e Direitos Culturais da Diretoria de Promoção da Diversidade Cultural da Secretaria de Cidadania e Diversidade Cultural do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 278 - Designar NATHALY ALMEIDA LEAL SILVA, matrícula Siape nº 1479691, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Normas e Orientações da Coordenação-Geral de Parcerias da Diversidade Cultural da Diretoria de Promoção da Diversidade Cultural da Secretaria de Cidadania e Diversidade Cultural do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 279 - Designar NATHALY ALMEIDA LEAL SILVA, matrícula Siape nº 1479691, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Acompanhamento das Parcerias da Coordenação de Formalização e Acompanhamento das Parcerias da Coordenação-Geral de Cidadania e Direitos Culturais da Diretoria de Promoção da Diversidade Cultural da Secretaria de Cidadania e Diversidade Cultural do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 280 - Designar VICTOR GUILHERME MOTA JOSINO, matrícula Siape nº 1377636, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Literatura da Coordenação de Literatura da Coordenação-Geral de Livro e Literatura da Diretoria de Livro, Leitura, Literatura e Bibliotecas da Secretaria de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 281 - Designar MIGUEL NARDI CORAL, matrícula Siape nº 4354570, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Políticas Culturais e Territórios Educativos da Coordenação de Políticas Culturais e Territórios Educativos da Coordenação-Geral de Articulação de Políticas de Cultura e Educação da Diretoria de Educação e Formação Artística da Secretaria de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 282 - Designar MIGUEL NARDI CORAL, matrícula Siape nº 4354570, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Acessibilidade Cultural da Coordenação de Acessibilidade Cultural da Coordenação-Geral de Articulação de Políticas de Cultura e Educação da Diretoria de Educação e Formação Artística da Secretaria de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 283 - Designar GABRIEL ALBUQUERQUE DE OLIVEIRA, matrícula Siape nº 1490622, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Redes Formativas em Arte e Cultura da Coordenação de Redes Formativas em Arte e Cultura da Coordenação-Geral de Formação Artística e Cultural da Diretoria de Educação e Formação Artística da Secretaria de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 284 - Designar GABRIEL ALBUQUERQUE DE OLIVEIRA, matrícula Siape nº 1490622, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Formação Técnica e Profissional em Cultura da Coordenação de Formação Técnica e Profissional em Cultura da Coordenação-Geral de Formação Artística e Cultural da Diretoria de Educação e Formação Artística da Secretaria de Formação Artística e Cultural, Livro e Leitura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 285 - Designar LORRANYE NOGUEIRA DE SOUZA, matrícula Siape nº 1514630, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Governança Interna e Transparência da Coordenação de Governança Interna e Transparência da Coordenação-Geral da Secretaria-Executiva da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 286 - Designar LORETA VAZ DE FREITAS VIEIRA, matrícula Siape nº 1811949, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Informação Contábil da Coordenação de Contabilidade da Coordenação-Geral de Contabilidade e Custos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 287 - Designar FRANCISCO SAMUEL PINHEIRO SALES, matrícula Siape nº 1893068, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Análise, Ajustes e Repactuações da Coordenação de Contratos Administrativos da Coordenação-Geral de Licitações e Contratos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 288 - Designar GUILHERME RODRIGUES VEIGA, matrícula Siape nº 1531214, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Patrimônio da Coordenação de Administração de Material e Patrimônio da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 289 - Designar WITALLES MARTINS DA SILVA, matrícula Siape nº 1096123, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Execução Financeira da Coordenação de Execução Financeira da Coordenação-Geral de Execução Orçamentária e Financeira da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 290 - Designar FLAVIA DE SOUZA, matrícula Siape nº 1479844, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Serviços Gerais da Coordenação de Administração de Material e Patrimônio da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 291 - Designar EDUARDO DE SOUZA E ALBUQUERQUE BARBOSA, matrícula Siape Nº 3431294, para exercer o encargo de substituto eventual do cargo de Chefe de Divisão, código CCE 1.07, da Divisão de Prestação de Contas da Coordenação de Diárias e Passagens da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 292 - Designar PEDRO VITOR SILVA DE SOUZA, matrícula Siape Nº 3512756, para exercer o encargo de substituto eventual do cargo de Chefe de Divisão, código CCE 1.07, da Divisão de Diárias e Passagens da Coordenação de Diárias e Passagens da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 293 - Designar VITÓRIA OLIVEIRA DA SILVA FERREIRA, matrícula Siape nº 1915907, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Serviços Prediais da Coordenação de Administração de Material e Patrimônio da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 294 - Designar MOACIR WILSON DE SÁ FERREIRA FILHO, matrícula Siape nº 2045462, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Engenharia e Arquitetura da Coordenação de Infraestrutura e Manutenção Predial da Coordenação-Geral de Recursos Logísticos da Subsecretaria de Gestão Interna da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 295 - Designar MARIA APARECIDA GOMES, matrícula Siape nº 1820425, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Redes e Conectividade da Coordenação de Infraestrutura Tecnológica da Coordenação-Geral de Infraestrutura de Tecnologias da Subsecretaria de Tecnologia da Informação e Inovação da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 296 - Designar PEDRO HENRIQUE NEVES DA SILVA, matrícula Siape nº 1312941, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Manutenção de Sistemas da Coordenação de Sistemas da Coordenação-Geral de Soluções Digitais e Informações da Subsecretaria de Tecnologia da Informação e Inovação da Secretaria-Executiva do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 297 - Designar GEOMARA PEREIRA MORENO DO NASCIMENTO, matrícula Siape nº 1506420, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Apoio Técnico de Negociação da Coordenação-Geral de Negociação e Acompanhamento Internacional da Diretoria de Regulação de Direitos Autoriais da Secretaria de Direitos Autorais e Intelectuais do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 298 - Designar EVERALDO DE FRANÇA, matrícula Siape nº 2183398, para exercer o encargo de substituto eventual do cargo de Chefe de Divisão, código CCE 1.07, da Divisão de Apoio Técnico de Regulação da Coordenação-Geral de Regulação de Direitos Autorais da Diretoria de Regulação de Direitos Autoriais da Secretaria de Direitos Autorais e Intelectuais do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 299 - Designar PAULA DE LIMA VIEIRA SOUSA, matrícula Siape nº 2114888, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Apoio Técnico de Habilitação da Coordenação-Geral de Habilitação da Diretoria de Gestão Coletiva de Direitos Autorais da Secretaria de Direitos Autoriais e Intelectuais do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 300 - Designar TAYLISI DE SOUZA CORREA LEITE, matrícula Siape nº 2378737, para exercer o encargo de substituta eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Apoio aos Escritórios Estaduais da Coordenação de Apoio aos Escritórios Estaduais da Coordenação-Geral dos Escritórios Estaduais da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 301 - Designar JEANNI ALVES NUNES MONTEIRO, matrícula Siape nº 1199255, para exercer o encargo de substituta eventual da função de Chefe de Divisão Estadual, código FCE 1.07, da Divisão de Apoio da Coordenação do Escritório Estadual da Bahia da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 302 - Designar BRUNO LEONARDO DA SILVA CASTRO, matrícula Siape nº 1794628, para exercer o encargo de substituto eventual do cargo de Chefe de Divisão Estadual, código CCE 1.07, da Divisão de Apoio da Coordenação do Escritório Estadual do Ceará da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 303 - Designar ANA CAROLINA GOMES DA SILVA, matrícula Siape nº 2242578, para exercer o encargo de substituta eventual da função de Chefe de Divisão Estadual, código FCE 1.07, da Divisão de Apoio da Coordenação do Escritório Estadual do Maranhão da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 304 - Designar ANDREIA SOLANGE BOS, matrícula Siape nº 1889396, para exercer o encargo de substituta eventual do cargo de Chefe de Divisão Estadual, código CCE 1.07, da Divisão de Apoio da Coordenação do Escritório Estadual do Rio Grande do Sul da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo.
+
+Nº 305 - Designar PRISCILA APPELLA, matrícula Siape nº 1008731, para exercer o encargo de substituta eventual da função de Chefe de Divisão Estadual, código FCE 1.07, da Divisão de Apoio da Coordenação do Escritório Estadual de Santa Catarina da Diretoria de Articulação e Governança da Secretaria de Articulação Federativa e Comitês de Cultura do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 306 - Designar JOSÉ ROBERTO DE OLIVEIRA, matrícula Siape nº 0436402, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Formalização de Projetos e Parcerias da Coordenação de Transferências Voluntárias da Coordenação-Geral de Formação e Fomento da Diretoria de Formação e Inovação Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 307 - Designar IRVING PINHEIRO BARBOSA E SILVA, matrícula Siape nº 2086939, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Monitoramento e Avaliação da Coordenação de Formação Audiovisual da Coordenação-Geral de Formação e Fomento da Diretoria de Formação e Inovação Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+Nº 308 - Designar CÍCERO VICENTE DA SILVA, matrícula Siape nº 0225070, para exercer o encargo de substituto eventual da função de Chefe de Divisão, código FCE 1.07, da Divisão de Planejamento e Administração da Coordenação-Geral do Centro Técnico do Audiovisual da Diretoria de Formação e Inovação Audiovisual da Secretaria do Audiovisual do Ministério da Cultura, nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância da função.
+
+MÁRCIO TAVARES DOS SANTOS
