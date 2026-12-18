@@ -317,9 +317,9 @@ ano,mes,secao,arquivo,url,bytes,mapeado_em,status,materias,falhas,migrado_em,rel
 2026,11,DO2,2026-11-06-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-06&dl=2026-11-06-DO2.zip,985482,2026-12-09T02:21:26Z,migrado,748,0,2026-12-17T20:16:41Z,dou-2026-11
 2026,11,DO2,2026-11-09-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-09&dl=2026-11-09-DO2.zip,1075849,2026-12-09T02:21:26Z,migrado,821,0,2026-12-17T20:16:45Z,dou-2026-11
 2026,11,DO2,2026-11-10-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-10&dl=2026-11-10-DO2.zip,1078549,2026-12-09T02:21:26Z,migrado,817,0,2026-12-17T20:16:49Z,dou-2026-11
-2026,11,DO2,2026-11-11-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-11&dl=2026-11-11-DO2.zip,,2026-12-09T02:21:26Z,falha,712,0,2026-12-16T22:54:11Z,dou-2026-11
-2026,11,DO2,2026-11-12-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-12&dl=2026-11-12-DO2.zip,,2026-12-09T02:21:26Z,falha,619,0,2026-12-16T22:54:14Z,dou-2026-11
-2026,11,DO2,2026-11-13-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-13&dl=2026-11-13-DO2.zip,,2026-12-09T02:21:26Z,falha,599,0,2026-12-16T22:54:18Z,dou-2026-11
+2026,11,DO2,2026-11-11-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-11&dl=2026-11-11-DO2.zip,945253,2026-12-09T02:21:26Z,migrado,712,0,2026-12-18T17:48:08Z,dou-2026-11
+2026,11,DO2,2026-11-12-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-12&dl=2026-11-12-DO2.zip,785614,2026-12-09T02:21:26Z,migrado,619,0,2026-12-18T17:48:05Z,dou-2026-11
+2026,11,DO2,2026-11-13-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-13&dl=2026-11-13-DO2.zip,780721,2026-12-09T02:21:26Z,migrado,599,0,2026-12-18T17:48:01Z,dou-2026-11
 2026,11,DO2,2026-11-16-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-16&dl=2026-11-16-DO2.zip,928571,2026-12-09T02:21:26Z,migrado,715,0,2026-12-18T00:53:28Z,dou-2026-11
 2026,11,DO2,2026-11-17-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-17&dl=2026-11-17-DO2.zip,774182,2026-12-09T02:21:26Z,migrado,596,0,2026-12-18T00:53:23Z,dou-2026-11
 2026,11,DO2,2026-11-18-DO2.zip,https://inlabs.in.gov.br/index.php?p=2026-11-18&dl=2026-11-18-DO2.zip,903291,2026-12-09T02:21:26Z,migrado,669,0,2026-12-18T00:53:20Z,dou-2026-11
