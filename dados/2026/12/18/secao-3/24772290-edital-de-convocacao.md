@@ -1,0 +1,31 @@
+---
+id: "dou:52728778"
+fonte: "dou"
+categoria: "ato"
+tipo: "Edital"
+titulo: "EDITAL DE CONVOCAÇÃO"
+data: "2026-12-18"
+orgao: "Ineditoriais/Sindicatos/Sindicato dos Trabalhadores em Estabelecimentos de Serviços de Saúde de Florianópolis"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=691"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52728778"
+id_materia: "24772290"
+secao: "DO3"
+data_publicacao: "2026-12-18"
+edicao: "238"
+pagina: "691"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=691"
+---
+# Edital — DOU 18/12/2026
+
+> **Órgão:** Ineditoriais › Sindicatos › Sindicato dos Trabalhadores em Estabelecimentos de Serviços de Saúde de Florianópolis
+
+## EDITAL DE CONVOCAÇÃO
+
+## ASSEMBLEIA GERAL EXTRAORDINÁRIA DE ALTERAÇÃO ESTATUTÁRIA PRECEDIDA DO CONGRESSO SINDICAL
+
+A Presidente do Sindicato dos Trabalhadores em Estabelecimentos de Serviços de Saúde de Florianópolis - SINDSAÚDE/SC, CNPJ nº 83.932.020/0001-28, Edileuza Garcia Fortuna, com fundamento nos arts. 15, 21 e 118 do estatuto, no Regimento do 2º Congresso, aprovado pela Assembleia Geral de 8 de dezembro de 2026, e no art. 4º da Portaria MTE nº 3.472/2023, CONVOCA os membros da categoria para a Assembleia Geral Extraordinária de alteração estatutária, precedida do Congresso Sindical (1ª etapa do 2º Congresso do SINDSAÚDE/SC), a realizar-se em 13 de janeiro de 2027 (quarta-feira), na Sede do SindSaúde - Rua Frei Evaristo, 77 - Centro - Florianópolis/SC - 88.015-410, de forma exclusivamente presencial, nos seguintes horários: Congresso Sindical, às 9 (nove) horas, com delegados eleitos por local de trabalho; Assembleia Geral Extraordinária, em primeira convocação às 16 (dezesseis) horas, com a presença da metade mais um dos associados, e em segunda convocação às 16h30 (dezesseis horas e trinta minutos), com qualquer número de presentes (art. 23 do estatuto). ORDEM DO DIA. Congresso Sindical: apreciação, emendas e aprovação da reforma do estatuto (art. 118 do estatuto). Assembleia Geral Extraordinária: aprovação, sem emendas, da alteração estatutária aprovada pelo Congresso, compreendendo a denominação, as categorias representadas e as bases territoriais e os demais dispositivos do estatuto objeto de proposta ou de emenda, conforme segue. DENOMINAÇÃO ATUAL: Sindicato dos Trabalhadores em Estabelecimentos de Serviços de Saúde de Florianópolis - SINDSAÚDE/SC. CATEGORIA ATUAL: Profissionais de Enfermagem, Técnicos, Duchistas, Massagistas, e Empregados da Área Meio em Estabelecimentos de Serviços de Saúde, Público e Privado (ressalvado o duplo enquadramento dos que também sejam "Enfermeiros"), e de Hospitais, Sanatórios, Maternidades, Pedicuros, Casas de Repouso, Estética e Emagrecimento, Ambulatórios, Clínicas, Policlínicas, Laboratórios de Patologia, de Análises Clínicas e de Manipulação, Serviços de Radiologia, de Radioterapia, de Quimioterapia do Câncer, de Anestesia, de Endoscopia, de Infectologia, de Fisioterapia e Reabilitação, de Medicina Esportiva, de Medicina do Trabalho, Medicina Intensiva, de Neurofisiologia, de Fonoaudiologia, Clínicas Geriátricas e Gerontologia, Centros e Postos de Saúde, Centros Médicos, Clínicas de Prótese, Auxiliares e Técnicos de Serviços Paramédicos, de Radiologia de Imagem em Geral, de Cobaltoterapia, de Eletroencefalografia, de Eletrocardiografia, de Hemoterapia (inclusive Exames Gráficos e Computadorizados), Atendentes e Auxiliares de Serviços Médicos Burocratas/Administrativos e Atendentes de Consultórios Médicos e Odontológicos, e Protéticos, Empresas de Medicina de Grupos, Cooperativas de Serviços Médicos, Associações de Saúde Privada, e demais Profissionais Vinculados por Contrato de Trabalho, bem como os Trabalhadores que são contratados por interposta pessoa e prestam serviços nas Empresas da Categoria Preponderante, inclusive Instituições e/ou Entidades Hospitalares de Saúde, Beneficentes, Filantrópicas, Religiosas de Iniciativa Privada e Trabalhadores do Serviço Público Estadual da Saúde; exceto a categoria dos Trabalhadores celetistas em empresas públicas de serviços hospitalares, no Estado de Santa Catarina. BASE TERRITORIAL ATUAL: Municípios de Águas Mornas, Alfredo Wagner, Angelina, Anitápolis, Antônio Carlos, Biguaçu, Florianópolis, Garopaba, Governador Celso Ramos, Leoberto Leal, Major Gercino, Palhoça, Paulo Lopes, Rancho Queimado, Santo Amaro da Imperatriz, São Bonifácio, São José e São Pedro de Alcântara. DENOMINAÇÃO PRETENDIDA: Sindicato dos Trabalhadores em Estabelecimentos de Serviços de Saúde Privados da Grande Florianópolis e dos Servidores Públicos Estaduais da Saúde de Santa Catarina - SINDSAÚDE/SC. CATEGORIAS E BASES TERRITORIAIS PRETENDIDAS: I - empregados em estabelecimentos de serviços de saúde privados, qualquer que seja a função exercida, ressalvadas as categorias profissionais diferenciadas, com base territorial nos Municípios de Águas Mornas, Alfredo Wagner, Angelina, Anitápolis, Antônio Carlos, Biguaçu, Florianópolis, Garopaba, Governador Celso Ramos, Leoberto Leal, Major Gercino, Palhoça, Paulo Lopes, Rancho Queimado, Santo Amaro da Imperatriz, São Bonifácio, São José e São Pedro de Alcântara; II - servidores públicos estaduais da saúde, ativos e inativos, vinculados à Secretaria de Estado da Saúde de Santa Catarina e a seus órgãos e unidades, qualquer que seja o cargo ou a função exercida, com base territorial no Estado de Santa Catarina, excetuados os empregados celetistas de empresas públicas de serviços hospitalares. PRAZOS. Plenárias presenciais de eleição de delegados por local de trabalho: de 16 a 23 de dezembro de 2026. Credenciamento: no local, das 8 às 9 horas (Congresso) e a partir das 15 horas (Assembleia), com listas de presença contendo nome, CPF e assinatura. Emendas ao anteprojeto: até as 18 horas de 10 de janeiro de 2027, por secretaria@sindsaudesc.com.br, vedada a alteração da denominação, das categorias e das bases acima descritas. O anteprojeto de reforma do estatuto, o Regimento e as Instruções Complementares, com as demais regras de participação, estão disponíveis na sede do sindicato e em www.sindsaudesc.com.br.
+
+Florianópolis-SC, 16 de dezembro de 2026.
+
+Edileuza Garcia Fortuna

@@ -1,0 +1,37 @@
+---
+id: "dou:52705748"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato"
+titulo: "EXTRATOS DE TERMOS ADITIVOS"
+data: "2026-12-17"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Jacareacanga"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=530&pagina=285"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52705748"
+id_materia: "24764251"
+secao: "DO3"
+data_publicacao: "2026-12-17"
+edicao: "237"
+pagina: "285"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=530&pagina=285"
+---
+# Extrato — DOU 17/12/2026
+
+> **Órgão:** Prefeituras › Estado do Pará › Prefeitura Municipal de Jacareacanga
+
+## EXTRATOS DE TERMOS ADITIVOS
+
+1º TERMO ADITIVO AO CONTRATO Nº 735/2025. Processo Administrativo nº 5.939/2025 - Pregão Eletrônico nº PE/2025.035, Objeto: Prorrogação do prazo de vigência do Contrato nº 735/2025, que tem por objeto o fornecimento de materiais odontológicos diversos para suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 735/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: D M C MESSIAS LTDA, inscrita no CNPJ/MF sob o nº 17.992.985/0001-81, no valor do saldo remanescente de R$ 779.274,81 (setecentos e setenta e nove mil duzentos e setenta e quatro reais e oitenta e um centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 736/2025. Processo Administrativo nº 5.939/2025 - Pregão Eletrônico nº PE/2025.035, Objeto: Prorrogação do prazo de vigência do Contrato nº 736/2025, que tem por objeto fornecimento de materiais odontológicos diversos para suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 736/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: PARAMED DISTRIBUIDORA DE MEDICAMENTOS LTDA, inscrita no CNPJ/MF sob o nº 16.647.278/0001-95, no valor do saldo remanescente de R$ 478.415,08 (quatrocentos e setenta e oito mil quatrocentos e quinze reais e oito centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 737/2025. Processo Administrativo nº 5.938/2025 - Pregão Eletrônico nº PE/2025.034, Objeto: Prorrogação do prazo de vigência do Contrato nº 737/2025, que tem por objeto fornecimento de medicamentos diversos, destinados a suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 737/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: D M C MESSIAS LTDA, inscrita no CNPJ/MF sob o nº 17.992.985/0001-81, no valor do saldo remanescente de R$ 4.015.258,41 (quatro milhões e quinze mil e duzentos e cinquenta e oito reais e quarenta e um centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 738/2025. Processo Administrativo nº 5.938/2025 - Pregão Eletrônico nº PE/2025.034, Objeto: Prorrogação do prazo de vigência do Contrato nº 738/2025, que tem por objeto fornecimento de medicamentos diversos, destinados a suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 738/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: PARAMED DISTRIBUIDORA DE MEDICAMENTOS LTDA, inscrita no CNPJ/MF sob o nº 16.647.278/0001-95, no valor do saldo remanescente de R$ 2.172.500,77 (dois milhões cento e setenta e dois mil e quinhentos reais e setenta e sete centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 739/2025. Processo Administrativo nº 5.940/2025 - Pregão Eletrônico nº PE/2025.036, Objeto: Prorrogação do prazo de vigência do Contrato nº 739/2025, que tem por objeto fornecimento de materiais médico-hospitalares, para suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 739/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: D M C MESSIAS LTDA, inscrita no CNPJ/MF sob o nº 17.992.985/0001-81, no valor do saldo remanescente de R$ 2.792.581,91 (dois milhões setecentos e noventa e dois mil quinhentos e oitenta e um reais e noventa e um centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 740/2025. Processo Administrativo nº 5.940/2025 - Pregão Eletrônico nº PE/2025.036, Objeto: Prorrogação do prazo de vigência do Contrato nº 740/2025, que tem por objeto fornecimento de materiais médico-hospitalares, para suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 740/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: PARAMED DISTRIBUIDORA DE MEDICAMENTOS LTDA, inscrita no CNPJ/MF sob o nº 16.647.278/0001-95, no valor do saldo remanescente de R$ 584.159,68 (quinhentos e oitenta e quatro mil cento e cinquenta e nove reais e sessenta e oito centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.
+
+1º TERMO ADITIVO AO CONTRATO Nº 742/2025. Processo Administrativo nº 5.940/2025 - Pregão Eletrônico nº PE/2025.036, Objeto: Prorrogação do prazo de vigência do Contrato nº 742/2025, que tem por objeto fornecimento de materiais médico-hospitalares, para suprir as necessidades da Secretaria Municipal de Saúde do Município de Jacareacanga/PA, visando exclusivamente à execução/utilização do saldo remanescente do contrato originário, sem acréscimo de valor ou alteração dos quantitativos inicialmente pactuados. Termo Aditivo ao Contrato nº 742/2025: Contratante: Fundo Municipal de Saúde de Jacareacanga, CNPJ/MF nº 11.462.638/0001-60. Contratada: CUIDAR MED PRODUTOS PARA SAÚDE LTDA, inscrita no CNPJ/MF sob o nº 24.554.033/0001-41, no valor do saldo remanescente de R$ 1.012.851,05 (um milhão e doze mil e oitocentos e cinquenta e um reais e cinco centavos), ass: 26/11/2026. Vigência: 26/11/2026 a 26/11/2027. Fundamento legal: art. 107 da Lei nº 14.133/2021.

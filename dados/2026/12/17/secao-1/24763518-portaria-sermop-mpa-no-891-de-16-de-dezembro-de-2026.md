@@ -1,0 +1,37 @@
+---
+id: "dou:52696770"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 891, DE 16 DE DEZEMBRO DE 2026"
+data: "2026-12-17"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca ANA CARLA IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº CE-0001399-9, na modalidade de permissionamento com método de covos ou manzuá, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca ANA CARLA IV, na modalidade de permissionamento de covos ou manzuá."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=515&pagina=144"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52696770"
+id_materia: "24763518"
+secao: "DO1"
+data_publicacao: "2026-12-17"
+edicao: "237"
+pagina: "144"
+ementa: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca ANA CARLA IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº CE-0001399-9, na modalidade de permissionamento com método de covos ou manzuá, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca ANA CARLA IV, na modalidade de permissionamento de covos ou manzuá."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=515&pagina=144"
+---
+# Portaria — DOU 17/12/2026
+
+> **Órgão:** Ministério da Pesca e Aquicultura › Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura
+
+## PORTARIA SERMOP/MPA Nº 891, DE 16 DE DEZEMBRO DE 2026
+
+Cancela, a pedido, a Autorização de Pesca da embarcação de pesca ANA CARLA IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº CE-0001399-9, na modalidade de permissionamento com método de covos ou manzuá, e concede, em conversão de modalidade, a Autorização de Pesca para embarcação de pesca ANA CARLA IV, na modalidade de permissionamento de covos ou manzuá.
+
+A SECRETÁRIA NACIONAL DE REGISTRO, MONITORAMENTO E PESQUISA DA PESCA E AQUICULTURA DO MINISTÉRIO DA PESCA E AQUICULTURA, no uso das atribuições que lhe confere o Decreto nº 11.624, de 1º de agosto de 2023, na Portaria nº 43, de 27 de abril de 2023 do Ministério da Pesca e Aquicultura, considerando o disposto na Instrução Normativa 03, de 12 de maio de 2004 da Secretaria Especial de Aquicultura e Pesca da Presidência da República, na Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério da Pesca e Aquicultura e do Ministério do Meio Ambiente, e o que consta no processo 00356.001888/2005-91, resolve:
+
+Art. 1º Cancelar, a pedido, a Autorização de Pesca da embarcação de pesca ANA CARLA IV, de propriedade da Sra. KATIANA PEREIRA DE OLIVEIRA, inscrita no Registro Geral da Atividade Pesqueira sob o nº CE-0001399-9 e na Autoridade Marítima pelo Título de Inscrição de Embarcação sob o nº 162-000719-3, que autorizava a embarcação de pesca a operar na modalidade de permissionamento com método de covos ou manzuá, para captura das espécies-alvo: Lagosta verde (Panulirus laevicauda), Lagosta vermelha (Panulirus argus), com área de operação no Zona Econômica Exclusiva - Norte/Nordeste/Sudeste (do Amapá ao Espírito Santo), Mar Territorial - Norte/Nordeste/Sudeste (do Amapá ao Espírito Santo), código do Sistema Informatizado do Registro Geral da Atividade Pesqueira sob o nº 5.01.001, que corresponde ao item 5.1, do Anexo V, da Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério de Pesca e Aquicultura e do Ministério do Meio Ambiente.
+
+Art. 2º Conceder, em conversão de modalidade, a Autorização de Pesca para a embarcação de pesca PEDRO IGO, de propriedade do Sr. ADRIANO CAMARA FIGUEIREDO, para operar na modalidade de permissionamento com método de covos ou manzuá, espécies-alvo: Lagosta verde (Panulirus laevicauda), Lagosta vermelha (Panulirus argus), com área de operação no Zona Econômica Exclusiva - Norte/Nordeste/Sudeste (do Amapá ao Espírito Santo), Mar Territorial - Norte/Nordeste/Sudeste (do Amapá ao Espírito Santo), código do Sistema Informatizado do Registro Geral da Atividade Pesqueira sob o nº 5.01.003, que corresponde ao item 5.2, do Anexo V, da Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério de Pesca e Aquicultura e do Ministério do Meio Ambiente.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+CAROLINA RODRIGUES DA COSTA DORIA

@@ -1,0 +1,31 @@
+---
+id: "dou:52723161"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA  Nº 231, DE 16 DE DEZEMBRO DE 2026"
+data: "2026-12-18"
+orgao: "Poder Judiciário/Tribunal Regional do Trabalho da 10ª Região/Presidência"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=529&pagina=82"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52723161"
+id_materia: "24770981"
+secao: "DO2"
+data_publicacao: "2026-12-18"
+edicao: "238"
+pagina: "82"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=529&pagina=82"
+---
+# Portaria — DOU 18/12/2026
+
+> **Órgão:** Poder Judiciário › Tribunal Regional do Trabalho da 10ª Região › Presidência
+
+## PORTARIA Nº 231, DE 16 DE DEZEMBRO DE 2026
+
+O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA DÉCIMA REGIÃO, no uso de suas atribuições legais e regimentais,
+
+Considerando o contido no Processo Administrativo SEI nº 0012715-24.2026.5.10.8000, resolve:
+
+DECLARAR A VACÂNCIA do cargo efetivo de Analista Judiciário, Classe "A", Padrão 1, Área Apoio Especializado, Especialidade Tecnologia da Informação, do Quadro de Pessoal Permanente deste Tribunal, ocupado pelo servidor GUILHERME AUGUSTO LEITE ALVES, em decorrência de posse em outro cargo inacumulável, nos termos do artigo 33, inciso VIII, da Lei nº 8.112/90, com efeitos a contar de 2/12/2026.
+
+Des. JOSÉ LEONE CORDEIRO LEITE

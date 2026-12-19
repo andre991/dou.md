@@ -1,0 +1,31 @@
+---
+id: "dou:52728622"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA Nº 2.278, DE 16 DE DEZEMBRO DE 2026"
+data: "2026-12-18"
+orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia Farroupilha"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=529&pagina=18"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52728622"
+id_materia: "24772521"
+secao: "DO2"
+data_publicacao: "2026-12-18"
+edicao: "238"
+pagina: "18"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=529&pagina=18"
+---
+# Portaria — DOU 18/12/2026
+
+> **Órgão:** Ministério da Educação › Instituto Federal de Educação, Ciência e Tecnologia Farroupilha
+
+## PORTARIA Nº 2.278, DE 16 DE DEZEMBRO DE 2026
+
+A REITORA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA FARROUPILHA, nomeada pelo Decreto Presidencial de 29 de janeiro de 2021, publicado no Diário Oficial da União de 1º de fevereiro de 2021, e reconduzida pelo Decreto Presidencial de 30 de janeiro de 2025, publicado no Diário Oficial da União de 31 de janeiro de 2025, no uso da atribuição que lhe confere o art. 13 da Resolução Consup nº 186, de 28 de novembro de 2014, e as demais atribuições legais, nos termos do processo nº 23789.004786/2026-67, resolve:
+
+Art. 1º O servidor Carmo Henrique Kamphorst, matrícula Siape nº 3095946 , ocupante do cargo de Professor do Ensino Básico, Técnico e Tecnológico, fica nomeado para o cargo de Diretor de Ensino, Código da Função CD-03, do Instituto Federal de Educação, Ciência e Tecnologia Farroupilha - Campus Frederico Westphalen.
+
+Art. 2º Esta Portaria entra em vigor em 18 de janeiro de 2027.
+
+NIDIA HERINGER

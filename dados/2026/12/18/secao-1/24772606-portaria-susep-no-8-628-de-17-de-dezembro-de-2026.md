@@ -1,0 +1,44 @@
+---
+id: "dou:52728538"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA SUSEP nº 8.628, de 17 de dezembro de 2026"
+data: "2026-12-18"
+orgao: "Ministério da Fazenda/Superintendência de Seguros Privados"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52728538"
+id_materia: "24772606"
+secao: "DO1"
+data_publicacao: "2026-12-18"
+edicao: "238"
+pagina: "212"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=212"
+---
+# Portaria — DOU 18/12/2026
+
+> **Órgão:** Ministério da Fazenda › Superintendência de Seguros Privados
+
+## PORTARIA SUSEP nº 8.628, de 17 de dezembro de 2026
+
+O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe conferem os incisos I e X do artigo 48 do Regimento Interno, anexo à Resolução CNSP nº 490, de 2026, e considerando o disposto no Decreto nº 7.133, de 2010, na Portaria Susep n° 4.343, de 2011, e na Portaria Susep nº 7.685, de 2020, bem como o que consta do Processo Susep nº 15414.670460/2026-52, resolve:
+
+Art. 1º Instituir os indicadores e as metas globais de desempenho para fins do 16º Ciclo de Avaliação de Desempenho Institucional - ADI da Superintendência de Seguros Privados - Susep, correspondente ao período de 01/01/2027 a 31/12/2027, conforme disposto no Anexo I.
+
+Art. 2º As metas intermediárias serão estabelecidas em consonância com os indicadores constantes das perspectivas de Processos Internos e de Infraestrutura e Aprendizagem do Plano Estratégico Institucional - PEI para 2027 e aprovadas pelo Comitê de Governança, Riscos e Controles.
+
+Art. 3º Esta Portaria entra em vigor em 01 de janeiro de 2027.
+
+ALESSANDRO SERAFIN OCTAVIANI LUIS
+
+ANEXO I
+
+METAS GLOBAIS DO 16º CICLO DE AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL DA SUSEP
+
+|  |  |
+|---|---|
+| INDICADOR | META PARA 2027 |
+| Índice de desenvolvimento do Plano de Regulação da Susep em 2027 | Executar, no mínimo, 80% das entregas previstas no Plano de Regulação da Susep 2027. |
+| Taxa de execução do Plano de Supervisão da Susep 2026/2027 | Executar, no mínimo, 85% do Plano de Supervisão da Susep 2026/2027. |
+| Taxa de execução do Plano de Supervisão da Susep 2027/2028 | Executar, no mínimo, 40% do Plano de Supervisão da Susep 2027/2028. |
