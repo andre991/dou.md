@@ -1,0 +1,31 @@
+---
+id: "dou:52773285"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 110161"
+data: "2026-12-21"
+orgao: "Presidência da República/Advocacia-Geral da União/Secretaria-Geral de Consultoria/Secretaria de Gestão Administrativa/Superintendência Regional de Administração da 1ª Região"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=1"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52773285"
+id_materia: "24774990"
+secao: "DO3"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "1"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=1"
+---
+# Extrato de Termo Aditivo — DOU 21/12/2026
+
+> **Órgão:** Presidência da República › Advocacia-Geral da União › Secretaria-Geral de Consultoria › Secretaria de Gestão Administrativa › Superintendência Regional de Administração da 1ª Região
+
+## EXTRATO DE TERMO ADITIVO Nº 2/2026 - UASG 110161
+
+Número do Contrato: 21/2024.
+
+Nº Processo: 00676.001263/2024-79.
+
+Pregão. Nº 32/2023. Contratante: SUPERINTENDÊNCIA REGIONAL DE ADMINISTRAÇÃO DA 1ª REGIAO. Contratado: 02.764.609/0001-62 - GOLD SERVICE VIGILÂNCIA E SEGURANÇA LTDA. Objeto: Revisar os valores contratuais, com fundamento no art. 124, inciso II, alínea "d", da lei nº 14.133, de 2021, em razão da concessão de reequilíbrio econômico-financeiro, decorrente da inclusão do benefício de reembolso creche, com fundamento no art. 3º, inciso III, do Decreto nº 12.174, de 11 de setembro de 2024, incluído pelo Decreto nº 12.926, de 13 de abril de 2026, e na Instrução Normativa SEGES/MGI nº 147, de 13 de abril de 2026. Vigência: 01/12/2026 a 01/07/2028. Valor Total Atualizado do Contrato: R$ 580.490,88. Data de Assinatura: 18/12/2026.
+
+(COMPRASNET 4.0 - 01/12/2026).

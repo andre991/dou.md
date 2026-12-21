@@ -1,0 +1,37 @@
+---
+id: "dou:52757401"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-21"
+orgao: "Ministério do Esporte/Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=129"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52757401"
+id_materia: "24776213"
+secao: "DO3"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "129"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=129"
+---
+# Extrato de Termo Aditivo — DOU 21/12/2026
+
+> **Órgão:** Ministério do Esporte › Secretaria Nacional de Esporte Amador, Educação, Lazer e Inclusão Social
+
+## EXTRATO DE TERMO ADITIVO
+
+ESPÉCIE: Primeiro Termo Aditivo ao Convênio n. º 980960. Processo n. º 71000.092291/2025-69.
+
+Concedente: Ministério do Esporte - CNPJ: 02.961.362/0001-74.
+
+Convenente: Município de Condor/RS - CNPJ: 88.437.926/0001-90.
+
+Objeto: Prorrogação de vigência do Termo de Convênio n. º 980960.
+
+Vigência: 17/12/205 a 17/08/2027.
+
+Data de Assinatura: 17/12/2026.
+
+Signatários: Concedente: LUDMILA FERREIRA MARTINS COSTA ABADIA - Secretária Nacional de Esporte Amador, Educação, Lazer e Inclusão Social - Matrícula Funcional nº 3385061, Convenente: ROMULO TEIXEIRA CARVALHO - Prefeito Municipal de Condor/RS.

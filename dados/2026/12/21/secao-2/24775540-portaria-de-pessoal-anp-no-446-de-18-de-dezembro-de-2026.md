@@ -1,0 +1,43 @@
+---
+id: "dou:52752117"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA DE PESSOAL ANP Nº 446, DE 18 DE DEZEMBRO DE 2026"
+data: "2026-12-21"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Gestão de Pessoas e do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=529&pagina=65"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52752117"
+id_materia: "24775540"
+secao: "DO2"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "65"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=529&pagina=65"
+---
+# Portaria — DOU 21/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional do Petróleo, Gás Natural e Biocombustíveis › Superintendência de Gestão de Pessoas e do Conhecimento
+
+## PORTARIA DE PESSOAL ANP Nº 446, DE 18 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE DE GESTÃO DE PESSOAS E DO CONHECIMENTO DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP, no uso das atribuições que lhe foram conferidas pelo artigo 104, da Portaria ANP nº 265, de 10 de setembro de 2020, tendo em vista o disposto no Decreto nº 12.002, de 22 de abril 2024, na Portaria ANP nº 395, de 14 de dezembro de 2026, e o que consta no Processo SEI nº 48610.201227/2021-51, resolve:
+
+Art. 1º Alterar, o Anexo VI, da Portaria de Pessoal ANP nº 250, de 31 de julho de 2026, publicada no Diário Oficial da União de 3 de agosto de 2026, conforme abaixo discriminado.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+FELIPE BOTTAS DE OLIVEIRA E SOUZA
+
+ANEXO VI
+
+CENTRO DE FISCALIZAÇÃO DA MEDIÇÃO DA PRODUÇÃO DE PETRÓLEO E GÁS NATURAL (CFP)
+
+|  |  |  |  |
+|---|---|---|---|
+| Nº | Cargo | Código | Substituto(a) |
+| 1 | Chefe do Centro de Fiscalização da Medição da Produção de Petróleo e Gás Natural | FCE 1.15 | MURIEL CORTEZ GUERRERO |
+| 2 | Coordenador Executivo Administrativo e de Autuações de Medição da Produção | FCE 1.11 | VAGO |
+| 3 | Coordenador Executivo de Fiscalização da Medição da Produção | CCE 1.11 | BRUNO EUSTAQUIO LIMA PEREIRA |
+| 4 | Coordenador Executivo de Validação | FCE 1.11 | LUIS WOLMER DINIZ MARIANI |

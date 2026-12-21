@@ -1,0 +1,31 @@
+---
+id: "dou:52758847"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-21"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=198"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52758847"
+id_materia: "24776577"
+secao: "DO3"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "198"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=198"
+---
+# Extrato de Termo Aditivo — DOU 21/12/2026
+
+> **Órgão:** Ministério da Saúde › Fundação Nacional de Saúde › Superintendência Estadual no Maranhão
+
+## EXTRATO DE TERMO ADITIVO
+
+DE VIGÊNCIA
+
+Nº 4 - Termo Aditivo de Alteração de vigência ao Convênio nº 0022/2019 - 882552 - Concedente: FUNDAÇÃO NACIONAL DE SAÚDE, Unidade Gestora: 255010. Convenente: MUNICÍPIO DE PENALVA-MA, CNPJ: 06.179.402/0001-81. Tendo como finalidade alterar a vigência, vedada a alteração do objeto do convênio original: Valor da Concedente de: R$ 296.979,63. Valor contrapartida: R$ 0,00. Vigência:31/12/2019 a 31/12/2027 Data da assinatura: 18/12/2026. Signatário: Concedente: MARIA DE FÁTIMA OLIVEIRA CHAVES, SIAPE 0471373 e LUIZ HENRIQUE ALVES GUERRA, Prefeito
+
+Maria de Fátima Oliveira Chaves
+
+Superintendente Estadual/SUEST/MA-Substituto

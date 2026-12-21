@@ -1,0 +1,33 @@
+---
+id: "dou:52771020"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "Portaria SPU/MGI Nº 10.163, DE 17 DE DEZEMBRO DE 2026"
+data: "2026-12-21"
+orgao: "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria do Patrimônio da União"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=70"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52771020"
+id_materia: "24782932"
+secao: "DO1"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "70"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=70"
+---
+# Portaria — DOU 21/12/2026
+
+> **Órgão:** Ministério da Gestão e da Inovação em Serviços Públicos › Secretaria do Patrimônio da União
+
+## Portaria SPU/MGI Nº 10.163, DE 17 DE DEZEMBRO DE 2026
+
+A SECRETÁRIA DO PATRIMÔNIO DA UNIÃO DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso das atribuições que lhe confere o art. 49 do Anexo I do Decreto nº 12.904, de 27 de março de 2026, e as competências subdelegadas pela Portaria MGI nº 11.390, de 23 de dezembro de 2025, considerando o disposto na Portaria nº 2.826, de 31 de janeiro de 2020, na Lei nº 13.465, de 11 de julho de 2017, no art. 8º da Lei nº 13.240, de 30 de dezembro de 2015, e na deliberação favorável do Grupo Especial de Destinação Supervisionada, por meio da Ata GE 2 de 14 de Dezembro de 2026, bem como os elementos que integram o Processo nº19739.002918/2026-34, resolve:
+
+Art. 1º Declarar a alienabilidade de domínio pleno, nos termos do art. 8º da Lei nº 13.240/15, e exclusivamente para o núcleo classificado na modalidade Regularização Fundiária Urbana de Interesse Social - REURB-S, do imóvel de propriedade da União, classificado como terreno acrescido de marinha, com área total de 21.827,98 m², cadastrado sob o RIP nº 3105 0123030-74.
+
+Parágrafo único. As parcelas da área da União referida no caput que forem identificadas no projeto de regularização fundiária como Áreas de Preservação Permanente não poderão ser objeto de alienação com transferência do domínio pleno.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+CAROLINA GABAS STUCHI

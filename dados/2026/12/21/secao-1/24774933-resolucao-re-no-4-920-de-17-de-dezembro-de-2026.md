@@ -1,0 +1,119 @@
+---
+id: "dou:52750380"
+fonte: "dou"
+categoria: "ato"
+tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 4.920, DE 17 DE DEZEMBRO DE 2026"
+data: "2026-12-21"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Medicamentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52750380"
+id_materia: "24774933"
+secao: "DO1"
+data_publicacao: "2026-12-21"
+edicao: "239"
+pagina: "145"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=145"
+---
+# Resolução — DOU 21/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Medicamentos
+
+## RESOLUÇÃO-RE nº 4.920, DE 17 DE DEZEMBRO DE 2026
+
+O GERENTE-GERAL DE MEDICAMENTOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 100, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+RAPHAEL SANCHES PEREIRA
+
+ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+-----------------------------------------------
+
+UCB BIOPHARMA LTDA. 64711500000114
+
+cloridrato de fenfluramina
+
+FINTEPLA 25351.162739/2024-31 03/2036
+
+11107 RDC 73/2016 - NOVO - AMPLIAÇÃO DO PRAZO DE VALIDADE DO MEDICAMENTO 0735715/26-2
+
+1.2361.0097.001-9 18 Meses
+
+2,5 MG/ML SOL OR CT FR PLAS PEAD OPC X 120 ML + 4 SER DOS
+
+Não Informado
+
+1.2361.0097.002-7 18 Meses
+
+2,5 MG/ML SOL OR CT FR PLAS PEAD OPC X 360 ML + 4 SER DOS
+
+Não Informado
+
+-----------------------------------------------
+
+GUERBET IMAGEM DO BRASIL LTDA 30153811000193
+
+ésteres etílicos dos ácidos graxos do óleo de papoula iodados
+
+LIPIODOL UF 25351.172616/2025-99 07/2036
+
+11120 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA VIA DE ADMINISTRAÇÃO 1637242/25-5
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 1637165/25-8
+
+1.1398.0038.001-8 36 Meses
+
+480 MG/ML SOL INJ CT AMP VD TRANS X 10 ML
+
+Não Informado
+
+-----------------------------------------------
+
+JANSSEN-CILAG FARMACÊUTICA LTDA 51780468000187
+
+itraconazol
+
+SPORANOX 25000.011009/87 01/2035
+
+11118 RDC 73/2016 - NOVO - ALTERAÇÃO DE POSOLOGIA 1306785/25-1
+
+1.1236.0028.007-2 36 Meses
+
+100 MG CAP DURA CT BL AL PLAS PVC/PE/PVDC TRANS X 28
+
+Não Informado
+
+-----------------------------------------------
+
+HEEL DO BRASIL BIOMÉDICA LTDA 05994539000127
+
+arnica montana l. + calendula officinalis l. + hamamelis virginiana l. + echinacea angustifolia dc. + echinacea purpurea (l.) moench + matricaria chamomilla l. + bellis perennis + symphytum officinale + hypericum perforatum + achillea millefolium l. + aconitum napellus + atropa belladonna + mercurius solubilis + hepar sulfuris
+
+TRAUMEEL S 25351.280113/2005-42 09/2028
+
+11376 DINAMIZADO - AMPLIAÇÃO DO PRAZO DE VALIDADE 0454384/26-2
+
+1.6198.0007.004-0 36 Meses
+
+D2 SOL INJ IM SC ID IV IA CT 10 AMP VD TRANS X 2,2 ML
+
+Não Informado
