@@ -1,0 +1,49 @@
+---
+id: "dou:52791694"
+fonte: "dou"
+categoria: "ato"
+tipo: "Despacho"
+titulo: "DESPACHO SDL-ANP Nº 1.960, DE 21 DE DEZEMBRO DE 2026"
+data: "2026-12-22"
+orgao: "Ministério de Minas e Energia/Agência Nacional do Petróleo, Gás Natural e Biocombustíveis/Superintendência de Distribuição e Logística"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=258"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52791694"
+id_materia: "24786279"
+secao: "DO1"
+data_publicacao: "2026-12-22"
+edicao: "240"
+pagina: "258"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=258"
+---
+# Despacho — DOU 22/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional do Petróleo, Gás Natural e Biocombustíveis › Superintendência de Distribuição e Logística
+
+## DESPACHO SDL-ANP Nº 1.960, DE 21 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE ADJUNTO DE DISTRIBUIÇÃO E LOGÍSTICA DA AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP, no uso das atribuições que lhe foram conferidas pela Portaria ANP nº 265, de 10 de setembro de 2020, com base na Resolução ANP nº 948, de 5 de outubro de 2023, torna pública a outorga das seguintes autorizações para o exercício da atividade de revenda varejista de combustíveis automotivos:
+
+|  |  |  |  |
+|---|---|---|---|
+| Nº de Registro | Razão Social | CNPJ | Processo |
+| PR/RO0254639 | AUTO POSTO BOM SAMARITANO ABUNA LTDA | 67.318.439/0001-38 | 48610.236203/2026-28 |
+| PR/SP0254653 | AUTO POSTO DIAS ITAPETININGA LTDA | 62.878.074/0001-82 | 48610.236495/2026-07 |
+| PR/MG0254644 | AUTO POSTO FERREIRA E MODESTO 4 LTDA | 65.568.196/0001-60 | 48610.228285/2026-37 |
+| PR/SE0254646 | AUTO POSTO GM LTDA | 70.095.825/0001-12 | 48610.236007/2026-53 |
+| PR/SP0254655 | AUTO POSTO KOAKUTSU E CARDOSO LTDA | 69.262.885/0001-01 | 48610.229521/2026-32 |
+| PR/SP0254651 | AUTO POSTO MAXIMUS SJCAMPOS LTDA | 70.045.177/0001-90 | 48610.234895/2026-70 |
+| PR/MA0254645 | AUTO POSTO TRES GRAOS LTDA | 61.289.400/0001-53 | 48610.236281/2026-22 |
+| PR/MA0254641 | B BIZERRA LEMOS LTDA | 42.043.912/0001-90 | 48610.231377/2026-02 |
+| PR/RS0254650 | F & Z COMERCIO DE COMBUSTIVEIS LTDA | 64.021.640/0001-60 | 48610.236370/2026-79 |
+| PR/ES0254649 | FLASH REVENDEDOR DE PETROLEO LTDA | 60.936.035/0001-69 | 48610.236118/2026-60 |
+| PR/PR0254642 | MAV AVIATION, MANUTENCAO DE AERONAVES E COMERCIO DE COMBUSTIVEIS LTDA | 52.998.405/0002-45 | 48610.219851/2026-10 |
+| PR/MA0254643 | MENDES COMERCIO DE COMBUSTIVEL LTDA | 64.372.753/0001-00 | 48610.212001/2026-91 |
+| PR/PI0254640 | NACIONAL COMERCIO DE PETROLEO E DERIVADOS LTDA | 04.216.175/0003-53 | 48610.234963/2026-09 |
+| PR/PI0254656 | POSTO CORUJA M LTDA | 70.257.745/0001-16 | 48610.236039/2026-59 |
+| PR/BA0254654 | POSTO ESCOLA GUARAJUBA LTDA | 69.588.679/0001-88 | 48610.233354/2026-24 |
+| PR/BA0254647 | POSTO TULHA MAR LTDA | 49.895.570/0001-86 | 48610.236213/2026-63 |
+| PR/PI0254652 | POSTO ZOOM LTDA | 62.404.040/0001-56 | 48610.236470/2026-03 |
+| PR/RN0254648 | WELL POSTOS XVII LTDA | 70.164.647/0001-34 | 48610.236388/2026-71 |
+
+ROMULO PREJIONI HANSEN

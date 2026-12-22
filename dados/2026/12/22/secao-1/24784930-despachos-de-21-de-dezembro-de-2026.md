@@ -1,0 +1,53 @@
+---
+id: "dou:52787557"
+fonte: "dou"
+categoria: "ato"
+tipo: "Despacho"
+titulo: "Despachos de 21 de dezembro de 2026"
+data: "2026-12-22"
+orgao: "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=312"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52787557"
+id_materia: "24784930"
+secao: "DO1"
+data_publicacao: "2026-12-22"
+edicao: "240"
+pagina: "312"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=312"
+---
+# Despacho — DOU 22/12/2026
+
+> **Órgão:** Ministério do Trabalho e Emprego › Secretaria de Relações do Trabalho › Departamento de Relações do Trabalho
+
+## Despachos de 21 de dezembro de 2026
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7600 (10758274), resolve: PUBLICAR o pedido de registro sindical nº 19964.204326/2026-91, de interesse do Sindicato das Cooperativas de Crédito do Estado de Minas Gerais - SINCOCRÉDITO MG, CNPJ 66.688.966/0001-71, para representação da categoria Econômica das Cooperativas de Crédito, com abrangência Estadual e base territorial no Estado de Minas Gerais, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7597 (10757099), resolve: PUBLICAR o pedido de registro sindical nº 19964.204534/2026-91, de interesse do SSINDICATO DOS SERVIDORES PÚBLICOS DA PREFEITURA MUNICIPAL DE IGAPORã DA BAHIA - SINSERMIG - BA, CNPJ 06.228.434/0001-20, para representação da categoria Servidores públicos municipais, ativos e aposentados, com abrangência municipal e base territorial no município de Igaporã, Estado da Bahia, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7596 (10756545), resolve: PUBLICAR o pedido de registro sindical nº 19964.204582/2026-89, de interesse do Sindicato dos Servidores Públicos Municipais de Angical - SINDSERPA, CNPJ 10.401.390/0001-65, para representação da categoria Servidores públicos municipais, ativos e inativos, com abrangência municipal e base territorial no município de Angical, Estado da Bahia, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica nº 7417 (SEI 10533925), resolve: PUBLICAR o pedido de alteração estatutária nº 19964.205373/2026-52, de interesse do SINDIPONTA - SINDICATO DA EMPRESAS DE TRANSPORTES DE CARGAS DE PONTA GROSSA, CNPJ 81.646.101/0001-36, para representação da categoria econômica das Empresas de Transportes de Cargas, com abrangência Intermunicipal e base territorial nos municípios de Ponta Grossa, Arapoti, Cândido de Abreu, Carambeí, Castro, Curiúva, Guamiranga, Imbaú, Imbituva, Ipiranga, Irati, Ivaí, Jaguariaíva, Palmeira, Piraí do Sul, Prudentópolis, Reserva, Sengés, Teixeira Soares, Telêmaco Borba, Tibagi e Ventania, no Estado do Paraná, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7430 (Sei 10542654), resolve: PUBLICAR o pedido de registro sindical nº 47984.211880/2026-22, de interesse do Sindicato dos Policiais Rodoviários Federais no Estado de Roraima - SINPRF/RR, CNPJ 18.842.748/0001-05, para representação da categoria dos Policiais Rodoviários Federais, com abrangência Estadual e base territorial no Estado de Roraima, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7497 (10618617), resolve: PUBLICAR o pedido de registro sindical nº 10260.217322/2026-26, de interesse do Sindicato dos Servidores Públicos Municipais de Teodoro Sampaio (SP), CNPJ 64.614.613/0001-00, para representação da categoria dos Servidores Públicos Municipais, com abrangência municipal e base territorial no município de Teodoro Sampaio, Estado de São Paulo, nos termos dos arts. 13 e 14 da Portaria MTE nº 3.472, de 2023, para fins de publicidade e abertura de prazo de 30 (trinta) dias para impugnações.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7413 (SEI:10532347), resolve: a) INDEFERIR o pedido de registro sindical n.º 19964.205350/2026-48, de interesse do SINDICATO DOS CABELEIREIROS, BARBEIROS E SIMILARES DE ARACATUBA E REGIAO, CNPJ 04.420.344/0001-00, tendo em vista a a incompatibilidade entre o requerimento eletrônico no sistema CNES e a documentação apresentada, nos termos do art. 22, inciso III, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso II, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7346 (SEI:10446781 ), resolve: a) INDEFERIR o pedido de registro sindical n.º 19964.205095/2026-33 , de interesse do Sindicato Municipal dos Trabalhadores em Educação de Bataguassu-MS, CNPJ 36.817.625/0001-98, tendo em vista a não caracterização da categoria pretendida, nos termos do art. 511 da CLT, bem como a irregularidade de documentação não passível de saneamento, com fulcro do art. 22, incisos I e II e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica 7590 (10752427), resolve: a) INDEFERIR o pedido de Registro de Incorporação n.º 19964.207823/2026-41, de interesse do SINDMETAL - Sindicato Ind. Met. Mec. Met. Elet. de Uberlândia, CNPJ 25.647.579/0001-00, tendo em vista a não caracterização da categoria pleiteada, nos termos do art. 511 da CLT, a irregularidade de documentação não passível de saneamento, bem como a representação da entidade resultante excedeu a soma da representação das entidades preexistentes, nos, termos do art. 22, incisos I, II e X, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7410 (SEI 10531096), resolve: a) INDEFERIR o pedido de alteração estatuária n.º 19964.205346/2026-80, de interesse do SEEB/PP - Sindicato dos Empreg. Em Estabel. Bancarios de Ponta Porã, CNPJ 03.890.670/0001-19, tendo em vista a não caracterização de categoria, nos termos do art. 511 da CLT, com fulcro do art. 22, inciso I da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7401 (SEI 10520310), resolve: a) INDEFERIR o pedido de alteração estatutária n.º 19964.205372/2026-16, de interesse do Sindicato Intermunicipal das Indústrias de Carnes de Derivados e do Frio de Minas Gerais - SINDUSCARNE, CNPJ 17.447.327/0001-09, tendo em vista a irregularidade de documentação não passível de saneamento, bem como a coincidência total de categoria e base territorial do sindicato requerente com sindicato registrado no sistema CNES, nos termos do art. 22, incisos II e V, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7429 (SEI 10542355), resolve: a) INDEFERIR o pedido de registro sindical n.º 47984.212388/2026-74, de interesse do Sindicato dos Servidores Públicos da Prefeitura Municipal de Rincão, CNPJ 60.241.528/0001-84, tendo em vista a não caracterização da categoria pleiteada, nos termos do art. 511 da CLT, com fulcro do art. 22, inciso I, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7419 (SEI 10535497), resolve: a) INDEFERIR o pedido de alteração estatuária n.º 19964.205406/2026-64, de interesse do Sindicato dos Empregados em Estabelecimentos Bancários do Estado de Mato Grosso do Sul - MS, CNPJ 03.270.741/0001-80, tendo em vista a não caracterização de categoria, nos termos do art. 511 da CLT, com fulcro do art. 22, inciso I da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I, do mesmo normativo.
+
+O Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a irregularidade processual e com fundamento na Análise Técnica nº 7434 (SEI 10548421), resolve: a) INDEFERIR o pedido de registro sindical n.º 19964.205512/2026-48, de interesse do SINDICATO DOS SERVIDORES PÚBLICOS MUNICIPAIS DE ANAPU - SISMUA, CNPJ 10.706.518/0001-07, tendo em vista a irregularidade de documentação não passível de saneamento, nos termos do art. 22, inciso II, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23, inciso I do mesmo normativo.
+
+ANDRÉ LUIS GRANDIZOLI

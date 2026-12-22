@@ -1,0 +1,39 @@
+---
+id: "dou:52794834"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA SERMOP/MPA Nº 899, DE 21 DE DEZEMBRO DE 2026"
+data: "2026-12-22"
+orgao: "Ministério da Pesca e Aquicultura/Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura"
+resumo: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca MANZUÁ IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº BA-0023457-5, na modalidade de permissionamento com método de  linha de mão de fundo, e concede, em conversão de modalidade, a Permissão Prévia de Pesca para embarcação de pesca MANZUÁ IV, na modalidade de permissionamento de espinhel horizontal de fundo."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=259"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52794834"
+id_materia: "24787113"
+secao: "DO1"
+data_publicacao: "2026-12-22"
+edicao: "240"
+pagina: "259"
+ementa: "Cancela, a pedido, a Autorização de Pesca da embarcação de pesca MANZUÁ IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº BA-0023457-5, na modalidade de permissionamento com método de  linha de mão de fundo, e concede, em conversão de modalidade, a Permissão Prévia de Pesca para embarcação de pesca MANZUÁ IV, na modalidade de permissionamento de espinhel horizontal de fundo."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=259"
+---
+# Portaria — DOU 22/12/2026
+
+> **Órgão:** Ministério da Pesca e Aquicultura › Secretaria Nacional de Registro, Monitoramento e Pesquisa da Pesca e Aquicultura
+
+## PORTARIA SERMOP/MPA Nº 899, DE 21 DE DEZEMBRO DE 2026
+
+Cancela, a pedido, a Autorização de Pesca da embarcação de pesca MANZUÁ IV, inscrita no Registro Geral da Atividade Pesqueira sob o nº BA-0023457-5, na modalidade de permissionamento com método de linha de mão de fundo, e concede, em conversão de modalidade, a Permissão Prévia de Pesca para embarcação de pesca MANZUÁ IV, na modalidade de permissionamento de espinhel horizontal de fundo.
+
+A SECRETÁRIA NACIONAL DE REGISTRO, MONITORAMENTO E PESQUISA DA PESCA E AQUICULTURA DO MINISTÉRIO DA PESCA E AQUICULTURA, no uso das atribuições que lhe confere o Decreto nº 11.624, de 1º de agosto de 2023, na Portaria nº 43, de 27 de abril de 2023 do Ministério da Pesca e Aquicultura, considerando o disposto na Instrução Normativa 03, de 12 de maio de 2004 da Secretaria Especial de Aquicultura e Pesca da Presidência da República, na Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério da Pesca e Aquicultura e do Ministério do Meio Ambiente, e o que consta no processo 00350.010540/2025-98, resolve:
+
+Art. 1º Cancelar, a pedido, a Autorização de Pesca da embarcação de pesca MANZUÁ IV, de propriedade do Sr. GILSON ROBERTO TINELLI SPALENZA, inscrita no Registro Geral da Atividade Pesqueira sob o nº BA-0023457-5 e na Autoridade Marítima pelo Título de Inscrição de Embarcação sob o nº 341-014418-8, que autorizava a embarcação de pesca a operar na modalidade de permissionamento com método de linha de mão de fundo, para captura das espécies-alvo: Bonito listrado (Katsuwonus pelamis), Bonito pintado (Euthynnus alletteratus), Bonito cachorro (Auxis thazard), Albacora bandolim (Thunnus obesus), Albacorinha (Thunnus atlanticus), Albacora branca (Thunnus albacares), Albacora laje (Thunnus alalunga), Cavala (Scomberomorus cavalla), Serra (Scomberomorus brasiliensis), Cavalinha (Scomber japonicus), Dentão (Lutjanus jocu), Caranha (Lutjanus cyanopterus), Ariacó (Lutjanus synagris), Guaiúba (Ocyurus chrysurus), Pargo-piranga (Rhomboplites aurorubens), Garoupa, cherne pintado, cherne verdadeiro (Epinephelus niveatus), Garoupa-vermelha-de-abrolhos (Epinephelus morio), Sirigado, badejoquadrado (Mycteroperca bonaci), Badejo-mira (Mycteroperca acutirostris), Badejo-da-areia (Mycteroperca microlepis), Xaréu, garacimbora, xarelete (Caranx latus), Garaximpora, xaréu (Caranx hippos), Arabaiana, olho-de-boi (Seriola dumerili, Seriola fasciata), Garajuba (Caranx crysus), Garajuba amarela (Carangoides bartholomaei), Garaximbora (Caranx hippos), Palombeta (Chloroscombrus chrysurus), Peixerei (Elagatis bipinnulata), Timbira, guaivira (Oligoplites saliens), Galo (Selene setapinnis), Galo-de-penacho (Selene vomer), Galo-do-alto (Alectis ciliaris), Xixarro (Trachurus lathami), Olhete (Seriola lalandi), Pampo (Trachinotus carolinus, Trachinotus falcatus, Trachinotus goodie), Pampo malhado (Trachinotus marginatus), com área de operação no Mar Territorial Nordeste, código do Sistema Informatizado do Registro Geral da Atividade Pesqueira sob o nº 1.06.003, que corresponde ao item 1.12, do Anexo I, da Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério de Pesca e Aquicultura e do Ministério do Meio Ambiente.
+
+Art. 2º Conceder, em conversão de modalidade, a Permissão Prévia de Pesca para a embarcação de pesca MANZUÁ IV, de propriedade do Sr. GILSON ROBERTO TINELLI SPALENZA, para operar na modalidade de permissionamento com método de espinhel horizontal de fundo, espécies-alvo: Garoupa, cherne pintado, cherne verdadeiro (Hyporthodus niveatus), Garoupa vermelha-de-abrolhos (Epinephelus morio), Sirigado, badejo-quadrado (Mycteroperca bonaci), Badejomira (Mycteroperca acutirostris), Badejo-da-areia (Mycteroperca microlepis), Xaréu, garacimbora, xarelete (Caranx latus), Garaximpora, xaréu (Caranx hippos), Arabaiana, olhode-boi (Seriola dumerili), Garajuba (Caranx crysus), Xaréu (Caranx latus), Garajuba amarela (Carangoides bartholomaei), Garaximbora (Caranx hippos), Palombeta (Chloroscombrus chrysurus), Peixe-rei (Elagatis bipinnulata), Timbira (Oligoplites saliens), Galo (Selene setapinnis), Galo-de-penacho (Selene vomer), Galo-do-alto (Alectis ciliaris), Xixarro (Trachurus lathami), Arabaiana (Seriola dumerili), (Seriola fasciata), Olhete (Seriola lalandi), Pampo (Trachinotus carolinus, Trachinotus falcatus, Trachinotus goodie) e Pampo malhado (Trachinotus marginatus), com área de operação no Mar territorial Nordeste; e Zona Econômica Exclusiva Nordeste, código do Sistema Informatizado do Registro Geral da Atividade Pesqueira sob o nº 1.03.005, que corresponde ao item 1.6, do Anexo I, da Instrução Normativa Interministerial nº 10, de 10 de junho de 2011 do Ministério de Pesca e Aquicultura e do Ministério do Meio Ambiente.
+
+Art. 3º A concessão da Autorização de Pesca está condicionada à sua regularização, mediante adesão ao Programa Nacional de Rastreamento de Embarcações Pesqueiras por Satélite - PREPS, e comprovação de emissão de sinal regular no sistema.
+
+Art. 4º Esta Portaria entra em vigor na data de sua publicação.
+
+CAROLINA RODRIGUES DA COSTA DORIA

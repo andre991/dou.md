@@ -1,0 +1,33 @@
+---
+id: "dou:52794849"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA N° 1.367, DE 18 DE DEZEMBRO DE 2026"
+data: "2026-12-22"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=529&pagina=59"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52794849"
+id_materia: "24787119"
+secao: "DO2"
+data_publicacao: "2026-12-22"
+edicao: "240"
+pagina: "59"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=529&pagina=59"
+---
+# Portaria — DOU 22/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária
+
+## PORTARIA N° 1.367, DE 18 DE DEZEMBRO DE 2026
+
+O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe foram conferidas pelo inciso VI, do art. 172, e o inciso III, do art. 203, § 3º do Regimento Interno, aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, e considerando-se a Lei nº 11.907, de 2 de fevereiro de 2009 e a Portaria SGD/MGI nº 3.385, de 16 de outubro de 2024, resolve:
+
+Art. 1º Conceder a Gratificação Temporária do Sistema de Administração dos Recursos de Tecnologia da Informação (Gsisp) - Transformação Digital, de nível superior, à servidora SILVIA REGINA MARTINS MANFREDINI, cargo de Tecnóloga-formação em Gestão Pública, matrícula SIAPE nº 2674174, na Coordenação de Projetos e Governança de Tecnologia da Informação (CGOTI/GGTIN), em Brasília-DF.
+
+Parágrafo Único. Fica dispensada a gratificação do caput, a partir de 31/12/2027, data de conclusão do Plano de Transformação Digital em vigor.
+
+Art. 2º Esta portaria entra em vigor na data de sua publicação.
+
+LEANDRO PINHEIRO SAFATLE

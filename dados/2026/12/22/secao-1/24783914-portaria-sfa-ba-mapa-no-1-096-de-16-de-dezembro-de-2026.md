@@ -1,0 +1,31 @@
+---
+id: "dou:52784943"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA SFA-BA/MAPA Nº 1.096, DE 16 DE DEZEMBRO DE 2026"
+data: "2026-12-22"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado da Bahia"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=15"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52784943"
+id_materia: "24783914"
+secao: "DO1"
+data_publicacao: "2026-12-22"
+edicao: "240"
+pagina: "15"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=15"
+---
+# Portaria — DOU 22/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado da Bahia
+
+## PORTARIA SFA-BA/MAPA Nº 1.096, DE 16 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE FEDERAL DE AGRICULTURA E PECUÁRIA NO ESTADO DA BAHIA, no uso da competência conferida no art. 40 e no art. 49 do Anexo I ao Decreto nº 12.642, de 1º de outubro de 2025, e tendo em vista o disposto no art. nº 262 da Portaria nº 561, de 11 de abril de 2018, do Ministério da Agricultura e Pecuária, na Instrução Normativa nº 22, de 20 de junho de 2013, e o que consta do Processo nº 21012.008768/2026-18, resolve:
+
+Art. 1º Habilitar a médica veterinária VICTORIA CAMILA DA SILVA GUERRA, inscrita no CRMV-BA sob n° 11196-VP, para emitir Guia de Trânsito Animal - GTA para trânsito intraestadual e interestadual de aves no município, autorizado pelo Serviço de Fiscalização de Insumos Pecuários e Saúde Animal da Divisão de Defesa Agropecuária da Superintendência Federal de Agricultura do estado da Bahia.
+
+Art. 2º Esta Portaria entra em vigor na data da sua publicação.
+
+HUNALDO SIMÕES COSTA
