@@ -1,0 +1,35 @@
+---
+id: "dou:52812978"
+fonte: "dou"
+categoria: "ato"
+tipo: "Edital de Intimação"
+titulo: "EDITAL DE INTIMAÇÃO"
+data: "2026-12-23"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Engenharia e Agronomia de Mato Grosso"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=237"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52812978"
+id_materia: "24787525"
+secao: "DO3"
+data_publicacao: "2026-12-23"
+edicao: "241"
+pagina: "237"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=237"
+---
+# Edital de Intimação — DOU 23/12/2026
+
+> **Órgão:** Entidades de Fiscalização do Exercício das Profissões Liberais › Conselho Regional de Engenharia e Agronomia de Mato Grosso
+
+## EDITAL DE INTIMAÇÃO
+
+O Conselho Regional de Engenharia e Agronomia de Cuiabá - MT, com sede na Av. Historiador Rubens de Mendonça, 491 - Araés - CEP 78005-725 - CUIABÁ - MT, com fulcro no Art. 54 da Resolução do CONFEA nº 1.008/04 e a Lei 5.194/66, que vem por meio deste dar ciência e intimar a pessoa Física/Jurídica abaixo relacionada com a informação do número do respectivo processo administrativo, atendendo à solicitação do Colegiado, para que exerça o direito constitucional à ampla defesa, comparecendo neste Conselho, no horário das 12:00 às 17:30, no prazo máximo de 10 (dez) dias, uma vez que foram esgotadas todas as tentativas de dar ciência ao abaixo mencionado, e cujos conteúdos estão preservados em razão dos mais elevados preceitos constitucionais.
+
+Processo nº: 2026001223
+
+Interessado: JOÃO PAULO CERUTTI
+
+Cuiabá-MT, 17 de dezembro de 2026.
+
+Sérgio Carvalho da Silva
+
+1º Vice-Presidente do Crea-MT

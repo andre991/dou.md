@@ -1,0 +1,25 @@
+---
+id: "dou:52818758"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAAXD/2026"
+data: "2026-12-23"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52818758"
+id_materia: "24792407"
+secao: "DO3"
+data_publicacao: "2026-12-23"
+edicao: "241"
+pagina: "30"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=530&pagina=30"
+---
+# Extrato de Termo de Fomento — DOU 23/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO DE FOMENTO Nº 7AAAXD/2026
+
+ESPÉCIE: Termo de Fomento 7AAAXD/2026, Nº Processo: 71000.019268/2026-19, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME, CNPJ/MF Nº 05.526.783/0001-65, Convenente: ASSOCIAÇÃO COMUNIDADE NOVA CRIATURA, CNPJ/MF Nº 11.088.620/0001-40. Objeto: "Fomentar a oferta de serviços qualificados de acolhimento, cuidados e reinserção social de pessoas em situação de dependência de álcool e outras drogas, com contratação de serviços técnicos profissionais sendo de psicologia, assistência social, técnico em dependência química, coordenador do projeto, palestrante para Seminário, serviço de alimentação, locação de equipamentos, aquisição de um veículo de passeio, equipamentos de copa, cozinha, informática, móveis". Valor Total: R$ 400.000,00 (quatrocentos mil reais). Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 400.000,00 (quatrocentos mil reais). Crédito Orçamentário: Num Empenho: 2026NE000695, R$ 150.000,00 (cento e cinquenta mil reais), PTRES: 268292, Fonte Recurso: 1000, ND: 33.50.41. e Crédito Orçamentário: Num Empenho: 2026NE000696, R$ 250.000,00 (duzentos e cinquenta mil reais) PTRES: 268292, Fonte Recurso: 1000, ND: 44.50.41. Vigência: 22/12/2026 a 22/12/2027. Data de Assinatura: 22/12/2026. Signatários: Concedente: SÂMIO FALCÃO MENDES, Convenente: OLOIRÊ COSTA.
