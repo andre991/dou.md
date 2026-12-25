@@ -1,6 +1,6 @@
 # Progresso da migração do DOU para Markdown
 
-_Atualizado automaticamente em 2026-12-25T18:54:56Z (UTC)._
+_Atualizado automaticamente em 2026-12-25T21:13:49Z (UTC)._
 
 A porcentagem é `arquivos migrados / arquivos mapeados`, onde cada arquivo é um .zip de XML da
 Imprensa Nacional: um dia e uma seção no [INLABS](https://inlabs.in.gov.br), ou um mês e uma seção na
@@ -12,23 +12,23 @@ Imprensa Nacional: um dia e uma seção no [INLABS](https://inlabs.in.gov.br), o
 
 | Mapeados | Migrados | Com falha | Matérias convertidas | Tamanho na fonte |
 |---:|---:|---:|---:|---:|
-| 447 | 441 | 6 | 323.993 | 867 MB |
+| 453 | 447 | 6 | 327.574 | 879 MB |
 
 ## Por ano
 
 | Ano | Progresso | % | Migrados / Mapeados | Matérias |
 |---|---|---:|---:|---:|
-| [2026](#2026) | `██████████` | 98.7% | 441 / 447 | 323.993 |
+| [2026](#2026) | `██████████` | 98.7% | 447 / 453 | 327.574 |
 
 ## Por mês
 
 ### 2026
 
-<details open><summary>2026: 98.7% (441 de 447 arquivos)</summary>
+<details open><summary>2026: 98.7% (447 de 453 arquivos)</summary>
 
 | Mês | % | Migrados / Mapeados | Seções migradas | Pendentes | Matérias |
 |---|---:|---:|---|---|---:|
-| Dezembro | 100% | 82 / 82 | DO1 (17), DO1E (19), DO2 (17), DO2E (7), DO3 (17), DO3E (5) | - | 65.311 |
+| Dezembro | 100% | 88 / 88 | DO1 (18), DO1E (20), DO2 (18), DO2E (9), DO3 (18), DO3E (5) | - | 68.892 |
 | Novembro | 100% | 90 / 90 | DO1 (19), DO1E (18), DO2 (19), DO2E (10), DO3 (19), DO3E (5) | - | 67.827 |
 | Outubro | 100% | 96 / 96 | DO1 (20), DO1E (19), DO2 (20), DO2E (7), DO3 (20), DO3E (10) | - | 67.354 |
 | Setembro | 100% | 107 / 107 | DO1 (21), DO1A, DO1E (21), DO2 (21), DO2E (14), DO3 (21), DO3E (8) | - | 73.071 |

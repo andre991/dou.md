@@ -1,0 +1,29 @@
+---
+id: "dou:52841518"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO TERMO ADITIVO"
+data: "2026-12-24"
+orgao: "Ministério da Saúde/Fundação Nacional de Saúde/Superintendência Estadual no Maranhão"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=145"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52841518"
+id_materia: "24797312"
+secao: "DO3"
+data_publicacao: "2026-12-24"
+edicao: "242"
+pagina: "145"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=145"
+---
+# Extrato de Termo Aditivo — DOU 24/12/2026
+
+> **Órgão:** Ministério da Saúde › Fundação Nacional de Saúde › Superintendência Estadual no Maranhão
+
+## EXTRATO TERMO ADITIVO
+
+Nº 6 - Termo Aditivo de Alteração de vigência ao Convênio nº 00732/2017 - 857596 - Concedente: FUNDAÇÃO NACIONAL DE SAÚDE, Unidade Gestora: 255010. Convenente: MUNICÍPIO DE BURITI-MA, CNPJ: 06.117.071/0001-55. Tendo como finalidade alterar a vigência, vedada a alteração do objeto do convênio original: Valor da Concedente de: R$ 595.157,10. Valor contrapartida: R$ 0,00. Vigência: 29/12/2017 a 31/12/2027. Data da assinatura: 23/12/2026. Signatário: Concedente: MARIA DE FÁTIMA OLIVEIRA CHAVES, SIAPE 0471373 e ANDRE AUGUSTO KERBER INTROVINI, Prefeito
+
+Maria de Fátima Oliveira Chaves
+
+Superintendente Estadual/SUEST/MA-Substituto

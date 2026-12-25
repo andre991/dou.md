@@ -1,0 +1,71 @@
+---
+id: "dou:52844404"
+fonte: "dou"
+categoria: "ato"
+tipo: "Ato Declaratório"
+titulo: "ATO DECLARATÓRIO EXECUTIVO COANA Nº 168, DE 23 DE DEZEMBRO DE 2026"
+data: "2026-12-24"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Administração Aduaneira/Coordenação-Geral de Administração Aduaneira"
+resumo: "Certifica como Operador Econômico Autorizado as pessoas jurídicas que especifica."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=515&pagina=48"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52844404"
+id_materia: "24798881"
+secao: "DO1"
+data_publicacao: "2026-12-24"
+edicao: "242"
+pagina: "48"
+ementa: "Certifica como Operador Econômico Autorizado as pessoas jurídicas que especifica."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=515&pagina=48"
+---
+# Ato Declaratório — DOU 24/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Secretaria-Adjunta › Subsecretaria de Administração Aduaneira › Coordenação-Geral de Administração Aduaneira
+
+## ATO DECLARATÓRIO EXECUTIVO COANA Nº 168, DE 23 DE DEZEMBRO DE 2026
+
+Certifica como Operador Econômico Autorizado as pessoas jurídicas que especifica.
+
+O AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe confere o art. 22 da Instrução Normativa RFB nº 2.318, de 26 de março de 2026, e a Portaria Coana nº 189, de 16 de abril de 2026, no âmbito de sua atuação na Gerência de Monitoramento de Habilitações de OEA (GHOEA), do Centro Nacional de Operadores Econômicos Autorizados, e tendo em vista o que consta dos respectivos requerimentos de certificação OEA, declara:
+
+Art. 1º Ficam certificadas como Operador Econômico Autorizado, em caráter precário, com prazo de validade indeterminado, na modalidade OEA-Conformidade, nível Essencial, na função Exportador, as pessoas jurídicas relacionadas a seguir:
+
+I - SOMA IMPORTACAO E EXPORTACAO MOVELEIRA LTDA, inscrita no CNPJ 34.033.425/0001-19, conforme requerimento de certificação OEA nº 28924;
+
+II - ANTOLINI, EXPORTACAO, IMPORTACAO E MINERACAO LTDA, inscrita no CNPJ 02.870.306/0001-24, conforme requerimento de certificação OEA nº 28524;
+
+III - HOME COMERCIAL IMPORTADORA E EXPORTADORA LTDA, inscrita no CNPJ 20.547.346/0001-11, conforme requerimento de certificação OEA nº 27745;
+
+IV - C. L. P. TABACOS DO BRASIL LTDA, inscrita no CNPJ 02.264.887/0001-50, conforme requerimento de certificação OEA nº 27704;
+
+V - INSOR BRASIL LTDA, inscrita no CNPJ 45.218.992/0001-66, conforme requerimento de certificação OEA nº 27470;
+
+VI - PREMIUM TABACOS DO BRASIL S/A, inscrita no CNPJ 05.325.515/0001-85, conforme requerimento de certificação OEA nº 27352;
+
+VII - MASTERINT TRADE COMERCIO IMPORTACAO E EXPORTACAO LTDA, inscrita no CNPJ 30.933.969/0001-86, conforme requerimento de certificação OEA nº 28264;
+
+VIII - VIAMAR COMERCIO INTERNACIONAL, INCORPORACAO E CONSTRUCAO LTDA, inscrita no CNPJ 05.892.158/0001-37, conforme requerimento de certificação OEA nº 28544;
+
+IX - MDW COMERCIAL EXPORTADORA LTDA, inscrita no CNPJ 05.032.084/0001-69, conforme requerimento de certificação OEA nº 28304;
+
+X - EXPORTADORA DE CAFES CARMO DE MINAS LTDA., inscrita no CNPJ 09.243.971/0001-37, conforme requerimento de certificação OEA nº 27189;
+
+XI - HJMM 7BGH EXPORTADORA DE OLEOQUIMICOS LTDA, inscrita no CNPJ 27.299.092/0001-09, conforme requerimento de certificação OEA nº 27478;
+
+XII - TREVISUL EXPORTACAO E IMPORTACAO LTDA, inscrita no CNPJ 01.323.257/0001-47, conforme requerimento de certificação OEA nº 27420;
+
+XIII - CONEXPORT IMPORTACAO E EXPORTACAO LTDA, inscrita no CNPJ 93.635.175/0001-56, conforme requerimento de certificação OEA nº 27824;
+
+XIV - EXPORTADORA SANTIAGO LTDA, inscrita no CNPJ 00.691.916/0001-35, conforme requerimento de certificação OEA nº 27904;
+
+XV - CUTRALE TRADING BRASIL LTDA., inscrita no CNPJ 19.441.249/0001-60, conforme requerimento de certificação OEA nº 27326;
+
+XVI - L. G. D. BICUDO & BICUDO LTDA, inscrita no CNPJ 04.917.884/0001-02, conforme requerimento de certificação OEA nº 29684;
+
+XVII - CATARATAS ALIMENTOS LTDA, inscrita no CNPJ 16.687.018/0001-43, conforme requerimento de certificação OEA nº 29704;
+
+Art. 2º As certificações de que trata este Ato Declaratório Executivo são extensivas a todos os estabelecimentos das respectivas pessoas jurídicas.
+
+Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
+
+LEONARDO AUGUSTO FERREIRA

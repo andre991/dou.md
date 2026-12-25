@@ -1,0 +1,25 @@
+---
+id: "dou:52839328"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Registro de Preços"
+titulo: "EXTRATO DE REGISTRO DE PREÇOS"
+data: "2026-12-24"
+orgao: "Ministério da Defesa/Comando da Marinha/Comando de Operações Navais/3º Distrito Naval/Base Naval de Natal"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=31"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52839328"
+id_materia: "24796020"
+secao: "DO3"
+data_publicacao: "2026-12-24"
+edicao: "242"
+pagina: "31"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=530&pagina=31"
+---
+# Extrato de Registro de Preços — DOU 24/12/2026
+
+> **Órgão:** Ministério da Defesa › Comando da Marinha › Comando de Operações Navais › 3º Distrito Naval › Base Naval de Natal
+
+## EXTRATO DE REGISTRO DE PREÇOS
+
+Processo Administrativo: 63033.001652/2026-41; Pregão Eletrônico nº84/2026, registro de preços para aquisição de materiais, utensílios, equipamentos e mobiliários destinados à operacionalização, manutenção e adequado funcionamento do rancho da Base Naval de Natal, conforme especificações e quantitativos constantes no Termo de Referência. Atas de Registro de Preço nº 20/2026, 71/2026, 72/2026, 73/2026, 75/2026, 76/2026, 77/2026, 78/2026, 79/2026, 80/2026, 81/2026, 82/2026, 83/2026, 84/2026, 85/2026, 86/2026, 87/2026, 88/2026, 89/2026, 90/2026, 91/2026, 92/2026, 93/2026, 94/2026, 96/2026, 97/2026, 98/2026, 100/2026, 101/2026, 102/2026 e 103/2026. Empresas registradas: A C MARTINS PROMOÇÃO DE VENDAS CNPJ: 23.764.812/0001-09, para o item 88, totalizando R$ 16.980,00; ALCANCE VIBE LTDA, CNPJ: 20.819.329/0001-96, para o item: 102, totalizando R$ 38.700,00; ALFA COMÉRCIO DE MÁQUINAS E EQUIPAMENTOS LTDA, CNPJ: 49.233.193/0001-10, para os itens: 68, 71, 75 e 83 totalizando R$ 40.395,60; AS ASSESSORIA, SUPRIMENTOS E CONSULTORIA LTDA, CNPJ: 68.045.629/0001-91, para o item: 18, totalizando R$ 3.597,00; CAMARGO & MEDEIROS COMÉRCIO LTDA, CNPJ: 58.434.877/0001-70, para o item 72, totalizando R$ 34.600,00; CÂNDIDO VASCONCELOS COMÉRCIO E SERVIÇOS LTDA, CNPJ:65.793.274/0001-20, para os itens: 26, 31 e 92 totalizando R$ 1.950,00; C DA SILVA GRANGEIRO - INDÚSTRIA E COMÉRCIO DE MÓVEIS, CNPJ:13.895.847/0001-23, para os itens 101 e 104, totalizando R$ 51.120,00; DCE COMERCIO E SERVIÇOS LTDA, CNPJ:66110349000194, para os itens 22, 29, 41, 42, 56 e 61 totalizando R$ 16.030,00; DIRCEU LONGO & Cia. LTDA, CNPJ:92.823.764/0001-03, para o item 65, totalizando R$ 1.783,64; DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA, CNPJ:40.876.269/0001-50, para o item 81, totalizando R$ 2.844,30; E BEZERRA DA SILVA LTDA, CNPJ:66.266.095/0001-06, para o item 25, totalizando R$ 7.334,82; EDNA BARRETO DS NEVES, CNPJ:51.386.075/0001-93, para o item 24, totalizando R$250,50; EWERTON FRANCA LOURENCO, CNPJ: 58.467.251/0001-60, para os itens: 2, 20 e 96, totalizando R$ 15.352,60; FABIANA RODRIGUES PEREIRA-ME, CNPJ:26.427.828/0001-14, para os itens 1, 21 e 46, totalizando R$ 2.746,60; GLAZ COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA, CNPJ:64.094.976/0001-53, para os itens 70 e 77, totalizando R$ 28.206,68; IM SOLUÇÕES INTEGRADAS LTDA CNPJ:50.121.066/0001-08, para o item 89, totalizando R$ 38.396,00; INOVARE COMERCIO E PLANEJAMENTO ADMINISTRATIVO LTDA CNPJ:14.378.714/0001-42, para os itens 19, 30, 40, 48, 52 e 54, totalizando R$ 3.390,10; J BRILHANTE COMERCIAL EIRELI-EPP, CNPJ:06.910.908/0001-19, para o item 9, totalizando R$ 4.535,10; JM LICITAÇÕES LTDA, CNPJ:67.288.646/0001-97, para o item 74, totalizando R$ 9.770,00; JR VARIEDADES E SERVIÇOS LTDA, CNPJ:58.573.839/0002-80, para o item 86, totalizando R$ 705,00; LICITASERV SUPRIMENTOS E SERVIÇOS LTDA, CNPJ: 68.251.645/0001-30, para os itens 5, 7, 11, 12, 13, 14, 15, 16, 28, 33, 38, 63, 87, 91, 99 e 103, totalizando R$ 72.758,00; LI Comércio de Equipamentos Ltda CNPJ: 67.198.682/0001-60, para o item 69, totalizando R$ 4.848,11 ; MARCOS E BERTA LTDA ME CNPJ: 09.035.549/0001-96, para os itens 6, 17, 23, 27, 39, 50, 51, 53 e 85, totalizando R$ 13.510,82; M C CUNHA DE SOUZA CNPJ: 21.127.011/0001-07, para os itens 90 e 105, totalizando R$ 21.160,00; NM CONFECÇÕES LTDA, CNPJ: 03.835.661/0001-25, para o item 32, totalizando R$ 1.512,00; NOVA MESA COMERCIO DE UTILIDADES E ALIMENTOS LTDA, CNPJ: 47.170.510/0001-70, para os itens 3, 4, 8, 10, 35 e 66, totalizando R$ 18.559,16; ROMAG EQUIPAMENTOS PARA COZINHAS LTDA, CNPJ: 48.094.034/0001-19, para os itens 73 e 80, totalizando R$ 83.978,00; SEVENX COMERCIO LTDA, CNPJ: 62.082.585/0001-93, para o item 34, totalizando R$ 630,00; SUMMIT CONFECÇÃO E COMERCIO LTDA, CNPJ: 42.793.725/0001-24, para os itens 55, 57, 59, 64, 78, 79 e 82, totalizando R$ 74.183,00; VM COMERCIO E IMPORTAÇÃO LTDA, CNPJ:49.671.519/0001-90, para os itens 47 e 49, totalizando R$ 1.350,00; WL NOGUEIRA DISTRIBUIDORA LTDA, CNPJ:24.334.764/0001-81, para os itens 37, 43, 44 e 45, totalizando R$ 1.845,20; K.C.R.S. COMERCIO DE EQUIPAMENTOS LTDA, CNPJ21.971.041/0001-03, para o item 94, totalizando R$ 5.500,00; Assinatura: 18/12/2026. Prazo de vigência: 22/12/2026 à 22/12/2027.

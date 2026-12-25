@@ -1,0 +1,81 @@
+---
+id: "dou:52855109"
+fonte: "dou"
+categoria: "ato"
+tipo: "Decreto numerado"
+titulo: "DECRETO Nº 13.220, DE 23 DE DEZEMBRO DE 2026"
+data: "2026-12-23"
+orgao: "Atos do Poder Executivo"
+resumo: "Altera o Decreto nº 11.379, de 12 de janeiro de 2023, que institui o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, e dispõe sobre o incidente de conformidade de precatórios e a definição dos precatórios de elevado valor de que trata o art. 100, § 5º-A e § 5º-D, da Constituição."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=603&pagina=3"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52855109"
+id_materia: "24800386"
+secao: "DO1E"
+data_publicacao: "2026-12-23"
+edicao: "241-D"
+pagina: "3"
+ementa: "Altera o Decreto nº 11.379, de 12 de janeiro de 2023, que institui o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, e dispõe sobre o incidente de conformidade de precatórios e a definição dos precatórios de elevado valor de que trata o art. 100, § 5º-A e § 5º-D, da Constituição."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=603&pagina=3"
+---
+# Decreto numerado — DOU 23/12/2026
+
+> **Órgão:** Atos do Poder Executivo
+
+## DECRETO Nº 13.220, DE 23 DE DEZEMBRO DE 2026
+
+Altera o Decreto nº 11.379, de 12 de janeiro de 2023, que institui o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, e dispõe sobre o incidente de conformidade de precatórios e a definição dos precatórios de elevado valor de que trata o art. 100, § 5º-A e § 5º-D, da Constituição.
+
+**O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84,_caput_, inciso VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 100, § 5º-A e § 5º-D, da Constituição,
+
+**D E C R E T A :**
+
+Art. 1º O Decreto nº 11.379, de 12 de janeiro de 2023, passa a vigorar com as seguintes alterações:
+
+"Art. 1º Fica instituído o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, colegiado de caráter consultivo e deliberativo, no âmbito da Advocacia-Geral da União, com a finalidade de:
+
+................................................................................................................................" (NR)
+
+"Art. 2º .................................................................................................................
+
+...........................................................................................................................................
+
+XI - estabelecer as suas diretrizes e os seus programas de ação;
+
+XII - elaborar e aprovar o seu regimento interno e decidir sobre as alterações propostas por seus membros;
+
+XIII - manifestar-se previamente sobre os critérios de conformidade de que trata o art. 100, § 5º-A, da Constituição;
+
+XIV - estabelecer, por meio de resolução, mediante proposta do Advogado-Geral da União, o valor a partir do qual os precatórios serão considerados de elevado valor, para fins do disposto no art. 100, § 5º-D, da Constituição; e
+
+XV - indicar, mediante proposta do Advogado-Geral da União, o representante do Poder Executivo federal na Câmara de Conformidade de Precatórios do Conselho Nacional de Justiça.
+
+§ 1º Para estabelecer o valor de que trata o inciso XIV do_caput_, deverão ser observadas, cumulativamente, a excepcionalidade do valor individualmente considerado e a relevância do impacto fiscal agregado, respeitados os princípios da proporcionalidade e da segurança jurídica.
+
+§ 2º É vedado ao representante de que trata o inciso XV do_caput_, no exercício de suas atribuições funcionais ordinárias, atuar em processo judicial ou administrativo relativo a precatório cuja conformidade lhe caiba apreciar na Câmara de Conformidade de Precatórios." (NR)
+
+Art. 2º Ato do Advogado-Geral da União estabelecerá os critérios de conformidade de que trata o art. 100, § 5º-A, da Constituição, após manifestação do Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, observadas as diretrizes estabelecidas pelo Conselho Nacional de Justiça.
+
+Art. 3º A Advocacia-Geral da União fundamentará o requerimento de instauração do incidente de conformidade de que trata o art. 100, § 5º-A, da Constituição, em indícios concretos e individualizados.
+
+§ 1º É vedada a utilização do incidente de conformidade como sucedâneo recursal e para:
+
+I - rediscutir matéria preclusa ou coberta pela coisa julgada;
+
+II - postergar o pagamento por conveniência fiscal; ou
+
+III - induzir a adesão a acordo.
+
+§ 2º O valor do precatório, a cessão do crédito ou o deságio pactuado não constitui, por si só, fundamento suficiente para o requerimento de instauração do incidente de conformidade de que trata o art. 100, § 5º-A, da Constituição.
+
+§ 3º Na hipótese de impugnação parcial do precatório, a Advocacia-Geral da União requererá a limitação dos efeitos do incidente à parcela controvertida, quando a parcela remanescente for autônoma, líquida, incontroversa e definitiva, vedado o fracionamento indevido do crédito.
+
+Art. 4º Este Decreto entra em vigor na data de sua publicação.
+
+Brasília, 23 de dezembro de 2026; 205º da Independência e 138º da República.
+
+LUIZ INÁCIO LULA DA SILVA
+
+Bruno Moretti
+
+Jorge Rodrigo Araújo Messias

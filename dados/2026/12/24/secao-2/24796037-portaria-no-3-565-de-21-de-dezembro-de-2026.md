@@ -1,0 +1,31 @@
+---
+id: "dou:52839292"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA Nº  3.565, DE 21 DE DEZEMBRO DE 2026"
+data: "2026-12-24"
+orgao: "Ministério da Educação/Universidade Federal Fluminense"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=529&pagina=34"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52839292"
+id_materia: "24796037"
+secao: "DO2"
+data_publicacao: "2026-12-24"
+edicao: "242"
+pagina: "34"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=529&pagina=34"
+---
+# Portaria — DOU 24/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal Fluminense
+
+## PORTARIA Nº 3.565, DE 21 DE DEZEMBRO DE 2026
+
+O REITOR DA UNIVERSIDADE FEDERAL FLUMINENSE, no uso de suas atribuições, tendo em vista a Lei n° 9.640 de 25 de maio de 1998 e o que consta do Processo no 23069.191537/2026-28, resolve:
+
+Art. 1o Designar MARCIO WILLIAM DA COSTA JUNIOR, Engenheiro-Área, código 701.031, Matrícula SIAPE n° 2994156, para exercer a função gratificada de Chefe da Seção de Orçamento da Superintendência de Arquitetura, Engenharia e Patrimônio - Código FG-2.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
+
+ROBERTO DE SOUZA SALLES
