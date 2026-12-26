@@ -1,6 +1,6 @@
 # Progresso da migração do DOU para Markdown
 
-_Atualizado automaticamente em 2026-12-26T10:31:37Z (UTC)._
+_Atualizado automaticamente em 2026-12-26T17:48:12Z (UTC)._
 
 A porcentagem é `arquivos migrados / arquivos mapeados`, onde cada arquivo é um .zip de XML da
 Imprensa Nacional: um dia e uma seção no [INLABS](https://inlabs.in.gov.br), ou um mês e uma seção na
