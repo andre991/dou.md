@@ -1,0 +1,33 @@
+---
+id: "dou:52858531"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "Portaria de Pessoal MAPA  nº 56, de 21 de dezembro de 2026"
+data: "2026-12-28"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=529&pagina=2"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52858531"
+id_materia: "24800930"
+secao: "DO2"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "2"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=529&pagina=2"
+---
+# Portaria — DOU 28/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Gestão de Pessoas e de Gestão do Conhecimento
+
+## Portaria de Pessoal MAPA nº 56, de 21 de dezembro de 2026
+
+A SUBSECRETÁRIA DE GESTÃO DE PESSOAS E DE GESTÃO DO CONHECIMENTO, DA SECRETARIA-EXECUTIVA DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, no uso da competência que lhe foi delegada pela Portaria MAPA nº 973, de 11 de setembro de 2026, que lhe atribui a prática dos atos de desligamento no âmbito do Programa de Desligamento Incentivado - PDI, e tendo em vista o disposto na Lei nº 8.878, de 11 de maio de 1994, no item 8.2 do Edital nº 5/2026, do Ministério da Gestão e da Inovação em Serviços Públicos, e demais normas aplicáveis, processo SEI nº 21000.086167/2026-77, resolve:
+
+Art. 1º Rescindir, o contrato de trabalho da empregada MARIA DO SOCORRO LIRA, matrícula nº 1670871, ocupante do emprego público de AUXILIAR DE SERVIÇOS, sob o regime celetista, integrante do Quadro de Pessoal do Ministério da Agricultura e Pecuária, na condição de anistiado oriundo do extinto Banco Nacional de Crédito Cooperativo (BNCC), em razão de sua adesão ao Programa de Desligamento Incentivado - PDI 2026, instituído pelo Edital MGI nº 5, de 3 de novembro de 2026, com pedido devidamente homologado pelo órgão central do Sistema de Pessoal Civil da Administração Federal - SIPEC.
+
+Art. 2º O desligamento será registrado como "Desligamento a pedido, adesão ao PDI", nos termos do item 8.3 do Edital MGI nº 5, de 2026.
+
+Art. 3º Esta Portaria entra em vigor na data de sua publicação.
+
+SARA MARTINS

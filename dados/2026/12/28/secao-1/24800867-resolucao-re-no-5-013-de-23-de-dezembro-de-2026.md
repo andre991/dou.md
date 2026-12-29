@@ -1,0 +1,333 @@
+---
+id: "dou:52857859"
+fonte: "dou"
+categoria: "ato"
+tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 5.013, DE 23 DE DEZEMBRO DE 2026"
+data: "2026-12-28"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Medicamentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=74"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52857859"
+id_materia: "24800867"
+secao: "DO1"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "74"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=74"
+---
+# Resolução — DOU 28/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Medicamentos
+
+## RESOLUÇÃO-RE nº 5.013, DE 23 DE DEZEMBRO DE 2026
+
+A GERENTE-GERAL SUBSTITUTA DE MEDICAMENTOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe foram conferidas pelo art. 100 aliado ao disposto no art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+RAQUEL LIMA E SILVA
+
+ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+--------------------------------------------------
+
+BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA 47231121000108
+
+ciprofloxacino 25351.229652/2019-93 062032
+
+11723 RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVO DIFA SEM CADIFA 0766981/26-6
+
+11723 RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVO DIFA SEM CADIFA 0772688/26-5
+
+1.0346.0024.001-0 24 Meses
+
+2 MG/ML SOL INFUS IV CX 100 ENVOL BOLS PLAS PP TRANS SIST FECH X 100 ML
+
+Não Informado
+
+1.0346.0024.002-9 24 Meses
+
+2 MG/ML SOL INFUS IV CX 50 ENVOL BOLS PLAS PP TRANS SIST FECH X 200 ML
+
+Não Informado
+
+1.0346.0024.003-7 24 Meses
+
+2 MG/ML SOL INFUS IV CX 20 ENVOL BOLS PLAS PP TRANS SIST FECH X 100 ML
+
+Não Informado
+
+1.0346.0024.004-5 24 Meses
+
+2 MG/ML SOL INFUS IV CX 60 ENVOL BOLS PLAS PP TRANS SIST FECH X 100 ML
+
+Não Informado
+
+1.0346.0024.005-3 24 Meses
+
+2 MG/ML SOL INFUS IV CX 15 ENVOL BOLS PLAS PP TRANS SIST FECH X 200 ML
+
+Não Informado
+
+1.0346.0024.006-1 24 Meses
+
+2 MG/ML SOL INFUS IV CX 40 ENVOL BOLS PLAS PP TRANS SIST FECH X 200 ML
+
+Não Informado
+
+--------------------------------------------------
+
+CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA 44010437000181
+
+cloridrato de bromexina
+
+BRONCATAR 25351.570602/2009-83 052028
+
+11724 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVO DIFA SEM CADIFA 1442715/25-0
+
+11871 RDC 73/2016 - SIMILAR - MUDANÇAS MAIORES DE MÉTODOS ANALÍTICOS 1442709/25-5
+
+1.0715.0181.001-8 60 Meses
+
+1,6 MG/ML XPE CT FR VD AMB X 120 ML + COP
+
+Não Informado
+
+1.0715.0181.002-6 24 Meses
+
+0,8 MG/ML XPE CT FR VD AMB X 120 ML + COP
+
+Não Informado
+
+1.0715.0181.003-4 48 Meses
+
+2 MG/ML SOL GOT OR/INAL FR GOT VD AMB X 50 ML
+
+Não Informado
+
+--------------------------------------------------
+
+CELLERA FARMACEUTICA S.A. 33173097000274
+
+cloridrato de nortriptilina
+
+PAMELOR 25351.055025/2018-29 102029
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 0977175/25-1
+
+1.0440.0215.001-5 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 20
+
+Não Informado
+
+1.0440.0215.002-3 36 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 20
+
+Não Informado
+
+1.0440.0215.003-1 36 Meses
+
+50 MG CAP DURA CT BL AL PLAS PVC TRANS X 20
+
+Não Informado
+
+1.0440.0215.004-1 36 Meses
+
+75 MG CAP DURA CT BL AL PLAS PVC TRANS X 20
+
+Não Informado
+
+1.0440.0215.006-6 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0440.0215.007-4 36 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0440.0215.008-2 36 Meses
+
+50 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0440.0215.009-0 36 Meses
+
+75 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0440.0215.010-4 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0440.0215.011-2 36 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0440.0215.012-0 36 Meses
+
+50 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0440.0215.013-9 36 Meses
+
+75 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+--------------------------------------------------
+
+CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA 18268051000164
+
+brometo de tiotrópio monoidratado
+
+TIOVA 25351.277502/2024-53
+
+12261 MEDICAMENTO INOVADOR - REGISTRO DE MEDICAMENTO INOVADOR (NOVA FORMA FARMACÊUTICA) - VIA DE DESENVOLVIMENTO ABREVIADO 0647024/24-6
+
+22,5 MCG CAP DURA CT BL AL AL X 30
+
+Não Informado
+
+22,5 MCG CAP DURA CT BL AL AL X 30 + INAL
+
+Não Informado
+
+--------------------------------------------------
+
+JP INDUSTRIA FARMACEUTICA S/A 55972087000150
+
+água para injetáveis
+
+ÁGUA PARA INJEÇÃO 25000.014358/95-11 122026
+
+1584 ESPECÍFICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO - SOLUÇÃO PARENTERAL. 0687024/26-9
+
+1.0491.0057.012-5 24 Meses
+
+SOL INFUS IV CX 35 BOLS PVC SIST FECH X 250 ML
+
+Não Informado
+
+1.0491.0057.013-3 24 Meses
+
+SOL INFUS IV CX 20 BOLS PVC SIST FECH X 500 ML
+
+Não Informado
+
+1.0491.0057.014-1 24 Meses
+
+SOL INFUS IV CX 10 BOLS PVC SIST FECH X 1000 ML
+
+Não Informado
+
+1.0491.0057.015-1 24 Meses
+
+SOL INFUS IV CX 40 FR PLAS SIST FECH X 250 ML
+
+Não Informado
+
+1.0491.0057.016-8 24 Meses
+
+SOL INFUS IV CX 24 FR PLAS SIST FECH X 500 ML
+
+Não Informado
+
+1.0491.0057.017-6 24 Meses
+
+SOL INFUS IV CX 12 FR PLAS SIST FECH X 1000 ML
+
+Não Informado
+
+--------------------------------------------------
+
+PF CONSUMER HEALTHCARE BRAZIL IMPORTADORA E DISTRIBUIDORA DE MEDICAMENTOS LTDA 30872270000153
+
+ibuprofeno
+
+ADVIL 25351.400358/2022-01
+
+11092 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA APRESENTAÇÃO 0889256/26-8
+
+400 MG CAP MOLE CT BL AL PLAS TRANS X 10
+
+MULHER
+
+--------------------------------------------------
+
+UCB BIOPHARMA LTDA. 64711500000114
+
+lacosamida
+
+VIMPAT 25351.116566/2013-91 022029
+
+11107 RDC 73/2016 - NOVO - AMPLIAÇÃO DO PRAZO DE VALIDADE DO MEDICAMENTO 0569635/24-6
+
+1.2361.0081.005-4 36 Meses
+
+10 MG/ML SOL OR CT FR VD AMB 200 ML + COP + SER DOS
+
+Não Informado
+
+--------------------------------------------------
+
+ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA. 61100004000136
+
+ácido ursodesoxicólico
+
+URSACOL 25991.006314/80 072035
+
+11107 RDC 73/2016 - NOVO - AMPLIAÇÃO DO PRAZO DE VALIDADE DO MEDICAMENTO 0524545/26-0
+
+1.0084.0067.005-1 24 Meses
+
+150 MG COM CT BL AL PLAS PVC TRANS X20
+
+Não Informado
+
+1.0084.0067.007-4 24 Meses
+
+300 MG COM CT BL AL PLAS PVC TRANS X 20
+
+Não Informado
+
+1.0084.0067.011-1 24 Meses
+
+150 MG COM CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0084.0067.014-4 24 Meses
+
+300 MG COM CT BL AL PLAS TRANS X 30
+
+Não Informado

@@ -1,0 +1,461 @@
+---
+id: "dou:52857364"
+fonte: "dou"
+categoria: "ato"
+tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE nº 5.017, DE 23 DE DEZEMBRO DE 2026"
+data: "2026-12-28"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Medicamentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=80"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52857364"
+id_materia: "24800864"
+secao: "DO1"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "80"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=80"
+---
+# Resolução — DOU 28/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Medicamentos
+
+## RESOLUÇÃO-RE nº 5.017, DE 23 DE DEZEMBRO DE 2026
+
+A GERENTE-GERAL SUBSTITUTA DE MEDICAMENTOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 100, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+RAQUEL LIMA E SILVA
+
+ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+--------------------------------------------------
+
+ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A 60659463002992
+
+dicloridrato de betaistina
+
+BETADINE 25351.802757/2010-19 12/2036
+
+142 SIMILAR - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0475499/26-3
+
+1.0573.0410.004-7 24 Meses
+
+16 MG COM CT BL AL PLAS TRANS X 15
+
+Não Informado
+
+1.0573.0410.005-5 24 Meses
+
+16 MG COM CT BL AL PLAS TRANS X 30
+
+Não Informado
+
+1.0573.0410.006-3 24 Meses
+
+16 MG COM CT BL AL PLAS TRANS X 60
+
+Não Informado
+
+1.0573.0410.007-1 24 Meses
+
+24 MG COM CT BL AL PLAS TRANS X 15
+
+Não Informado
+
+1.0573.0410.008-1 24 Meses
+
+24 MG COM CT BL AL PLAS TRANS X 30
+
+Não Informado
+
+1.0573.0410.009-8 24 Meses
+
+24 MG COM CT BL AL PLAS TRANS X 60
+
+Não Informado
+
+--------------------------------------------------
+
+CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. 44734671000151
+
+clonazepam
+
+CLOPAM 25000.034157/96-01 12/2036
+
+142 SIMILAR - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0308221/26-5
+
+1.0298.0189.001-6 36 Meses
+
+2,5 MG/ML SOL OR CT FR VD AMB X 20 ML
+
+Não Informado
+
+--------------------------------------------------
+
+EMS S/A 57507378000365
+
+cloridrato de moxifloxacino 25351.670690/2010-51 12/2036
+
+143 GENÉRICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0453178/26-0
+
+1.0235.1054.009-5 24 Meses
+
+400 MG COM REV CT AL AL X 1
+
+Não Informado
+
+1.0235.1054.010-9 24 Meses
+
+400 MG COM REV CT AL AL X 5
+
+Não Informado
+
+1.0235.1054.011-7 24 Meses
+
+400 MG COM REV CT AL AL X 7
+
+Não Informado
+
+1.0235.1054.012-5 24 Meses
+
+400 MG COM REV CT AL AL X 10
+
+Não Informado
+
+1.0235.1054.013-3 24 Meses
+
+400 MG COM REV CT AL AL X 49
+
+Não Informado
+
+1.0235.1054.014-1 24 Meses
+
+400 MG COM REV CT AL AL X 50
+
+Não Informado
+
+1.0235.1054.015-1 24 Meses
+
+400 MG COM REV CT AL AL X 90 (EMB HOSP)
+
+Não Informado
+
+1.0235.1054.016-8 24 Meses
+
+400 MG COM REV CT AL AL X 100 (EMB FRAC)
+
+Não Informado
+
+--------------------------------------------------
+
+GERMED FARMACEUTICA LTDA 45992062000165
+
+isotretinoína
+
+ACNOVA 25351.546841/2015-02 12/2036
+
+10592 SIMILAR - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO - CLONE 0458752/26-6
+
+1.0583.0844.001-0 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 10
+
+Não Informado
+
+1.0583.0844.002-9 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 20
+
+Não Informado
+
+1.0583.0844.003-7 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 30
+
+Não Informado
+
+1.0583.0844.004-5 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 40
+
+Não Informado
+
+1.0583.0844.005-3 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 60
+
+Não Informado
+
+1.0583.0844.006-1 24 Meses
+
+10 MG CAP MOLE CT BL AL/AL X 90
+
+Não Informado
+
+1.0583.0844.007-1 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 10
+
+Não Informado
+
+1.0583.0844.008-8 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 20
+
+Não Informado
+
+1.0583.0844.009-6 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 30
+
+Não Informado
+
+1.0583.0844.010-1 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 40
+
+Não Informado
+
+1.0583.0844.011-8 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 60
+
+Não Informado
+
+1.0583.0844.012-6 24 Meses
+
+20 MG CAP MOLE CT BL AL/AL X 90
+
+Não Informado
+
+--------------------------------------------------
+
+LABORATÓRIO TEUTO BRASILEIRO S/A 17159229000176
+
+DICLOFENACO RESINATO 25351.012401/01-71 12/2036
+
+143 GENÉRICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0131962/26-4
+
+1.0370.0346.001-5 24 Meses
+
+15 MG/ML SUS OR CT FR PLAS OPC GOT X 15 ML
+
+Não Informado
+
+1.0370.0346.002-3 24 Meses
+
+15 MG/ML SUS OR CT 50 FR PLAS OPC GOT X 15 ML
+
+Não Informado
+
+1.0370.0346.003-1 24 Meses
+
+15 MG/ML SUS OR CT FR PLAS OPC GOT X 20 ML
+
+Não Informado
+
+1.0370.0346.004-1 24 Meses
+
+15 MG/ML SUS OR CT 50 FR PLAS OPC GOT X 20 ML
+
+Não Informado
+
+CLORIDRATO DE TRAMADOL 25351.224002/2006-37 12/2036
+
+143 GENÉRICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0126028/26-5
+
+1.0370.0502.001-2 24 Meses
+
+50 MG/ML SOL INJ CT AMP VD AMB X 1 ML
+
+Não Informado
+
+1.0370.0502.002-0 24 Meses
+
+50 MG/ML SOL INJ CT 6 AMP VD AMB X 1 ML
+
+Não Informado
+
+1.0370.0502.003-9 24 Meses
+
+50 MG/ML SOL INJ CT 60 AMP VD AMB X 1 ML
+
+Não Informado
+
+1.0370.0502.004-7 24 Meses
+
+50 MG/ML SOL INJ CT AMP VD AMB X 2 ML
+
+Não Informado
+
+1.0370.0502.005-5 24 Meses
+
+50 MG/ML SOL INJ CT 6 AMP VD AMB X 2 ML
+
+Não Informado
+
+1.0370.0502.006-3 24 Meses
+
+50 MG/ML SOL INJ CT 60 AMP VD AMB X 2 ML
+
+Não Informado
+
+--------------------------------------------------
+
+MULTILAB INDUSTRIA E COMERCIO DE PRODUTOS FARMACEUTICOS LTDA 92265552000905
+
+bromidrato de galantamina 25351.063034/2022-70 08/2036
+
+10602 GENÉRICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO - CLONE 1615114/25-4
+
+1.1819.0306.001-7 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 7
+
+Não Informado
+
+1.1819.0306.002-5 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 14
+
+Não Informado
+
+1.1819.0306.003-3 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 28
+
+Não Informado
+
+1.1819.0306.004-1 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 56
+
+Não Informado
+
+1.1819.0306.005-1 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 100 (EMB HOSP)
+
+Não Informado
+
+1.1819.0306.006-8 24 Meses
+
+8 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 200 (EMB HOSP)
+
+Não Informado
+
+1.1819.0306.007-6 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 7
+
+Não Informado
+
+1.1819.0306.008-4 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 14
+
+Não Informado
+
+1.1819.0306.009-2 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 28
+
+Não Informado
+
+1.1819.0306.010-6 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 56
+
+Não Informado
+
+1.1819.0306.011-4 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 100 (EMB HOSP)
+
+Não Informado
+
+1.1819.0306.012-2 24 Meses
+
+16 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 200 (EMB HOSP)
+
+Não Informado
+
+1.1819.0306.013-0 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 7
+
+Não Informado
+
+1.1819.0306.014-9 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 14
+
+Não Informado
+
+1.1819.0306.015-7 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 28
+
+Não Informado
+
+1.1819.0306.016-5 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 56
+
+Não Informado
+
+1.1819.0306.017-3 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 100 (EMB HOSP)
+
+Não Informado
+
+1.1819.0306.018-1 24 Meses
+
+24 MG CAP DURA LIB PROL CT BL AL PLAS OPC X 200 (EMB HOSP)
+
+Não Informado
+
+nimesulida 25351.065435/2022-64 11/2036
+
+10602 GENÉRICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO - CLONE 0375024/26-3
+
+1.1819.0384.001-2 24 Meses
+
+100 MG COM CT BL AL PLAS TRANS X 12
+
+Não Informado
+
+--------------------------------------------------
+
+PFIZER BRASIL LTDA 61072393000133
+
+alprostadil
+
+CAVERJECT 25351.098033/2017-05 12/2036
+
+1464 MEDICAMENTO NOVO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO NOVO 0577280/26-1
+
+1.2110.0407.008-2 24 Meses
+
+20 MCG PO LIOF SOL INJ IC CT FA VD TRANS TP BRBU + DIL SER VD TRANS X 1 ML + 2 AG + 2 LEN
+
+Não Informado

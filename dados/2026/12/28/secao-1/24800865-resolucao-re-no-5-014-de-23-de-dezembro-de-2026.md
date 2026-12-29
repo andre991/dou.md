@@ -1,0 +1,589 @@
+---
+id: "dou:52862184"
+fonte: "dou"
+categoria: "ato"
+tipo: "Resolução"
+titulo: "RESOLUÇÃO-RE Nº 5.014, DE 23 DE DEZEMBRO DE 2026"
+data: "2026-12-28"
+orgao: "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Medicamentos"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=75"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52862184"
+id_materia: "24800865"
+secao: "DO1"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "75"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=75"
+---
+# Resolução — DOU 28/12/2026
+
+> **Órgão:** Ministério da Saúde › Agência Nacional de Vigilância Sanitária › 2ª Diretoria › Gerência-Geral de Medicamentos
+
+## RESOLUÇÃO-RE Nº 5.014, DE 23 DE DEZEMBRO DE 2026
+
+A GERENTE-GERAL SUBSTITUTA DE MEDICAMENTOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe foram conferidas pelo art. 100 aliado ao disposto no art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
+
+Art. 1º Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;
+
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+
+RAQUEL LIMA E SILVA
+
+ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+--------------------------------------------------
+
+ALTHAIA S.A. INDUSTRIA FARMACEUTICA 48344725000719
+
+linagliptina 25351.093085/2025-79 12/2036
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0759599/25-9
+
+1.3517.0111.001-4 24 Meses
+
+5 MG COM REV CT BL AL AL X 10
+
+Não Informado
+
+1.3517.0111.002-2 24 Meses
+
+5 MG COM REV CT BL AL AL X 15
+
+Não Informado
+
+1.3517.0111.003-0 24 Meses
+
+5 MG COM REV CT BL AL AL X 30
+
+Não Informado
+
+1.3517.0111.004-9 24 Meses
+
+5 MG COM REV CT BL AL AL X 60
+
+Não Informado
+
+1.3517.0111.005-7 24 Meses
+
+5 MG COM REV CT BL AL AL X 90
+
+Não Informado
+
+1.3517.0111.006-5 24 Meses
+
+5 MG COM REV CT BL AL AL X 100
+
+Não Informado
+
+1.3517.0111.007-3 24 Meses
+
+5 MG COM REV CT BL AL AL X 200
+
+Não Informado
+
+--------------------------------------------------
+
+APSEN FARMACEUTICA S/A 62462015000129
+
+cloridrato de atomoxetina
+
+AXTO 25351.171402/2026-86 12/2036
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0995384/26-1
+
+(10775 MEDICAMENTO NOVO - REGISTRO DE MEDICAMENTO COM MESMO(S) IFA(S) DE MEDICAMENTO NOVO JÁ REGISTRADO - 8425950/21-7 - 25351.013978/2021-15)
+
+1.0118.0690.001-7 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.002-5 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.003-3 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0118.0690.004-1 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC TRANS X 90
+
+Não Informado
+
+1.0118.0690.005-1 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.006-8 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.007-6 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60
+
+Não Informado
+
+1.0118.0690.008-4 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 90
+
+Não Informado
+
+1.0118.0690.009-2 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.010-6 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.011-4 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0118.0690.012-2 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC TRANS X 90
+
+Não Informado
+
+1.0118.0690.013-0 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.014-9 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.015-7 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60
+
+Não Informado
+
+1.0118.0690.016-5 24 Meses
+
+18 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 90
+
+Não Informado
+
+1.0118.0690.017-3 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.018-1 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.019-1 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0118.0690.020-3 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC TRANS X 90
+
+Não Informado
+
+1.0118.0690.021-1 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.022-1 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.023-8 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60
+
+Não Informado
+
+1.0118.0690.024-6 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 90
+
+Não Informado
+
+1.0118.0690.025-4 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.026-2 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.027-0 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC TRANS X 60
+
+Não Informado
+
+1.0118.0690.028-9 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.029-7 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.030-0 24 Meses
+
+40 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60
+
+Não Informado
+
+1.0118.0690.031-9 24 Meses
+
+60 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.032-7 24 Meses
+
+60 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.033-5 24 Meses
+
+60 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.034-3 24 Meses
+
+60 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.035-1 24 Meses
+
+80 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.036-1 24 Meses
+
+80 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.037-8 24 Meses
+
+80 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.038-6 24 Meses
+
+80 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+1.0118.0690.039-4 24 Meses
+
+100 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+Não Informado
+
+1.0118.0690.040-8 24 Meses
+
+100 MG CAP DURA CT BL AL PLAS PVC TRANS X 30
+
+Não Informado
+
+1.0118.0690.041-6 24 Meses
+
+100 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 10
+
+Não Informado
+
+1.0118.0690.042-4 24 Meses
+
+100 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+Não Informado
+
+--------------------------------------------------
+
+ASTRAZENECA DO BRASIL LTDA 60318797000100
+
+capivasertibe
+
+TRUQAP 25351.374141/2023-10 05/2034
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 0959158/26-0
+
+1.1618.0300.001-8 48 Meses
+
+160 MG COM REV CT BL AL AL X 64
+
+Não Informado
+
+1.1618.0300.002-6 48 Meses
+
+200 MG COM REV CT BL AL AL X 64
+
+Não Informado
+
+--------------------------------------------------
+
+BIOLAB SANUS FARMACÊUTICA LTDA 49475833000106
+
+cloridrato de ivabradina
+
+FREQUENS 25351.165860/2026-86 12/2036
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0959439/26-6
+
+(155 GENERICO - REGISTRO DE MEDICAMENTO - 1017513/25-0 - 25351.137889/2025-97)
+
+1.0974.0393.001-2 24 Meses
+
+5 MG COM REV CT BL AL AL X 8
+
+Não Informado
+
+1.0974.0393.002-0 24 Meses
+
+5 MG COM REV CT BL AL AL X 14
+
+Não Informado
+
+1.0974.0393.003-9 24 Meses
+
+5 MG COM REV CT BL AL AL X 15
+
+Não Informado
+
+1.0974.0393.004-7 24 Meses
+
+5 MG COM REV CT BL AL AL X 28
+
+Não Informado
+
+1.0974.0393.005-5 24 Meses
+
+5 MG COM REV CT BL AL AL X 30
+
+Não Informado
+
+1.0974.0393.006-3 24 Meses
+
+5 MG COM REV CT BL AL AL X 56
+
+Não Informado
+
+1.0974.0393.007-1 24 Meses
+
+5 MG COM REV CT BL AL AL X 60
+
+Não Informado
+
+1.0974.0393.008-1 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 8
+
+Não Informado
+
+1.0974.0393.009-8 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 14
+
+Não Informado
+
+1.0974.0393.010-1 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 15
+
+Não Informado
+
+1.0974.0393.011-1 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 28
+
+Não Informado
+
+1.0974.0393.012-8 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 30
+
+Não Informado
+
+1.0974.0393.013-6 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 56
+
+Não Informado
+
+1.0974.0393.014-4 24 Meses
+
+7,5 MG COM REV CT BL AL AL X 60
+
+Não Informado
+
+--------------------------------------------------
+
+BLAU FARMACÊUTICA S.A. 58430828000160
+
+trióxido de arsênio 25351.003188/2026-36 12/2036
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0016709/26-8
+
+1.1637.0240.001-7 24 Meses
+
+2 MG/ML SOL DIL INFUS IV CX 10 FA VD TRANS X 6 ML
+
+Não Informado
+
+tenoxicam 25351.907939/2024-23 12/2036
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0036165/24-8
+
+1.1637.0238.001-6 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CT FA VD TRANS
+
+Não Informado
+
+1.1637.0238.002-4 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CT 5 FA VD TRANS
+
+Não Informado
+
+1.1637.0238.003-2 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CX 50 FA VD TRANS
+
+Não Informado
+
+1.1637.0238.004-0 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CT FA VD TRANS + DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.005-9 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CT 5 FA VD TRANS + 5 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.006-7 36 Meses
+
+20 MG PO LIOF SOL INJ IV/IM CX 50 FA VD TRANS + 50 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.007-5 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CT FA VD TRANS
+
+Não Informado
+
+1.1637.0238.008-3 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CT 5 FA VD TRANS
+
+Não Informado
+
+1.1637.0238.009-1 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CX 50 FA VD TRANS
+
+Não Informado
+
+1.1637.0238.010-5 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CX 100 FA VD TRANS
+
+Não Informado
+
+1.1637.0238.011-3 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CT FA VD TRANS + DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.012-1 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CT 2 FA VD TRANS + 2 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.013-1 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CT 5 FA VD TRANS + 5 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.014-8 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CX 50 FA VD TRANS + 50 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+1.1637.0238.015-6 36 Meses
+
+40 MG PO LIOF SOL INJ IV/IM CX 100 FA VD TRANS + 100 DIL AMP VD TRANS X 2 ML
+
+Não Informado
+
+acetato de caspofungina 25351.955811/2024-76 12/2036

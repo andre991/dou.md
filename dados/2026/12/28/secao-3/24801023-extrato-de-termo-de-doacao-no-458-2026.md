@@ -1,0 +1,25 @@
+---
+id: "dou:52863009"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato"
+titulo: "EXTRATO DE TERMO DE DOAÇÃO Nº 458/2026"
+data: "2026-12-28"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=530&pagina=20"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52863009"
+id_materia: "24801023"
+secao: "DO3"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "20"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=530&pagina=20"
+---
+# Extrato — DOU 28/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Gabinete do Ministro
+
+## EXTRATO DE TERMO DE DOAÇÃO Nº 458/2026
+
+PROCESSO: 71000.097808/2026-97. Termo de Doação celebrado entre a União, por meio do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - MDS - inscrito no CNPJ sob o nº 05.526.783/0001-65 e o Município de São João da Serra/PI, inscrito no CNPJ sob o nº 06.554.331/0001-50. OBJETO: Doação de 1 (um) veículo tipo utilitário - caminhonete, Modelo Toro Volcano Turbo Diesel 4x4, com a finalidade de transportar equipes multidisciplinares e usuários referenciados à Rede Proteção Social Básica e Especial, integrante do Sistema Único de Assistência Social - SUAS. RECURSOS: Valor Global R$ 213.076,00 (duzentos e treze mil e setenta e seis reais). DOADOR: UNIÃO, representado pelo Sr. JOSÉ WELLINGTON BARROSO DE ARAÚJO DIAS - Ministro de Estado do Desenvolvimento e Assistência Social, Família e Combate à Fome - MDS, inscrito no CPF nº XXX.556.633-XX. DONATÁRIO(A): Representado pelo(a) Sr(a). JOÃO FRANCISCO GOMES DA ROCHA Prefeito(a) Municipal de São João da Serra/PI, inscrito no CPF nº XXX.908.933-XX. Data da assinatura: 24/12/2026.

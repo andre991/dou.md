@@ -1,0 +1,45 @@
+---
+id: "dou:52864088"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA CNRM Nº 27, DE 22 DE DEZEMBRO DE 2026"
+data: "2026-12-28"
+orgao: "Ministério da Educação/Secretaria de Educação Superior/Comissão Nacional de Residência Médica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=529&pagina=14"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52864088"
+id_materia: "24802160"
+secao: "DO2"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "14"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=529&pagina=14"
+---
+# Portaria — DOU 28/12/2026
+
+> **Órgão:** Ministério da Educação › Secretaria de Educação Superior › Comissão Nacional de Residência Médica
+
+## PORTARIA CNRM Nº 27, DE 22 DE DEZEMBRO DE 2026
+
+O PRESIDENTE DA COMISSÃO NACIONAL DE RESIDÊNCIA MÉDICA em exercício, no uso das atribuições que lhe confere o art. 11 do Regimento Interno aprovado pela Resolução CNRM nº 3, de 24 de março de 2026, e tendo em vista o disposto no art. 13, §§ 2º e 3º, do Decreto nº 11.999, de 17 de abril de 2024, e na Resolução CNRM nº 5, de 10 de julho de 2026, resolve:
+
+Art. 1º O art. 3º da Portaria CNRM nº 2, de 11 de Setembro de 2026, passa a vigorar com a seguinte redação:
+
+"Art. 3º .........................................................................
+
+......................................................................................
+
+III - Representantes de Entidades Médicas Estaduais do Acre:
+
+a) Associação Brasileira de Educação Médica - ABEM Regional Norte:
+
+......................................................................................
+
+2. Suplente: Thor Oliveira Dantas, da Universidade Federal do Acre - UFAC.
+
+............................................................................" (NR)
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+RODRIGO ALVES RODRIGUES

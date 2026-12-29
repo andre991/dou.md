@@ -1,0 +1,39 @@
+---
+id: "dou:52862226"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "Portaria DRF/ANA Nº 7, DE 24 DE DEZEMBRO DE 2026"
+data: "2026-12-28"
+orgao: "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal/Delegacia da Receita Federal do Brasil em Anápolis"
+resumo: "Revoga as portarias no 5 e no 6 de 3 de setembro de 2024, que disciplinam procedimentos simplificados de trânsito aduaneiro no modal ferroviário."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=28"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52862226"
+id_materia: "24801405"
+secao: "DO1"
+data_publicacao: "2026-12-28"
+edicao: "243"
+pagina: "28"
+ementa: "Revoga as portarias no 5 e no 6 de 3 de setembro de 2024, que disciplinam procedimentos simplificados de trânsito aduaneiro no modal ferroviário."
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/12/2026&jornal=515&pagina=28"
+---
+# Portaria — DOU 28/12/2026
+
+> **Órgão:** Ministério da Fazenda › Secretaria Especial da Receita Federal do Brasil › Secretaria-Adjunta › Superintendência Regional da Receita Federal do Brasil 1ª Região Fiscal › Delegacia da Receita Federal do Brasil em Anápolis
+
+## Portaria DRF/ANA Nº 7, DE 24 DE DEZEMBRO DE 2026
+
+Revoga as portarias no 5 e no 6 de 3 de setembro de 2024, que disciplinam procedimentos simplificados de trânsito aduaneiro no modal ferroviário.
+
+O Delegado da Receita Federal do Brasil em Anápolis-GO, no uso das atribuições que lhe são conferidas pelo artigo 290 do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria/MF nº 284, de 27.07.2020, publicada no DOU nº 142-B, de 27.07.2020, resolve:
+
+Art. 1.º Ficam revogadas:
+
+I - a Portaria DRF/ANA Nº 5, de 03 de setembro de 2024; e
+
+II - a Portaria DRF/ANA Nº 6, de 03 de setembro de 2024.
+
+Art. 2.º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
+
+SERGIO FERREIRA NASCIMENTO
