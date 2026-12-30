@@ -294,7 +294,7 @@ ano,mes,secao,arquivo,url,bytes,mapeado_em,status,materias,falhas,migrado_em,rel
 2026,11,DO1,2026-11-27-DO1.zip,https://inlabs.in.gov.br/index.php?p=2026-11-27&dl=2026-11-27-DO1.zip,3441061,2026-12-09T02:21:26Z,migrado,460,0,2026-12-30T21:47:12Z,dou-2026-11
 2026,11,DO1,2026-11-30-DO1.zip,https://inlabs.in.gov.br/index.php?p=2026-11-30&dl=2026-11-30-DO1.zip,4950433,2026-12-09T02:21:26Z,migrado,633,0,2026-12-30T21:47:19Z,dou-2026-11
 2026,11,DO1E,2026-11-03-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-03&dl=2026-11-03-DO1E.zip,80188,2026-12-09T02:21:26Z,migrado,12,0,2026-12-30T21:47:22Z,dou-2026-11
-2026,11,DO1E,2026-11-04-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-04&dl=2026-11-04-DO1E.zip,85405,2026-12-09T02:21:26Z,falha,19,0,2026-12-29T00:26:23Z,dou-2026-11
+2026,11,DO1E,2026-11-04-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-04&dl=2026-11-04-DO1E.zip,85405,2026-12-09T02:21:26Z,migrado,19,0,2026-12-30T23:53:17Z,dou-2026-11
 2026,11,DO1E,2026-11-05-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-05&dl=2026-11-05-DO1E.zip,50019,2026-12-09T02:21:26Z,migrado,17,0,2026-12-30T21:47:27Z,dou-2026-11
 2026,11,DO1E,2026-11-06-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-06&dl=2026-11-06-DO1E.zip,65081,2026-12-09T02:21:26Z,migrado,15,0,2026-12-30T21:47:29Z,dou-2026-11
 2026,11,DO1E,2026-11-09-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-11-09&dl=2026-11-09-DO1E.zip,1187195,2026-12-09T02:21:26Z,migrado,44,0,2026-12-30T21:47:33Z,dou-2026-11
@@ -346,7 +346,7 @@ ano,mes,secao,arquivo,url,bytes,mapeado_em,status,materias,falhas,migrado_em,rel
 2026,11,DO3,2026-11-06-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-06&dl=2026-11-06-DO3.zip,3851357,2026-12-09T02:21:26Z,migrado,2531,0,2026-12-30T21:50:35Z,dou-2026-11
 2026,11,DO3,2026-11-09-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-09&dl=2026-11-09-DO3.zip,3060959,2026-12-09T02:21:26Z,migrado,2189,0,2026-12-30T21:50:40Z,dou-2026-11
 2026,11,DO3,2026-11-10-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-10&dl=2026-11-10-DO3.zip,3515127,2026-12-09T02:21:26Z,migrado,2671,0,2026-12-30T21:50:45Z,dou-2026-11
-2026,11,DO3,2026-11-11-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-11&dl=2026-11-11-DO3.zip,4443345,2026-12-09T02:21:26Z,falha,2701,0,2026-12-29T00:30:39Z,dou-2026-11
+2026,11,DO3,2026-11-11-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-11&dl=2026-11-11-DO3.zip,4443345,2026-12-09T02:21:26Z,migrado,2701,0,2026-12-30T23:53:15Z,dou-2026-11
 2026,11,DO3,2026-11-12-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-12&dl=2026-11-12-DO3.zip,3367565,2026-12-09T02:21:26Z,migrado,2406,0,2026-12-30T21:50:59Z,dou-2026-11
 2026,11,DO3,2026-11-13-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-13&dl=2026-11-13-DO3.zip,3253607,2026-12-09T02:21:26Z,migrado,2206,0,2026-12-30T21:51:08Z,dou-2026-11
 2026,11,DO3,2026-11-16-DO3.zip,https://inlabs.in.gov.br/index.php?p=2026-11-16&dl=2026-11-16-DO3.zip,3067620,2026-12-09T02:21:26Z,migrado,2337,0,2026-12-30T21:51:18Z,dou-2026-11
