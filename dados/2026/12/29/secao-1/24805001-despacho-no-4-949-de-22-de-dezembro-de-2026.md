@@ -1,0 +1,29 @@
+---
+id: "dou:52876562"
+fonte: "dou"
+categoria: "ato"
+tipo: "Despacho"
+titulo: "DESPACHO Nº 4.949, DE 22 DE DEZEMBRO DE 2026"
+data: "2026-12-29"
+orgao: "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=281"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52876562"
+id_materia: "24805001"
+secao: "DO1"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "281"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=515&pagina=281"
+---
+# Despacho — DOU 29/12/2026
+
+> **Órgão:** Ministério de Minas e Energia › Agência Nacional de Energia Elétrica › Superintendência de Concessões,  Permissões e Autorizações dos Serviços de Energia Elétrica
+
+## DESPACHO Nº 4.949, DE 22 DE DEZEMBRO DE 2026
+
+Processo nº: 48500.016132/2026-96. Interessada: Arrozeira Meyer Energia S.A., CNPJ nº 41.085.050/0001-04. Objeto: Alterar a Resolução Autorizativa nº 16.824, de 27 de outubro de 2026. A íntegra deste Despacho consta dos autos e encontra-se disponível no endereço eletrônico legislacao.aneel.gov.br.
+
+PAOLA BEMBOM GARCIA TORRES
+
+Superintendente Substituta

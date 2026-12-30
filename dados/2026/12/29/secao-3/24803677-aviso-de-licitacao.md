@@ -1,0 +1,35 @@
+---
+id: "dou:52877438"
+fonte: "dou"
+categoria: "ato"
+tipo: "Aviso de Licitação"
+titulo: "AVISO DE LICITAÇÃO"
+data: "2026-12-29"
+orgao: "Prefeituras/Estado de Minas Gerais/Prefeitura Municipal de Lagoa Formosa"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=176"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52877438"
+id_materia: "24803677"
+secao: "DO3"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "176"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=176"
+---
+# Aviso de Licitação — DOU 29/12/2026
+
+> **Órgão:** Prefeituras › Estado de Minas Gerais › Prefeitura Municipal de Lagoa Formosa
+
+## AVISO DE LICITAÇÃO
+
+## PREGÃO ELETRÔNICO Nº 39/2026
+
+A Prefeitura de Lagoa Formosa, torna público o edital de Pregão Eletrônico 039/2026, Processo 088/2026, referente a Contratação de empresa especializada para prestação de serviços de telecomunicações aos órgãos do Município de Lagoa Formosa/MG. Realização do certame: dia 15 de janeiro de 2027, às 08h00min, no site https://licitanet.com.br/
+
+Informações pelo e-mail licitacao@lagoaformosa.mg.gov.br e edital no site: www.lagoaformosa.mg.gov.br/editais.
+
+Lagoa Formosa/MG, 28 de dezembro de 2026.
+
+Jose Wilson Amorim
+
+Prefeito

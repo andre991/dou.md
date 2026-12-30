@@ -1,0 +1,57 @@
+---
+id: "dou:52871700"
+fonte: "dou"
+categoria: "ato"
+tipo: "Edital"
+titulo: "RESULTADO DA HABILITAÇÃO E CLASSIFICAÇÃO"
+data: "2026-12-29"
+orgao: "Ineditoriais/Associação das Pioneiras Sociais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=146"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52871700"
+id_materia: "24774502"
+secao: "DO3"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "146"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=146"
+---
+# Edital — DOU 29/12/2026
+
+> **Órgão:** Ineditoriais › Associação das Pioneiras Sociais
+
+## RESULTADO DA HABILITAÇÃO E CLASSIFICAÇÃO
+
+## PROCESSOS DE SELEÇÃO PÚBLICA
+
+A Associação das Pioneiras Sociais torna público os resultados da habilitação e classificação nas provas dos Processos de Seleção Pública, extratos dos editais publicados no Diário Oficial da União de 21 de agosto de 2026, conforme especificado abaixo.
+
+- PSP N. 9/2026 - Médico, especialidade Neurofisiologia - (Classificação Inscrição Nome Nota Final)
+
+1 00003 CLARISSA NEVES SPITZ 88,33 / 2 00002 GUILHERMES HENRIQUE CAVALCANTE 86,67 / 3 00001 MARINA BRASILEIRO CESAR LEITAO 73,17.
+
+- PSP N. 10.1/2026 - Médico, especialidade Ortopedia Geral - (Classificação Inscrição Nome Nota Final)
+
+1 00011 MARCUS VINICIUS MOREIRA 84,17 / 2 00002 JOAO VITOR DE OLIVEIRA FERNANDES SANTOS 72,33 / 3 00012 THIAGO CESAR XAVIER 71,50 / 4 00005 MARCIO LEITE MENDES FILHO 67,83 / 5 00013 CAIO BRANDÃO E VASCONCELOS 65,50 / 6 00004 VINICIUS LEANDRO OLIVEIRA DE MEDEIROS 65,33 / 7 00003 DIOGENES MONTEIRO REIS 65,17 / 8 00009 GENESIA REGINA SOARES PEREIRA 65,00 / 9 00016 DAVID BRUSACA ABREU 58,33 / 10 00020 VICTOR MUNIZ RODRIGUES 57,50.
+
+- PSP N. 10.2/2026 - Médico, especialidade Ortopedia, subespecialidade Joelho - (Classificação Inscrição Nome Nota Final)
+
+1 00015 JÉSSICA COLAMARINO SESSA DA SILVA 78,00 / 2 00001 JOÃO PEDRO LEMOS SOARES 77,50 / 3 00007 VINÍCIUS RAFAEL VEIGA SALAZAR 76,17 / 4 00004 DANIELA SANTOS FERREIRA 70,00 / 5 00016 OTÁVIO DE MELO SILVA JÚNIOR 67,67.
+
+- PSP N. 10.3/2026 - Médico, especialidade Ortopedia, subespecialidade Quadril - (Classificação Inscrição Nome Nota Final)
+
+1 00006 LEONARDO PALERMO DE SOUZA BARBOSA 79,00 / 2 00005 PAULINO CORREIA FONSECA NETO 73,00 / 3 00004 VALDIANE PEREIRA DE ARAUJO 70,67 / 4 00003 GUILHERME LAMAS GUELBER GRAVINA 67,17 / 5 00010 FERNANDO CORRADI FONSECA DRUMOND 65,33.
+
+- PSP N. 11/2026 - Médico Plantonista, especialidades Clínica Médica ou Terapia Intensiva - (Classificação Inscrição Nome Nota Final)
+
+1 00017 LUIZ FELIPPE SOARES LIMA CARDOSO 89,50 / 2 00067 SERGIO DE ARAUJO NOGUEIRA JUNIOR 86,67 / 3 00033 INGRID LIMA LONGO 86,17 / 4 00097 CAMILA NEGREIRO DIAS OHI 85,17 / 5 00038 JOÃO VITOR FLORES MOREIRA 84,67 / 6 00106 DAVI ALVES ROCHA 84,34 / 7 00053 FÁBIO ESTEVÃO RORIZ MARTINS VIEIRA 83,34 / 8 00080 JULIANA GUEDES SILVA 83,17 / 9 00034 ROSÁLIA BEZERRA DE SANTANA 82,00 / 10 00021 VITÓRIA DE LIMA FERNANDES 81,17 / 11 00025 AMANDA LINO DE OLIVEIRA FRANCO 81,17 / 12 00003 MARINA DIAS HANNA 81,00 / 13 00064 BRUNO SOARES GALVANESE 80,17 / 14 00002 ALEXANDRE AUGUSTO ALVES SILVA 79,84 / 15 00050 LORRAYNE LACERDA LOBATO 79,67 / 16 00105 THIEGO MAIA DE MENEZES 79,17 / 17 00088 REBBECA MUSY ALMEIDA DE SÁ 78,84 / 18 00073 GRAZIELE SILVA DE MELO 77,50 / 19 00052 MARCONDES PIMENTEL CRUZ 76,50 / 20 00018 AMANDA TEIXEIRA DE MELO 75,84 / 21 00001 GABRIEL DUARTE DO NASCIMENTO 75,17 / 22 00027 ANA VITÓRIA SANTOS FIDELIS 74,17.
+
+- PSP N. 12/2026 - Médico, especialidade Urologia - (Classificação Inscrição Nome Nota Final)
+
+1 00004 GERALDO XAVIER DE FARIA JÚNIOR 95,00 / 2 00002 IGOR FURLAN CELLA 94,75 / 3 00006 JOÃO LUCAS AZEVEDO CORDOVAL 93,42 / 4 00010 ANDRÉ RENNÓ COELHO 86,17 / 5 00009 GABRIEL MOREIRA ALVES REIS 85,00 / 6 00005 BRENO DOUGLAS VENTURA SILVA 83,50 / 7 00007 ANA LUIZA MENDONÇA DE AMORIM 81,00 / 8 00011 GILMARQUES ALMEIDA DA SILVA 75,17.
+
+Brasília-DF, 29 de dezembro de 2026.
+
+Maria Fernanda de Melo P. Ferreira
+
+Responsável Pela Área de Gestão de Recursos Humanos/APS

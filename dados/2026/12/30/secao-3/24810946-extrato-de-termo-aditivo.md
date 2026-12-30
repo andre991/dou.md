@@ -1,0 +1,45 @@
+---
+id: "dou:52903581"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-30"
+orgao: "Prefeituras/Estado do Pará/Prefeitura Municipal de Marituba"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=248"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52903581"
+id_materia: "24810946"
+secao: "DO3"
+data_publicacao: "2026-12-30"
+edicao: "245"
+pagina: "248"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=248"
+---
+# Extrato de Termo Aditivo — DOU 30/12/2026
+
+> **Órgão:** Prefeituras › Estado do Pará › Prefeitura Municipal de Marituba
+
+## EXTRATO DE TERMO ADITIVO
+
+Nº DA LICITAÇÃO: A/2025-031 SEMAD/PMM
+
+ORGÃO: Secretaria Municipal de Administração
+
+MODALIDADE: ADESÃO/CARONA
+
+Nº DO CONTRATO: A/2025-031.002 - SEMAD-PMM
+
+Nº DO ADITIVO: 1º TERMO ADITIVO
+
+CONTRATADO: DISTRIBUIDORA BOM SUCESSO LTDA
+
+CNPJ/MF sob o nº 47.186.631/0001-00
+
+DATA DA ASSINATURA: 29/12/2026
+
+VIGÊNCIA: 31/12/2026 A 30/12/2027
+
+VALOR GLOBAL: R$ 3.304.174,20 (Três milhões, Trezentos e Quatro Mil, Cento e Setenta e Quatro Reais e Vinte Centavos).
+
+OBJETO: Aquisição de Material Permanente, Material de Consumo e Correlatos, correspondente a móveis, eletrodomésticos, eletroeletrônicos, equipamentos de informática e demais bens de longa durabilidade, para atender as demandas da Prefeitura Municipal de Marituba/PA, Secretaria Municipal de Administração e demais Secretarias agregadas.

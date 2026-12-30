@@ -1,0 +1,29 @@
+---
+id: "dou:52907205"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "Portaria PROGEPE/UFPR nº 4.473, de 28 de Dezembro de 2026"
+data: "2026-12-30"
+orgao: "Ministério da Educação/Universidade Federal do Paraná/Pró Reitoria de Gestão de Pessoas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=529&pagina=40"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52907205"
+id_materia: "24815113"
+secao: "DO2"
+data_publicacao: "2026-12-30"
+edicao: "245"
+pagina: "40"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=529&pagina=40"
+---
+# Portaria — DOU 30/12/2026
+
+> **Órgão:** Ministério da Educação › Universidade Federal do Paraná › Pró Reitoria de Gestão de Pessoas
+
+## Portaria PROGEPE/UFPR nº 4.473, de 28 de Dezembro de 2026
+
+A Pró-Reitora de Gestão de Pessoas da Universidade Federal do Paraná, no uso de suas atribuições, tendo em vista a competência que lhe é conferida pela Portaria nº 2.590, de 26 de setembro de 1997, considerando o que consta nas Leis nº 8.745/93 e 9.849/99 e ainda o contido no processo nº 23075.021872/2026-81, resolve:
+
+Autorizar, a partir 07 de janeiro de 2027 até 01 de março de 2027, a prorrogação do contrato de MICHAEL GONÇALVES CORDEIRO - 3544827, como Professor Substituto.
+
+GABRIELA DEBAS DOS SANTOS CLERISI

@@ -1,0 +1,27 @@
+---
+id: "dou:52877630"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Prorrogação de Ofício"
+titulo: "EXTRATO DE PRORROGAÇÃO DE OFÍCIO"
+data: "2026-12-29"
+orgao: "Ministério da Saúde/Secretaria Executiva/Diretoria Executiva do Fundo Nacional de Saúde"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=122"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52877630"
+id_materia: "24805894"
+secao: "DO3"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "122"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=122"
+---
+# Extrato de Prorrogação de Ofício — DOU 29/12/2026
+
+> **Órgão:** Ministério da Saúde › Secretaria Executiva › Diretoria Executiva do Fundo Nacional de Saúde
+
+## EXTRATO DE PRORROGAÇÃO DE OFÍCIO
+
+1º Prorrogação de Ofício do Convênio nº 998642/2026
+
+Concedente: MINISTÉRIO DA SAÚDE, Unidade Gestora: 257001, Gestão: 00001. Convenente: IRMANDADE DA SANTA CASA DE MISERICORDIA DE GUARIBA, Estado de SAO PAULO CNPJ nº. 48.662.167/0001-44. Valor Total: R$ 274.974,00 (duzentos e setenta e quatro mil, novecentos e setenta e quatro reais), Vigência: 28/05/2026 a 09/06/2028. Data da Assinatura: 21/12/2026. Assina: Pelo MINISTÉRIO DA SAÚDE / DARCIO GUEDES JUNIOR - Diretor.

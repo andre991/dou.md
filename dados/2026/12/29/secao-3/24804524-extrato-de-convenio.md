@@ -1,0 +1,25 @@
+---
+id: "dou:52884663"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Convênio"
+titulo: "EXTRATO DE CONVÊNIO"
+data: "2026-12-29"
+orgao: "Ministério da Justiça/Secretaria Nacional de Políticas Penais"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=93"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52884663"
+id_materia: "24804524"
+secao: "DO3"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "93"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=93"
+---
+# Extrato de Convênio — DOU 29/12/2026
+
+> **Órgão:** Ministério da Justiça › Secretaria Nacional de Políticas Penais
+
+## EXTRATO DE CONVÊNIO
+
+Espécie: Convênio Código 7AALDP, Nº Processo: 08016029554202679, Concedente: MINISTERIO DA JUSTICA E SEGURANCA PUBLICA, Convenente: DEFENSORIA PUBLICA GERAL DO ESTADO DE MATO GROSSO DO SUL CNPJ nº 03236066000173, Objeto: Fortalecimento da atuação conjunta entre a SENAPPEN e a Defensoria Pública do Estado de Mato Grosso do Sul nas áreas de Execução Penal e da Infância, para a oferta de atendimento jurídico e multidisciplinar às mulheres privadas de liberdade, em especial gestantes, parturientes, lactantes e a seus filhos e filhas, inclusive aqueles que se encontram em ambiente extramuros, mediante articulação com a rede de políticas públicas., Valor Total: R$ 871.271,16, Valor de Contrapartida: R$ 78.468,16, Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 792.803,00, Crédito Orçamentário: Num Empenho: 2026NE000048, Valor: R$ 142.803,00, PTRES: 248361, Fonte Recurso: 3050000149, ND: 443042; Num Empenho: 2026NE000046, Valor: R$ 650.000,00, PTRES: 248361, Fonte Recurso: 1121000149, ND: 333041, Vigência: 24/12/2026 a 24/12/2028, Data de Assinatura: 24/12/2026, Signatários: Concedente: ANDRE DE ALBUQUERQUE GARCIA CPF nº ***.477.184-**, Convenente: PEDRO PAULO GASPARINI CPF nº ***.812.418-**.

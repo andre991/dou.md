@@ -1,0 +1,31 @@
+---
+id: "dou:52898070"
+fonte: "dou"
+categoria: "ato"
+tipo: "Portaria"
+titulo: "PORTARIA SFA-SE/MAPA Nº 97, DE 29 DE DEZEMBRO DE 2026"
+data: "2026-12-30"
+orgao: "Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Governança das Superintendências/Superintendência de Agricultura e Pecuária do Estado de Sergipe"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=515&pagina=10"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52898070"
+id_materia: "24810922"
+secao: "DO1"
+data_publicacao: "2026-12-30"
+edicao: "245"
+pagina: "10"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=515&pagina=10"
+---
+# Portaria — DOU 30/12/2026
+
+> **Órgão:** Ministério da Agricultura e Pecuária › Secretaria Executiva › Subsecretaria de Governança das Superintendências › Superintendência de Agricultura e Pecuária do Estado de Sergipe
+
+## PORTARIA SFA-SE/MAPA Nº 97, DE 29 DE DEZEMBRO DE 2026
+
+O SUPERINTENDENTE FEDERAL DE AGRICULTURA E PECUÁRIA DO ESTADO DE SERGIPE, no uso das atribuições que lhe confere o art. 40 e o art. 49 do Anexo I ao Decreto nº 12.642, de 1º de outubro de 2025, o art. 262 do Anexo à Portaria nº 561, de 11 de abril de 2018, do Ministério da Agricultura e Pecuária, conforme disposto no art. 6º da Instrução Normativa nº 10, de 3 de março de 2017, no art. 1º e art. 2º da Instrução Normativa SDA nº 30, de 7 de junho de 2006, e os termos constantes no Processo nº 21054.002130/2016-05, resolve:
+
+Art. 1° Habilitar o médico veterinário RANILSON REGO CAVALCANTI, inscrito no CRMV-SE sob o nº 00176, para fins de execução das atividades previstas no Regulamento Técnico do Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal, referentes à realização de testes diagnósticos de brucelose e tuberculose e à participação no processo de certificação de estabelecimentos de criação livres de brucelose e tuberculose bovina e bubalina, no estado de Sergipe.
+
+Art. 2º Esta Portaria entra em vigor na data de sua publicação.
+
+ANTÔNIO DE OLIVEIRA REIS

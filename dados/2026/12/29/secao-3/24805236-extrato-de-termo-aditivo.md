@@ -1,0 +1,25 @@
+---
+id: "dou:52876820"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo Aditivo"
+titulo: "EXTRATO DE TERMO ADITIVO"
+data: "2026-12-29"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=30"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52876820"
+id_materia: "24805236"
+secao: "DO3"
+data_publicacao: "2026-12-29"
+edicao: "244"
+pagina: "30"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=30"
+---
+# Extrato de Termo Aditivo — DOU 29/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO ADITIVO
+
+ESPÉCIE: Extrato - Termo Aditivo ao Termo de Fomento nº 948560/2023, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME - CNPJ nº 05.526.783/0001-65. Convenente: CASA DO MENOR SÃO MIGUEL ARCANJO, CNPJ/MF nº 32.011.876/0001-20. Objeto: Termo Aditivo tem por fim a prorrogação da vigência do Termo de Fomento nº 948560/2023. Vigência: 21/11/2023 a 28/02/2027. Data de Assinatura: 22/12/2026. Signatários: Concedente - SÂMIO FALCÃO MENDES - DIRETOR DO DEPARTAMENTO DE ENTIDADES DE APOIO E ACOLHIMENTO ATUANTES EM ÁLCOOL E DROGAS - DEPAD. Convenente: LUCIA INES CARDOSO DA SILVA. Processo: 71000.051004/2023-07.
