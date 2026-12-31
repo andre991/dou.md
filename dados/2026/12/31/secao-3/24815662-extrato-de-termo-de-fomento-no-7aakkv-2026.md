@@ -1,0 +1,25 @@
+---
+id: "dou:52917909"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 7AAKKV/2026"
+data: "2026-12-31"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52917909"
+id_materia: "24815662"
+secao: "DO3"
+data_publicacao: "2026-12-31"
+edicao: "246"
+pagina: "38"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=38"
+---
+# Extrato de Termo de Fomento — DOU 31/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO DE FOMENTO Nº 7AAKKV/2026
+
+ESPÉCIE: Termo de Fomento Nº 7AAKKV/2026, Nº Processo: 71000.019099/2026-17, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME, CNPJ/MF Nº 05.526.783/0001-65, Convenente: OBRA SOCIAL N S DA GLORIA FAZENDA DA ESPERANÇA, CNPJ/MF Nº 48.555.775/0083-04. Objeto: "Aquisição de equipamentos, eletrodomésticos e mobiliários destinados ao fortalecimento da infraestrutura das unidades da Fazenda da Esperança, localizadas nos municípios de Guapimirim/RJ e Teresópolis/RJ, com o objetivo de qualificar os serviços de acolhimento e proporcionar melhores condições para o desenvolvimento das atividades terapêuticas e socioassistenciais". Valor Total: R$ 200.124,66 (duzentos mil cento e vinte e quatro reais e sessenta e seis centavos). Valor da Contrapartida: R$ 124,66 (cento e vinte e quatro reais e sessenta e seis centavos). Valor a ser transferido ou descentralizado por exercício: 2027 - R$ 200.000,00 (duzentos mil reais) Crédito Orçamentário: Num Empenho: 2026NE001018, Valor: R$ 200.000,00 (duzentos mil reais), PTRES: 268220, Fonte Recurso: 1000, ND: 44.50.41, Vigência: 28/12/2026 a 28/12/2027. Data de Assinatura: 28/12/2026. Signatários: Concedente: SÂMIO FALCÃO MENDES. Convenente: KAMILA COTTA MOREIRA.

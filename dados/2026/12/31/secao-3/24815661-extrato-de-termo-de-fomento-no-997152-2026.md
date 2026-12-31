@@ -1,0 +1,25 @@
+---
+id: "dou:52918134"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Termo de Fomento"
+titulo: "EXTRATO DE TERMO DE FOMENTO Nº 997152/2026"
+data: "2026-12-31"
+orgao: "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Secretaria Executiva/Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=38"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52918134"
+id_materia: "24815661"
+secao: "DO3"
+data_publicacao: "2026-12-31"
+edicao: "246"
+pagina: "38"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=38"
+---
+# Extrato de Termo de Fomento — DOU 31/12/2026
+
+> **Órgão:** Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome › Secretaria Executiva › Departamento de Entidades de Apoio e Acolhimento Atuantes em Álcool e Drogas
+
+## EXTRATO DE TERMO DE FOMENTO Nº 997152/2026
+
+ESPÉCIE: Termo de Fomento Nº 997152/2026, Nº Processo: 71000.019271/2026-24, Concedente: MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME, CNPJ/MF Nº 05.526.783/0001-65, Convenente ASSOCIAÇÃO CRISTÃ DE APOIO A PESSOAS EM SITUACAO DE VULNERABILIDADE - ACAPEV, CNPJ/MF Nº 13.253.390/0001-53. Objeto: "Implementação do projeto de Melhoria do Atendimento dos acolhidos na Casa Terapêutica Shalom com a aquisição de materiais de copa, cozinha, esportivos, cama, uniformes, material de expediente e prestação de serviços de higienização dos aparelhos de ar-condicionado, visando os cuidados e reinserção social do acolhidos". Valor Total: R$ 100.000,00 (cem mil reais). Valor a ser transferido ou descentralizado por exercício: 2026 - R$ 100.000,00 (cem mil reais). Crédito Orçamentário: Num Empenho: 2026NE000493, Valor: R$ 100.000,00 (cem mil reais), PTRES: 268308, Fonte Recurso: 1000, ND: 33.50.41, Vigência: 29/12/2026 à 29/12/2027. Data de Assinatura: 29/12/2026. Signatários: Concedente: SÂMIO FALCÃO MENDES. Convenente: THADEU DA SILVA RAMOS.

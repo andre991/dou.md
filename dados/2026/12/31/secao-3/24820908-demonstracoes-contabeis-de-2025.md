@@ -1,0 +1,80 @@
+---
+id: "dou:52929612"
+fonte: "dou"
+categoria: "ato"
+tipo: "Demonstração Contábil"
+titulo: "DEMONSTRAÇÕES CONTÁBEIS DE 2025"
+data: "2026-12-31"
+orgao: "Ineditoriais/REDE ABERTA DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL ORGANIZADA DE CAMAÇARI"
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=210"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52929612"
+id_materia: "24820908"
+secao: "DO3"
+data_publicacao: "2026-12-31"
+edicao: "246"
+pagina: "210"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=210"
+---
+# Demonstração Contábil — DOU 31/12/2026
+
+> **Órgão:** Ineditoriais › REDE ABERTA DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL ORGANIZADA DE CAMAÇARI
+
+## DEMONSTRAÇÕES CONTÁBEIS DE 2025
+
+REDE ABERTA DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL ORGANIZADA DE CAMAÇARI
+
+CNPJ: 08.635.905/0001-40
+
+DEMONSTRAÇÃO DE RESULTADO DO EXERCÍCIO
+
+Valores em reais (R$), exceto índices e grau de endividamento.
+
+|  |  |  |
+|---|---|---|
+| Descrição | 2024 | 2025 |
+| RECEITA BRUTA DE SERVIÇOS | 40.453.583,65 | 39.042.394,78 |
+| DEDUÇÕES DA RECEITA BRUTA | (19.947,18) | (23.000,32) |
+| RECEITA LÍQUIDA | 40.433.636,47 | 39.019.394,46 |
+| LUCRO BRUTO | 40.433.636,47 | 39.019.394,46 |
+| DESPESAS OPERACIONAIS | (37.641.079,00) | (38.379.534,67) |
+| DESPESAS COM PESSOAL | (14.183.011,83) | (15.663.493,85) |
+| DESPESAS ADMINISTRATIVAS | (23.458.067,17) | (22.716.040,82) |
+| DESPESAS TRIBUTÁRIAS | (10.595,21) | (14.994,70) |
+| DESPESAS FINANCEIRAS | (160.293,46) | (42.990,51) |
+| RECEITAS FINANCEIRAS | 416.341,25 | 1.059,46 |
+| RESULTADO OPERACIONAL | 3.038.010,05 | 582.934,04 |
+| RECEITAS NÃO OPERACIONAIS | 72.836,49 | 60.344,74 |
+| RESULTADO ANTES DO IR / CSL | 3.110.846,54 | 643.278,78 |
+| SUPERÁVIT DO EXERCÍCIO | 3.110.846,54 | 643.278,78 |
+| ÍNDICE DE LIQUIDEZ GERAL | 4,34 | 3,90 |
+| ÍNDICE DE LIQUIDEZ CORRENTE | 4,34 | 3,90 |
+| GRAU DE ENDIVIDAMENTO | 0,15 | 0,17 |
+
+BALANÇO PATRIMONIAL
+
+Período: 01/01/2025 a 31/12/2025. Valores em reais (R$).
+
+|  |  |  |
+|---|---|---|
+| Descrição | Saldo inicial | Saldo final |
+| ATIVO | 10.145.262,43 | 11.213.683,43 |
+| ATIVO CIRCULANTE | 6.595.597,49 | 7.338.438,85 |
+| ATIVO NÃO CIRCULANTE | 3.549.664,94 | 3.875.244,58 |
+| ATIVO REALIZÁVEL A LONGO PRAZO | 2.477.500,00 | 2.477.500,00 |
+| INVESTIMENTOS | 880.000,00 | 880.000,00 |
+| PASSIVO | 10.145.262,43 | 11.213.683,43 |
+| PASSIVO CIRCULANTE | 1.521.421,42 | 1.882.598,11 |
+| PATRIMÔNIO SOCIAL | 8.623.841,01 | 9.331.085,32 |
+| FUNDO PATRIMONIAL | 8.623.841,01 | 9.331.085,32 |
+| SUPERÁVIT ACUMULADO | 27.141.400,83 | 34.794.132,57 |
+| DÉFICIT ACUMULADO | (18.385.907,16) | (25.395.360,12) |
+| AJUSTE DE EXERCÍCIOS ANTERIORES | (131.652,66) | (67.687,13) |
+
+ELIEDSON SANTOS DE SOUZA
+
+Presidente
+
+UMBERTO FALCONERY RIOS JÚNIOR
+
+Contador

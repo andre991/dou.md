@@ -1,0 +1,97 @@
+---
+id: "dou:52918503"
+fonte: "dou"
+categoria: "ato"
+tipo: "Extrato de Contrato"
+titulo: "Extrato Acordo de Cooperação Técnica"
+data: "2026-12-31"
+orgao: "Ministério da Fazenda/Banco da Amazônia S.A."
+url: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=103"
+fonte_nome: "Imprensa Nacional - Diário Oficial da União"
+id_xml: "52918503"
+id_materia: "24809172"
+secao: "DO3"
+data_publicacao: "2026-12-31"
+edicao: "246"
+pagina: "103"
+url_pdf: "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=103"
+---
+# Extrato de Contrato — DOU 31/12/2026
+
+> **Órgão:** Ministério da Fazenda › Banco da Amazônia S.A.
+
+## Extrato Acordo de Cooperação Técnica
+
+PA-2026/321; Termo de Acordo de Cooperação Técnica: 2026/166; Contratada: II- PREFEITURA MUNICIPAL DE PALMAS/TO através da Secretaria Municipal de Agricultura e Região Metropolitana; CNPJ/MF: 24.851.511/0008-51; Objeto: Execução de um programa de assistência técnica aos empreendimentos financiados com os recursos do fundo constitucional de financiamento do Norte (FNO) e outras fontes operacionalizados pelo BASA no Município de Palmas; Modalidade: Convênio; Fundamento legal: 28 §2º da Lei 13.303/2016 c/c Art. 27 §3º do novo Regulamento de Licitações do Banco da Amazônia; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor total: R$80.000,00; Vigência: 05 anos, reservando-se às Partes o direito de ajustá-lo por meio de termos aditivos, ou de denunciá-lo, a qualquer tempo de forma unilateral por qualquer uma das Partes, ficando as Partes responsáveis somente pelas obrigações e auferindo as vantagens do tempo em que participaram voluntariamente da avença, mediante notificação prévia com antecedência mínima de 60 dias; Decisão: Comitê de Administração da GECOG do Banco, em 22/10/2026; Data de assinatura: 03/12/2026.
+
+## EXTRATO DE REGISTRO DE PREÇOS
+
+PE-90014/2026; Ata de Registro de Preços: 2026/172; Contratada: CONSÓRCIO MANUTENÇÃO BANCO DA AMAZÔNIA; CNPJ/MF: 20.072.710/0001-34; Objeto: Execução de serviços comuns de engenharia para manutenção básica, adequação de Layout e aplicação da nova marca dos imóveis de interesse do BASA, em seus diversos níveis e segmentos para os Estados do Acre, Amazonas, Amapá, Maranhão, Mato Grosso, Pará, Rondônia, e Tocantins; Modalidade: Pregão Eletrônico; Fundamento legal: Lei 13.303/2016, Decretos nº 11.462/2023, 7.892/2013, 12.846/2013; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor total: R$239.728.275,76; Vigência: 12 meses contados a partir da assinatura, podendo ser prorrogada por mais 12 meses desde que comprovado o preço vantajoso; Decisão: Diretoria Executiva - DIREX do Banco, em 13/10/2026; Data de assinatura: 04/12/2026.
+
+## ExtratoS de ContratoS
+
+PA-2026/019; Contrato: 2026/167; Contratada: DALL'AGNOL & ALVES ADVOGADOS ASSOCIADOS SOCIEDADE SIMPLES; CNPJ/MF: 10.710.256/0001-46; Objeto: Prestação de serviços advocatícios; Modalidade: Dispensa de Licitação; Fundamento legal: 29, Inciso XV, da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$1.000.000,00 estimado; Vigência: 180 dias consecutivos e ininterruptos contados a partir da assinatura e improrrogáveis; Decisão: Diretoria Executiva - DIREX do Banco, em 09/11/2026; Data de assinatura: 01/12/2026.
+
+PA-2026/019; Contrato: 2026/170; Contratada: OLIVEIRA, ROCHA & RESENDE ADVOGADOS; CNPJ/MF: 31.693.362/0001-39; Objeto: Prestação de serviços advocatícios; Modalidade: Dispensa de Licitação; Fundamento legal: 29, Inciso XV, da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$1.000.000,00 estimado; Vigência: 180 dias consecutivos e ininterruptos contados a partir da assinatura e improrrogáveis; Decisão: Diretoria Executiva - DIREX do Banco, em 09/11/2026; Data de assinatura: 02/12/2026.
+
+PA-2026/019; Contrato: 2026/168; Contratada: FONSECA BRASIL ADVOGADOS; CNPJ/MF: 10.202.548/0001-78; Objeto: Prestação de serviços advocatícios; Modalidade: Dispensa de Licitação; Fundamento legal: 29, Inciso XV, da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$1.000.000,00 estimado; Vigência: 180 dias consecutivos e ininterruptos contados a partir da assinatura e improrrogáveis; Decisão: Diretoria Executiva - DIREX do Banco, em 09/11/2026; Data de assinatura: 03/12/2026.
+
+PA-2026/234; Contrato: 2026/124; Contratada: LICITO GURU TECNOLOGIA E EDUCAÇÃO LTDA; CNPJ/MF: 59.743.095/0001-86; Objeto: Prestação de serviços de solução especializada de IA; Modalidade: Inexigibilidade de Licitação; Fundamento legal: Art. 30 da Lei nº 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor total: R$15.000,00; Valor global: R$180.000,00; Vigência: 12 meses, podendo ser prorrogável por sucessivos períodos, por acordo entre as partes Contratantes, até o limite de 60 meses, contados a partir da assinatura, nos termos do Art. 71 da Lei 13.303/2016; Decisão: Comitê de Administração da GECOG do Banco, em 06/08/2026; Data de assinatura: 04/12/2026.
+
+PA-2026/019; Contrato: 2026/169; Contratada: MARCELO TOSTES ADVOGADOS ASSOCIADOS; CNPJ/MF: 03.482.042/0001-02; Objeto: Prestação de serviços advocatícios; Modalidade: Dispensa de Licitação; Fundamento legal: 29, Inciso XV, da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$1.000.000,00 estimado; Vigência: 180 dias consecutivos e ininterruptos contados a partir da assinatura e improrrogáveis; Decisão: Diretoria Executiva - DIREX do Banco, em 09/11/2026; Data de assinatura: 10/12/2026.
+
+PA-2026/381; Contrato: 2026/173; Locatário: BANCO DA AMAZÔNONIA S/A; CNPJ/MF: 04.902.979/0001-44; Locador: RAIMUNDO PEREIRA BRITO; Objeto: Locação de um Imóvel para fins não residenciais; Modalidade: Dispensa de Licitação; Enquadramento legal: Art. 29, Inciso V da Lei 13.303/2016, e a Lei 8.245/91; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor mensal: R$11.000,00; Vigência: 05 anos, contados a partir da assinatura deste instrumento contratual, prorrogável por igual período, ficando estabelecido o direito de rescisão antecipada mediante aviso prévio de 90 dias; Decisão: Comitê de Administração da GECOG do Banco, em 04/12/2026; Data de assinatura: 10/12/2026.
+
+PA-2026/387; Contrato: 2026/178; Contratada: POLO AR CONDICIONADO LTDA; CNPJ/MF: 10.903.745/0001-14; Objeto: Fornecimento e a instalação de 55 equipamentos de climatização do tipo split, para atender 16 unidades do Banco; Modalidade: Dispensa de Licitação; Enquadramento legal: Art. 29, Inciso XV da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global estimado: R$321.710,00; Vigência: 180 dias consecutivos e ininterruptos contados a partir da assinatura; Decisão: Comitê de Administração da GECOG do Banco, em 14/12/2026; Data de assinatura: 14/12/2026.
+
+PA-2026/388; Contrato: 2026/181; Contratada: MAURICIO BAPTISTELLA BUNAZAR SOCIEDADE INDIVIDUAL DE ADVOCACIA; CNPJ/MF: 12.651.750/0001-02; Objeto: Prestação de serviços, para Assessoria Jurídica consultiva especializada na análise e Revisão do Regulamento do Fundo de Investimento Imobiliário (FII); Modalidade: Inexigibilidade de Licitação; Fundamento legal: Art. 30, Inciso II, "b" e "c" §1º e 3º da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$400.000,00; Vigência: 90 dias corridos a partir da assinatura; Decisão: Comitê de Administração da GECOG do Banco, em 16/12/2026; Data de assinatura: 18/12/2026.
+
+PE-90025/2026; Contrato: 2026/176; Contratada: BELÉM RIO SEGURANÇA LTDA; CNPJ/MF: 17.433.496/0001-90; Objeto: Prestação de serviços de vigilância armada ostensiva, nas Unidades do Banco da Amazônia S.A. localizadas no Estado de Roraima (lote 02); Modalidade: Pregão Eletrônico; Fundamento legal: Lei 13.303/2016, Decreto 8.945/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor mensal: R$38.540,04; Valor anual: R$554.976,58; Valor global: R$2.774.882,88; Vigência: 05 anos, nos termos do Art. 71 da Lei 13.303/2016, contados a partir da assinatura; Decisão: Comitê de Administração da GECOG do Banco, em 10/12/2026; Data de assinatura: 14/12/2026.
+
+PE-90025/2026; Contrato: 2026/175; Contratada: RG SEGURANÇA E VIGILÂNCIA LTDA; CNPJ/MF: 13.019.295/0001-90; Objeto: Prestação de serviços de vigilância armada ostensiva, com dedicação exclusiva de mão de obra, de forma contínua, nas Unidades do Banco da Amazônia S.A. localizadas no Estado do Maranhão (lote 01); Modalidade: Pregão Eletrônico; Fundamento legal: Lei 13.303/2016, Decreto 8.945/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor mensal: R$219.649,93; Valor anual: R$2.635.799,18; Valor global: R$13.178.995,92; Vigência: 05 anos, nos termos do Art. 71 da Lei 13.303/2016, contados a partir da assinatura; Decisão: Comitê de Compras e Contratações - COCT do Banco, em 11/12/2026; Data de assinatura: 16/12/2026.
+
+PA-2026/371; Contrato: 2026/177; Contratada: NEO INTELIGÊNCIA ARTIFICIAL E TECNOLOGIA LTDA; CNPJ/MF: 40.633.457/0001-58; Objeto: Solução de análise de performance comercial, inteligência de mercado e ecossistema de performance corporativa na modalidade SAAS; Modalidade: Inexigibilidade de Licitação; Fundamento legal: Art. 30, Inciso I e II, alínea "c" da Lei 13.303/2016; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor anual: R$2.515.200,00; Valor total: R$7.545.600,00; Vigência: 36 meses contados a partir da assinatura, podendo ser prorrogado por igual ou diferentes períodos, até o limite legal de 60 meses, na forma do Art. 71 da Lei 13.303/2016; Decisão: Comitê de Compras e Contratações - COCT do Banco, em 11/12/2026; Data de assinatura: 16/12/2026.
+
+PE-90002/2025; Contrato: 2025/154-02; Contratada: QOS TECNOLOGIA E SERVIÇOS LTDA; CNPJ/MF: 05.012.577/0001-37; Objeto: Fornecimento de 917 licenças da solução de IGA e 50 licenças do módulo de CIEM; Modalidade: Pregão Eletrônico; Fundamento legal: Lei 13.303/2016, Decreto nº 8.945/2026; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor global: R$1.609.961,30; Vigência: 36 meses a partir da assinatura, podendo ser prorrogado mediante aditivo contratual, por mais 24 meses, de acordo com a Lei 13.303/2016; Decisão: Diretoria Executiva - DIREX do Banco, em 07/07/2025; Data de assinatura: 18/12/2026.
+
+PE-90019/2026 (SIASG-3/2026); Contrato: 2026/171; Contratada: SYDLE SISTEMAS LTDA; CNPJ/MF: 07.322.276/0001-35; Objeto: Desenvolvimento de solução corporativa web denominada Sistema de Padronização Orçamental e Documental (SPOD); Modalidade: Pregão Eletrônico; Fundamento legal: Lei 13.303/2016, Decreto 8.945/2026; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor único da aquisição: R$228.999,80; Valor da manutenção e sustentação de sistema: R$900.000,00; Valor total: R$1.128.999,80; Vigência: 60 meses, na forma do Art. 71 da Lei 13.303/2016, contados a partir da assinatura; Decisão: Comitê de Administração da GECOG do Banco, em 26/11/2026; Data de assinatura: 22/12/2026.
+
+Credenciamento-2025/001; Contrato: 2026/174; Contratada: EMPRESA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO ACRE-EMATER-ACRE; CNPJ/MF: 04.044.244/0001-27; Objeto: Operacionalização do Microcrédito Produtivo Orientado (MPO), da linha de crédito do programa Basa Acredita Rural, autorizadas a operar na metodologia do Programa Nacional de Microcrédito Produtivo Orientado (MPO), prestação de serviços relacionados à oferta de outros produtos e serviços de Microfinanças do Banco da Amazônia; Modalidade: Credenciamento; Fundamento legal: Decreto nº 3.100/1999, Lei 13.636/2018; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Valor total: R$473.130,98; Vigência: 12 meses, contados a partir da assinatura, podendo ser prorrogado por igual período, após avaliação dos serviços e vantajosidade, até 60 meses; Decisão: Diretoria Executiva -DIREX do Banco, em 04/12/2026; Data de assinatura: 22/12/2026.
+
+EXTRATOS DE TERMOS ADITIVOS
+
+Espécie: Segundo Aditivo; Contrato:2024/030; Contratada: INSTITUTO PEDRA; CNPJ/MF: 17.643.364/0001-92; Objeto: Prorrogação contratual; Vigência: 03/03/2024 a 31/12/2027; prorrogar o prazo de execução do contrato passando de 30/11/2026 para 30/11/2027; Fundamento legal: Art. 72 da Lei 13.303/2016; Decisão: Comitê de Administração da GECOG do Banco, em 25/11/2026; Data de assinatura: 26/11/2026.
+
+Espécie: Primeiro Aditivo; Contrato:2024/246; Contratada: AOVS SISTEMAS DE INFORMÁTICA S.A.; CNPJ/MF: 05.555.382/0001-33; Objeto: Prorrogação dos prazos de vigência e execução contratual até 08/12/2029, acréscimo qualitativo decorrente do upgrade para o Plano Corp Premium; Valor anual: R$2.644.182,11; Fundamento legal: Art. 71 da Lei 13.303/2016; Decisão: Comitê de Compras e Contratações - COCT do Banco, em 02/12/2026; Data de assinatura: 04/12/2026.
+
+Espécie: Primeiro Aditivo; Contrato:2025/223; Contratada: ZEST TECNOLOGIA LTDA; CNPJ/MF: 40.750.020/0001-02; Objeto: Prorrogação contratual; Vigência: 17/12/2026 a 16/12/2027; Fundamento legal: Art. 71 da Lei 13.303/2016 e Art. 92 do Regulamento Interno de Licitações e Contratos do Banco da Amazônia; Decisão: Comitê de Administração da GECOG do Banco, em 03/12/2026; Data de assinatura: 15/12/2026.
+
+Espécie: Quarto Aditivo; Contrato:2022/289; Contratada: CHUBB SEGUROS BRASIL S.A.; CNPJ/MF: 03.502.099/0001-18; Objeto: Prorrogação contratual; Vigência: 19/12/2026 a 18/12/2027; Fundamento legal: Art. 71 da Lei 13.303/2016 e Art. 92 do Regulamento Interno de Licitações e Contratos do Banco da Amazônia; Decisão: Comitê de Administração da GECOG do Banco, em 03/12/2026; Data de assinatura: 15/12/2026.
+
+Espécie: Primeiro Aditivo; Contrato:2026/024; Contratada: INFOSIMPLES PROCESSAMENTO DE DADOS LTDA; CNPJ/MF: 13.480.077/0001-58; Objeto: Acréscimo quantitativo elevando o valor global estimado do contrato para R$16.500,00; Fundamento legal: Art. 72 e 81, Inciso V da Lei 13.303/2016; Decisão: Comitê de Administração da GECOG do Banco, em 01/12/2026; Data de assinatura: 21/12/2026.
+
+Espécie: Primeiro Aditivo; Contrato:2026/054; Contratada: BEL CAFÉ LOCAÇÃO, SERVIÇOS E COMÉRCIO LTDA; CNPJ/MF: 17.927.703/0001-62; Objeto: Acréscimo quantitativo no objeto contratual, referente a inclusão de 5.833 unidades da franquia pelos serviços prestados; Valor mensal: R$67.081,80; Fundamento legal: Art. 81 Inciso I e II, §1º da Lei 13.303/2016; Decisão: Comitê de Compras e Contratações - COCT do Banco, em 11/12/2026; Data de assinatura: 17/12/2026.
+
+Espécie: Primeiro Aditivo; Contrato:2026/025; Contratada: DELOITE TOUCHE TOMATSU CONSULTORES LTDA; CNPJ/MF: 02.189.924/0001-03; Objeto: Alteração qualitativa no objeto contratual, visando a inclusão de prestação de assessoria para atendimento ao processo de implementação do IFRS 1; Valor global: R$16.584.797,73; Fundamento legal: Art. 81 Inciso I e §1º da Lei 13.303/2016; Decisão: Diretoria Executiva -DIREX do Banco, em 04/12/2026; Data de assinatura: 15/12/2026.
+
+## EXTRATOS DE TERMOS DE AJUSTE DE CONTAS
+
+PA-2026/348; Termo de Ajuste de Contas ao Contrato: 2021/130; Contratada: PROSEGUR BRASIL S/A TRANSPORTADORA DE VALORES E SEGURANÇA; CNPJ/MF: 03.143.181/0001-01; Objeto: Reconhecer e formalizar os valores decorrentes da repactuação do Contrato nº 2021/130, relativos aos lotes 12 e 16, que abrange as Agências do Banco da Amazônia nos municípios de Araguatins e Tocantinópolis do Estado de Tocantins firmado com a empresa Prosegur Brasil S/A Transporte De Valores E Segurança, que encontra-se extinto em 19/08/2026, em razão da data-base da categoria fixada em 01/02/2025, com efeitos financeiros a partir de 01/02/2025; Fundamento legal: Art. 37, XXI da Constituição Federal de 1988; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Decisão: Comitê de Administração da GECOG do Banco, em 11/11/2026; Data de assinatura: 18/12/2026.
+
+PA-2026/346; Termo de Ajuste de Contas ao Contrato: 2021/190; Contratada: CTIS TECNOLOGIA LTDA; CNPJ/MF: 01.644.731/0001-32; Objeto: Reconhecer e formalizar o reequilíbrio econômico-financeiro do Contrato nº 2021/190, a partir de 01/01/2026, em razão das alterações legislativas introduzidas pela Lei nº 14.973/2024, que promoveu a reoneração gradual da folha de pagamento e impactou diretamente a sistemática da Contribuição Previdenciária sobre a Receita Bruta. Para fins de apuração dos valores decorrentes do reequilíbrio econômico-financeiro, o valor estimado global anual de R$15.262.744,16. Fundamento legal: Art. 10, Inciso I da Lei 14.973/2024, Art. 81, Inciso VI da Lei 13.303/2016, Art. 106 do Regulamento de Licitações e Contratos do Banco da Amazônia; Item orçamentário: Crédito com recursos próprios disponíveis em orçamento; Decisão: Diretoria Executiva - DIREX, em 27/11/2026; Data de assinatura: 24/12/2026.
+
+## EDITAL DE NOTIFICAÇÃO Nº 1, DE 29 DE DEZEMBRO DE 2026
+
+O BANCO DA AMAZÔNIA S.A., no uso de suas atribuições legais notifica a empresa REIS BRANDÃO ADVOGADOS ASSOCIADOS, CNPJ/MF: 07.790.649/0001-00, que se encontra em lugar incerto e não sabido e/ou em face de recusa do recebimento, via postal, a exercer a DEFESA PRÉVIA no Processo Administrativo para apuração da inexecução total no cumprimento do contrato nº 2016/318. Em razão do atraso/descumprimento do referido contrato, o Banco instaurou o competente Processo Administrativo, fazendo as devidas notificações das ocorrências à empresa, e concedendo-lhe o direito ao contraditório e ampla defesa, na forma legal vigente.
+
+Registre-se que, não obstante todo empenho do Contratante para que essa contratada apresentasse justificativa prévia para os descumprimentos relatados na Carta GECOG-CGESC-2026/020, de 04.05.2026, exercendo assim o direito de ampla defesa e contraditório, até então, nenhuma manifestação nesse sentido se nos foi encaminhada.
+
+Assim sendo, concedemos-lhe o prazo de 10(dez) dias úteis, a contar do recebimento deste Edital de Notificação, para que apresente DEFESA PRÉVIA com justificativas sobre as falhas na condução do processo 0041755-95.2009.8.14.0301, movido por Silvério Hipólito Eiras e outros, em face do Banco da Amazônia, pelos diversos credenciados que nele atuaram, em especial sobre a falha na apresentação do recurso de apelação levado a efeito pelo Banco (ausência do relatório das custas do recurso, que culminou com o não conhecimento do apelo por deserção), informando-lhe que se encontra em curso processo administrativo para apurar os descumprimentos contratuais, que poderão ensejar a aplicação das sanções administrativas previstas na Cláusula Trigésima Sétima e seguintes, e Art.83, da Lei 13.303/2016.
+
+De modo a garantir o contraditório e ampla defesa, pede-se atentar para o prazo legal retromencionado, instaurado para apurar irregularidades ocorridas na execução do contrato nº 2016/318, juntando à defesa, toda documentação que comprove a regularização dos descumprimentos contratuais.
+
+Por fim, informa o Banco da Amazônia S.A., que o processo administrativo, com todas as peças que o compõem, para apurar os descumprimentos aqui mencionados, podem ser solicitados para vistas, no seguinte endereço eletrônico: contratos@basa.com.br.
+
+Bruna Eline da Silva Cavalcante
+
+Gerente Executiva GECOG
