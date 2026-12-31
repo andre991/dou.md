@@ -400,7 +400,7 @@ ano,mes,secao,arquivo,url,bytes,mapeado_em,status,materias,falhas,migrado_em,rel
 2026,12,DO1E,2026-12-15-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-15&dl=2026-12-15-DO1E.zip,127445,2026-12-16T07:35:50Z,migrado,29,0,2026-12-31T21:50:03Z,dou-2026-12
 2026,12,DO1E,2026-12-16-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-16&dl=2026-12-16-DO1E.zip,5521,2026-12-16T22:51:21Z,migrado,3,0,2026-12-31T21:50:06Z,dou-2026-12
 2026,12,DO1E,2026-12-17-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-17&dl=2026-12-17-DO1E.zip,289959,2026-12-19T19:27:27Z,migrado,57,0,2026-12-31T21:50:10Z,dou-2026-12
-2026,12,DO1E,2026-12-18-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-18&dl=2026-12-18-DO1E.zip,258988,2026-12-19T19:27:27Z,falha,84,0,2026-12-30T21:56:03Z,dou-2026-12
+2026,12,DO1E,2026-12-18-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-18&dl=2026-12-18-DO1E.zip,258988,2026-12-19T19:27:27Z,migrado,84,0,2026-12-31T23:49:47Z,dou-2026-12
 2026,12,DO1E,2026-12-19-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-19&dl=2026-12-19-DO1E.zip,6835,2026-12-20T19:43:32Z,migrado,2,0,2026-12-31T21:50:16Z,dou-2026-12
 2026,12,DO1E,2026-12-21-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-21&dl=2026-12-21-DO1E.zip,140898,2026-12-22T21:12:25Z,migrado,38,0,2026-12-31T21:50:19Z,dou-2026-12
 2026,12,DO1E,2026-12-22-DO1E.zip,https://inlabs.in.gov.br/index.php?p=2026-12-22&dl=2026-12-22-DO1E.zip,108384,2026-12-22T21:12:25Z,migrado,30,0,2026-12-31T21:50:22Z,dou-2026-12
